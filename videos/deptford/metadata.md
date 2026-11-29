@@ -58,3 +58,6 @@ One thumbprint, twelve points of agreement, and an expert who wrote to both side
 - Upload `deliveries/deptford/captions.srt` as English subtitles.
 - Check the thumbnail is set; if not, upload `deliveries/deptford/thumbnail.jpg`.
 - Category: Education. Make public at 19:00 (or hold for tomorrow: Brides in the Bath also went up today).
+
+## Originality gate (retroactive, weekly review 2026-11-29)
+Originality gate: passed with a note — angle: first British murder conviction on a fingerprint, told through the defence experts' attack on the method (Garson, Faulds). Note: visuals lean heavily on cards (one map, few newspapers/photos) and the analysis passages are short; later videos should not repeat that balance. Live on YouTube as x_-Mk9eLR3Y (public).

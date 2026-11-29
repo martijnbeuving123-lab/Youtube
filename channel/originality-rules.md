@@ -26,8 +26,13 @@ production runs apply them before rendering; the weekly review audits them (step
 7. **Honest labelling.** AI disclosure Yes; never present a generic image as the specific
    person, place or document.
 
+8. **One case, one public video.** A case already public on the channel (also an older
+   version or a short series) is not made again; two public videos of one case read as
+   repetitive. If a newer, better version exists, the owner chooses which one stays public.
+   (Weekly review 2026-11-29: Crippen exists as public zfbMUna7tSM and private LBPAjuWjXI8.)
+
 ## Gate before render (daily run)
-Check rules 1–6 against `script.md`, `beats.json` and the image list. If one fails, fix the
+Check rules 1–6 and 8 against `script.md`, `beats.json` and the image list. If one fails, fix the
 script or visuals first. Record the result in one line in the video's `metadata.md`
 ("Originality gate: passed — angle: …"). Never skip the gate to make the deadline; a later
 upload is better than a templated one.
@@ -38,3 +43,8 @@ upload is better than a templated one.
 - Making the old short "Part x of 3" videos private before applying, if the audit says they
   weaken the channel.
 - Slowing to 4–5 videos a week if quality cannot be held at daily cadence.
+
+## Retroactive check (weekly review)
+Videos made before the gate existed (before 2026-11-28) get the check once, in the weekly
+review, recorded the same way in their `metadata.md`. 2026-11-29: Crippen (zfbMUna7tSM), Brides
+in the Bath and Deptford checked (see their `metadata.md`).

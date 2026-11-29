@@ -65,3 +65,6 @@ Three verdicts of accident, overturned by a tape measure and three baths. Spilsb
 - Upload `deliveries/brides-in-the-bath/captions.srt` as English subtitles.
 - Check the thumbnail is set; if not, upload `deliveries/brides-in-the-bath/thumbnail.jpg`.
 - Category: Education. Make public at 19:00.
+
+## Originality gate (retroactive, weekly review 2026-11-29)
+Originality gate: passed — angle: the case turned on two firsts, Spilsbury's bath reconstruction and the judge admitting the other deaths as "system" evidence; the script weighs the defence's objection to that ruling. Visuals: cards, maps, newspapers, diagrams, a timeline. Live on YouTube as e9Aa2dWmvo4 (public).
