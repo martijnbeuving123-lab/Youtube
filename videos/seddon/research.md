@@ -84,7 +84,7 @@ Anything marked ⚠ is reported, single-source or contested and is hedged in the
 - **Autumn** — Vonderahe contacts the Director of Public Prosecutions (OB 15825).
 - **14 Nov 1911** — exhumation (OB 82126). **15 Nov** post-mortem, Spilsbury and Willcox
   (OB ~86700, ~97000). Reburied 22 Dec.
-- **4 Dec 1911** — Seddon arrested (Wikipedia/standard accounts ⚠ date not in OB extract read).
+- **4 Dec 1911, 7 pm** — Chief Inspector Alfred Ward arrests Seddon in the street in Tollington Park. Seddon: "Absurd—What a terrible charge—wilful murder. It is the first of our family that has ever been accused of such a crime." (OB 82602).
 - **4–14 March 1912** — trial at the Old Bailey (OB). Verdict 14 March: Frederick guilty,
   Margaret not guilty. Jury out about an hour (Wikipedia).
 - **18 April 1912** — Seddon hanged at Pentonville by John Ellis and Thomas Pierrepoint
