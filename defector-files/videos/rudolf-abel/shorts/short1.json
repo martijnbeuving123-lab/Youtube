@@ -1,0 +1,20 @@
+{
+ "video": "defector-files/videos/rudolf-abel/out/rudolf-abel.mp4",
+ "captions": "defector-files/videos/rudolf-abel/out/captions.srt",
+ "start": 0.9,
+ "end": 51.0,
+ "hook": ["A NEWSBOY'S COIN", "SPLIT IN TWO."],
+ "hook_red": ["THE FBI COULDN'T", "READ IT FOR 4 YEARS."],
+ "end_card": ["THEN A DRUNK", "WALKED INTO", "AN EMBASSY..."],
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "end_at": 45.0,
+ "shots": [
+  {"t0": 0, "t1": 11.2, "src": "defector-files/videos/rudolf-abel/assets/img/x_nickel_face.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.5]},
+  {"t0": 11.2, "t1": 21.6, "src": "defector-files/videos/rudolf-abel/assets/img/nickel.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.08], "center": [0.76, 0.45], "to": [0.7, 0.45]},
+  {"t0": 21.6, "t1": 28.8, "src": "frame:30", "mode": "card", "box": [8, 14, 84, 72], "zoom": [1.0, 1.06]},
+  {"t0": 28.8, "t1": 36.4, "src": "frame:30", "mode": "card", "box": [8, 14, 84, 72], "zoom": [1.5, 1.65], "focus_y": 0.55},
+  {"t0": 36.4, "t1": 40.8, "src": "defector-files/videos/rudolf-abel/assets/img/brooklyn_heights.jpg", "mode": "wide", "zoom": [1.3, 1.45], "pan": [0.2, 0.8]},
+  {"t0": 40.8, "t1": 45.0, "src": "defector-files/videos/rudolf-abel/assets/img/x_abel_face.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.08], "center": [0.5, 0.4]}
+ ],
+ "_note": "Short 1 for the Abel video: the opening (beats 01-04). Hook scored 41 (best of 5, hookscore.py)."
+}
