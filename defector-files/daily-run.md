@@ -114,6 +114,8 @@ less than 90 minutes to the deadline; the long video always comes first.
 ## 7. Package → `metadata.md` and thumbnail
 - 3 titles and 3 thumbnail concepts (`yt-package` title.py), winner used. Thumbnail in the shared house style: follow the thumbnail rules in
   `channel/daily-run.md` step 7 (`tools/thumbnail.py ... --label "CASE FILE · PLACE, YEAR"`).
+  WWII cases: show a U-boat, a map, a document or a mugshot, never a swastika flag or emblem in
+  any layer (the reference image's flag is the one thing not to copy; weekly review 2026-11-29).
 - `yt-seo`: description (with sources and image credits, and "Narration is AI-generated."),
   chapters, tags, pinned comment.
 

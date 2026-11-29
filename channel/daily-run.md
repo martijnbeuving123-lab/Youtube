@@ -162,6 +162,10 @@ less than 90 minutes to the deadline; the long video always comes first.
   Only real archive images: never an AI-generated face, painting or "likeness" of a real person,
   and no swastikas or other hate symbols large in the thumbnail (advertiser safety). Never change
   the layout, fonts or colours. The thumbnail words must not repeat the title.
+  **Look at every layer, the faded top/bottom scenes too:** no flag, armband or emblem with a
+  hate symbol anywhere it can be recognised. The reference image itself (Pastorius) has a
+  swastika flag top-left: copy its layout, never that scene (weekly review 2026-11-29; the live
+  Pastorius thumbnail was replaced for this reason).
 - Description, chapters, sources, image credits, tags, pinned comment.
 
 ## 8. Upload as private (by 17:00)
