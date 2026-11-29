@@ -48,24 +48,10 @@
   "artist": "",
   "credit": "Library of Congress, Prints & Photographs Division"
  },
- "kremlin59": {
-  "title": "Moscow, Kremlin tour / WKL. (1959-01-01)",
-  "page": "https://www.loc.gov/item/2015647658/",
-  "license": "No known restrictions on publication.",
-  "artist": "",
-  "credit": "Library of Congress, Prints & Photographs Division"
- },
  "atlanta_pen": {
   "title": "U.S. Penitentiary, Atlanta, Ga. (1910-01-01)",
   "page": "https://www.loc.gov/item/2014689976/",
   "license": "No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html",
-  "artist": "",
-  "credit": "Library of Congress, Prints & Photographs Division"
- },
- "lehavre": {
-  "title": "Le Havre. Le Port, vu du Musee (1905)",
-  "page": "https://www.loc.gov/item/2025706064/",
-  "license": "No known restrictions on publication.",
   "artist": "",
   "credit": "Library of Congress, Prints & Photographs Division"
  },
@@ -87,6 +73,34 @@
   "title": "[Pilot Francis Gary Powers, half-length portrait, facing front, holding an airplane model, at hearings on the U-2 Incident in front of a Senate Armed Services Select Committee] / WKL. (1962-01-01)",
   "page": "https://www.loc.gov/item/2015647010/",
   "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "berlin62": {
+  "title": "[Image from LOOK - Job 62-1084 titled Berlin] (1962)",
+  "page": "https://www.loc.gov/item/2025160323/",
+  "license": "No known restrictions on publication. For information, see \"Jim Hansen for Look Magazine\" https://hdl.loc.gov/loc.pnp/res.300.hans",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "berlin_oct61": {
+  "title": "[Berlin, October 1961] (1961)",
+  "page": "https://www.loc.gov/item/96506378/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "berlin_wall61": {
+  "title": "[Berlin Wall] (1961-01-01)",
+  "page": "https://www.loc.gov/item/96506375/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "berlin_woman61": {
+  "title": "[Woman holding a child and gesturing near the Berlin Wall in West Berlin, looking towards East Berlin] (1961)",
+  "page": "https://www.loc.gov/item/2025160338/",
+  "license": "No known restrictions on publication. For more information, see \"Toni Frissell Collection,\" https://www.loc.gov/rr/print/res/070_fris.html",
   "artist": "",
   "credit": "Library of Congress, Prints & Photographs Division"
  }

@@ -1,0 +1,503 @@
+{
+ "music_db": -23,
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/x_nickel_face.jpg",
+   "motion": "in",
+   "caption": "The hollow nickel (FBI photograph)",
+   "visual2": "assets/img/nickel.jpg"
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/x_nickel_shell.jpg",
+   "motion": "in",
+   "caption": "Brooklyn, June 1953"
+  },
+  {
+   "id": "03",
+   "visual": "assets/cards/cipher.png",
+   "motion": "in"
+  },
+  {
+   "id": "04",
+   "visual": "assets/cards/three.png",
+   "motion": "still"
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/x_abel_face.jpg",
+   "motion": "in",
+   "caption": "\"Rudolf Ivanovich Abel\", AP Wirephoto, August 1957"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/title.png",
+   "motion": "still"
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/newcastle_castle.jpg",
+   "motion": "left",
+   "caption": "I  ·  The boy from Newcastle",
+   "pause_before": 1.2
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/newcastle_cathedral.jpg",
+   "motion": "in",
+   "caption": "Newcastle upon Tyne (c. 1890–1900 view)"
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/tynemouth.jpg",
+   "motion": "right",
+   "caption": "Tynemouth, at the mouth of the Tyne (c. 1890–1900)"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/y1921.png",
+   "motion": "still"
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/young_fisher.jpg",
+   "motion": "in",
+   "caption": "Believed to be the young Vilyam Fisher, 1930s",
+   "fallback": "assets/cards/abroad.png"
+  },
+  {
+   "id": "12",
+   "visual": "assets/cards/abroad.png",
+   "motion": "still"
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/y1938.png",
+   "motion": "still"
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/kgb_officers.jpg",
+   "motion": "left",
+   "caption": "Soviet intelligence officers in 1964; Fisher second from left (RIA Novosti)",
+   "fallback": "assets/cards/illegal.png"
+  },
+  {
+   "id": "15",
+   "visual": "assets/cards/illegal.png",
+   "motion": "still"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/map_route.png",
+   "motion": "in",
+   "caption": "II  ·  Brooklyn",
+   "pause_before": 1.2
+  },
+  {
+   "id": "17",
+   "visual": "assets/cards/map_route.png",
+   "motion": "right"
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/goldfus.png",
+   "motion": "in"
+  },
+  {
+   "id": "19",
+   "visual": "assets/cards/mark.png",
+   "motion": "still",
+   "visual2": "assets/img/brooklyn_heights.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/q_deliver.png",
+   "motion": "still"
+  },
+  {
+   "id": "21",
+   "visual": "assets/cards/q_deliver.png",
+   "motion": "still",
+   "visual2": "assets/img/x_abel_closeup.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/brooklyn_heights.jpg",
+   "motion": "left",
+   "caption": "New York from Brooklyn Heights (1911 view)"
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/fbi_case.jpg",
+   "motion": "in",
+   "caption": "FBI file image: the Hollow Nickel Case",
+   "fallback": "assets/img/x_abel_wire.jpg"
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/brooklyn_heights.jpg",
+   "motion": "right"
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/microdot_cam.jpg",
+   "motion": "in",
+   "caption": "A Cold War microdot camera (CIA Museum; illustrative)",
+   "fallback": "assets/img/x_nickel_shell.jpg"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/exhibits.png",
+   "motion": "in",
+   "caption": "Hollow containers seized from Abel (FBI)",
+   "fallback": "assets/img/x_nickel_face.jpg"
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/deaddrop_spike.jpg",
+   "motion": "in",
+   "caption": "A hollow dead-drop spike (CIA Museum; illustrative)",
+   "fallback": "assets/cards/illegal.png"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/vik.png",
+   "motion": "still",
+   "caption": "III  ·  The assistant",
+   "pause_before": 1.2
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/hayhanen.png",
+   "motion": "still",
+   "visual2": "assets/img/queen_mary.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "30",
+   "visual": "assets/cards/foster.png",
+   "motion": "still"
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/nickel.jpg",
+   "motion": "out",
+   "caption": "The nickel: a 1948 face, a wartime back"
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/cipher.png",
+   "motion": "out"
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/vic.png",
+   "motion": "still"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/vic.png",
+   "motion": "still",
+   "visual2": "assets/cards/cipher.png"
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/bear.png",
+   "motion": "still"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/bear.png",
+   "motion": "still"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/weak.png",
+   "motion": "still"
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/x_nickel_face.jpg",
+   "motion": "out"
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/queen_mary.jpg",
+   "motion": "in",
+   "caption": "RMS Queen Mary at New York (1936 view)"
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/recalled.png",
+   "motion": "still"
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/concorde.jpg",
+   "motion": "left",
+   "caption": "Place de la Concorde, Paris, beside the U.S. Embassy (1909 view)"
+  },
+  {
+   "id": "42",
+   "visual": "assets/cards/finncoin.png",
+   "motion": "still"
+  },
+  {
+   "id": "43",
+   "visual": "assets/cards/message.png",
+   "motion": "in",
+   "caption": "IV  ·  The hunt",
+   "pause_before": 1.2
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/message.png",
+   "motion": "out"
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/brooklyn_heights.jpg",
+   "motion": "right"
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/x_abel_closeup.jpg",
+   "motion": "in"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/latham.png",
+   "motion": "still"
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/arrest.jpg",
+   "motion": "in",
+   "caption": "Abel under arrest, 1957 (FBI)",
+   "fallback": "assets/img/x_abel_wire.jpg"
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/x_abel_wire.jpg",
+   "motion": "left",
+   "caption": "AP Wirephoto caption, August 7, 1957"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/map_usa.png",
+   "motion": "in"
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/stamp.jpg",
+   "motion": "in",
+   "caption": "Soviet stamp, 1990: \"Rudolf Abel\"",
+   "fallback": "assets/img/x_abel_face.jpg"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/exhibits.png",
+   "motion": "out",
+   "fallback": "assets/img/x_nickel_shell.jpg"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/indicted.png",
+   "motion": "still",
+   "caption": "V  ·  The trial",
+   "pause_before": 1.2
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/donovan_jfk.jpg",
+   "motion": "in",
+   "caption": "James B. Donovan (right) with President Kennedy, 1962",
+   "fallback": "assets/cards/indicted.png"
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/donovan_q.png",
+   "motion": "still"
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/guilty.png",
+   "motion": "still"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/rhodes.png",
+   "motion": "still"
+  },
+  {
+   "id": "58",
+   "visual": "assets/cards/search.png",
+   "motion": "still"
+  },
+  {
+   "id": "59",
+   "visual": "assets/cards/search.png",
+   "motion": "still",
+   "visual2": "assets/img/x_abel_wire.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "60",
+   "visual": "assets/cards/search.png",
+   "motion": "still"
+  },
+  {
+   "id": "61",
+   "visual": "assets/cards/sentence.png",
+   "motion": "still"
+  },
+  {
+   "id": "62",
+   "visual": "assets/cards/sentence.png",
+   "motion": "still",
+   "visual2": "assets/img/x_abel_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "63",
+   "visual": "assets/img/atlanta_pen.jpg",
+   "motion": "in",
+   "caption": "U.S. Penitentiary, Atlanta (1910 view)",
+   "visual2": "assets/cards/atlanta.png"
+  },
+  {
+   "id": "64",
+   "visual": "assets/cards/strategy.png",
+   "motion": "still"
+  },
+  {
+   "id": "65",
+   "visual": "assets/cards/strategy.png",
+   "motion": "still"
+  },
+  {
+   "id": "66",
+   "visual": "assets/img/powers_u2.jpg",
+   "motion": "in",
+   "caption": "VI  ·  The trade",
+   "fallback": "assets/img/powers_portrait.jpg",
+   "pause_before": 1.2
+  },
+  {
+   "id": "67",
+   "visual": "assets/img/u2_nasa.jpg",
+   "motion": "in",
+   "caption": "U-2 painted with NASA markings for the press, May 1960 (NASA)",
+   "fallback": "assets/img/powers_portrait.jpg"
+  },
+  {
+   "id": "68",
+   "visual": "assets/img/powers_trial.jpg",
+   "motion": "in",
+   "caption": "Powers on trial, Moscow, August 1960 (TASS / Nationaal Archief)",
+   "fallback": "assets/img/berlin_oct61.jpg"
+  },
+  {
+   "id": "69",
+   "visual": "assets/img/powers_court.jpg",
+   "motion": "left",
+   "caption": "The courtroom in Moscow, 1960 (Nationaal Archief)",
+   "fallback": "assets/img/berlin_wall61.jpg"
+  },
+  {
+   "id": "70",
+   "visual": "assets/cards/berlin.png",
+   "motion": "still",
+   "visual2": "assets/img/berlin62.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "71",
+   "visual": "assets/img/tanks_1961.jpg",
+   "motion": "in",
+   "caption": "Checkpoint Charlie, October 1961 (U.S. Army)",
+   "fallback": "assets/img/berlin_oct61.jpg"
+  },
+  {
+   "id": "72",
+   "visual": "assets/img/berlin_wall61.jpg",
+   "motion": "in",
+   "caption": "Berlin, 1961",
+   "visual2": "assets/img/berlin62.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "73",
+   "visual": "assets/img/powers_senate_loc.jpg",
+   "motion": "in",
+   "caption": "Powers before the Senate Armed Services Committee, March 1962",
+   "visual2": "assets/img/powers_portrait.jpg"
+  },
+  {
+   "id": "74",
+   "visual": "assets/img/kgb_officers.jpg",
+   "motion": "in",
+   "caption": "KGB chairman Semichastny with Abel (second from left), 1964 (RIA Novosti)",
+   "fallback": "assets/img/x_abel_closeup.jpg"
+  },
+  {
+   "id": "75",
+   "visual": "assets/cards/verdict.png",
+   "motion": "still",
+   "caption": "VII  ·  Master spy or bargaining chip?",
+   "pause_before": 1.2
+  },
+  {
+   "id": "76",
+   "visual": "assets/cards/verdict.png",
+   "motion": "still",
+   "visual2": "assets/img/x_abel_face.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "77",
+   "visual": "assets/cards/verdict.png",
+   "motion": "still",
+   "visual2": "assets/img/newcastle_castle.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "78",
+   "visual": "assets/img/abel_rian.jpg",
+   "motion": "in",
+   "caption": "Rudolf Abel (RIA Novosti)",
+   "fallback": "assets/img/x_abel_closeup.jpg"
+  },
+  {
+   "id": "79",
+   "visual": "assets/cards/film.png",
+   "motion": "still"
+  },
+  {
+   "id": "80",
+   "visual": "assets/img/nickel.jpg",
+   "motion": "in",
+   "visual2": "assets/img/x_nickel_shell.jpg"
+  },
+  {
+   "id": "81",
+   "visual": "assets/cards/signoff.png",
+   "motion": "still",
+   "pause_before": 1.0
+  }
+ ],
+ "chapters": {
+  "01": "The hollow nickel",
+  "07": "The boy from Newcastle",
+  "16": "Brooklyn",
+  "28": "The assistant",
+  "43": "The hunt",
+  "53": "The trial",
+  "66": "The trade",
+  "74": "Master spy or bargaining chip?"
+ }
+}
