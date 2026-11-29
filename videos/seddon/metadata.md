@@ -25,6 +25,12 @@ It focuses on the part most retellings skip: the famous figure of 2.01 grains of
 Where the record is uncertain, this video says so: the identification of the flypaper buyer was disputed, the amount of gold on the desk was contested, and the Masonic exchange at the sentencing comes from later accounts, not the trial record. Margaret Seddon was acquitted.
 
 CHAPTERS
+0:00 Two grains nobody weighed
+1:11 The lodger and her money
+5:50 The illness and the gold
+10:38 The arithmetic
+15:44 The trial
+20:20 What the case proved
 
 SOURCES
 - Old Bailey Proceedings Online, trial of Frederick Henry Seddon and Margaret Ann Seddon, February–March 1912 (t19120227-48): https://www.oldbaileyonline.org/record/t19120227-48
@@ -34,7 +40,24 @@ SOURCES
 - BBC, Murder, Mystery and My Family (2020), the Seddon case re-examined
 
 IMAGES
-CREDITS
+- Micro-chemistry of poisons, including their physiological, pathological, and legal relations : with an appendix on the detection and microscopic discrimination of blood : adapted to the use of the medical jurist, physician, and general chemist / by Theodore G. Wormley. (1885), p. image 763, Wellcome Collection (Public domain): https://wellcomecollection.org/works/yrdqj6fu/items?canvas=763
+- Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 437, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=451
+- Eliza-barrow, Unknown (PD-US): https://en.wikipedia.org/wiki/File:Eliza-barrow.jpg
+- Seddon being sentenced to death (Public domain): https://en.wikipedia.org/wiki/File:Seddon_being_sentenced_to_death.jpg
+- Seddon being sentenced to death (Public domain): https://en.wikipedia.org/wiki/File:Seddon_being_sentenced_to_death.jpg
+- Seddon being sentenced to death (Public domain): https://en.wikipedia.org/wiki/File:Seddon_being_sentenced_to_death.jpg
+- A chemist gives a demonstration involving arsenic to an audience. Coloured lithograph by H. Daumier, 1841. (1841), Wellcome Collection (Public domain): https://wellcomecollection.org/works/qjurmfkb/images?id=gs96hf8f
+- Sir Rufus Isaacs (1910-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html): https://www.loc.gov/item/2014695494/
+- The Strand, showing the Law Courts, London, England (1908-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2019639511/
+- [Cheapside, London, England] (1890-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2002696937/
+- [Holborn Viaduct, London, England] (1890-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2002696939/
+- Oxford St., London, England (1909-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2003675308/
+- Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 438, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=452
+- Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 438 (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=452
+- Report of the Surveyor-General of Prisons on the construction, ventilation, and details of Pentonville Prison, 1844 / [by J. Jebb]. (1844), p. 105, Wellcome Collection (Public domain): https://wellcomecollection.org/works/ntxzjxny/items?canvas=111
+- Report of the Surveyor-General of Prisons on the construction, ventilation, and details of Pentonville Prison, 1844 / [by J. Jebb]. (1844), p. 103, Wellcome Collection (Public domain): https://wellcomecollection.org/works/ntxzjxny/items?canvas=109
+- Frederick-seddon, Unknown (PD-US): https://en.wikipedia.org/wiki/File:Frederick-seddon.jpg
+- [The pier, Southend-on-Sea, England] (1890-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2002708116/
 Maps, timelines, diagrams, document cards and graphics are our own. Period images that are not of the actual people or places are labelled as such.
 Music: original instrumental score.
 Narration is AI-generated.
