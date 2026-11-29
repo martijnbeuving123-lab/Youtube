@@ -43,9 +43,7 @@ IMAGES
 - Micro-chemistry of poisons, including their physiological, pathological, and legal relations : with an appendix on the detection and microscopic discrimination of blood : adapted to the use of the medical jurist, physician, and general chemist / by Theodore G. Wormley. (1885), p. image 763, Wellcome Collection (Public domain): https://wellcomecollection.org/works/yrdqj6fu/items?canvas=763
 - Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 437, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=451
 - Eliza-barrow, Unknown (PD-US): https://en.wikipedia.org/wiki/File:Eliza-barrow.jpg
-- Seddon being sentenced to death (Public domain): https://en.wikipedia.org/wiki/File:Seddon_being_sentenced_to_death.jpg
-- Seddon being sentenced to death (Public domain): https://en.wikipedia.org/wiki/File:Seddon_being_sentenced_to_death.jpg
-- Seddon being sentenced to death (Public domain): https://en.wikipedia.org/wiki/File:Seddon_being_sentenced_to_death.jpg
+- Seddon being sentenced to death, Old Bailey, 1912, and our details of it (Public domain): https://en.wikipedia.org/wiki/File:Seddon_being_sentenced_to_death.jpg
 - A chemist gives a demonstration involving arsenic to an audience. Coloured lithograph by H. Daumier, 1841. (1841), Wellcome Collection (Public domain): https://wellcomecollection.org/works/qjurmfkb/images?id=gs96hf8f
 - Sir Rufus Isaacs (1910-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html): https://www.loc.gov/item/2014695494/
 - The Strand, showing the Law Courts, London, England (1908-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2019639511/
@@ -53,7 +51,6 @@ IMAGES
 - [Holborn Viaduct, London, England] (1890-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2002696939/
 - Oxford St., London, England (1909-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2003675308/
 - Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 438, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=452
-- Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 438 (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=452
 - Report of the Surveyor-General of Prisons on the construction, ventilation, and details of Pentonville Prison, 1844 / [by J. Jebb]. (1844), p. 105, Wellcome Collection (Public domain): https://wellcomecollection.org/works/ntxzjxny/items?canvas=111
 - Report of the Surveyor-General of Prisons on the construction, ventilation, and details of Pentonville Prison, 1844 / [by J. Jebb]. (1844), p. 103, Wellcome Collection (Public domain): https://wellcomecollection.org/works/ntxzjxny/items?canvas=109
 - Frederick-seddon, Unknown (PD-US): https://en.wikipedia.org/wiki/File:Frederick-seddon.jpg
