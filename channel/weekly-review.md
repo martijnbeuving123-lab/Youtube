@@ -63,6 +63,17 @@ reported to double for new applicants from 2027-02-01).
 7 days, and their best video of the week with its views (TubeAlfred `youtube_channel_get` /
 `youtube_channel_videos`, or `tools/collect_channels.py`). Run `/yt-viral` (`swipe.py`) on it.
 
+**Practical notes (review 2026-11-29):**
+- YouTube Analytics lags 2-3 days: videos from the last 3 days have no rows yet. For them use
+  the public counts (TubeAlfred) and judge them next week; never read "no rows" as zero.
+- `tools/collect_channels.py` gives no upload dates. For "uploads in the last 7 days" run yt-dlp
+  with `--flat-playlist -J --extractor-args youtubetab:approximate_date` per channel (gives a
+  `timestamp`; approximate, ±1 day). yt-dlp needs a venv (`python3 -m venv`, `pip install
+  yt-dlp pillow`) when `~/kvenv` is missing.
+- vidIQ budget: the 550 floor counts first. With a balance under 610 spend only on top_videos,
+  day, traffic_sources and the 365-day content split, then audit fixes; skip retention curves
+  for videos under ~100 views (they carry no signal).
+
 Join the numbers to the repo: for each video find `videos/<slug>/` or
 `defector-files/videos/<slug>/` (title, hook, case, length, thumbnail text, selection scores in
 `channel/selection/`). That turns "video X did well" into "hook type / case type / title formula
@@ -270,7 +281,10 @@ in its store. Load the `Artifact` and `ArtifactData` tools (ToolSearch), then:
    layout, classes, `data-draw` drawings and marks. Never put a number in static text that a
    dataset holds; mark it instead.
 4. Read `data/users/me/check` and `runs` afterwards; fix what fails. If the dashboard cannot be
-   reached, say so in the report and carry on.
+   reached, say so in the report and carry on. (2026-11-29: the scheduled session got "no such
+   artifact or no access" on every read; the owner has to share the dashboard with the account
+   the scheduled task runs under, or give the new link. Do not publish a replacement dashboard
+   without the owner's yes.)
 Hermoso numbers (The Defector Files) are shown as returned, with no derived figures.
 
 Commit and push the report. The owner reads the result in the Claude app (push notification),
