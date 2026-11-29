@@ -67,7 +67,8 @@ def push_commit(files, message):
         for i in range(4):
             r = subprocess.run(["git", "-C", td, "push", "-q", "-f", remote, f"{BRANCH}:refs/heads/{BRANCH}"])
             if r.returncode == 0:
-                return
+                return subprocess.run(["git", "-C", td, "rev-parse", "HEAD"], check=True,
+                                      capture_output=True, text=True).stdout.strip()
             print(f"push failed, retry {i + 1}", flush=True)
             subprocess.run(["sleep", str(5 * (i + 1))])
         sys.exit("push to upload-staging failed")
@@ -86,8 +87,10 @@ def main():
     with tempfile.TemporaryDirectory() as td:
         copy = f"{td}/video.mp4"
         make_upload_copy(src, copy)
-        push_commit({"video.mp4": copy}, "Temporary upload copy for Hermoso")
-    print(f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/video.mp4")
+        sha = push_commit({"video.mp4": copy}, "Temporary upload copy for Hermoso")
+    # commit-pinned URL: the branch URL is cached by GitHub's CDN for minutes, so a second upload
+    # in one run (e.g. the Short after the long video) would otherwise fetch the previous file
+    print(f"https://raw.githubusercontent.com/{REPO}/{sha}/video.mp4")
 
 
 if __name__ == "__main__":

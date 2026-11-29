@@ -15,8 +15,10 @@ Manual fallback (Studio): 1. upload the MP4 → 2. title/description/tags → 3.
 # Short (for 2026-11-30 12:00)
 - File: `defector-files/videos/rudolf-abel/out/short1.mp4` (50 s, 1080x1920)
 - Title: A newsboy's coin split in two. The FBI couldn't read it for 4 years. #Shorts
-- Description: In 1953 a hollow nickel led, four years later, to a KGB colonel living in Brooklyn as a painter. Watch the full case: <long video link>
+- Description: In 1953 a hollow nickel led, four years later, to a KGB colonel living in Brooklyn as a painter. Watch the full case: https://youtube.com/watch?v=4LnDmApRmXQ
   Images: FBI photograph of the hollow nickel (public domain, via Wikimedia Commons); AP Wirephoto 1957 (public domain, via Wikimedia Commons); Library of Congress (no known restrictions). Narration is AI-generated.
 - Category Education · made for kids No · AI disclosure Yes · Private, no schedule.
 
 ## YouTube links
+- Long video: https://youtube.com/watch?v=4LnDmApRmXQ (private, uploaded via Hermoso; captions serving; thumbnail set)
+- Short: https://youtube.com/watch?v=HlfwwNPFhy4 (private, no schedule)
