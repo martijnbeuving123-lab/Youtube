@@ -52,7 +52,7 @@ E = {
 "46": (I+"x_abel_closeup.jpg", "in", None, {}),
 "47": (C+"latham.png", "still", None, {}),
 "48": (I+"arrest.jpg", "in", "Abel under arrest, 1957 (FBI)", {"fallback": I+"x_abel_wire.jpg"}),
-"49": (I+"x_abel_wire.jpg", "left", "AP Wirephoto caption, August 7, 1957", {}),
+"49": (I+"indicted.jpg", "in", "AP Wirephoto, August 7, 1957", {}),
 "50": (C+"map_usa.png", "in", None, {}),
 "51": (I+"stamp.jpg", "in", "Soviet stamp, 1990: \"Rudolf Abel\"", {"fallback": I+"x_abel_face.jpg"}),
 "52": (C+"exhibits.png", "out", None, {"fallback": I+"x_nickel_shell.jpg"}),
