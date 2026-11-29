@@ -58,3 +58,12 @@ Two grains of arsenic that nobody ever weighed, and two bags of gold that nobody
 - Audience: **not made for kids**.
 - Captions: `deliveries/seddon/captions.srt`.
 - Category: Education (27).
+
+## Originality gate (channel/originality-rules.md, checked before render, 29 Nov 2026)
+Originality gate: passed — angle: the famous 2.01 grains was never weighed; it was multiplied up from Marsh mirrors too faint to weigh, half of it from an assumed muscle weight, and the video shows why the verdict rested instead on the three-quarters of a grain in the stomach and gut.
+1. Own angle: stated at the top of `script.md`. ✓
+2. Analysis: seven marked passages (beats 13, 24, 38-40, 42, 51, 57; ANALYSIS / CONTESTED / two-column cards). ✓
+3. Opening: "The Question" hook (new type for the channel); unlike Crippen (telegram read aloud), Deptford (timestamp scene), Brides (reconstruction scene), Gutteridge (jury handed a microscope). ✓
+4. Visuals: 15 real archive images (Wellcome 7, LoC 6, Commons 2 + our details of the 1912 courtroom photo) + our own Marsh-test, arithmetic and hair diagrams, a timeline, a schematic map, document cards, quote and two-column cards. Every beat longer than 20 s has a second shot; no single image on screen longer than about 20 s. Period images are captioned as period images; the two glasses are labelled as our illustration. ✓
+5. No boilerplate: only the brand line and the one channel sign-off; title and thumbnail words specific to the case. ✓
+6. Visible research: Old Bailey record linked in the description; disputed points (flypaper buyer, the gold, the Masonic exchange) hedged in narration. ✓
