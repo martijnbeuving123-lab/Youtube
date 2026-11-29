@@ -61,10 +61,10 @@
   },
   {
    "id": "11",
-   "visual": "assets/img/young_fisher.jpg",
-   "motion": "in",
-   "caption": "Believed to be the young Vilyam Fisher, 1930s",
-   "fallback": "assets/cards/abroad.png"
+   "visual": "assets/cards/abroad.png",
+   "motion": "still",
+   "visual2": "assets/img/newcastle_cathedral.jpg",
+   "motion2": "out"
   },
   {
    "id": "12",
@@ -134,7 +134,7 @@
    "id": "23",
    "visual": "assets/img/fbi_case.jpg",
    "motion": "in",
-   "caption": "FBI file image: the Hollow Nickel Case",
+   "caption": "A hollow container, from the FBI's Hollow Nickel Case file",
    "fallback": "assets/img/x_abel_wire.jpg"
   },
   {
@@ -439,10 +439,9 @@
   },
   {
    "id": "74",
-   "visual": "assets/img/kgb_officers.jpg",
+   "visual": "assets/img/abel_rian.jpg",
    "motion": "in",
-   "caption": "KGB chairman Semichastny with Abel (second from left), 1964 (RIA Novosti)",
-   "fallback": "assets/img/x_abel_closeup.jpg"
+   "caption": "Abel's portrait in a Soviet intelligence exhibit (RIA Novosti)"
   },
   {
    "id": "75",
@@ -467,10 +466,8 @@
   },
   {
    "id": "78",
-   "visual": "assets/img/abel_rian.jpg",
-   "motion": "in",
-   "caption": "Rudolf Abel (RIA Novosti)",
-   "fallback": "assets/img/x_abel_closeup.jpg"
+   "visual": "assets/img/stamp.jpg",
+   "motion": "out"
   },
   {
    "id": "79",
