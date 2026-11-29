@@ -4,7 +4,23 @@ Opgesteld door Claude (YouTube-CEO) op 27 november 2026. De zondagtaak houdt dit
 de voortgang staat elke week in het dashboard, en dit bestand wordt aangepast als de cijfers of
 de regels van YouTube veranderen.
 
-## Waar staan we (27 nov 2026)
+## Waar staan we (29 nov 2026, weekreview)
+
+| | Precinct Archive | The Defector Files |
+|---|---|---|
+| Abonnees (openbaar) | 56 (drempel 500 / 1.000) | 559 (drempel 500 gehaald; 1.000 voor advertenties) |
+| Kijkminuten lange video's, 12 mnd | 1 (vidIQ, 30 nov 2025 – 29 nov 2026) | 1.697 (Hermoso, zoals YouTube het geeft) |
+| Shorts-views, 12 mnd | 25.531 (vidIQ) | 3.463 (Hermoso, zoals YouTube het geeft) |
+| Shorts-views, 90 dagen | niet opgehaald (credits gespaard) | YouTube gaf geen Shorts-rij voor 31 aug – 29 nov |
+| Openbare lange video's | 3 (Crippen, Brides in the Bath, Deptford) + 3 Shorts | 2 (Pastorius, Duquesne) + 1 Short |
+| Privé, wacht op jou | 3 (Crippen-nieuw, Gutteridge, Seddon) | 1 (Abel) + 1 Short |
+
+Analytics loopt 2–3 dagen achter: de video's van 27–29 nov zitten nog vrijwel niet in deze cijfers.
+**Drempels bevestigd:** YouTube kondigde in augustus 2026 aan dat de advertentiedrempel voor
+nieuwe aanvragen per 1 februari 2027 verdubbelt naar 8.000 kijkuren (12 mnd) of 20 miljoen
+Shorts-views (90 dagen); 1.000 abonnees blijft. Fan-funding verandert niet.
+
+## Waar stonden we (27 nov 2026)
 
 | | Precinct Archive | The Defector Files |
 |---|---|---|
@@ -57,10 +73,10 @@ Shorts werken hier al. De taak is dat publiek naar de lange video's te leiden:
 - de lange video's krijgen titels met de naam van de zaak (experiment A1);
 - daarna gelden dezelfde punten als bij The Defector Files.
 
-### 4. Shorts (heeft jouw akkoord nodig)
+### 4. Shorts — AAN sinds 27 nov (jouw besluit): elke dag één Short om 12:00
 Uit elke lange video 2–3 Shorts van 30–60 seconden, als privé upload, net als de lange video's.
-Gratis: ik knip ze uit de bestaande video. Dit is de snelste weg naar abonnees, en bij
-Precinct Archive bewezen. **Wil je dit aanzetten?**
+Gratis: ik knip ze uit de bestaande video. Eerste week: de 3 Precinct-Shorts haalden elk 34–39
+openbare views in 1–2 dagen (lange video's 0–3). Proef loopt tot ~12 dec; dan oordeel.
 
 ### 5. Geld verdienen vóór YouTube-toelating (jouw beslissing en jouw accounts)
 - **Affiliate-links** naar boeken over de zaak (bijv. Amazon Associates; jij maakt het account,
@@ -80,8 +96,15 @@ Elke dag: video maken, controleren of hij klaar is voor 19:00, reacties beantwoo
 Elke zondag: analyse, slecht lopende video's verbeteren, concurrenten volgen, dit plan en het
 dashboard bijwerken.
 
+## Volgende stap (29 nov)
+- **The Defector Files: 3 openbare uploads in 90 dagen** (fan-funding-voorwaarde) is gehaald zodra
+  Abel (4LnDmApRmXQ) openbaar staat. Daarna ontbreken alleen de 3.000 kijkuren.
+- **Kijkuren zijn de flessenhals op beide kanalen.** Grootste hefboom: kijkers van de Shorts naar
+  de lange video sturen. Vraag aan jou: zet in Studio bij elke Short de "gerelateerde video" op de
+  lange video (dat kan ik via de API niet).
+
 ## Wat ik van jou nodig heb
-1. Akkoord op **Shorts** (punt 4).
+1. ~~Akkoord op Shorts~~ (gegeven 27 nov).
 2. Wil je **affiliate-links, Ko-fi/Patreon of een podcast**? Dan maak jij de accounts aan; ik doe de rest.
 3. Koppel **Precinct Archive ook in Hermoso** (gratis): reacties, analyses en aanpassingen kosten
    dan geen vidIQ-credits meer.
