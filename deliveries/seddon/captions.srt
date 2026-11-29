@@ -56,7 +56,7 @@ This is Precinct Archive.
 
 15
 00:01:11,680 --> 00:01:19,860
-Tolling-ton Park is a long road of tall terraced houses near Finsbury Park, in the north London borough of Islington.
+Tollington Park is a long road of tall terraced houses near Finsbury Park, in the north London borough of Islington.
 
 16
 00:01:19,860 --> 00:01:25,524
@@ -228,7 +228,7 @@ It was a famously hot summer.
 
 58
 00:04:54,566 --> 00:05:01,555
-Back in Tolling-ton Park, the boy later told the court, there were flies "all over the place".
+Back in Tollington Park, the boy later told the court, there were flies "all over the place".
 
 59
 00:05:02,004 --> 00:05:12,497
@@ -284,7 +284,7 @@ For a few days she seemed to recover.
 
 72
 00:06:11,596 --> 00:06:22,678
-Between the seventh and the eleventh, Doctor Sworn noted she was slowly improving, and he ordered light nourishment: Valentine's meat juice, a little brandy, milk and soda water.
+Between the seventh and the eleventh, Dr Sworn noted she was slowly improving, and he ordered light nourishment: Valentine's meat juice, a little brandy, milk and soda water.
 
 73
 00:06:22,678 --> 00:06:26,538
@@ -332,7 +332,7 @@ At about six in the morning of the fourteenth of September 1911, Eliza Mary Barr
 
 84
 00:07:18,879 --> 00:07:22,147
-At seven, Seddon was at Doctor Sworn's door.
+At seven, Seddon was at Dr Sworn's door.
 
 85
 00:07:22,147 --> 00:07:30,613
@@ -352,7 +352,7 @@ That September, summer diarrhoea was everywhere in London, and it killed many pe
 
 89
 00:07:39,977 --> 00:07:44,696
-Doctor Sworn had watched her for twelve days and seen exactly the symptoms of it.
+Dr Sworn had watched her for twelve days and seen exactly the symptoms of it.
 
 90
 00:07:44,696 --> 00:07:51,920
@@ -368,7 +368,7 @@ That is what made it the poisoner's favourite.
 
 93
 00:07:59,127 --> 00:08:05,544
-That evening, two of Seddon's assistants were working in the office at sixty-three Tolling-ton Park.
+That evening, two of Seddon's assistants were working in the office at sixty-three Tollington Park.
 
 94
 00:08:05,544 --> 00:08:10,742
@@ -392,7 +392,7 @@ He put one of them down in front of the other assistant, Smith, and said, "Here,
 
 99
 00:08:28,269 --> 00:08:31,672
-Smith answered, "I wish you meant it, Mister Seddon."
+Smith answered, "I wish you meant it, Mr Seddon."
 
 100
 00:08:31,672 --> 00:08:33,792
@@ -452,7 +452,7 @@ Then the Seddons went back to Southend for a holiday.
 
 114
 00:09:37,356 --> 00:09:40,984
-Her cousins, the Vonder-ah-heys, lived a few minutes away.
+Her cousins, the Vonderahes, lived a few minutes away.
 
 115
 00:09:40,984 --> 00:09:46,738
@@ -468,7 +468,7 @@ The family said it never arrived.
 
 118
 00:09:53,943 --> 00:09:56,208
-Frank Vonder-ah-hey went to see Seddon.
+Frank Vonderahe went to see Seddon.
 
 119
 00:09:56,208 --> 00:10:01,201
@@ -492,11 +492,11 @@ Seddon told him he could write to the Governor of the Bank of England and ask hi
 
 124
 00:10:14,323 --> 00:10:17,632
-The vault, Vonder-ah-hey told the court, was not full up.
+The vault, Vonderahe told the court, was not full up.
 
 125
 00:10:18,082 --> 00:10:22,873
-Vonder-ah-hey took his suspicions to the Director of Public Prosecutions.
+Vonderahe took his suspicions to the Director of Public Prosecutions.
 
 126
 00:10:22,873 --> 00:10:26,941
@@ -516,7 +516,7 @@ On the fourteenth of November 1911, Eliza Barrow was exhumed.
 
 130
 00:10:42,772 --> 00:10:59,331
-The post-mortem was done the next day by Bernard Spilsbury, a young pathologist at St Mary's Hospital who had become known a year earlier in the Crippen case, with the Home Office's senior analyst, Doctor William Willcox, beside him.
+The post-mortem was done the next day by Bernard Spilsbury, a young pathologist at St Mary's Hospital who had become known a year earlier in the Crippen case, with the Home Office's senior analyst, Dr William Willcox, beside him.
 
 131
 00:10:59,780 --> 00:11:05,755
@@ -700,7 +700,7 @@ He closed the other doors too.
 
 176
 00:14:16,173 --> 00:14:21,006
-Bismuth, the medicine Doctor Sworn had given her, can contain traces of arsenic.
+Bismuth, the medicine Dr Sworn had given her, can contain traces of arsenic.
 
 177
 00:14:21,006 --> 00:14:23,362
@@ -748,7 +748,7 @@ It was the most honest moment of his evidence, and Marshall Hall would use it.
 
 188
 00:15:18,846 --> 00:15:30,900
-On the fourth of December 1911, at seven in the evening, Chief Inspector Alfred Ward stopped Seddon in the street in Tolling-ton Park and arrested him for wilful murder by arsenic.
+On the fourth of December 1911, at seven in the evening, Chief Inspector Alfred Ward stopped Seddon in the street in Tollington Park and arrested him for wilful murder by arsenic.
 
 189
 00:15:30,900 --> 00:15:31,503
@@ -788,7 +788,7 @@ For Frederick Seddon, the most famous defender in England, Edward Marshall Hall.
 
 198
 00:16:01,306 --> 00:16:05,000
-Margaret Seddon had her own counsel, Jervis Rentool.
+Margaret Seddon had her own counsel, Gervais Rentoul.
 
 199
 00:16:05,451 --> 00:16:08,104
@@ -824,7 +824,7 @@ He produced the liquid: the colour of the paper, and slightly bitter.
 
 207
 00:16:43,489 --> 00:16:49,387
-And next to it, a bottle of Valentine's meat juice, the drink Doctor Sworn had ordered for her.
+And next to it, a bottle of Valentine's meat juice, the drink Dr Sworn had ordered for her.
 
 208
 00:16:49,387 --> 00:16:52,554
@@ -856,7 +856,7 @@ It was the arithmetic argument, put as plainly as it could be.
 
 215
 00:17:24,723 --> 00:17:30,736
-Mister Justice Bucknill heard it, and did not even call on the Attorney-General to reply.
+Mr Justice Bucknill heard it, and did not even call on the Attorney-General to reply.
 
 216
 00:17:30,736 --> 00:17:32,898
@@ -956,7 +956,7 @@ Seddon had been a Freemason, and so was the judge.
 
 240
 00:19:37,851 --> 00:19:48,091
-According to later accounts, Seddon made a Masonic sign, and Mister Justice Bucknill, visibly moved, told him that their brotherhood "does not encourage crime, it condemns it".
+According to later accounts, Seddon made a Masonic sign, and Mr Justice Bucknill, visibly moved, told him that their brotherhood "does not encourage crime, it condemns it".
 
 241
 00:19:48,091 --> 00:19:54,317

@@ -1,6 +1,6 @@
 # Production board
 
-Updated 2026-11-28.
+Updated 2026-11-29.
 
 | Stage | Case | Folder | Status | Waiting on |
 |---|---|---|---|---|
@@ -8,7 +8,8 @@ Updated 2026-11-28.
 | Uploaded (private) | Brides in the Bath, 1915: Spilsbury's bath test and "system" evidence | `videos/brides-in-the-bath/` | On YouTube as private: https://www.youtube.com/watch?v=e9Aa2dWmvo4 | Owner: AI disclosure, not for kids, thumbnail + captions, public 19:00 |
 | Uploaded (private) | Deptford, 1905: first UK murder conviction on fingerprints | `videos/deptford/` | On YouTube as private: https://www.youtube.com/watch?v=x_-Mk9eLR3Y | Owner: AI disclosure, not for kids, captions; public today 19:00 or hold for 28 Nov |
 | Uploaded (private) | PC Gutteridge, 1927: "hanged by a microscope" (breech-shield gun print) | `videos/gutteridge/` | On YouTube as private: https://www.youtube.com/watch?v=Q0gsB1qvbN0 (uploaded 28 Nov ~10:45; thumbnail set with upload; category Education; no publish time). Set at upload: privacy private, category 27, thumbnail, tags, description with chapters/sources/credits. **NOT settable via vidIQ upload: AI disclosure (altered/synthetic), made for kids, captions** — the upload tool has no fields for them; captions in `deliveries/gutteridge/captions.srt` | Daily check: set AI disclosure Yes, not made for kids, captions if its tools allow, then schedule 19:00 |
-| Next up (daily run 29 Nov) | Alfred Rouse, 1931 (blazing car) or Mahon 1924 — decide by selection | — | — | — |
+| Uploaded (private) | Frederick Seddon, 1912: Willcox's arsenic arithmetic (Marsh mirrors) | `videos/seddon/` | On YouTube as private: https://www.youtube.com/watch?v=45-fUgJWkU8 (uploaded 29 Nov ~11:05 via vidIQ; no publish time). Set at upload: privacy private, category 27 (Education), custom thumbnail, tags, description with chapters/sources/credits ('Narration is AI-generated' in the description). **NOT settable via the vidIQ upload: AI disclosure (altered/synthetic), made for kids, captions** — the upload tool has no fields for them; captions in `deliveries/seddon/captions.srt` | Daily check: set AI disclosure Yes, not made for kids, captions if its tools allow, then schedule 19:00 |
+| Next up (daily run 30 Nov) | Alfred Rouse, 1931 (blazing car) — decide by selection | — | — | — |
 | Shortlist | See `channel/shortlist-2026-11.md` | | | Owner may reorder |
 
 ## Case log (everything looked at, so nothing is repeated)
@@ -19,6 +20,7 @@ Updated 2026-11-28.
 | Stratton brothers (Deptford) | 1905 | UK | Fingerprint murder conviction | Produced: private https://www.youtube.com/watch?v=x_-Mk9eLR3Y (also Part 1 of the older 3-part series) |
 | George Joseph Smith (Brides in the Bath) | 1915 | UK | Spilsbury's bath tests; "system" evidence | Produced: private https://www.youtube.com/watch?v=e9Aa2dWmvo4 |
 | PC George Gutteridge | 1927 | UK | Firearms identification at trial | Produced: private https://www.youtube.com/watch?v=Q0gsB1qvbN0 |
+| Frederick Seddon (Eliza Barrow) | 1911-12 | UK | Willcox's whole-body arsenic estimate from Marsh mirrors | Produced: private https://www.youtube.com/watch?v=45-fUgJWkU8 |
 | Buck Ruxton | 1935 | UK | Photographic superimposition | Shortlisted |
 | Alfred Rouse (blazing car) | 1931 | UK | Fire investigation; victim never named | Shortlisted |
 | Marie Lafarge | 1840 | France | Marsh test for arsenic at trial | Shortlisted |
