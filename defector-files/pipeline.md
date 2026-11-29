@@ -27,7 +27,7 @@ Image sources: LoC = Library of Congress has full-size public-domain photos (che
 | Klaus Fuchs | 1943–1950 | UK/US | Los Alamos physicist who gave Moscow the bomb | ? | Candidate |
 | Oleg Gordievsky | 1974–1985 | UK/USSR | KGB colonel smuggled out of Moscow in a car boot | ? | Candidate |
 | Duquesne Spy Ring | 1941 | US | Largest espionage conviction in US history; FBI double agent | LoC (FBI prints, 15 items) | Produced 28 Nov |
-| The Cambridge Five: Anthony Blunt | 1964–1979 | UK | The Queen's art adviser was a Soviet spy | ? | Candidate |
+| The Cambridge Five: Anthony Blunt | 1964–1979 | UK | The Queen's art adviser was a Soviet spy | ? | Candidate — boosted (weekly review 29 Nov: Cold War Conversations' Blunt video 4.5× its median this week; EXPERIMENT D3) |
 | John Walker spy ring | 1967–1985 | US | Navy family spy ring sold codes for 17 years | ? | Candidate |
 | Mata Hari | 1917 | France | Myth versus file: was she a spy at all? | LoC likely | Candidate |
 | Rudolf Abel and the hollow nickel | 1953–1962 | US | A hollow nickel exposed a KGB illegal; Bridge of Spies swap | Commons (FBI, AP, Nationaal Archief) + LoC | Produced 29 Nov (4LnDmApRmXQ) |

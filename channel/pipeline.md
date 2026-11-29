@@ -28,6 +28,8 @@ Updated 2026-11-29.
 | John George Haigh | 1949 | UK | Identification from gallstones and dentures | Parked: heavily covered |
 | Patrick Mahon (Crumbles, Emily Kaye) | 1924 | UK | Spilsbury's "murder bag" | Candidate (selection 27 Nov) |
 | Amelia Dyer | 1896 | UK | Baby farming | Rejected: infant victims, ads |
+| Ocey Snead (East Orange bathtub death) | 1909 | US | Fake "suicide" in a bath; the women of the family convicted | Candidate (weekly review 29 Nov: Dark Histories video 3.77× its channel median; pairs with Brides in the Bath; check conviction, images) |
+| Mary Pearcey (Hampstead) | 1890 | UK | Pram and bloodstains; tied to Ripper theories | Candidate (weekly review 29 Nov: Dark Histories 2.14×; forensic angle to find; never present a Ripper theory as fact) |
 
 ## Shorts
 | Date | Channel | Short | Video id / status |
