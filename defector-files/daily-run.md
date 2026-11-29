@@ -22,6 +22,8 @@ a video public, unlisted or scheduled, and change nothing else on the live chann
   deliver it as in the fallback in step 8, and say so at the top of the report.
 
 ## 1. Pick the case with the most viral potential (30 min)
+Read `defector-files/playbook.md` (what works, with evidence) and
+`defector-files/niche-leaderboard.md` (this week's outliers in the niche) first.
 1. Candidates (8–12), always including at least two **recent** cases (2015 onwards, see
    README.md; aim for about 1–2 recent videos a week, check the case log for this week's mix):
    unproduced cases in the case log, plus

@@ -27,7 +27,8 @@ session can resume.
 
 ## 1. Pick the case with the most viral potential (30 min, no credits)
 The owner wants every video to be the case with the **highest chance of going viral** that day.
-Decide on data, not on a fixed order:
+Decide on data, not on a fixed order. Read `channel/playbook.md` (what works, with evidence)
+and `channel/niche-leaderboard.md` (this week's outliers in the niche) first.
 
 1. **Candidates (8-12).** Combine:
    - the unproduced cases in `channel/pipeline.md` and the latest shortlist;
