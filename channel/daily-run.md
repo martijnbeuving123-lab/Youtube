@@ -43,6 +43,11 @@ and `channel/niche-leaderboard.md` (this week's outliers in the niche) first.
 3. **Pick the highest total** that also passes the hard limits: closed case, strong sources, no
    accusation of anyone not convicted, advertiser-safe enough to monetise, not already Produced.
    Fit with the channel (historical cases, any country) counts as a criterion, not a ban.
+   **A case already on the channel in any form counts as Produced**, also an older public
+   version or a short series: check the public video list (TubeAlfred `youtube_channel_videos`)
+   as well as the case log. Two public videos of one case look repetitive to a Partner Program
+   reviewer (weekly review 2026-11-29: Crippen exists twice, public zfbMUna7tSM and private
+   LBPAjuWjXI8).
 4. Add new candidates to the case log so they are not researched twice.
 
 Packaging and scripts also use the repo skills: `/yt-script` (hookscore.py), `/yt-package`
@@ -188,3 +193,17 @@ Then end with a short report in Dutch:
 - how many real archive images were used, and from which sources;
 - anything that went wrong or is uncertain;
 - tomorrow's case.
+
+## Experiments (set by the weekly review; next Sunday judges them)
+- **EXPERIMENT 2026-11-29 P1 — evidence-object thumbnails.** On 3 of the 7 videos this week the
+  right-hand photo is the key piece of evidence or object (the bath, the revolver, the thumbprint,
+  the telegram), on the other 4 the person's archive portrait. Note `thumb type: object|face` in
+  `metadata.md`. Measured on impressions click-through once Analytics has the rows (≥7 days).
+- **EXPERIMENT 2026-11-29 P2 — outlier-sourced case.** At least one case this week comes straight
+  from a competitor outlier in `channel/niche-leaderboard.md` (candidates: Ocey Snead, the East
+  Orange bathtub death, 1909, Dark Histories 3.8×; Mary Pearcey, Hampstead 1890, 2.1×), if it
+  passes the hard limits and the image check. Compare its first-7-day views with the week's
+  other videos.
+- **EXPERIMENT 2026-11-29 P3 — Short hook form.** Alternate Short hooks: odd days a question
+  ("Why did…?"), even days a flat statement of the twist. Log the form in the pipeline's Shorts
+  table; compare engaged views per Short after 7 days.

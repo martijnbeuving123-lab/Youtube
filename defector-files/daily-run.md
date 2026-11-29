@@ -161,3 +161,14 @@ Update `defector-files/pipeline.md` (case → Produced, tomorrow's case → Next
 the YouTube link (private), the title and case, that the daily check will schedule it for 19:00, Hermoso posts left (`hermoso_credits` → `posting.left`), how many real archive images were
 used and from which sources (`tools/image_check.py`), anything uncertain,
 tomorrow's case.
+
+## Experiments (set by the weekly review; next Sunday judges them)
+- **EXPERIMENT 2026-11-29 D2 — "The Man Who…" titles.** On 2 of the 7 videos this week the title
+  is person-centred ("The Man Who…", "The Spy Who…"), the niche's strongest outlier formula
+  (Dark Docs 2.2–5.4× this week); the other 5 keep number + twist. Note the formula in
+  `metadata.md`; compare views and impressions click-through as returned by YouTube.
+- **EXPERIMENT 2026-11-29 D3 — Anthony Blunt.** Score Anthony Blunt (Cambridge Five; Cold War
+  Conversations' Blunt video ran 4.5× its median this week) in Monday's selection with that
+  evidence; produce it this week if it wins and 8+ usable images are found.
+- **EXPERIMENT 2026-11-29 D4 — one recent case.** One case from 2015 onwards this week (Toebbe
+  is first in line), as the owner asked; same measurement as D2.
