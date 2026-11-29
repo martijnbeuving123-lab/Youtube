@@ -12,5 +12,82 @@
   "license": "Public domain",
   "artist": "AP Wire",
   "credit": "https://www.digitalcommonwealth.org/search/commonwealth:vq282p267"
+ },
+ "newcastle_castle": {
+  "title": "[Blackgate and Castle, Newcastle-on-Tyne, England] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2002708006/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "newcastle_cathedral": {
+  "title": "St. Nicholas Cathedral. Newcastle-on-Tyne (1890-01-01)",
+  "page": "https://www.loc.gov/item/2017659728/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "tynemouth": {
+  "title": "[Tynemouth, Newcastle-on-Tyne, England] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2002708007/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "powers_senate_loc": {
+  "title": "Francis Gary Powers - Senate Armed (1962-01-01)",
+  "page": "https://www.loc.gov/item/2015650953/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "queen_mary": {
+  "title": "[S.S. Queen Mary in harbor, New York City skyline in background, with Singer Building on the left] (1936-01-01)",
+  "page": "https://www.loc.gov/item/93505503/",
+  "license": "No known restrictions on publication. No renewal in the U.S. Copyright Office (checked 5/2018).",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "kremlin59": {
+  "title": "Moscow, Kremlin tour / WKL. (1959-01-01)",
+  "page": "https://www.loc.gov/item/2015647658/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "atlanta_pen": {
+  "title": "U.S. Penitentiary, Atlanta, Ga. (1910-01-01)",
+  "page": "https://www.loc.gov/item/2014689976/",
+  "license": "No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "lehavre": {
+  "title": "Le Havre. Le Port, vu du Musee (1905)",
+  "page": "https://www.loc.gov/item/2025706064/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "concorde": {
+  "title": "Place de la Concorde, Paris (1909-01-01)",
+  "page": "https://www.loc.gov/item/2007663160/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "brooklyn_heights": {
+  "title": "[New York from Brooklyn Heights, panoramic view] (1911-01-01)",
+  "page": "https://www.loc.gov/item/2007661171/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "powers_portrait": {
+  "title": "[Pilot Francis Gary Powers, half-length portrait, facing front, holding an airplane model, at hearings on the U-2 Incident in front of a Senate Armed Services Select Committee] / WKL. (1962-01-01)",
+  "page": "https://www.loc.gov/item/2015647010/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
  }
 }

@@ -48,7 +48,7 @@ def main():
         except Exception as e:
             print(f"{name}: FAILED {e}", flush=True)
         cr.save(vdir, credits)
-        time.sleep(60)
+        time.sleep(int(os.environ.get("COMMONS_SLEEP", 60)))
     cr.save(vdir, credits)
 
 
@@ -57,7 +57,7 @@ def fetch(vdir, name, title, credits):
         q = urllib.parse.urlencode({"action": "query", "format": "json", "titles": title,
                                     "prop": "imageinfo", "iiprop": "url|extmetadata",
                                     "iiurlwidth": 1280})  # a standard thumbnail size (w.wiki/GHai)
-        meta = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))
+        meta = json.loads(get(os.environ.get("COMMONS_API", "https://commons.wikimedia.org/w/api.php") + "?" + q))  # en.wikipedia.org/w/api.php also serves Commons files when commons answers 429
         page = next(iter(meta["query"]["pages"].values()))
         ii = page["imageinfo"][0]
         m = ii.get("extmetadata", {})
