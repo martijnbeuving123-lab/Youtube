@@ -34,7 +34,7 @@ $1.4 million total, the still-classified damage). Rule 8: Hanssen has not been o
 
 ## Description
 
-In 1987 the FBI gave one of its own analysts a job: work out how the Bureau's Soviet sources had been betrayed. The analyst was Robert Hanssen, and he was the man who had betrayed them.
+In 1987 the FBI gave one of its own analysts a job: work out how the Bureau's Soviet sources had been betrayed. The analyst was Robert Hanssen, and he was one of the men who had betrayed them.
 
 For twenty-two years, in three cycles, the FBI agent sold Moscow the names of Soviet officers working for America, the Bureau's surveillance secrets and a tunnel under the Soviet embassy, signing himself only "B" and "Ramon Garcia". This file follows the case from his Chicago youth to the footbridge in Foxstone Park, Vienna, Virginia, where he was arrested on February 18, 2001, and asks the question the official reviews asked: how did the FBI miss him for so long? The answer in the record is uncomfortable: four warnings filed separately, an innocent CIA officer hunted instead, and a mole found only when the FBI bought the KGB's own file.
 
@@ -64,27 +64,19 @@ SOURCES
 - Wikipedia overview (as a map to the sources): https://en.wikipedia.org/wiki/Robert_Hanssen
 
 IMAGES (crops, annotations and graphics are ours)
-- FBI affidavit, United States v. Robert Philip Hanssen, February 2001, pages 1, 2, 4 and 7 (public domain): https://commons.wikimedia.org/wiki/File:Hanssen_affidavit.pdf
-- Street scene. Chicago, Illinois (1943-01-01) (Library of Congress, no known restrictions): https://www.loc.gov/item/2017862307/
-- Aerial view of the CIA Headquarters, Langley, Virginia (1980-01-01) (Library of Congress, no known restrictions): https://www.loc.gov/item/2011632954/
-- Aerial view of CIA headquarters, Langley, Virginia (1980-01-01) (Library of Congress, no known restrictions): https://www.loc.gov/item/2011632553/
-- Aerial view of Washington, D.C., with Ronald Reagan Washington National Airport and… (Library of Congress, no known restrictions): https://www.loc.gov/item/2011632537/
-- Dulles International Airport, Virginia (1980-01-01) (Library of Congress, no known restrictions): https://www.loc.gov/item/2011633640/
-- J. Edgar Hoover FBI Building, exterior (1977-01-01) (Library of Congress, no known restrictions): https://www.loc.gov/item/2017651396/
-- Pennsylvania Avenue façade of the Federal Bureau of Investigation headquarters… (Library of Congress, no known restrictions): https://www.loc.gov/item/2011632395/
-- Two men seated at microscopes with a handgun on the table in front of them, likely… (Library of Congress, no known restrictions): https://www.loc.gov/item/2026167739/
-- Robert Hanssen (FBI photograph, public domain): https://commons.wikimedia.org/wiki/File:Robert_Hanssen.jpg
-- Robert Hanssen mugshot, February 18, 2001 (FBI photograph, public domain; also in the thumbnail): https://commons.wikimedia.org/wiki/File:Robert_Hanssen_mugshot.jpg
-- Man doing target practice in firing range at the newly opened J. Edgar Hoover FBI… (Library of Congress, no known restrictions): https://www.loc.gov/item/2026167860/
-- Men watching a video presentation, featuring an image of a young J. Edgar Hoover,… (Library of Congress, no known restrictions): https://www.loc.gov/item/2026167738/
-- Ellis dead drop (FBI photograph, public domain): https://commons.wikimedia.org/wiki/File:Ellis_dead_drop.jpg
-- Foxstone Park S6301473, Danteb at English Wikipedia (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Foxstone_Park_S6301473.JPG
-- Robert Hanssen imprisoned (FBI photograph, public domain): https://commons.wikimedia.org/wiki/File:Robert_Hanssen_imprisoned.jpg
-- Cash from LEWIS drop site-Hanssen case (FBI photograph, public domain): https://commons.wikimedia.org/wiki/File:Cash_from_LEWIS_drop_site-Hanssen_case.jpg
-- Aerial skyline view of lower Manhattan, New York City, before September 11, 2001… (Library of Congress, no known restrictions): https://www.loc.gov/item/2011631170/
-- May 2016- Robert Hanssen (26865058241) (FBI photograph, public domain): https://commons.wikimedia.org/wiki/File:May_2016-_Robert_Hanssen_(26865058241).jpg
-- ELLIS Drop Site-Hanssen case (FBI photograph, public domain): https://commons.wikimedia.org/wiki/File:ELLIS_Drop_Site-Hanssen_case.jpg
-- Soviet Embassy, 1125 16th Street NW,  Washington, D.C. (1976) (Library of Congress, no known restrictions): https://www.loc.gov/item/2024632765/
+FBI photographs, public domain, via Wikimedia Commons: Hanssen portrait, arrest photograph (also in the thumbnail), in custody, ELLIS footbridge, Foxstone Park sign, cash from the LEWIS drop, case items (2016):
+https://commons.wikimedia.org/wiki/Category:Robert_Hanssen
+FBI affidavit, February 2001, pages 1, 2, 4, 7 (public domain): https://commons.wikimedia.org/wiki/File:Hanssen_affidavit.pdf
+Foxstone Park, by Danteb (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Foxstone_Park_S6301473.JPG
+Library of Congress, Prints & Photographs (no known restrictions):
+- Chicago street scene, 1943: https://www.loc.gov/item/2017862307/
+- CIA headquarters, Langley, aerials c. 1980: https://www.loc.gov/item/2011632954/ and https://www.loc.gov/item/2011632553/
+- Washington, D.C. aerial, 1997: https://www.loc.gov/item/2011632537/
+- Dulles Airport, c. 1980: https://www.loc.gov/item/2011633640/
+- FBI building, 1977 and c. 1980: https://www.loc.gov/item/2017651396/ and https://www.loc.gov/item/2011632395/
+- FBI laboratory, range and visitor hall, 1975 (U.S. News & World Report collection): https://www.loc.gov/item/2026167739/ https://www.loc.gov/item/2026167860/ https://www.loc.gov/item/2026167738/
+- Lower Manhattan, c. 1980: https://www.loc.gov/item/2011631170/
+- Soviet Embassy, 16th Street NW, 1976: https://www.loc.gov/item/2024632765/
 Maps and text cards: made for this video.
 
 Music: original instrumental score. Narration is AI-generated.

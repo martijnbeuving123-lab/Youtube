@@ -11,3 +11,6 @@
 
 Manual fallback (Studio): 1. upload the MP4 → 2. title/description/tags → 3. thumbnail →
 4. Subtitles: upload captions.srt (English) → 5. altered content Yes, not for kids, save as Private.
+
+## YouTube links
+- Long video: https://youtube.com/watch?v=RDvjdzvJNSQ (private, uploaded via Hermoso 2026-11-30; captions serving; thumbnail set; AI disclosure Yes; not for kids; no notification)
