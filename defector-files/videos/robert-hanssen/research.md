@@ -7,8 +7,8 @@ He is called a spy on the basis of his guilty plea.
 
 ## Sources
 - [W] Wikipedia, "Robert Hanssen" (raw text, fetched 2026-11-30) — used as the map.
-- [AFF] FBI affidavit in support of criminal complaint and arrest warrant, Special Agent Stephen
-  A. Plunkett, E.D. Va., February 2001. https://www.fbi.gov/file-repository/counterintelligence/hanssen-affidavit.pdf
+- [AFF] FBI affidavit in support of criminal complaint and arrest warrant, Special Agent Stefan
+  A. Pluta, E.D. Va., February 2001. https://www.fbi.gov/file-repository/counterintelligence/hanssen-affidavit.pdf
   (copy on Commons: File:Hanssen affidavit.pdf). Public domain (US government).
 - [FBI] FBI, "Robert Hanssen", Famous Cases & Criminals, https://www.fbi.gov/history/famous-cases/robert-hanssen
   (page 403 from this cloud; content seen through search summaries).
