@@ -39,18 +39,14 @@ SOURCES
 - Sarah Beth Hopton, Woman at the Devil's Door (2017)
 
 IMAGES (public domain / no known restrictions)
-- Micro-chemistry of poisons, including their physiological, pathological, and legal relations : with an appendix on the detection and microscopic discrimination of blood : adapted to the use of the medical jurist, physician, and general chemist / by Theodore G. Wormley. (1885), p. image 811, Wellcome Collection (Public domain): https://wellcomecollection.org/works/yrdqj6fu/items?canvas=811
-- Micro-chemistry of poisons, including their physiological, pathological, and legal relations : with an appendix on the detection and microscopic discrimination of blood : adapted to the use of the medical jurist, physician, and general chemist / by Theodore G. Wormley. (1885), p. image 811, Wellcome Collection (Public domain): https://wellcomecollection.org/works/yrdqj6fu/items?canvas=811
+- T. G. Wormley, Micro-chemistry of Poisons (1885), plate "Blood corpuscles", p. image 811, Wellcome Collection (Public domain): https://wellcomecollection.org/works/yrdqj6fu/items?canvas=811
 - Fleet Street, London, England (1896-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2019639049/
-- Blood stains in criminal trials / by Andrew Fleming. (1861), p. image 58, Wellcome Collection (Public domain): https://wellcomecollection.org/works/c6jsjmau/items?canvas=58
-- Blood stains in criminal trials / by Andrew Fleming. (1861), p. image 11, Wellcome Collection (Public domain): https://wellcomecollection.org/works/c6jsjmau/items?canvas=11
-- Blood stains in criminal trials / by Andrew Fleming. (1861), p. image 5, Wellcome Collection (Public domain): https://wellcomecollection.org/works/c6jsjmau/items?canvas=5
-- Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 70, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=84
-- Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 70, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=84
+- Blood stains in criminal trials, Andrew Fleming (1861), p. image 58, Wellcome Collection (Public domain): https://wellcomecollection.org/works/c6jsjmau/items?canvas=58
+- Blood stains in criminal trials, Andrew Fleming (1861), p. image 11, Wellcome Collection (Public domain): https://wellcomecollection.org/works/c6jsjmau/items?canvas=11
+- Blood stains in criminal trials, Andrew Fleming (1861), p. image 5, Wellcome Collection (Public domain): https://wellcomecollection.org/works/c6jsjmau/items?canvas=5
+- Forensic medicine and toxicology, J. Dixon Mann (1893), p. 70, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=84
 - [Sandpits at Hampstead] (1900-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2016796829/
-- Micro-chemistry of poisons, including their physiological, pathological, and legal relations : with an appendix on the detection and microscopic discrimination of blood : adapted to the use of the medical jurist, physician, and general chemist / by Theodore G. Wormley. (1885), p. image 811, Wellcome Collection (Public domain): https://wellcomecollection.org/works/yrdqj6fu/items?canvas=811
-- Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 63, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=77
-- Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 63, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=77
+- Forensic medicine and toxicology, J. Dixon Mann (1893), p. 63, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=77
 - Swift & Son's new patent microscope., Wellcome Collection (Public domain): https://wellcomecollection.org/works/shz53d52/images?id=y38jn2d2
 - The temporary gallows in the Old Bailey, north of Newgate. Engraving with etching., Wellcome Collection (Public domain): https://wellcomecollection.org/works/butha6qw/images?id=gr486m93
 - Newgate Prison, London: male prisoners taking exercise by walking around the prison yard. Wood engraving after M. Fitzgerald, 1873. (1873), Wellcome Collection (Public domain): https://wellcomecollection.org/works/ywqse52s/images?id=c9bxxm9f

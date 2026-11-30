@@ -1,0 +1,20 @@
+{
+ "video": "videos/pearcey/out/pearcey.mp4",
+ "captions": "deliveries/pearcey/captions.srt",
+ "start": 0.9,
+ "end": 51.0,
+ "hook": ["BLOOD ON HER", "KITCHEN CEILING."],
+ "hook_red": ["SHE BLAMED", "THE MICE."],
+ "end_card": ["NO TEST", "COULD SAY", "HUMAN..."],
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "end_at": 44.5,
+ "shots": [
+  {"t0": 0, "t1": 5.0, "src": "frame:3", "mode": "card", "box": [15, 25, 70, 50], "zoom": [1.0, 1.06]},
+  {"t0": 5.0, "t1": 12.5, "src": "videos/pearcey/assets/img/corpuscles_plate.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.3], "to": [0.5, 0.55]},
+  {"t0": 12.5, "t1": 20.0, "src": "videos/pearcey/assets/img/fleming_title.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.08], "center": [0.5, 0.35]},
+  {"t0": 20.0, "t1": 29.5, "src": "videos/pearcey/assets/img/haemin_crystals.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.45, 0.6]},
+  {"t0": 29.5, "t1": 37.0, "src": "frame:33", "mode": "card", "box": [18, 22, 64, 56], "zoom": [1.0, 1.06]},
+  {"t0": 37.0, "t1": 44.5, "src": "videos/pearcey/assets/img/human_mouse.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.65], "to": [0.5, 0.75]}
+ ],
+ "_note": "Short 1 for 1 Dec 12:00. Hook form: flat statement (experiment P3, even day). Hook scored with hookscore.py (39, best of 5; ADDRESS low by design). Narration: beats 01-03."
+}
