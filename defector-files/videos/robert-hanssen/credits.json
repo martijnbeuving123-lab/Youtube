@@ -121,51 +121,51 @@
  "aff_cover": {
   "title": "File:Hanssen affidavit.pdf (PDF page 1)",
   "page": "https://commons.wikimedia.org/wiki/File:Hanssen_affidavit.pdf",
-  "license": "Public domain (US government work: FBI affidavit, E.D. Va., February 2001)",
-  "artist": "Federal Bureau of Investigation (affiant SA Stefan A. Pluta)",
-  "credit": "https://www.fbi.gov/file-repository/counterintelligence/hanssen-affidavit.pdf"
+  "license": "Public domain",
+  "artist": "US Department of Justice / FBI",
+  "credit": "FBI affidavit, E.D. Va., February 2001"
  },
  "aff_aliases": {
   "title": "File:Hanssen affidavit.pdf (PDF page 1)",
   "page": "https://commons.wikimedia.org/wiki/File:Hanssen_affidavit.pdf",
-  "license": "Public domain (US government work: FBI affidavit, E.D. Va., February 2001)",
-  "artist": "Federal Bureau of Investigation (affiant SA Stefan A. Pluta)",
-  "credit": "https://www.fbi.gov/file-repository/counterintelligence/hanssen-affidavit.pdf"
+  "license": "Public domain",
+  "artist": "US Department of Justice / FBI",
+  "credit": "FBI affidavit, E.D. Va., February 2001"
  },
  "aff_toc": {
   "title": "File:Hanssen affidavit.pdf (PDF page 2)",
   "page": "https://commons.wikimedia.org/wiki/File:Hanssen_affidavit.pdf",
-  "license": "Public domain (US government work: FBI affidavit, E.D. Va., February 2001)",
-  "artist": "Federal Bureau of Investigation (affiant SA Stefan A. Pluta)",
-  "credit": "https://www.fbi.gov/file-repository/counterintelligence/hanssen-affidavit.pdf"
+  "license": "Public domain",
+  "artist": "US Department of Justice / FBI",
+  "credit": "FBI affidavit, E.D. Va., February 2001"
  },
  "aff_toc_vi": {
   "title": "File:Hanssen affidavit.pdf (PDF page 2)",
   "page": "https://commons.wikimedia.org/wiki/File:Hanssen_affidavit.pdf",
-  "license": "Public domain (US government work: FBI affidavit, E.D. Va., February 2001)",
-  "artist": "Federal Bureau of Investigation (affiant SA Stefan A. Pluta)",
-  "credit": "https://www.fbi.gov/file-repository/counterintelligence/hanssen-affidavit.pdf"
+  "license": "Public domain",
+  "artist": "US Department of Justice / FBI",
+  "credit": "FBI affidavit, E.D. Va., February 2001"
  },
  "aff_damage": {
   "title": "File:Hanssen affidavit.pdf (PDF page 7)",
   "page": "https://commons.wikimedia.org/wiki/File:Hanssen_affidavit.pdf",
-  "license": "Public domain (US government work: FBI affidavit, E.D. Va., February 2001)",
-  "artist": "Federal Bureau of Investigation (affiant SA Stefan A. Pluta)",
-  "credit": "https://www.fbi.gov/file-repository/counterintelligence/hanssen-affidavit.pdf"
+  "license": "Public domain",
+  "artist": "US Department of Justice / FBI",
+  "credit": "FBI affidavit, E.D. Va., February 2001"
  },
  "aff_damage_crop": {
   "title": "File:Hanssen affidavit.pdf (PDF page 7)",
   "page": "https://commons.wikimedia.org/wiki/File:Hanssen_affidavit.pdf",
-  "license": "Public domain (US government work: FBI affidavit, E.D. Va., February 2001)",
-  "artist": "Federal Bureau of Investigation (affiant SA Stefan A. Pluta)",
-  "credit": "https://www.fbi.gov/file-repository/counterintelligence/hanssen-affidavit.pdf"
+  "license": "Public domain",
+  "artist": "US Department of Justice / FBI",
+  "credit": "FBI affidavit, E.D. Va., February 2001"
  },
  "aff_affiant": {
   "title": "File:Hanssen affidavit.pdf (PDF page 4)",
   "page": "https://commons.wikimedia.org/wiki/File:Hanssen_affidavit.pdf",
-  "license": "Public domain (US government work: FBI affidavit, E.D. Va., February 2001)",
-  "artist": "Federal Bureau of Investigation (affiant SA Stefan A. Pluta)",
-  "credit": "https://www.fbi.gov/file-repository/counterintelligence/hanssen-affidavit.pdf"
+  "license": "Public domain",
+  "artist": "US Department of Justice / FBI",
+  "credit": "FBI affidavit, E.D. Va., February 2001"
  },
  "chicago43": {
   "title": "Street scene. Chicago, Illinois (1943-01-01)",
@@ -180,5 +180,19 @@
   "license": "No known restrictions on publication.",
   "artist": "",
   "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "footbridge": {
+  "title": "File:Ellis dead drop.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ellis_dead_drop.jpg",
+  "license": "Public domain",
+  "artist": "Federal Bureau of Investigation",
+  "credit": "FBI, Hanssen case"
+ },
+ "lewis_cash": {
+  "title": "File:Cash from LEWIS drop site-Hanssen case.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cash_from_LEWIS_drop_site-Hanssen_case.jpg",
+  "license": "Public domain",
+  "artist": "Federal Bureau of Investigation",
+  "credit": "FBI, Hanssen case"
  }
 }
