@@ -166,5 +166,19 @@
   "license": "Public domain (US government work: FBI affidavit, E.D. Va., February 2001)",
   "artist": "Federal Bureau of Investigation (affiant SA Stefan A. Pluta)",
   "credit": "https://www.fbi.gov/file-repository/counterintelligence/hanssen-affidavit.pdf"
+ },
+ "chicago43": {
+  "title": "Street scene. Chicago, Illinois (1943-01-01)",
+  "page": "https://www.loc.gov/item/2017862307/",
+  "license": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "nyc": {
+  "title": "Aerial skyline view of lower Manhattan, New York City, before September 11, 2001 (1980-01-01)",
+  "page": "https://www.loc.gov/item/2011631170/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
  }
 }

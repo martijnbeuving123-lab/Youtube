@@ -1,0 +1,426 @@
+{
+ "music_db": -23,
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/assign.png",
+   "motion": "still",
+   "visual2": "assets/img/fbi_bldg.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/fbi_portrait.jpg",
+   "motion": "in",
+   "caption": "Robert P. Hanssen (FBI photograph)"
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/x_portrait_face.jpg",
+   "motion": "in"
+  },
+  {
+   "id": "04",
+   "visual": "assets/cards/names.png",
+   "motion": "in"
+  },
+  {
+   "id": "05",
+   "visual": "assets/cards/wrongman.png",
+   "motion": "still",
+   "visual2": "assets/img/cia_aerial2.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/map_dc.png",
+   "motion": "in",
+   "visual2": "assets/img/foxstone.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "07",
+   "visual": "assets/cards/title.png",
+   "motion": "still"
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/chicago43.jpg",
+   "motion": "left",
+   "caption": "I  ·  Chicago",
+   "pause_before": 1.2,
+   "fallback": "assets/cards/map_usa.png",
+   "visual2": "assets/cards/chicago.png",
+   "motion2": "still"
+  },
+  {
+   "id": "09",
+   "visual": "assets/cards/map_usa.png",
+   "motion": "in"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/chicago.png",
+   "motion": "still",
+   "visual2": "assets/img/chicago43.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "11",
+   "visual": "assets/cards/agent.png",
+   "motion": "still",
+   "visual2": "assets/img/fbi_range.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/nyc.jpg",
+   "motion": "left",
+   "caption": "Lower Manhattan (c. 1980 view)",
+   "fallback": "assets/cards/map_usa.png"
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/gru.png",
+   "motion": "still",
+   "caption": "II  ·  The first betrayal",
+   "pause_before": 1.2
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/polyakov.png",
+   "motion": "in"
+  },
+  {
+   "id": "15",
+   "visual": "assets/cards/polyakov_fate.png",
+   "motion": "still",
+   "visual2": "assets/cards/polyakov.png",
+   "motion2": "out"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/stopped.png",
+   "motion": "still",
+   "visual2": "assets/img/x_portrait_face.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "17",
+   "visual": "assets/cards/why.png",
+   "motion": "still"
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/money.png",
+   "motion": "still",
+   "visual2": "assets/img/lewis_cash.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/fbi_bldg.jpg",
+   "motion": "left",
+   "caption": "III  ·  Ramon",
+   "pause_before": 1.2,
+   "visual2": "assets/img/dc_aerial2.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/letter.png",
+   "motion": "in"
+  },
+  {
+   "id": "21",
+   "visual": "assets/cards/names.png",
+   "motion": "out",
+   "visual2": "assets/img/aff_aliases.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "22",
+   "visual": "assets/cards/fates.png",
+   "motion": "still"
+  },
+  {
+   "id": "23",
+   "visual": "assets/cards/ramon.png",
+   "motion": "still",
+   "visual2": "assets/img/signal_kit.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "24",
+   "visual": "assets/cards/datecode.png",
+   "motion": "in"
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/footbridge.jpg",
+   "motion": "in",
+   "caption": "Drop site ELLIS: the footbridge in Foxstone Park (FBI photograph)"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/money_paid.png",
+   "motion": "still",
+   "visual2": "assets/img/lewis_cash.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/fbi_hq2.jpg",
+   "motion": "in",
+   "caption": "IV  ·  Looking for himself",
+   "pause_before": 1.2
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/himself.png",
+   "motion": "still"
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/bloch.png",
+   "motion": "still",
+   "visual2": "assets/img/aff_damage_crop.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/soviet_emb.jpg",
+   "motion": "in",
+   "caption": "The old Soviet embassy on 16th Street, Washington (1976); the tunnel ran under the new compound"
+  },
+  {
+   "id": "31",
+   "visual": "assets/cards/ames.png",
+   "motion": "still",
+   "visual2": "assets/img/cia_aerial.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/notames.png",
+   "motion": "still",
+   "visual2": "assets/cards/tunnel.png",
+   "motion2": "still"
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/w1990.png",
+   "motion": "still",
+   "caption": "V  ·  Four warnings",
+   "pause_before": 1.2
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/w1993a.png",
+   "motion": "still",
+   "visual2": "assets/img/dc_aerial2.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/w1993b.png",
+   "motion": "still"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/w1997.png",
+   "motion": "still"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/four.png",
+   "motion": "in"
+  },
+  {
+   "id": "38",
+   "visual": "assets/cards/polygraph.png",
+   "motion": "still",
+   "visual2": "assets/img/fbi_video.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/system.png",
+   "motion": "still",
+   "visual2": "assets/img/fbi_bldg.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/graysuit.png",
+   "motion": "still",
+   "caption": "VI  ·  The wrong man",
+   "pause_before": 1.2
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/cia_aerial.jpg",
+   "motion": "left",
+   "caption": "CIA headquarters, Langley, Virginia (c. 1980)"
+  },
+  {
+   "id": "42",
+   "visual": "assets/cards/searched.png",
+   "motion": "still",
+   "visual2": "assets/img/cia_aerial2.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/fbi_hq2.jpg",
+   "motion": "out"
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/fileb.png",
+   "motion": "in",
+   "caption": "VII  ·  The bought file",
+   "pause_before": 1.2
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/sevenm.png",
+   "motion": "still"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/tape.png",
+   "motion": "still"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/patton.png",
+   "motion": "still"
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/fbi_lab.jpg",
+   "motion": "in",
+   "caption": "FBI laboratory, 1975 (illustrative)"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/detect.png",
+   "motion": "still",
+   "visual2": "assets/img/aff_toc_vi.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/fbi_portrait.jpg",
+   "motion": "out",
+   "caption": "VIII  ·  Foxstone Park",
+   "pause_before": 1.2
+  },
+  {
+   "id": "51",
+   "visual": "assets/cards/palm.png",
+   "motion": "still"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/tiger.png",
+   "motion": "still"
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/dulles.jpg",
+   "motion": "in",
+   "caption": "Dulles International Airport (c. 1980 view)",
+   "visual2": "assets/img/signal_sign.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/footbridge.jpg",
+   "motion": "out",
+   "caption": "The footbridge, drop site ELLIS (FBI photograph)"
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/x_mugshot_face.jpg",
+   "motion": "in",
+   "caption": "FBI arrest photograph, February 18, 2001",
+   "visual2": "assets/img/lewis_cash.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/indicted.png",
+   "motion": "still",
+   "caption": "IX  ·  Plea and sentence",
+   "pause_before": 1.2,
+   "visual2": "assets/img/aff_cover.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/shamed.png",
+   "motion": "still"
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/imprisoned.jpg",
+   "motion": "in",
+   "caption": "Hanssen in custody (FBI photograph)"
+  },
+  {
+   "id": "59",
+   "visual": "assets/cards/oig.png",
+   "motion": "still",
+   "caption": "X  ·  The verdict of the file",
+   "pause_before": 1.2,
+   "visual2": "assets/img/fbi_bldg.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "60",
+   "visual": "assets/cards/webster.png",
+   "motion": "still",
+   "visual2": "assets/img/fbi_hq2.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "61",
+   "visual": "assets/cards/classified.png",
+   "motion": "still",
+   "visual2": "assets/img/aff_damage.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "62",
+   "visual": "assets/cards/memory.png",
+   "motion": "still",
+   "visual2": "assets/cards/names.png",
+   "motion2": "out"
+  },
+  {
+   "id": "63",
+   "visual": "assets/img/fbi_portrait.jpg",
+   "motion": "out"
+  },
+  {
+   "id": "64",
+   "visual": "assets/cards/signoff.png",
+   "motion": "still"
+  }
+ ],
+ "chapters": {
+  "01": "The assignment",
+  "08": "Chicago",
+  "13": "The first betrayal",
+  "19": "Ramon",
+  "27": "Looking for himself",
+  "33": "Four warnings",
+  "40": "The wrong man",
+  "44": "The bought file",
+  "50": "Foxstone Park",
+  "56": "Plea and sentence",
+  "59": "The verdict of the file"
+ }
+}
