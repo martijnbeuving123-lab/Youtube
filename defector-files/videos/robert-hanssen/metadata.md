@@ -1,14 +1,15 @@
 # Upload sheet: Robert Hanssen
 
 ## Title
-The FBI Man Who Spied for Moscow for 22 Years
+The Man Who Sold Moscow the FBI's Secrets for 22 Years
 
 Formula: EXPERIMENT 2026-11-29 D2 — person-centred "The Man Who…" title (1st of 2 this week).
-Alternatives (title.py, paired with the thumbnail words): "The Man Who Sold Moscow the FBI's
-Secrets for 22 Years" (98; longer, 54 chars), "The FBI Agent Who Was Told to Hunt Himself" (84; no
-number), "The FBI Spent 7 Years Hunting a Mole. He Worked Down the Hall." (84; 62 chars, and "7
-years" depends on when the hunt is counted from). Winner 100/100, 45 chars, accurate (1979–2001,
-in three cycles, with gaps; said so in the narration).
+Alternatives (title.py, paired with the thumbnail words): "The FBI Man Who Spied for Moscow for
+22 Years" (100, but the channel's last three long titles already open with "The FBI…" or
+mention the FBI first), "The FBI Agent Who Was Told to Hunt Himself" (84; no number), "The FBI
+Spent 7 Years Hunting a Mole. He Worked Down the Hall." (84; 62 chars, and "7 years" depends on
+when the hunt is counted from). Winner 98/100, 54 chars, accurate (1979–2001, in three cycles
+with gaps, as the narration says).
 
 ## Thumbnail
 `out/thumbnail.jpg`: house style. Words "TOLD TO FIND / HIMSELF" (cream / red), label
@@ -40,6 +41,17 @@ For twenty-two years, in three cycles, the FBI agent sold Moscow the names of So
 Where the record is uncertain, disputed or still classified, the narration says so.
 
 CHAPTERS
+0:00 The assignment
+1:35 Chicago
+3:04 The first betrayal
+5:06 Ramon
+7:48 Looking for himself
+9:59 Four warnings
+12:26 The wrong man
+13:45 The bought file
+15:32 Foxstone Park
+17:18 Plea and sentence
+18:15 The verdict of the file
 
 SOURCES
 - FBI affidavit in support of criminal complaint, arrest warrant and search warrants (E.D. Va., February 2001): https://www.fbi.gov/file-repository/counterintelligence/hanssen-affidavit.pdf
@@ -52,7 +64,27 @@ SOURCES
 - Wikipedia overview (as a map to the sources): https://en.wikipedia.org/wiki/Robert_Hanssen
 
 IMAGES (crops, annotations and graphics are ours)
-CREDITS
+- FBI affidavit, United States v. Robert Philip Hanssen, February 2001, pages 1, 2, 4 and 7 (public domain): https://commons.wikimedia.org/wiki/File:Hanssen_affidavit.pdf
+- Street scene. Chicago, Illinois (1943-01-01) (Library of Congress, no known restrictions): https://www.loc.gov/item/2017862307/
+- Aerial view of the CIA Headquarters, Langley, Virginia (1980-01-01) (Library of Congress, no known restrictions): https://www.loc.gov/item/2011632954/
+- Aerial view of CIA headquarters, Langley, Virginia (1980-01-01) (Library of Congress, no known restrictions): https://www.loc.gov/item/2011632553/
+- Aerial view of Washington, D.C., with Ronald Reagan Washington National Airport and… (Library of Congress, no known restrictions): https://www.loc.gov/item/2011632537/
+- Dulles International Airport, Virginia (1980-01-01) (Library of Congress, no known restrictions): https://www.loc.gov/item/2011633640/
+- J. Edgar Hoover FBI Building, exterior (1977-01-01) (Library of Congress, no known restrictions): https://www.loc.gov/item/2017651396/
+- Pennsylvania Avenue façade of the Federal Bureau of Investigation headquarters… (Library of Congress, no known restrictions): https://www.loc.gov/item/2011632395/
+- Two men seated at microscopes with a handgun on the table in front of them, likely… (Library of Congress, no known restrictions): https://www.loc.gov/item/2026167739/
+- Robert Hanssen (FBI photograph, public domain): https://commons.wikimedia.org/wiki/File:Robert_Hanssen.jpg
+- Robert Hanssen mugshot, February 18, 2001 (FBI photograph, public domain; also in the thumbnail): https://commons.wikimedia.org/wiki/File:Robert_Hanssen_mugshot.jpg
+- Man doing target practice in firing range at the newly opened J. Edgar Hoover FBI… (Library of Congress, no known restrictions): https://www.loc.gov/item/2026167860/
+- Men watching a video presentation, featuring an image of a young J. Edgar Hoover,… (Library of Congress, no known restrictions): https://www.loc.gov/item/2026167738/
+- Ellis dead drop (FBI photograph, public domain): https://commons.wikimedia.org/wiki/File:Ellis_dead_drop.jpg
+- Foxstone Park S6301473, Danteb at English Wikipedia (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Foxstone_Park_S6301473.JPG
+- Robert Hanssen imprisoned (FBI photograph, public domain): https://commons.wikimedia.org/wiki/File:Robert_Hanssen_imprisoned.jpg
+- Cash from LEWIS drop site-Hanssen case (FBI photograph, public domain): https://commons.wikimedia.org/wiki/File:Cash_from_LEWIS_drop_site-Hanssen_case.jpg
+- Aerial skyline view of lower Manhattan, New York City, before September 11, 2001… (Library of Congress, no known restrictions): https://www.loc.gov/item/2011631170/
+- May 2016- Robert Hanssen (26865058241) (FBI photograph, public domain): https://commons.wikimedia.org/wiki/File:May_2016-_Robert_Hanssen_(26865058241).jpg
+- ELLIS Drop Site-Hanssen case (FBI photograph, public domain): https://commons.wikimedia.org/wiki/File:ELLIS_Drop_Site-Hanssen_case.jpg
+- Soviet Embassy, 1125 16th Street NW,  Washington, D.C. (1976) (Library of Congress, no known restrictions): https://www.loc.gov/item/2024632765/
 Maps and text cards: made for this video.
 
 Music: original instrumental score. Narration is AI-generated.
