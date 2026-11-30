@@ -124,5 +124,47 @@
   "license": "Public domain",
   "artist": "",
   "credit": "Wellcome Collection"
+ },
+ "haemin_crystals": {
+  "title": "Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 70",
+  "page": "https://wellcomecollection.org/works/mhnx4k7m/items?canvas=84",
+  "license": "Public domain",
+  "artist": "John Dixon Mann, Francis A. Countway Library of Medicine",
+  "credit": "Wellcome Collection"
+ },
+ "haemin_text": {
+  "title": "Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 70",
+  "page": "https://wellcomecollection.org/works/mhnx4k7m/items?canvas=84",
+  "license": "Public domain",
+  "artist": "John Dixon Mann, Francis A. Countway Library of Medicine",
+  "credit": "Wellcome Collection"
+ },
+ "corpuscles_detail": {
+  "title": "Micro-chemistry of poisons, including their physiological, pathological, and legal relations : with an appendix on the detection and microscopic discrimination of blood : adapted to the use of the medical jurist, physician, and general chemist / by Theodore G. Wormley. (1885), p. image 811",
+  "page": "https://wellcomecollection.org/works/yrdqj6fu/items?canvas=811",
+  "license": "Public domain",
+  "artist": "Theodore George Wormley, Royal College of Physicians of Edinburgh",
+  "credit": "Wellcome Collection"
+ },
+ "fleming_table_detail": {
+  "title": "Blood stains in criminal trials / by Andrew Fleming. (1861), p. image 58",
+  "page": "https://wellcomecollection.org/works/c6jsjmau/items?canvas=58",
+  "license": "Public domain",
+  "artist": "Fleming, Andrew, 1830-1896, National Library of Medicine (U.S.)",
+  "credit": "Wellcome Collection"
+ },
+ "mann_chapter_head": {
+  "title": "Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 63",
+  "page": "https://wellcomecollection.org/works/mhnx4k7m/items?canvas=77",
+  "license": "Public domain",
+  "artist": "John Dixon Mann, Francis A. Countway Library of Medicine",
+  "credit": "Wellcome Collection"
+ },
+ "human_mouse": {
+  "title": "Micro-chemistry of poisons, including their physiological, pathological, and legal relations : with an appendix on the detection and microscopic discrimination of blood : adapted to the use of the medical jurist, physician, and general chemist / by Theodore G. Wormley. (1885), p. image 811",
+  "page": "https://wellcomecollection.org/works/yrdqj6fu/items?canvas=811",
+  "license": "Public domain",
+  "artist": "Theodore George Wormley, Royal College of Physicians of Edinburgh",
+  "credit": "Wellcome Collection"
  }
 }
