@@ -22,6 +22,12 @@ In 1890 no laboratory in the world could tell human blood from animal blood. The
 Contested points are said as such: the time the neighbour heard glass break, the searcher's account of Pearcey's words, Macnaghten's "killing mice" story (from his memoirs, not the trial) and the crowd figures at Madame Tussaud's. Frank Hogg was a witness, had an alibi and was never charged.
 
 CHAPTERS
+0:00 Blood, but whose?
+1:20 Priory Street
+5:26 Friday, 24 October
+9:56 The kitchen
+14:46 What the laboratory could not say
+19:15 The legend and the record
 
 SOURCES
 - Old Bailey Proceedings Online, trial of Mary Eleanor Pearcey, November–December 1890 (t18901124-43): https://www.oldbaileyonline.org/record/t18901124-43
@@ -33,7 +39,25 @@ SOURCES
 - Sarah Beth Hopton, Woman at the Devil's Door (2017)
 
 IMAGES (public domain / no known restrictions)
-CREDITS
+- Micro-chemistry of poisons, including their physiological, pathological, and legal relations : with an appendix on the detection and microscopic discrimination of blood : adapted to the use of the medical jurist, physician, and general chemist / by Theodore G. Wormley. (1885), p. image 811, Wellcome Collection (Public domain): https://wellcomecollection.org/works/yrdqj6fu/items?canvas=811
+- Micro-chemistry of poisons, including their physiological, pathological, and legal relations : with an appendix on the detection and microscopic discrimination of blood : adapted to the use of the medical jurist, physician, and general chemist / by Theodore G. Wormley. (1885), p. image 811, Wellcome Collection (Public domain): https://wellcomecollection.org/works/yrdqj6fu/items?canvas=811
+- Fleet Street, London, England (1896-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2019639049/
+- Blood stains in criminal trials / by Andrew Fleming. (1861), p. image 58, Wellcome Collection (Public domain): https://wellcomecollection.org/works/c6jsjmau/items?canvas=58
+- Blood stains in criminal trials / by Andrew Fleming. (1861), p. image 11, Wellcome Collection (Public domain): https://wellcomecollection.org/works/c6jsjmau/items?canvas=11
+- Blood stains in criminal trials / by Andrew Fleming. (1861), p. image 5, Wellcome Collection (Public domain): https://wellcomecollection.org/works/c6jsjmau/items?canvas=5
+- Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 70, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=84
+- Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 70, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=84
+- [Sandpits at Hampstead] (1900-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2016796829/
+- Micro-chemistry of poisons, including their physiological, pathological, and legal relations : with an appendix on the detection and microscopic discrimination of blood : adapted to the use of the medical jurist, physician, and general chemist / by Theodore G. Wormley. (1885), p. image 811, Wellcome Collection (Public domain): https://wellcomecollection.org/works/yrdqj6fu/items?canvas=811
+- Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 63, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=77
+- Forensic medicine and toxicology / by J. Dixon Mann. (1893), p. 63, Wellcome Collection (Public domain): https://wellcomecollection.org/works/mhnx4k7m/items?canvas=77
+- Swift & Son's new patent microscope., Wellcome Collection (Public domain): https://wellcomecollection.org/works/shz53d52/images?id=y38jn2d2
+- The temporary gallows in the Old Bailey, north of Newgate. Engraving with etching., Wellcome Collection (Public domain): https://wellcomecollection.org/works/butha6qw/images?id=gr486m93
+- Newgate Prison, London: male prisoners taking exercise by walking around the prison yard. Wood engraving after M. Fitzgerald, 1873. (1873), Wellcome Collection (Public domain): https://wellcomecollection.org/works/ywqse52s/images?id=c9bxxm9f
+- Oxford Street, London, England (1887-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2019639907/
+- [Piccadilly Circus, London, England] (1890-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2002696938/
+- The Westminster Hospital, London. Engraving., Wellcome Collection (Public domain): https://wellcomecollection.org/works/th2y7c4f/images?id=ysqbkhkd
+- Wentworth st, Whitechapel, Wellcome Collection (Public domain): https://wellcomecollection.org/works/hw56vnvj/images?id=k8jyhav9
 Maps, timelines, diagrams, document cards and graphics are our own. Period images that are not of the actual people or places are labelled as such. No archive photograph of the people in this case is shown.
 Music: original instrumental score.
 Narration is AI-generated.
