@@ -14,3 +14,10 @@ Manual fallback (Studio): 1. upload the MP4 → 2. title/description/tags → 3.
 
 ## YouTube links
 - Long video: https://youtube.com/watch?v=RDvjdzvJNSQ (private, uploaded via Hermoso 2026-11-30; captions serving; thumbnail set; AI disclosure Yes; not for kids; no notification)
+- Short: https://youtube.com/watch?v=5UZZeXAHHeU (private, no schedule; the daily check schedules it for 2026-12-01 12:00)
+
+# Short (for 2026-12-01 12:00)
+- File: `defector-files/videos/robert-hanssen/out/short1.mp4` (50.5 s, 1080x1920)
+- Title: The FBI ordered him to find the mole. He was the mole. #Shorts
+- Description: one line of context, "Watch the full case:" + https://youtube.com/watch?v=RDvjdzvJNSQ, image credits, "Narration is AI-generated."
+- Category Education · made for kids No · AI disclosure Yes · Private, no schedule.

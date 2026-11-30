@@ -1,6 +1,6 @@
 # Production board — The Defector Files
 
-Updated 2026-11-29.
+Updated 2026-11-30.
 
 | Stage | Case | Folder | Status | Waiting on |
 |---|---|---|---|---|
@@ -9,7 +9,9 @@ Updated 2026-11-29.
 | Short (private, for tomorrow 12:00) | Duquesne Spy Ring, Short 1 | `defector-files/videos/duquesne-ring/shorts/` | Short (private, for tomorrow 12:00): https://youtube.com/watch?v=2uL5uAAYJ5M | daily check (29 Nov 12:00) |
 | Produced 29 Nov | Rudolf Abel and the hollow nickel (1948–1962) | `defector-files/videos/rudolf-abel/` | Uploaded PRIVATE via Hermoso 29 Nov: https://youtube.com/watch?v=4LnDmApRmXQ (captions on, thumbnail set, AI disclosure Yes, not for kids) | daily check (19:00) |
 | Short (private, for tomorrow 12:00) | Rudolf Abel, Short 1 | `defector-files/videos/rudolf-abel/shorts/` | Short (private, for tomorrow 12:00): https://youtube.com/watch?v=HlfwwNPFhy4 | daily check (30 Nov 12:00) |
-| Next up | Kim Philby and the Cambridge Five (1934–1963) — check Commons/LoC images first; or a recent case (Toebbe) if images can be found | | | — |
+| Produced 30 Nov | Robert Hanssen, the FBI's mole (1979–2001) | `defector-files/videos/robert-hanssen/` | Uploaded PRIVATE via Hermoso 30 Nov: https://youtube.com/watch?v=RDvjdzvJNSQ (captions on, thumbnail set, AI disclosure Yes, not for kids) | daily check (19:00) |
+| Short (private, for tomorrow 12:00) | Robert Hanssen, Short 1 | `defector-files/videos/robert-hanssen/shorts/` | Short (private, for tomorrow 12:00): https://youtube.com/watch?v=5UZZeXAHHeU | daily check (1 Dec 12:00) |
+| Next up | Klaus Fuchs (Los Alamos; Commons has the Los Alamos badge photo and UK/US official photos — check first); or Toebbe (recent, EXPERIMENT D4) if court/FBI exhibit images can be found; Blunt (D3) still needs 8+ images | | | — |
 
 ## Case log (everything looked at, so nothing is repeated)
 
@@ -19,7 +21,7 @@ Image sources: LoC = Library of Congress has full-size public-domain photos (che
 | Case | Years | Country | Hook | Images | State |
 |---|---|---|---|---|---|
 | Julius and Ethel Rosenberg | 1950–1953 | US | Only US civilians executed for Cold War espionage; the brother who recanted | LoC (few full-size) | Candidate (pilot made) |
-| Robert Hanssen | 1979–2001 | US | FBI agent who spied for Moscow for 22 years | ? | Candidate |
+| Robert Hanssen | 1979–2001 | US | FBI agent who spied for Moscow for 22 years | Commons (FBI set + affidavit) + LoC | Produced 30 Nov (RDvjdzvJNSQ) |
 | Aldrich Ames | 1985–1994 | US | CIA officer whose betrayal got CIA assets executed | ? | Candidate |
 | Kim Philby and the Cambridge Five | 1934–1963 | UK | MI6 high-flyer who was Moscow's man; defected 1963 | ? | Candidate |
 | Operation Mincemeat | 1943 | UK/Spain | A dead man with fake papers fooled Hitler | ? | Candidate |
@@ -50,6 +52,8 @@ Image sources: LoC = Library of Congress has full-size public-domain photos (che
 | Bulgarian spy ring for Russia (Orlin Roussev) | 2020–2025 | UK | Six Bulgarians in Britain spying for Moscow | court documents, maps | Candidate (check sentencing is final) |
 | Artem and Anna Dultsev | 2022–2024 | Slovenia | Russian illegals posing as Argentines; children did not know; freed in the 2024 swap | official releases, maps | Candidate |
 
-Hermoso posts: 6 of 10 left after 29 Nov (Free plan; the counter does not reset monthly). At 2 posts a day this lasts 3 more days (30 Nov, 1 and 2 Dec).
+Hermoso posts: 4 of 10 left after 30 Nov (Free plan; the counter does not reset monthly). At 2 posts a day this lasts 2 more days (1 and 2 Dec); from 3 Dec the fallback (manual upload by the owner) applies unless the plan changes.
 
 Notes 29 Nov: LoC answered 503/520 much of the run; Commons downloads work via `COMMONS_API=https://en.wikipedia.org/w/api.php` but are rate-limited (429, slow); start them first. `hermoso_stage.py` now prints a commit-pinned URL (the branch URL is CDN-cached and served the long video again for the Short).
+
+Notes 30 Nov: system Pillow under /usr/local/bin/python3 was broken (`_imaging`); fixed with `pip install --user --ignore-installed pillow` (+ matplotlib, basemap for maps). Commons API 429 most of the run, but direct `upload.wikimedia.org/.../thumb/<h>/<hh>/<file>/1280px-<file>` downloads worked (PDF pages: `page<N>-1280px-<file>.jpg`). Running two image tools at once overwrites credits.json: run them one after another. YouTube description limit is 5,000 characters as Hermoso counts it: keep image credits grouped.
