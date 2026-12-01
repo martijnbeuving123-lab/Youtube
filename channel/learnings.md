@@ -1,0 +1,74 @@
+# Learnings — Precinct Archive
+
+Self-learning log (owner's decision 2026-11-30). Every daily run reads this first (L1) and
+updates it (L2/L4). Numbers: public counts in `channel/performance-log.csv` (yt-dlp, free) and,
+within the credit limit, vidIQ read tools. Nothing is estimated. **Sample sizes are tiny: treat
+everything below as provisional.** Sister channel: `defector-files/learnings.md`.
+
+## Rules (proven: ≥3 videos agree)
+- *(none yet — the first long videos are 1–4 days old with 0–3 views; first fair judgements
+  around 4–8 Dec)*
+- House rules that are owner decisions, not learnings (never experimented with): house thumbnail
+  style, voice, ethics and image rules, originality rules, daily cadence, deadlines.
+
+## Hypotheses (1–2 videos, still to test)
+- H1 (2026-12-01): **Shorts are the channel's discovery engine; long videos are not found yet.**
+  Evidence 1 Dec (yt-dlp public counts): 4 Shorts 27–76 views (mqsBx6G3Aa8 35, Lt6eWgP37zY 76,
+  pNbT_5rh3lk 68, hLK0oL9dApQ 27); 6 long videos 0–3 views (zfbMUna7tSM 3, the rest 0–1). Same on
+  the Defector Files (its H1). Consequence for now: never skip the Short; make its hook the best
+  writing of the day.
+- H2 (2026-12-01): **Shorts whose hook names a concrete object or number keep growing; a
+  person/disguise hook stalls.** Evidence: on 29 Nov the three Shorts were level (34/39/36). On
+  1 Dec Gutteridge "Two Scratches On A Revolver…" 76 (+37) and Seddon "…Joked Over a Pile of
+  Gold" 68 (+32), but Crippen "He Disguised His Lover as a Boy…" 35 (+1). n=3, different ages
+  (Crippen is 1 day older): weak. Test: keep a concrete object in the first 4 words of the next
+  Shorts and compare at 48 h.
+
+## Disproven
+- *(none yet)*
+
+## Experiments
+### Planned (from the weekly review of 29 Nov, `channel/daily-run.md`)
+- P1 — thumbnail photo: evidence object (3 of 7 this week) vs archive portrait (4 of 7). Done
+  so far this week: Pearcey = object. Judge on impressions CTR at ≥7 days.
+- P2 — one outlier-sourced case this week: done (Pearcey, 30 Nov).
+- P3 — Short hook form: odd days a question, even days a flat statement of the twist. Judge on
+  views per Short at 7 days. 30 Nov (even) = statement (Pearcey).
+
+### Log
+| Date | Video | Variable changed | Hypothesis | Judged by | Result |
+|---|---|---|---|---|---|
+| 2026-11-30 | MGtmCx-sAgs Pearcey | outlier-sourced case (P2); thumb type object (P1) | a case that beat a competitor's median pulls more first-week views | views at 7 d vs the week's other long videos | 0 views at ~15 h (not public until 19:00 30 Nov); judge 7 Dec |
+| 2026-11-30 | hLK0oL9dApQ Pearcey Short | P3 statement hook | statement vs question | views at 48 h / 7 d | 27 views on 1 Dec morning; judge 2 Dec (48 h) |
+| 2026-12-01 | Cream (today) | P1: thumbnail photo = archive **portrait** (face) | portrait vs evidence object on CTR | impressions CTR at 7 d vs Pearcey (object) and the week's others | pending |
+| 2026-12-01 | Cream Short | P3: **question** hook (odd day) | question hooks vs statement hooks | views at 48 h / 7 d vs Pearcey/Seddon/Gutteridge Shorts | pending |
+
+## Process (what went wrong or cost time, and the fix — follow at the start of every run)
+- P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
+  Fix: `python3 -m pip install -q --ignore-installed pillow matplotlib` straight after
+  `bash tools/setup.sh`.
+- P2 (1 Dec): Wikimedia (API, raw pages via api.php) answered 429 at 10:00; `index.php?action=raw`
+  still worked. Fix: get the article text via `action=raw` with curl; start `commons_get.py` for the
+  portrait as a background job immediately after picking the case; never wait on it.
+- P3 (1 Dec): vidIQ balance was 551 — one 5-credit read would break the 550 floor, so the deeper
+  numbers (CTR, AVD, impressions) were skipped. Until the bucket resets (16 Dec) the look-back uses
+  yt-dlp public counts only (`yt-dlp --flat-playlist -J` on /videos and /shorts gives views in one
+  call; per-video `-J` gives likes; comments come back empty).
+- P4 (1 Dec): yt-dlp `-J` on a single video (x_-Mk9eLR3Y) sometimes returns nothing. Use the
+  flat-playlist count instead.
+- P5 (1 Dec): the Pearcey Short (hLK0oL9dApQ) had 27 public views on 1 Dec before 12:00 and
+  yt-dlp dates it 30 Nov — it seems to have gone public the same day as its long video, not
+  "tomorrow 12:00" (same as the Defector Files' P5). Check the daily check's scheduling.
+
+## Audience
+- 0 comments on every public video and Short (1 Dec). No requests yet.
+
+## Proposals for the runbook (the weekly review decides)
+- Step 0 of `daily-run.md`: add the Pillow fix (P1) to `tools/setup.sh`.
+- `daily-check.md`: append the evening public numbers to `channel/performance-log.csv` (the file
+  did not exist for Precinct before 1 Dec; the daily runs started it).
+
+## Week scores
+| Week | Videos | Median views 7 d | Median CTR | Median % viewed | Subs gained | Best / worst and why |
+|---|---|---|---|---|---|---|
+| (first row on Mon 7 Dec) | | | | | | |
