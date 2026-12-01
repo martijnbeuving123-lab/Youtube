@@ -22,6 +22,15 @@ This documentary tells the case of Dr Thomas Neill Cream, the Lambeth poisoner, 
 Contested points are said as such: the police watch for the blackmailer and John Haynes's detective past (later accounts), the length of the jury's retirement, and the hangman's story. Earlier deaths in Canada and Chicago are suspicions that were never tested in court.
 
 CHAPTERS
+0:00 The letter only the killer could write
+1:38 Lambeth, 1891
+5:23 Matilda Clover
+8:42 Loo Harvey
+9:52 Spring 1892: Stamford Street
+12:11 Six months in a file
+14:42 The man who kept talking
+16:28 The trial
+17:57 The legend and the record
 
 SOURCES
 - Old Bailey Proceedings Online, trial of Thomas Neill (Thomas Neill Cream), October 1892 (t18921017-962): https://www.oldbaileyonline.org/record/t18921017-962
@@ -32,7 +41,27 @@ SOURCES
 - Jeffrey Bloomfield, "Gallows Humor: The Alleged Ripper Confession of Dr. Cream", Ripper Notes 23 (2005)
 
 IMAGES (public domain / no known restrictions / CC BY as stated)
-CREDITS
+- Westminster and surrounding areas of London seen from a balloon. Coloured lithograph by Jules Arnout after himself. (1840-1849), Wellcome Collection (Public domain): https://wellcomecollection.org/works/j3hh2h2c/images?id=tvgjrzag
+- Sir William Henry Broadbent. Colour lithograph by Sir L. Ward [Spy], 1902. (Oct.r 30th 1902), Wellcome Collection (Public domain): https://wellcomecollection.org/works/zs2aj5j5/images?id=qgyh3aqp
+- [Handbill (20 December 1886) for a variety show at the Canterbury Theatre of Varieties (Westminster Bridge Road, London, England) featuring the 8 foot tall Belgian giant Alfredo Devartos as well as Testo (strong man) and Onri]. (1886), Wellcome Collection (Public domain): https://wellcomecollection.org/works/j5kb3qjm/images?id=gdq635bt
+- Neil-cream (Public domain): https://commons.wikimedia.org/wiki/File:Neil-cream.jpg
+- [Thames embankment, London, England] (1890-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2002696941/
+- The Thames Embankment, London, England (1897-01-01), Library of Congress, Prints & Photographs Division (No known restriction on publication.): https://www.loc.gov/item/2019638877/
+- Fleet Street, London, England (1896-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2019639049/
+- Illinois State Penitentiary, Joliet (1890), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2016800741/
+- Newgate Gaol in the City of London: a long building with arches at the entrance and many windows. Engraving. (August 1st. 1781), Wellcome Collection (Public domain): https://wellcomecollection.org/works/prh2cw2b/images?id=tzajxw9t
+- Court sitting trying prisoners in the Justice Hall of Old Bailey. Engraving with etching., Wellcome Collection (Public domain): https://wellcomecollection.org/works/tqcf4sw5/images?id=sbgracfj
+- The Houses of Parliament, viewed from Lambeth Bridge. Photograph., Wellcome Collection (Public domain): https://wellcomecollection.org/works/f4uckcdg/images?id=gumzfd3t
+- Chateau Frontenac, Quebec (1890-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2016808201/
+- St. Thomas's Hospital, Lambeth: from the north bank of the river Thames, in front of New Scotland Yard, traffic on Westminster Bridge in the foreground. Wood engraving, 1871. (1871), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rdrfrjq8/images?id=yyt9nnev
+- St Thomas's Hospital, Lambeth: exterior seen from across the Thames. Photograph., Wellcome Collection (Public domain): https://wellcomecollection.org/works/awrnp84f/images?id=gwhhgrnr
+- Saint Thomas's Hospital, Lambeth, viewed from upstream on the Thames, perhaps from Lambeth Bridge. Watercolour by [E. D.], 1887. (1887), Wellcome Collection (Public domain): https://wellcomecollection.org/works/cs924hdx/images?id=xq5jyaq8
+- Sir Thomas Stevenson. Colour lithograph by A.G. Witherby [Wag], 1899. (1899), Wellcome Collection (Public domain): https://wellcomecollection.org/works/gptyrymp/images?id=szwgz4r2
+- On the detection of strychnine in cases of poisoning / by Dr. J. E. De Vry ...  and E. A. Van der Burg. (1857), p. 3, Wellcome Collection (Public domain): https://wellcomecollection.org/works/xqavkfcz/items?canvas=3
+- On the detection of strychnine in cases of poisoning / by Dr. J. E. De Vry ...  and E. A. Van der Burg. (1857), p. 1, Wellcome Collection (Public domain): https://wellcomecollection.org/works/xqavkfcz/items?canvas=1
+- Villiers Street, Strand: the north-east part, including the shop of William Challice, chemist and druggist; Alsopp's dining and oyster rooms; and a cigar shop. Photograph, 189-. ([between 1890 and 1899?]), Wellcome Collection (Public domain): https://wellcomecollection.org/works/esgqpfru/images?id=sc8pmfr6
+- Westminster Bridge and Thomas Hospital, London, England (1887-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2004678942/
+- Westminster Bridge and Thomas Hospital, London, England (1887-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2004678942/
 Maps, timelines, diagrams, document and quote cards are our own; letter excerpts are our transcriptions of the trial record, not facsimiles. Period images that are not of the actual people or places are labelled as such.
 Music: original instrumental score.
 Narration is AI-generated.
