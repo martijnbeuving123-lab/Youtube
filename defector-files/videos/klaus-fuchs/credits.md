@@ -1,5 +1,6 @@
 # Image credits
 
+- **fatman_tinian**: Fat Man Assembled Tinian 1945 — War Department. Office of the Chief of Engineers. Manhattan Engineer District. (08/16/1942 - 12/31/1946) ( Most Recent). https://www.archives.gov/research_room/arc/. Public domain. https://commons.wikimedia.org/wiki/File:Fat_Man_Assembled_Tinian_1945.jpg
 - **fuchs_police**: Klaus Fuchs - police photograph — The National Archives UK. Flickr: Atomic Agent. Public domain. https://commons.wikimedia.org/wiki/File:Klaus_Fuchs_-_police_photograph.jpg
 - **gardner**: Meredith Gardner, at far left, working with cryptanalysts. Uploaded from http://www.mbe.doe.gov/me70/manhattan/images/GardnerTeamLarge.jpg. Public domain. https://commons.wikimedia.org/wiki/File:Meredith_Gardner,_at_far_left,_working_with_cryptanalysts.jpg
 - **grave**: Berlin Friedrichsfelde Zentralfriedhof, Pergolenweg - Fuchs — Pholker. Own work. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Berlin_Friedrichsfelde_Zentralfriedhof,_Pergolenweg_-_Fuchs.jpg
