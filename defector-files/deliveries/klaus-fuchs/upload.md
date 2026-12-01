@@ -13,8 +13,8 @@ Manual fallback (Studio): 1. upload the MP4 → 2. title/description/tags → 3.
 4. Subtitles: upload captions.srt (English) → 5. altered content Yes, not for kids, save as Private.
 
 ## YouTube links
-- Long video: (pending)
-- Short: (pending)
+- Long video: https://youtube.com/watch?v=Tbnw2iphMoA (private, uploaded via Hermoso 2026-12-01; captions serving (American spelling); thumbnail set; AI disclosure Yes; not for kids; no notification)
+- Short: https://youtube.com/watch?v=z56lNv1VeCs (private, no schedule; the daily check schedules it for 2026-12-02 12:00)
 
 # Short (for 2026-12-02 12:00)
 - File: `defector-files/videos/klaus-fuchs/out/short1.mp4` (42.1 s, 1080x1920)

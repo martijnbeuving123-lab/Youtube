@@ -35,7 +35,8 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
 | Date | Video | Variable changed | Hypothesis | Judged by | Result |
 |---|---|---|---|---|---|
 | 2026-11-30 | RDvjdzvJNSQ Hanssen | Title "The Man Who…" (D2 #1) | Person-centred titles beat number + twist on CTR | CTR + views at 48 h / 7 d vs Pastorius, Duquesne, Abel | 0 views at 13 h; judge 2 Dec (48 h) |
-| 2026-12-01 | Fuchs (today) | Title person-centred "The Physicist Who…" (D2 #2) | as above | as above | pending |
+| 2026-12-01 | Tbnw2iphMoA Fuchs | Title person-centred "The Physicist Who Gave Stalin the Bomb Design in 1945" (D2 #2) | as above | CTR + views at 48 h (3 Dec) / 7 d (8 Dec) vs number + twist titles | pending |
+| 2026-12-01 | z56lNv1VeCs Fuchs Short | (no separate experiment) contradiction hook per H2 | contradiction hooks pull more Short views | views at 48 h vs Hanssen Short (4 at 20 h) | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (30 Nov, 1 Dec): system Pillow broken. Fix: `python3 -m pip install --ignore-installed pillow
@@ -51,6 +52,16 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   without credits. Fix: save credits after every file (the retry script does), never kill mid-run.
 - P5 (1 Dec): the Hanssen Short (5UZZeXAHHeU) went public 30 Nov 11:00 UTC, the same day as its long
   video, not "1 Dec 12:00" as the pipeline said. Check with the daily check what schedule it set.
+
+- P6 (1 Dec): the script used British spellings (centre, honours, judgement, speciality,
+  travelling); this channel is American. Caught in the captions just before upload. Fix: after
+  writing the script run `grep -iE "centre|honour|judgement|speciality|travell|colour|defence|organis|recognis"`
+  on make_script.py.
+- P7 (1 Dec): a description with "<name>" was nearly uploaded; YouTube rejects < and > in
+  descriptions. Fix: `grep -c "[<>]" description.txt` must be 0 before post_to_youtube.
+- P8 (1 Dec): pasting a 22 KB SRT inline is slow; upload it with `upload_file getUploadUrl` + curl and
+  pass `url` to manage_youtube_caption (worked first time).
+- Time today: 08:23 start → long video private ~09:09 (render ~20 min, staging ~3 min). Comfortable.
 
 ## Audience
 - 0 comments on every video so far (1 Dec). No requests yet.

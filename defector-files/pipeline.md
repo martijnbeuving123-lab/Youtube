@@ -1,6 +1,6 @@
 # Production board — The Defector Files
 
-Updated 2026-11-30.
+Updated 2026-12-01.
 
 | Stage | Case | Folder | Status | Waiting on |
 |---|---|---|---|---|
@@ -11,7 +11,9 @@ Updated 2026-11-30.
 | Short (private, for tomorrow 12:00) | Rudolf Abel, Short 1 | `defector-files/videos/rudolf-abel/shorts/` | Short (private, for tomorrow 12:00): https://youtube.com/watch?v=HlfwwNPFhy4 | daily check (30 Nov 12:00) |
 | Produced 30 Nov | Robert Hanssen, the FBI's mole (1979–2001) | `defector-files/videos/robert-hanssen/` | Uploaded PRIVATE via Hermoso 30 Nov: https://youtube.com/watch?v=RDvjdzvJNSQ (captions on, thumbnail set, AI disclosure Yes, not for kids) | daily check (19:00) |
 | Short (private, for tomorrow 12:00) | Robert Hanssen, Short 1 | `defector-files/videos/robert-hanssen/shorts/` | Short (private, for tomorrow 12:00): https://youtube.com/watch?v=5UZZeXAHHeU | daily check (1 Dec 12:00) |
-| Next up | Klaus Fuchs (Los Alamos; Commons has the Los Alamos badge photo and UK/US official photos — check first); or Toebbe (recent, EXPERIMENT D4) if court/FBI exhibit images can be found; Blunt (D3) still needs 8+ images | | | — |
+| Produced 1 Dec | Klaus Fuchs, the confession that was the whole case (1941–1950) | `defector-files/videos/klaus-fuchs/` | Uploaded PRIVATE via Hermoso 1 Dec: https://youtube.com/watch?v=Tbnw2iphMoA (19:21; captions serving, thumbnail set, AI disclosure Yes, not for kids, no notification). Experiment: D2 #2 person-centred title "The Physicist Who…" | daily check (19:00) |
+| Short (private, for tomorrow 12:00) | Klaus Fuchs, Short 1 | `defector-files/videos/klaus-fuchs/shorts/` | Short (private, for tomorrow 12:00): https://youtube.com/watch?v=z56lNv1VeCs (42 s; hook "MI5 knew he was the atom spy. / They couldn't prove it.") | daily check (2 Dec 12:00) |
+| Next up | Aldrich Ames (check images first via the Wikipedia image-list route, learnings P3) or John Walker ring; Toebbe (D4) retry Thu 3 Dec with DOJ exhibits; Blunt (D3) still needs 8+ images | | | — |
 
 ## Case log (everything looked at, so nothing is repeated)
 
@@ -26,7 +28,7 @@ Image sources: LoC = Library of Congress has full-size public-domain photos (che
 | Kim Philby and the Cambridge Five | 1934–1963 | UK | MI6 high-flyer who was Moscow's man; defected 1963 | ? | Candidate |
 | Operation Mincemeat | 1943 | UK/Spain | A dead man with fake papers fooled Hitler | ? | Candidate |
 | Juan Pujol García (Garbo) | 1941–1944 | UK/Spain | Double agent whose invented network shielded D-Day | ? | Candidate |
-| Klaus Fuchs | 1943–1950 | UK/US | Los Alamos physicist who gave Moscow the bomb | ? | Candidate |
+| Klaus Fuchs | 1943–1950 | UK/US | Los Alamos physicist who gave Moscow the bomb | Commons (LANL badge, NARA exhibits, Trinity set) | Produced 1 Dec (Tbnw2iphMoA) |
 | Oleg Gordievsky | 1974–1985 | UK/USSR | KGB colonel smuggled out of Moscow in a car boot | ? | Candidate |
 | Duquesne Spy Ring | 1941 | US | Largest espionage conviction in US history; FBI double agent | LoC (FBI prints, 15 items) | Produced 28 Nov |
 | The Cambridge Five: Anthony Blunt | 1964–1979 | UK | The Queen's art adviser was a Soviet spy | ? | Candidate — boosted (weekly review 29 Nov: Cold War Conversations' Blunt video 4.5× its median this week; EXPERIMENT D3) |
@@ -52,7 +54,7 @@ Image sources: LoC = Library of Congress has full-size public-domain photos (che
 | Bulgarian spy ring for Russia (Orlin Roussev) | 2020–2025 | UK | Six Bulgarians in Britain spying for Moscow | court documents, maps | Candidate (check sentencing is final) |
 | Artem and Anna Dultsev | 2022–2024 | Slovenia | Russian illegals posing as Argentines; children did not know; freed in the 2024 swap | official releases, maps | Candidate |
 
-Hermoso posts: 4 of 10 left after 30 Nov (Free plan; the counter does not reset monthly). At 2 posts a day this lasts 2 more days (1 and 2 Dec); from 3 Dec the fallback (manual upload by the owner) applies unless the plan changes.
+Hermoso posts: 2 of 10 left after 1 Dec (were 4 of 10 after 30 Nov) (Free plan; the counter does not reset monthly). At 2 posts a day this lasts 2 more days (1 and 2 Dec); from 3 Dec the fallback (manual upload by the owner) applies unless the plan changes.
 
 Notes 29 Nov: LoC answered 503/520 much of the run; Commons downloads work via `COMMONS_API=https://en.wikipedia.org/w/api.php` but are rate-limited (429, slow); start them first. `hermoso_stage.py` now prints a commit-pinned URL (the branch URL is CDN-cached and served the long video again for the Short).
 

@@ -94,7 +94,7 @@ Was that a mistake? This is interpretation, not a finding. In 1934 it was a reas
 
 **[16]** [ON SCREEN: Card: 'SONYA' · country lanes near Banbury.]
 
-His first Soviet contact was a military intelligence officer at the Soviet embassy in London. Then a courier was found so that he would not have to keep travelling to the capital: Ursula Kuczynski, codenamed Sonya, a German communist and a major in Soviet military intelligence. They met on country lanes near Banbury. He handed over papers. She took them to Moscow's men.
+His first Soviet contact was a military intelligence officer at the Soviet embassy in London. Then a courier was found so that he would not have to keep traveling to the capital: Ursula Kuczynski, codenamed Sonya, a German communist and a major in Soviet military intelligence. They met on country lanes near Banbury. He handed over papers. She took them to Moscow's men.
 
 **[17]** [ON SCREEN: Card: 'WHY?' · the motive in his own words.]
 
@@ -118,7 +118,7 @@ According to Gold's later statements, their first meeting in New York was arrang
 
 **[21]** [ON SCREEN: Los Alamos ID badge, Fuchs, closer crop.]
 
-In August 1944 Fuchs was moved to the secret laboratory at Los Alamos, in New Mexico. He joined the Theoretical Division under Hans Bethe. His speciality was implosion, the hardest problem on the mesa.
+In August 1944 Fuchs was moved to the secret laboratory at Los Alamos, in New Mexico. He joined the Theoretical Division under Hans Bethe. His specialty was implosion, the hardest problem on the mesa.
 
 **[22]** [ON SCREEN: Trinity device readied in the tower.]
 
@@ -130,7 +130,7 @@ At Los Alamos he was liked. He went to parties and babysat for colleagues. He le
 
 **[24]** [ON SCREEN: Card: 'SANTA FE · JUNE 2, 1945'.]
 
-On June second, 1945, Fuchs drove into Santa Fe and met Gold near a bridge. He handed over a description of the plutonium bomb. According to his later statement to British officials, it included a sketch of the bomb and its parts with the important dimensions, the core, the initiator at its centre, and the news that a test was planned for July.
+On June second, 1945, Fuchs drove into Santa Fe and met Gold near a bridge. He handed over a description of the plutonium bomb. According to his later statement to British officials, it included a sketch of the bomb and its parts with the important dimensions, the core, the initiator at its center, and the news that a test was planned for July.
 
 **[25]** [ON SCREEN: Card: 'THE NEXT DAY · ALBUQUERQUE' with the Jell-O box exhibit.]
 
@@ -178,7 +178,7 @@ Some of those fragments, from 1944 and 1945, described a British scientist on th
 
 **[35]** [ON SCREEN: Card: 'THE PROBLEM' · Analysis.]
 
-And here is the problem at the centre of this case. The decrypts were among the most closely guarded secrets of the Western alliance. To use them in court would tell Moscow its codes had been broken, and burn every other lead they held. So the proof could not be shown.
+And here is the problem at the center of this case. The decrypts were among the most closely guarded secrets of the Western alliance. To use them in court would tell Moscow its codes had been broken, and burn every other lead they held. So the proof could not be shown.
 
 **[36]** [ON SCREEN: Card: 'NO PHOTOGRAPHS · NO DOCUMENTS · NO WITNESS'.]
 
@@ -274,11 +274,11 @@ There was another cost. Fuchs's arrest wrecked the plans for close Anglo-America
 
 **[57]** [ON SCREEN: Card: 'JUNE 23, 1959 · EAST BERLIN'.]
 
-He served nine years, mostly at Wakefield Prison, and was released on June twenty-third, 1959. He flew straight to East Germany. He married a friend from his student days, became deputy director of a nuclear research institute near Dresden, and collected the state's honours.
+He served nine years, mostly at Wakefield Prison, and was released on June twenty-third, 1959. He flew straight to East Germany. He married a friend from his student days, became deputy director of a nuclear research institute near Dresden, and collected the state's honors.
 
 **[58]** [ON SCREEN: Fuchs's grave, Friedrichsfelde, Berlin.]
 
-Klaus Fuchs died in East Berlin on January twenty-eighth, 1988, and was buried with honours. He never returned to Britain.
+Klaus Fuchs died in East Berlin on January twenty-eighth, 1988, and was buried with honors. He never returned to Britain.
 
 ### The verdict of the file
 
@@ -288,7 +288,7 @@ So what does the file say? It says the codebreakers found him, but could not con
 
 **[60]** [ON SCREEN: Card: 'STILL CLOSED'.]
 
-Some of the British files on Fuchs were released in 2003. Others, on the atomic project itself, are still closed. Until they open, the exact terms of that conversation at Harwell remain a matter of judgement, not record.
+Some of the British files on Fuchs were released in 2003. Others, on the atomic project itself, are still closed. Until they open, the exact terms of that conversation at Harwell remain a matter of judgment, not record.
 
 **[61]** [ON SCREEN: Los Alamos badge photograph, slow pull out.]
 

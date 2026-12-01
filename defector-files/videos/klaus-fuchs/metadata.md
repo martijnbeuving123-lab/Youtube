@@ -66,7 +66,7 @@ SOURCES
 - Richard Rhodes, Dark Sun (1995)
 - Wikipedia overview (as a map to the sources): https://en.wikipedia.org/wiki/Klaus_Fuchs
 
-IMAGES (crops, annotations and graphics are ours; all via Wikimedia Commons, https://commons.wikimedia.org/wiki/File:<name>)
+IMAGES (crops, annotations and graphics are ours; all via Wikimedia Commons, https://commons.wikimedia.org/wiki/File: followed by the file name)
 - Klaus Fuchs, Los Alamos ID badge photograph, Los Alamos National Laboratory (attribution): Fuchs-klaus_e.jpg
 - Public domain (US government / National Archives / UK National Archives): Klaus_Fuchs_-_police_photograph.jpg; NARA trial exhibits from US v. Rosenberg (Government Exhibit 5, photograph of Harry Gold - NARA 278750; Jell-O box exhibit - NARA 278774); Greenglass_bomb_diagram.png; David_Greenglass_mugshot.png; Julius_Rosenberg_Arrest_Photograph_-_NARA_-_596910.jpg; Trinity_tower.jpg; Trinity_device_readied.jpg; Trinity_Test_Fireball_16ms.jpg (Berlyn Brixner); Trinity_shot_color.jpg (Jack Aeby); Trinity_-_Explosion_15s.jpg; Fat_Man_Assembled_Tinian_1945.jpg; Joe-1_location_prediction_1949.jpg (US Weather Bureau); Meredith_Gardner,_at_far_left,_working_with_cryptanalysts.jpg (NSA)
 - 1957 View of Harwell Campus, Science and Technology Facilities Council (CC BY-SA 2.0): 1957_View_of_Harwell_Campus_(38487585006).jpg
