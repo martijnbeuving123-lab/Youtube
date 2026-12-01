@@ -40,8 +40,8 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 |---|---|---|---|---|---|
 | 2026-11-30 | MGtmCx-sAgs Pearcey | outlier-sourced case (P2); thumb type object (P1) | a case that beat a competitor's median pulls more first-week views | views at 7 d vs the week's other long videos | 0 views at ~15 h (not public until 19:00 30 Nov); judge 7 Dec |
 | 2026-11-30 | hLK0oL9dApQ Pearcey Short | P3 statement hook | statement vs question | views at 48 h / 7 d | 27 views on 1 Dec morning; judge 2 Dec (48 h) |
-| 2026-12-01 | Cream (today) | P1: thumbnail photo = archive **portrait** (face) | portrait vs evidence object on CTR | impressions CTR at 7 d vs Pearcey (object) and the week's others | pending |
-| 2026-12-01 | Cream Short | P3: **question** hook (odd day) | question hooks vs statement hooks | views at 48 h / 7 d vs Pearcey/Seddon/Gutteridge Shorts | pending |
+| 2026-12-01 | QRmej7muRTo Cream | P1: thumbnail photo = archive **portrait** (face) | portrait vs evidence object on CTR | impressions CTR at 7 d vs Pearcey (object) and the week's others | pending |
+| 2026-12-01 | IQVXZcxdq14 Cream Short | P3: **question** hook (odd day): "What did one letter know that her doctor didn't?" | question hooks vs statement hooks | views at 48 h / 7 d vs Pearcey/Seddon/Gutteridge Shorts | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
@@ -59,6 +59,17 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P5 (1 Dec): the Pearcey Short (hLK0oL9dApQ) had 27 public views on 1 Dec before 12:00 and
   yt-dlp dates it 30 Nov — it seems to have gone public the same day as its long video, not
   "tomorrow 12:00" (same as the Defector Files' P5). Check the daily check's scheduling.
+
+- P6 (1 Dec): the YouTube description was refused by vidIQ (over 5,000 bytes: 21 image credits with full
+  URLs). The refused destination is dropped from the draft, so it must be re-added in full with
+  `draft_update`. Fix: before drafting, `wc -c` the description; over ~4,800 bytes, group image credits
+  by collection (one link per collection, Commons file links kept) — the full list stays in `credits.md`.
+- P7 (1 Dec): letter-transcription cards overflowed the paper box at 52 characters a line; 46 fits.
+  Fix: view the card contact sheet before rendering (done today; caught before render).
+- P8 (1 Dec): Cream's only reachable portrait is 148×216 px (Commons). It works on the thumbnail as a
+  coarse halftone but not full-screen for long. Fix: for P1 'face' thumbnails, check the portrait's pixel
+  size at selection time; prefer a case whose portrait is ≥600 px, or use an object.
+- Time today: 09:48 start → long video private ~10:50 → Short private ~10:55 (render ~20 min). Comfortable.
 
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
