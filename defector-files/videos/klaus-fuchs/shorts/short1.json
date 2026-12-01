@@ -1,0 +1,99 @@
+{
+ "video": "defector-files/videos/klaus-fuchs/out/klaus-fuchs.mp4",
+ "captions": "defector-files/videos/klaus-fuchs/out/captions.srt",
+ "start": 0.9,
+ "end": 43.0,
+ "hook": [
+  "MI5 KNEW HE WAS",
+  "THE ATOM SPY."
+ ],
+ "hook_red": [
+  "THEY COULDN'T",
+  "PROVE IT."
+ ],
+ "end_card": [
+  "SO THEY SENT",
+  "ONE MAN",
+  "TO TALK..."
+ ],
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "end_at": 36.5,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 7.0,
+   "src": "defector-files/videos/klaus-fuchs/assets/img/harwell_gate.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t0": 7.0,
+   "t1": 14.1,
+   "src": "defector-files/videos/klaus-fuchs/assets/img/harwell_1957.jpg",
+   "mode": "wide",
+   "zoom": [
+    1.2,
+    1.4
+   ],
+   "pan": [
+    0.2,
+    0.8
+   ]
+  },
+  {
+   "t0": 14.1,
+   "t1": 21.5,
+   "src": "defector-files/videos/klaus-fuchs/assets/img/fuchs_badge.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t0": 21.5,
+   "t1": 29.9,
+   "src": "defector-files/videos/klaus-fuchs/assets/img/fuchs_badge.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.5,
+    1.65
+   ],
+   "center": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t0": 29.9,
+   "t1": 36.5,
+   "src": "frame:33",
+   "mode": "card",
+   "box": [
+    10,
+    25,
+    80,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  }
+ ],
+ "_note": "Short 1 for the Fuchs video: the opening (beats 01-03). Hook: 5 scored with hookscore.py (best 40: 'His trial lasted under 90 minutes...', but that line is not in this clip); kept the contradiction hook that matches the clip (H2 in learnings.md: contradiction hooks so far strongest)."
+}
