@@ -1,0 +1,66 @@
+# Learnings — The Defector Files
+
+Self-learning log (owner's decision 2026-11-30). Every run reads this first (L1) and updates it
+(L2/L4). Numbers come only from YouTube via Hermoso (`defector-files/performance-log.csv`);
+nothing is estimated. **Sample sizes are tiny: treat everything below as provisional.**
+
+## Rules (proven: ≥3 videos agree)
+- *(none yet — no video has enough data; first judgements possible around 4–6 Dec)*
+- House rules that are owner decisions, not learnings (never experimented with): house thumbnail
+  style, voice, ethics and image rules, originality rules, daily cadence, deadlines.
+
+## Hypotheses (1–2 videos, still to test)
+- H1 (2026-12-01): **Shorts pick up views faster than long videos on this channel.** Evidence:
+  public counts on 1 Dec, all 3 long videos (fVR22wZ2I4s, 4LnDmApRmXQ, RDvjdzvJNSQ) at 0–1 views at
+  13–61 h; Shorts 1–4 views at 20–68 h (Hanssen Short 5UZZeXAHHeU: 4 views, 1 like at 20 h).
+  Same pattern on Precinct Archive in the weekly report of 29 Nov (Shorts 34–39 views in 1–2
+  days, long 0–3). Far too small to act on beyond: keep the Short strong every day.
+- H2 (2026-12-01): **A contradiction hook ("ordered to find the mole; he was the mole") is the
+  strongest Short hook so far** (5UZZeXAHHeU, 4 views vs 1 for the two others at a later age).
+  One data point; test again with Fuchs ("no evidence it could use").
+
+## Disproven
+- *(none yet)*
+
+## Experiments
+### Planned
+- D2 — "The Man Who…"/person-centred titles on 2 of 7 videos (weekly review 2026-11-29). #1 Hanssen
+  (30 Nov). #2 Fuchs (1 Dec). Judge vs the number + twist titles (Pastorius, Duquesne, Abel) on
+  views and impressions click-through at 48 h and 7 d, once YouTube returns them.
+- D3 — Anthony Blunt when 8+ usable images are found (still failing 1 Dec).
+- D4 — one recent case (2015+) this week; Toebbe blocked on images (retry Thu 3 Dec).
+- Next free slot (proposal): Short hook style — question hook vs contradiction hook.
+
+### Log
+| Date | Video | Variable changed | Hypothesis | Judged by | Result |
+|---|---|---|---|---|---|
+| 2026-11-30 | RDvjdzvJNSQ Hanssen | Title "The Man Who…" (D2 #1) | Person-centred titles beat number + twist on CTR | CTR + views at 48 h / 7 d vs Pastorius, Duquesne, Abel | 0 views at 13 h; judge 2 Dec (48 h) |
+| 2026-12-01 | Fuchs (today) | Title person-centred "The Physicist Who…" (D2 #2) | as above | as above | pending |
+
+## Process (what went wrong or cost time, and the fix — follow at the start of every run)
+- P1 (30 Nov, 1 Dec): system Pillow broken. Fix: `python3 -m pip install --ignore-installed pillow
+  matplotlib` (NOT plain `pip`, which installs for another Python). Do it before any image tool.
+- P2 (1 Dec): Hermoso YouTube quota exhausted until midnight Pacific (≈09:00 Amsterdam). Fix: if a
+  YouTube tool says "daily limit", do production first and pull the numbers after 09:00.
+- P3 (1 Dec): LoC search returns nothing for Cold War names and times out. Fix: for 1940s–1990s
+  cases go straight to Wikipedia's image list (`prop=images` on the case pages via
+  en.wikipedia.org API, then `prop=imageinfo&iiprop=extmetadata` for licences, via **curl**, not
+  urllib, which got 429) and download `upload.wikimedia.org/.../thumb/.../1280px-<file>` with
+  pauses; retry 429s in a background loop.
+- P4 (1 Dec): killing a background download script before it saved credits.json left images
+  without credits. Fix: save credits after every file (the retry script does), never kill mid-run.
+- P5 (1 Dec): the Hanssen Short (5UZZeXAHHeU) went public 30 Nov 11:00 UTC, the same day as its long
+  video, not "1 Dec 12:00" as the pipeline said. Check with the daily check what schedule it set.
+
+## Audience
+- 0 comments on every video so far (1 Dec). No requests yet.
+
+## Proposals for the runbook (the weekly review decides)
+- Step 4 of daily-run.md: add the Wikipedia-image-list route (P3) as the first route for Cold War
+  cases, before LoC.
+- Step 0: add the Pillow fix (P1) to `tools/setup.sh`.
+
+## Week scores
+| Week | Videos | Median views 7 d | Median CTR | Median % viewed | Subs gained | Best / worst and why |
+|---|---|---|---|---|---|---|
+| (first row on Mon 7 Dec) | | | | | | |
