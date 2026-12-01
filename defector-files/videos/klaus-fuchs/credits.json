@@ -1,0 +1,30 @@
+{
+ "fuchs_police": {
+  "title": "File:Klaus Fuchs - police photograph.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Klaus_Fuchs_-_police_photograph.jpg",
+  "license": "Public domain",
+  "artist": "The National Archives UK",
+  "credit": "Flickr: Atomic Agent"
+ },
+ "greenglass_sketch": {
+  "title": "File:Greenglass bomb diagram.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Greenglass_bomb_diagram.png",
+  "license": "Public domain",
+  "artist": "",
+  "credit": ""
+ },
+ "trinity_tower": {
+  "title": "File:Trinity tower.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trinity_tower.jpg",
+  "license": "Public domain",
+  "artist": "Federal government of the United States",
+  "credit": "This image is available from the National Nuclear Security Administration Nevada Site Office Photo Library under number 0040439-24. This tag does not indicate the copyright status of the attached work"
+ },
+ "gardner": {
+  "title": "File:Meredith Gardner, at far left, working with cryptanalysts.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Meredith_Gardner,_at_far_left,_working_with_cryptanalysts.jpg",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Uploaded from http://www.mbe.doe.gov/me70/manhattan/images/GardnerTeamLarge.jpg"
+ }
+}
