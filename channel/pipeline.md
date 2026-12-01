@@ -1,6 +1,6 @@
 # Production board
 
-Updated 2026-11-30.
+Updated 2026-12-01.
 
 | Stage | Case | Folder | Status | Waiting on |
 |---|---|---|---|---|
@@ -10,7 +10,8 @@ Updated 2026-11-30.
 | Uploaded (private) | PC Gutteridge, 1927: "hanged by a microscope" (breech-shield gun print) | `videos/gutteridge/` | On YouTube as private: https://www.youtube.com/watch?v=Q0gsB1qvbN0 (uploaded 28 Nov ~10:45; thumbnail set with upload; category Education; no publish time). Set at upload: privacy private, category 27, thumbnail, tags, description with chapters/sources/credits. **NOT settable via vidIQ upload: AI disclosure (altered/synthetic), made for kids, captions** — the upload tool has no fields for them; captions in `deliveries/gutteridge/captions.srt` | Daily check: set AI disclosure Yes, not made for kids, captions if its tools allow, then schedule 19:00 |
 | Uploaded (private) | Frederick Seddon, 1912: Willcox's arsenic arithmetic (Marsh mirrors) | `videos/seddon/` | On YouTube as private: https://www.youtube.com/watch?v=45-fUgJWkU8 (uploaded 29 Nov ~11:05 via vidIQ; no publish time). Set at upload: privacy private, category 27 (Education), custom thumbnail, tags, description with chapters/sources/credits ('Narration is AI-generated' in the description). **NOT settable via the vidIQ upload: AI disclosure (altered/synthetic), made for kids, captions** — the upload tool has no fields for them; captions in `deliveries/seddon/captions.srt` | Daily check: set AI disclosure Yes, not made for kids, captions if its tools allow, then schedule 19:00 |
 | Uploaded (private) | Mary Pearcey, 1890: "the blood of a mammal" — blood before any test could prove it human | `videos/pearcey/` | On YouTube as private: https://www.youtube.com/watch?v=MGtmCx-sAgs (uploaded 30 Nov ~10:50 via vidIQ; no publish time). Set at upload: privacy private, category 27 (Education), custom thumbnail, tags, description with chapters/sources/credits ('Narration is AI-generated' in the description). **NOT settable via the vidIQ upload: AI disclosure (altered/synthetic), made for kids, captions** — the upload tool has no fields for them; captions in `deliveries/pearcey/captions.srt` | Daily check: set AI disclosure Yes, not made for kids, captions if its tools allow, then schedule 19:00 |
-| Next up (daily run 1 Dec) | Alfred Rouse, 1931 (blazing car) — decide by selection; images thin (Wellcome/LoC nothing direct; try Chronicling America 1931 press) | — | — | — |
+| In production (1 Dec) | Dr Thomas Neill Cream, 1892: the letters that hanged him (Broadbent letter named strychnine before anyone knew; "victim" Loo Harvey alive) | `videos/cream/` | Rendering | Upload as private by 17:00 |
+| Next up (daily run 2 Dec) | George Chapman (Severin Klosowski), 1903: antimony; Old Bailey t19030309-318 — decide by selection | — | — | — |
 | Shortlist | See `channel/shortlist-2026-11.md` | | | Owner may reorder |
 
 ## Case log (everything looked at, so nothing is repeated)
@@ -24,6 +25,8 @@ Updated 2026-11-30.
 | Frederick Seddon (Eliza Barrow) | 1911-12 | UK | Willcox's whole-body arsenic estimate from Marsh mirrors | Produced: private https://www.youtube.com/watch?v=45-fUgJWkU8 |
 | Buck Ruxton | 1935 | UK | Photographic superimposition | Shortlisted |
 | Alfred Rouse (blazing car) | 1931 | UK | Fire investigation; victim never named | Shortlisted |
+| Thomas Neill Cream (Lambeth poisoner) | 1891-92 | UK | Poisoner convicted through his own letters; Stevenson's strychnine analysis of an exhumed body | In production 1 Dec (selection `channel/selection/2026-12-01.md`; experiment P1 thumb type: face; Short P3: question hook) |
+| George Chapman (Klosowski) | 1903 | UK | Antimony preserved the bodies; Ripper-suspect lore | Candidate (selection 1 Dec, 93 pts) |
 | Marie Lafarge | 1840 | France | Marsh test for arsenic at trial | Shortlisted |
 | Colin Pitchfork (Narborough murders) | 1988 | UK | First DNA conviction and first DNA exoneration | Produced as an older 3-part short series (22-24 Nov 2026); do not redo |
 | John George Haigh | 1949 | UK | Identification from gallstones and dentures | Parked: heavily covered |
