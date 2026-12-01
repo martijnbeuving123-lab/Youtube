@@ -148,6 +148,12 @@ ANGLE = ("The Lambeth poisonings were solved less by forensic science than by th
          "('Loo Harvey'), who was alive and testified against him. The video shows, from the verbatim Old Bailey "
          "record, what the jury heard and did not hear, and refutes the 'I am Jack the…' legend on the dates.")
 
+V2 = {"04": "strychnine_paper", "11": "strychnine_page", "15": "fleet_street_crop", "16": "st_thomas_north",
+      "21": "st_thomas_river", "22": "villiers_chemist", "23": "broadbent", "26": "balloon_view",
+      "29": "embankment_1890", "32": "quebec", "33": "st_thomas_north", "36": "fleet_street_crop",
+      "38": "st_thomas_north", "39": "embankment_1897_crop", "41": "strychnine_page", "44": "stevenson",
+      "46": "westminster_bridge_crop", "47": "embankment_1897_crop", "49": "cream_portrait",
+      "51": "old_bailey_court", "53": "newgate", "56": "cream_portrait", "03": "strychnine_paper"}
 beats = [{"id": b[0], "screen": b[1], "text": b[6]} for b in B]
 json.dump(beats, open(os.path.join(HERE, "beats.json"), "w"), indent=1, ensure_ascii=False)
 edit = {"music_db": -23,
@@ -161,8 +167,8 @@ for b in B:
     e = {"id": b[0], "visual": b[2], "motion": b[3]}
     if b[4]:
         e["caption"] = b[4]
-    if b[5]:
-        e["visual2"] = b[5]
+    if b[5] or b[0] in V2:
+        e["visual2"] = b[5] or I(V2[b[0]])
     if b[0] in act_starts:
         e["pause_before"] = 1.4
     edit["beats"].append(e)

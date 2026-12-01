@@ -159,5 +159,19 @@
   "license": "No known restrictions on publication.",
   "artist": "",
   "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "strychnine_paper": {
+  "title": "On the detection of strychnine in cases of poisoning / by Dr. J. E. De Vry ...  and E. A. Van der Burg. (1857), p. 1",
+  "page": "https://wellcomecollection.org/works/xqavkfcz/items?canvas=1",
+  "license": "Public domain",
+  "artist": "Vrij, J.E. de., Burg, Eduard Alexander van der., Royal College of Physicians, London",
+  "credit": "Wellcome Collection"
+ },
+ "strychnine_page": {
+  "title": "On the detection of strychnine in cases of poisoning / by Dr. J. E. De Vry ...  and E. A. Van der Burg. (1857), p. 3",
+  "page": "https://wellcomecollection.org/works/xqavkfcz/items?canvas=3",
+  "license": "Public domain",
+  "artist": "Vrij, J.E. de., Burg, Eduard Alexander van der., Royal College of Physicians, London",
+  "credit": "Wellcome Collection"
  }
 }
