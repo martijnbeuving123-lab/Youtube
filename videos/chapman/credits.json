@@ -152,5 +152,26 @@
   "license": "No known restrictions on publication.",
   "artist": "",
   "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "cemetery_gate": {
+  "title": "The entrance gateway of the City of London Cemetery. Wood engraving by W. E. Hodgkin after B. Sly.",
+  "page": "https://wellcomecollection.org/works/xyzzvspw/images?id=rub8gd5m",
+  "license": "Public domain",
+  "artist": "Sly, Benjamin, active 1841-1883., Hodgkin, W. E., active 1853-1879., William J. Haywood",
+  "credit": "Wellcome Collection"
+ },
+ "chem_lab": {
+  "title": "Interior of chemical laboratory in the 19th century",
+  "page": "https://wellcomecollection.org/works/d2jpyjhd/images?id=snvkx5s5",
+  "license": "CC BY 4.0",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "wellcome_lab": {
+  "title": "Laboratory 2nd floor, Wellcome Chemical Research Laboratories. 19th C",
+  "page": "https://wellcomecollection.org/works/bxr55c5q/images?id=pcakp5pp",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
  }
 }
