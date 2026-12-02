@@ -80,7 +80,19 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P8 (1 Dec): Cream's only reachable portrait is 148×216 px (Commons). It works on the thumbnail as a
   coarse halftone but not full-screen for long. Fix: for P1 'face' thumbnails, check the portrait's pixel
   size at selection time; prefer a case whose portrait is ≥600 px, or use an object.
-- Time today: 09:48 start → long video private ~10:50 → Short private ~10:55 (render ~20 min). Comfortable.
+- P9 (2 Dec): `head -N` copy of another video's `make_graphics.py` cut the `contested()` helper before its
+  `save()`, so two cards were silently missing (caught by the edit.json existence check). Fix: copy
+  helpers by function, and always assert every edit.json visual exists before rendering (done today).
+- P10 (2 Dec): the delegated script agent was told "only the last doctor refused"; the record showed the
+  *same* Dr Stoker signed in 1901 and refused in 1902, and that the father (not the mother) called Dr Grapel.
+  The agent corrected the brief from the primary source. Keep doing this: brief the angle as a hypothesis
+  and ask the agent to verify it against the Old Bailey text.
+- P11 (2 Dec): Kokoro voiceover takes ~17 min for 58 beats; start it the moment beats.json is committed and
+  do graphics/thumbnail/metadata meanwhile (done today).
+- P12 (2 Dec): thumbnail.py crops a wide document strip to the tall right-hand panel, so a text page zooms
+  into fragments (Taylor's antimony title page showed "Ann Palmer", another case). Fix: for 'object'
+  thumbnails pick a tall image with a single readable object/label (today: Barlet's ANTIMOINE woodcut).
+- Time 1 Dec: 09:48 start → long video private ~10:50 → Short private ~10:55 (render ~20 min). Comfortable.
 
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
