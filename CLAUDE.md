@@ -64,9 +64,13 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
   Congress and Wikimedia Commons (Commons is rate-limited from the cloud; see
   `channel/daily-run.md` step 4). Record the source and licence of each one in `credits.md`, animated with slow pans and zooms, under a low music
   bed. No AI imagery of real victims or perpetrators.
-- Thumbnails: one shared "case file" house style for both channels (owner's choice 2026-11-27),
-  made with `tools/thumbnail.py`; reference `channel/style/thumbnail-reference.jpg`, rules in
-  `channel/daily-run.md` step 7. Real archive photos only.
+- Thumbnails (Precinct Archive): the "poster" style (owner's choice 2026-12-02): dark archive scene,
+  real archive portraits on top, two-line tense headline (cream line + black words on a red brush
+  band) that says what the video is about; made with `tools/thumbnail_poster.py`; reference
+  `channel/style/thumbnail-reference-poster.png`; rules in `channel/daily-run.md` step 7. Real archive
+  photos only (the reference's AI faces are not copied). All existing Precinct videos were switched on
+  2026-12-02. The Defector Files keeps the "case file" style (`tools/thumbnail.py`) unless the owner
+  says otherwise.
 - Every day on both channels: one long video AND one Short from it (owner's decision 2026-11-27).
   The Defector Files uploads via Hermoso while its free posts last, then the owner uploads by hand
   from the files Claude sends (the daily check still schedules them). Shorts are published the next day at 12:00

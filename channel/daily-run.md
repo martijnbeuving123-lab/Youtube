@@ -161,22 +161,21 @@ less than 90 minutes to the deadline; the long video always comes first.
 
 ## 7. Package → `metadata.md` and `out/thumbnail.jpg`
 - 3 titles and 3 thumbnail concepts (scored with `yt-package`'s `title.py`), the winner used.
-- **Thumbnail: always the shared house style of both channels** ("case file" style, owner's
-  choice 2026-11-27; reference `channel/style/thumbnail-reference.jpg`, examples in
+- **Thumbnail: the "poster" style** (owner's decision 2026-12-02, replaces the "case file" style for
+  Precinct Archive; layout reference `channel/style/thumbnail-reference-poster.png`, examples
   `deliveries/*/thumbnail.jpg`). Make it with
-  `python3 tools/thumbnail.py <out.jpg> <archive photo> "LINE1" "LINE2" --label "CASE FILE · PLACE, YEAR" [--crop x,y,w,h] [--top <scene>] [--bottom <scene>]`:
-  - dark, grainy background; on the left two lines in Playfair Display Black capitals, line one
-    cream, line two larger and red (2-4 words in total), with a red rule under them;
-  - a cream "case file" label in typewriter capitals: what, where, when;
-  - on the right, a large real archive photo (black-and-white / sepia) fading into the dark;
-  - optional faded archive scenes top-left / bottom-left (a document, telegram card, map, plate).
-  Only real archive images: never an AI-generated face, painting or "likeness" of a real person,
-  and no swastikas or other hate symbols large in the thumbnail (advertiser safety). Never change
-  the layout, fonts or colours. The thumbnail words must not repeat the title.
-  **Look at every layer, the faded top/bottom scenes too:** no flag, armband or emblem with a
-  hate symbol anywhere it can be recognised. The reference image itself (Pastorius) has a
-  swastika flag top-left: copy its layout, never that scene (weekly review 2026-11-29; the live
-  Pastorius thumbnail was replaced for this reason).
+  `python3 tools/thumbnail_poster.py <out.jpg> "LINE ONE." "LINE TWO." --bg <scene> [--portrait <photo>[:x,y,w,h]] (1-3x) [--object <evidence>[:x,y,w,h]]`:
+  - a full-bleed real archive scene (place, court, street, object), dark and cold, heavy vignette;
+  - 1-3 real archive portraits across the top (suspect, victim, investigator), feathered into the dark;
+  - optional real evidence object low in the middle (the bath, the revolver, the poison);
+  - headline: line one large cream capitals, line two black italic capitals on a red brush band.
+  **The words say what the video is about and make it tense**, 2-6 words, two short sentences with a
+  contrast, e.g. "THREE BRIDES. / ONE KILLER.", "TWO MURDERS. / ONE THUMBPRINT.". They may overlap
+  with the title's subject but should not copy the title.
+  Only real archive images: the owner's reference uses AI-looking faces and an AI scene; **we copy its
+  layout, never that** — never an AI-generated face, "likeness" or scene of a real case (channel ethics
+  and originality rules). No hate symbols anywhere. Look at the result before uploading.
+  P1 thumbnail experiment (object vs face) continues inside this style.
 - Description, chapters, sources, image credits, tags, pinned comment.
 
 ## 8. Upload and schedule for 19:00 (by 17:00)

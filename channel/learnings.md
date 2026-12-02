@@ -35,6 +35,12 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   → two men hanged"; "lodger died → he joked over gold"). New wording to test: a hook with a
   cause→consequence contrast in one line beats a hook that only shows an object or a person.
 
+- H4 (2026-12-02): **The new "poster" thumbnail style raises CTR.** Owner's decision: all 8 Precinct
+  videos switched on 2 Dec ~20:45 (ycW3on613xY, e9Aa2dWmvo4, x_-Mk9eLR3Y, Q0gsB1qvbN0, 45-fUgJWkU8,
+  MGtmCx-sAgs, QRmej7muRTo, zfbMUna7tSM). Not an experiment we chose, but a clean before/after point:
+  compare impressions CTR per video for the 7 days before and after 2 Dec in the weekly review. Note it
+  confounds P1 (object vs face) for this week.
+
 ## Disproven
 - *(none yet)*
 
