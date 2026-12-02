@@ -45,7 +45,7 @@ def cover(im, w, h):
     return im.crop((l, t, l + w, t + h))
 
 
-def grade(im, black=(6, 10, 12), mid=(62, 76, 80), white=(222, 226, 218), con=1.25):
+def grade(im, black=(4, 14, 18), mid=(58, 88, 94), white=(214, 232, 228), con=1.35):
     g = ImageOps.autocontrast(ImageOps.grayscale(im), cutoff=1)
     g = ImageEnhance.Contrast(g).enhance(con)
     return ImageOps.colorize(g, black=black, white=white, mid=mid)
@@ -116,7 +116,7 @@ def main():
     ap.add_argument("--bg", required=True)
     ap.add_argument("--portrait", action="append", default=[])
     ap.add_argument("--object")
-    ap.add_argument("--bg-bright", type=float, default=0.45)
+    ap.add_argument("--bg-bright", type=float, default=0.55)
     a = ap.parse_args()
 
     img = grade(cover(load(a.bg), W, H))
@@ -124,19 +124,19 @@ def main():
 
     n = len(a.portrait)
     if n:
-        pw = {1: 520, 2: 430, 3: 360}[min(n, 3)]
-        ph = 420
-        xs = {1: [W // 2], 2: [W // 2 - 230, W // 2 + 230], 3: [W // 2 - 380, W // 2, W // 2 + 380]}[min(n, 3)]
+        pw = {1: 560, 2: 470, 3: 400}[min(n, 3)]
+        ph = 470
+        xs = {1: [W // 2], 2: [W // 2 - 250, W // 2 + 250], 3: [W // 2 - 400, W // 2, W // 2 + 400]}[min(n, 3)]
         for i, spec in enumerate(a.portrait[:3]):
             p = cover(load(spec), pw, ph)
-            p = grade(p, black=(10, 10, 10), mid=(110, 108, 102), white=(236, 232, 222), con=1.1)
+            p = grade(p, black=(8, 10, 10), mid=(112, 112, 106), white=(242, 238, 228), con=1.15)
             m = feather_mask(pw, ph, 46, bottom=0.35)
             img.paste(p, (xs[i] - pw // 2, 0), m)
 
     if a.object:
         o = load(a.object)
-        ow = 760; oh = int(o.height * ow / o.width)
-        oh = min(oh, 380); o = cover(o, ow, oh)
+        ow = 900; oh = int(o.height * ow / o.width)
+        oh = min(oh, 420); o = cover(o, ow, oh)
         o = grade(o, black=(8, 10, 11), mid=(80, 88, 88), white=(230, 228, 218), con=1.2)
         img.paste(o, (W // 2 - ow // 2, H - oh + 30), feather_mask(ow, oh, 60).point(lambda v: int(v * 0.8)))
 
@@ -148,10 +148,10 @@ def main():
 
     d = ImageDraw.Draw(img)
     l1, l2 = a.line1.upper(), a.line2.upper()
-    f1 = fit_font(HEAD, l1, W - 90, 132, d)
-    f2 = fit_font(ITAL, l2, W - 260, 112, d)
+    f1 = fit_font(HEAD, l1, W - 110, 150, d)
+    f2 = fit_font(ITAL, l2, W - 220, 128, d)
     w1 = d.textlength(l1, font=f1); w2 = d.textlength(l2, font=f2)
-    y1 = 372
+    y1 = 352
     # line one with soft shadow
     sh = Image.new("L", (W, H), 0)
     ImageDraw.Draw(sh).text(((W - w1) / 2 + 5, y1 + 7), l1, font=f1, fill=230)
