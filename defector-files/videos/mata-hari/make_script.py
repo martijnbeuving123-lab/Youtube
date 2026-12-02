@@ -140,7 +140,7 @@ B = [
 ("Card: 'PROSECUTOR ANDRÉ MORNET · DEFENSE ÉDOUARD CLUNET'.",
  "The prosecution, led by André Mornet, claimed that her information had cost the lives of tens of thousands of French soldiers. No evidence for that figure has ever been produced. Her lawyer, Édouard Clunet, was a veteran specialist in international law, and was not allowed to cross-examine the prosecution's witnesses."),
 ("Card: '\"BORN TO BE A SPY\" · BOUCHARDON'.",
- "Bouchardon's view of her survives in his own words. In his words: Without scruples, accustomed to making use of men, she is the type of woman who is born to be a spy. It is a judgment on her character. It is not evidence of a secret. Notice how much of the prosecution rested on who she was, rather than on what she had done."),
+ "Bouchardon set out his view of her in plain words. Without scruples, accustomed to making use of men, she is the type of woman who is born to be a spy. It is a judgment on her character. It is not evidence of a secret. Notice how much of the prosecution rested on who she was, rather than on what she had done."),
 ("Card: 'GUILTY · DEATH'.",
  "On July twenty-fifth the court found her guilty and sentenced her to death. Accounts of how long the officers deliberated range from ten minutes to under an hour. By some accounts, when she learned that Maslov would not testify for her, she fainted. The President of France, Raymond Poincaré, refused clemency."),
 # --- Act 10: Vincennes

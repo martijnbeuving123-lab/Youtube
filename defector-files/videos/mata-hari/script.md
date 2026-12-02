@@ -240,7 +240,7 @@ The prosecution, led by André Mornet, claimed that her information had cost the
 
 **[49]** [ON SCREEN: Card: '"BORN TO BE A SPY" · BOUCHARDON'.]
 
-Bouchardon's view of her survives in his own words. In his words: Without scruples, accustomed to making use of men, she is the type of woman who is born to be a spy. It is a judgment on her character. It is not evidence of a secret. Notice how much of the prosecution rested on who she was, rather than on what she had done.
+Bouchardon set out his view of her in plain words. Without scruples, accustomed to making use of men, she is the type of woman who is born to be a spy. It is a judgment on her character. It is not evidence of a secret. Notice how much of the prosecution rested on who she was, rather than on what she had done.
 
 **[50]** [ON SCREEN: Card: 'GUILTY · DEATH'.]
 
