@@ -56,7 +56,7 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
   it back to private before 19:00.
 - Voice: Kokoro (free, open-source, runs locally) British male voice `bm_george`, made with
   `tools/voiceover.py`. Music bed made with `tools/music.py`. (Until 2026-11-27: vidIQ voice Daniel.)
-- **vidIQ is for uploading only** (owner's decision, 2026-11-27). Research, script, packaging and
+- **vidIQ is for uploading and scheduling, plus reading the channel's own numbers for the look-back and weekly review** (owner's decisions 2026-11-27, 2026-12-02). Research, script, packaging and
   SEO use the repo skills; no other vidIQ tools.
 - Voice profile: `.claude/youtube/voice.md`. The yt-* skills read it from
   `~/.claude/youtube/voice.md`, which the SessionStart hook symlinks to the repo copy.
@@ -71,7 +71,7 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
   The Defector Files uploads via Hermoso while its free posts last, then the owner uploads by hand
   from the files Claude sends (the daily check still schedules them). Shorts are published the next day at 12:00
   Amsterdam (owner's decision 2026-11-27; two-week trial reviewed in the weekly report). Made with
-  `tools/short.py` (`channel/daily-run.md` step 6b), scheduled by the daily check.
+  `tools/short.py` (`channel/daily-run.md` step 6b), scheduled at upload for 12:00 the next day.
 - Budget: no paid services or credits beyond the vidIQ upload; anything that costs money is the
   owner's call.
 
@@ -86,4 +86,4 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
 6. **Render** — ffmpeg locally to `out/<slug>.mp4` (1080p). Large media stays out of git;
    the owner gets the files directly. (Only exception: `tools/hermoso_stage.py` puts an upload
    copy on branch `upload-staging` for a few minutes for the Defector Files Hermoso upload.)
-7. **Hand-off** — Claude uploads the video as private via vidIQ; the owner reviews and publishes.
+7. **Hand-off** — Claude uploads via vidIQ, private with the publish time set (19:00; Short 12:00 next day); the owner does nothing.
