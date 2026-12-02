@@ -57,3 +57,13 @@ Two doctors signed. The third refused, but only after a father brought a second 
 
 ## Experiment (2 Dec 2026)
 P1 — thumbnail photo = evidence **object** (antimony woodcut), vs Cream (face, 1 Dec) and the week's portraits. Judged on impressions CTR at ≥7 days. Short: P3 statement hook (even day), written as a cause→consequence contrast (learnings H2 update).
+
+## Originality gate (channel/originality-rules.md, checked before render, 2 Dec 2026)
+Originality gate: passed — angle: three women who lived as one man's wife died of the same sickness; two certificates were signed as natural (consumption 1897, obstruction 1901 — the second by the same Dr Stoker who refused in 1902), and the refusal came only after Maud Marsh's father brought in a second doctor; the antimony that killed them preserved the earlier bodies so they could still give evidence, beside a Hastings poisons register with one illegible word.
+1. Own angle: stated at the top of `script.md`. ✓
+2. Analysis: marked passages at beats 15, 21, 28, 31, 38, 41, 51, 56 (ANALYSIS / CONTESTED cards). ✓
+3. Opening: "paradox" cold open (a woman five years dead whose face is perfect) — no timestamp-first line, no question, no quote first, no hidden-knowledge line; unlike Cream (hidden knowledge), Pearcey (quote), Seddon (question), Gutteridge (courtroom object), Deptford (date and place), Brides (reconstruction), Crippen (telegram). ✓
+4. Visuals: 22+ real archive images (Wellcome 14: Stevenson Vanity Fair 1899, Barlet's antimony woodcut, antimony furnace engraving, Taylor 1857 antimony paper, the Old Bailey courtroom, Doré's Wentworth Street, the London Hospital, Hastings baths, a London chemist ×2, a bar caricature, a balloon view of London, Parliament, City of London Cemetery gateway, two laboratories; LoC 7: London Bridge 1895, Hastings parade and pier 1890, Tower Bridge 1901, Ludgate Hill, Fleet Street 1901, Warsaw; Commons 1: Chapman press portrait) + our own maps (3), timelines (2), document reconstructions (register, label, two certificates, coffin plate, pocket book, charge sheet), quote and analysis cards. Every beat over ~20 s has a second shot (visual2). Period images captioned as period images. ✓
+5. No boilerplate: only the brand line and the channel sign-off; title and thumbnail words specific to the case. ✓
+6. Visible research: Old Bailey record and sources linked; contested points hedged in narration (Stoker's evidence, the preservation dispute, Wikipedia-only background "by his biographers' accounts", the Crown's surviving front "by local histories", the Abberline legend). ✓
+8. One case, one public video: Chapman has never been on the channel (case log and public video list checked 2 Dec). ✓

@@ -28,7 +28,8 @@
   {
    "id": "03",
    "visual": "assets/cards/c03_cert1.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/stevenson.jpg"
   },
   {
    "id": "04",
@@ -58,12 +59,14 @@
    "id": "08",
    "visual": "assets/img/wentworth_st.jpg",
    "motion": "right",
-   "caption": "Wentworth Street, Whitechapel \u00b7 Gustave Dor\u00e9, 1872 (period illustration)"
+   "caption": "Wentworth Street, Whitechapel \u00b7 Gustave Dor\u00e9, 1872 (period illustration)",
+   "visual2": "assets/img/tower_bridge.jpg"
   },
   {
    "id": "09",
    "visual": "assets/cards/m09_leytonstone.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/cemetery_gate.jpg"
   },
   {
    "id": "10",
@@ -86,7 +89,8 @@
   {
    "id": "13",
    "visual": "assets/cards/c13_register.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/villiers_chemist.jpg"
   },
   {
    "id": "14",
@@ -97,7 +101,8 @@
   {
    "id": "15",
    "visual": "assets/cards/c15_grains.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/antimony_emetic.jpg"
   },
   {
    "id": "16",
@@ -114,12 +119,14 @@
   {
    "id": "18",
    "visual": "assets/cards/c18_doctor.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/barmaid_gin.jpg"
   },
   {
    "id": "19",
    "visual": "assets/cards/c19_knew.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/chapman_portrait.jpg"
   },
   {
    "id": "20",
@@ -129,7 +136,8 @@
   {
    "id": "21",
    "visual": "assets/cards/c21_analysis.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/antimony_paper.jpg"
   },
   {
    "id": "22",
@@ -141,7 +149,8 @@
    "id": "23",
    "visual": "assets/img/london_bridge.jpg",
    "motion": "left",
-   "caption": "London Bridge, 1895 \u00b7 Borough High Street runs south from here"
+   "caption": "London Bridge, 1895 \u00b7 Borough High Street runs south from here",
+   "visual2": "assets/img/balloon_view.jpg"
   },
   {
    "id": "24",
@@ -151,12 +160,14 @@
   {
    "id": "25",
    "visual": "assets/cards/c25_four.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/london_hospital.jpg"
   },
   {
    "id": "26",
    "visual": "assets/cards/c26_pocket.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/chapman_portrait.jpg"
   },
   {
    "id": "27",
@@ -166,7 +177,8 @@
   {
    "id": "28",
    "visual": "assets/cards/c28_analysis.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/wellcome_lab.jpg"
   },
   {
    "id": "29",
@@ -185,7 +197,8 @@
    "id": "31",
    "visual": "assets/img/london_hospital.jpg",
    "motion": "left",
-   "caption": "A London hospital \u00b7 period engraving (The London Hospital, Whitechapel; not Guy's)"
+   "caption": "A London hospital \u00b7 period engraving (The London Hospital, Whitechapel; not Guy's)",
+   "visual2": "assets/img/london_bridge.jpg"
   },
   {
    "id": "32",
@@ -196,7 +209,8 @@
    "id": "33",
    "visual": "assets/img/chemist_piccadilly.jpg",
    "motion": "in",
-   "caption": "A London chemist and druggist \u00b7 period engraving"
+   "caption": "A London chemist and druggist \u00b7 period engraving",
+   "visual2": "assets/img/villiers_chemist.jpg"
   },
   {
    "id": "34",
@@ -206,7 +220,8 @@
   {
    "id": "35",
    "visual": "assets/cards/c35_water.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/ludgate_hill.jpg"
   },
   {
    "id": "36",
@@ -217,12 +232,14 @@
    "id": "37",
    "visual": "assets/img/fleet_street_1901.jpg",
    "motion": "right",
-   "caption": "London, 1901 \u00b7 period photograph"
+   "caption": "London, 1901 \u00b7 period photograph",
+   "visual2": "assets/img/parliament_lambeth.jpg"
   },
   {
    "id": "38",
    "visual": "assets/cards/c38_analysis.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/fleet_street_1901.jpg"
   },
   {
    "id": "39",
@@ -232,19 +249,22 @@
   {
    "id": "40",
    "visual": "assets/cards/c40_landing.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/chapman_portrait.jpg"
   },
   {
    "id": "41",
    "visual": "assets/cards/c41_why.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/london_bridge.jpg"
   },
   {
    "id": "42",
    "visual": "assets/img/wellcome_lab.jpg",
    "motion": "in",
    "caption": "A chemical laboratory, about 1900 \u00b7 period photograph",
-   "pause_before": 1.4
+   "pause_before": 1.4,
+   "visual2": "assets/img/chem_lab.jpg"
   },
   {
    "id": "43",
@@ -279,12 +299,14 @@
   {
    "id": "48",
    "visual": "assets/cards/c48_lymm.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/cemetery_gate.jpg"
   },
   {
    "id": "49",
    "visual": "assets/cards/c49_fresh.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/stevenson.jpg"
   },
   {
    "id": "50",
@@ -296,7 +318,8 @@
   {
    "id": "51",
    "visual": "assets/cards/c51_analysis.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/antimony_furnace.jpg"
   },
   {
    "id": "52",
@@ -313,12 +336,14 @@
   {
    "id": "54",
    "visual": "assets/cards/c54_davidson.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/hastings_pier.jpg"
   },
   {
    "id": "55",
    "visual": "assets/cards/c55_legend.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/wentworth_st.jpg"
   },
   {
    "id": "56",
