@@ -1,5 +1,11 @@
 # Daily production run — The Defector Files
 
+> **WEEKLY MODE since 2026-12-02 (owner's decision).** This channel is now produced once a week:
+> every Wednesday follow `defector-files/weekly-run.md` (7 videos + 7 Shorts for Thursday–Wednesday,
+> handed over in one package). On the other days do NOT produce or deliver anything: only L1–L2
+> (numbers into `performance-log.csv`, update `learnings.md`), commit, and stop without notifying
+> the owner unless something is wrong. The steps below are the per-video recipe the weekly run uses.
+
 A scheduled task starts a fresh session every morning. **Deadline: by 15:00 Amsterdam time the
 video is on YouTube as PRIVATE**, uploaded by Claude via Hermoso. The daily check (`channel/daily-check.md`)
 then schedules it to go public at 19:00 if it is fully ready (owner's decision, 2026-11-27).

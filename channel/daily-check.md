@@ -76,6 +76,15 @@ report "❌ nog niet geüpload door jou" with a reminder; the catch-up run at 18
 The same goes for a manually uploaded Short ("awaiting manual upload (short)"): find it as a
 private video and schedule it for tomorrow 12:00.
 
+**The Defector Files, weekly package (since 2026-12-02):** the owner uploads a whole week at
+once (`defector-files/deliveries/week-<date>/README.md` lists each video with its publishing day).
+Every day, find the long video planned for **today** and the Short planned for **tomorrow 12:00**
+among the private videos (Hermoso `list_youtube_videos`, match the title; it may have been
+uploaded on an earlier day — "uploaded today" does not apply to these). Check and fix them as
+above and schedule them (today 19:00 / tomorrow 12:00). You may also schedule later videos of the
+same package at their planned times once they pass every check. Not found by 17:40: report
+"❌ <titel> nog niet geüpload" at the top.
+
 **No video uploaded?** Say so plainly at the top of the report ("NIET KLAAR"), with what the
 day's production run reported (its session / `pipeline.md`), and whether the finished MP4 exists
 so the owner can upload it by hand.
