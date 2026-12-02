@@ -1,1 +1,156 @@
-{}
+{
+ "chapman_portrait": {
+  "title": "File:George chapman illo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:George_chapman_illo.jpg",
+  "license": "Public domain",
+  "artist": "newspaper",
+  "credit": "http://en.wikipedia.org/wiki/Image:George_chapman_illo.jpg (says there old newspaper illo, so PD)"
+ },
+ "stevenson": {
+  "title": "Sir Thomas Stevenson. Colour lithograph by A.G. Witherby [Wag], 1899. (1899)",
+  "page": "https://wellcomecollection.org/works/gptyrymp/images?id=szwgz4r2",
+  "license": "Public domain",
+  "artist": "Witherby, A. G.",
+  "credit": "Wellcome Collection"
+ },
+ "old_bailey_court": {
+  "title": "Court sitting trying prisoners in the Justice Hall of Old Bailey. Engraving with etching.",
+  "page": "https://wellcomecollection.org/works/tqcf4sw5/images?id=sbgracfj",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "villiers_chemist": {
+  "title": "Villiers Street, Strand: the north-east part, including the shop of William Challice, chemist and druggist; Alsopp's dining and oyster rooms; and a cigar shop. Photograph, 189-. ([between 1890 and 1899?])",
+  "page": "https://wellcomecollection.org/works/esgqpfru/images?id=sc8pmfr6",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "antimony_emetic": {
+  "title": "Annibal Barlet; antimony emetic",
+  "page": "https://wellcomecollection.org/works/sbxp8we8/images?id=w7mndmzd",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "antimony_furnace": {
+  "title": "Cross-sections of a furnace used in the processing of antimony. Engraving by Wilson Lowry, 1802. (1 September 1802)",
+  "page": "https://wellcomecollection.org/works/gkcbduat/images?id=g9h6h95w",
+  "license": "Public domain",
+  "artist": "John Farey, Wilson Lowry",
+  "credit": "Wellcome Collection"
+ },
+ "wentworth_st": {
+  "title": "Wentworth st, Whitechapel",
+  "page": "https://wellcomecollection.org/works/hw56vnvj/images?id=k8jyhav9",
+  "license": "Public domain",
+  "artist": "Gustave Dore",
+  "credit": "Wellcome Collection"
+ },
+ "london_hospital": {
+  "title": "The London Hospital, Whitechapel: seen from the northern side of the Whitechapel Road. Wood engraving, after an engraving of c.1753.",
+  "page": "https://wellcomecollection.org/works/akn5ay9u/images?id=auux9cjs",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "hastings_baths": {
+  "title": "The Baths, White Rock, Hastings, Sussex. Process print after Perkins, Son & Venemore.",
+  "page": "https://wellcomecollection.org/works/uf88gypq/images?id=zf8ztsxy",
+  "license": "Public domain",
+  "artist": "Perkins, Son & Venemore.",
+  "credit": "Wellcome Collection"
+ },
+ "hastings_well": {
+  "title": "The Dripping Well, Hastings, Sussex. Line engraving, 1856. (1 July 1856)",
+  "page": "https://wellcomecollection.org/works/crg8yanx/images?id=rkjfsuq3",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "barmaid_gin": {
+  "title": "A lank old man at a bar asks a plump barmaid for a glass of gin. Coloured etching, c. 1830. (1830)",
+  "page": "https://wellcomecollection.org/works/xu5mxpx8/images?id=ggv65jn9",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "parliament_lambeth": {
+  "title": "The Houses of Parliament, viewed from Lambeth Bridge. Photograph.",
+  "page": "https://wellcomecollection.org/works/f4uckcdg/images?id=gumzfd3t",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "balloon_view": {
+  "title": "Westminster and surrounding areas of London seen from a balloon. Coloured lithograph by Jules Arnout after himself. (1840-1849)",
+  "page": "https://wellcomecollection.org/works/j3hh2h2c/images?id=tvgjrzag",
+  "license": "Public domain",
+  "artist": "Louis-Jules Arnout",
+  "credit": "Wellcome Collection"
+ },
+ "chemist_piccadilly": {
+  "title": "Chemist and Druggist shop of N.J. Wooley, Piccadilly.",
+  "page": "https://wellcomecollection.org/works/kx7qqsxp/images?id=b9eshrum",
+  "license": "CC BY 4.0",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "antimony_paper": {
+  "title": "On poisoning by tartarized antimony : with medico-legal observations on the cases of Ann Palmer and others / by Alfred S. Taylor. (1857), p. image 1",
+  "page": "https://wellcomecollection.org/works/d5qmf8ty/items?canvas=1",
+  "license": "Public domain",
+  "artist": "Alfred Swaine Taylor, Royal College of Physicians, London",
+  "credit": "Wellcome Collection"
+ },
+ "london_bridge": {
+  "title": "London Bridge / by Louis K. Harlow. (1895-01-01)",
+  "page": "https://www.loc.gov/item/2016652381/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "hastings_parade": {
+  "title": "[The parade, Hastings, England] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2002696789/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "hastings_pier": {
+  "title": "[The pier, Hastings, England] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2002696790/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "tower_bridge": {
+  "title": "Tower Bridge, London, England (1901-01-01)",
+  "page": "https://www.loc.gov/item/2003674146/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "warsaw": {
+  "title": "Warsaw -- Place Krasinski (1910-01-01)",
+  "page": "https://www.loc.gov/item/2014699496/",
+  "license": "No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "ludgate_hill": {
+  "title": "Ludgate Hill, London (1900-01-01)",
+  "page": "https://www.loc.gov/item/95507069/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "fleet_street_1901": {
+  "title": "Fleet Street, London, England (1901-01-01)",
+  "page": "https://www.loc.gov/item/2003669946/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ }
+}
