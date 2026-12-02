@@ -69,5 +69,9 @@
    ],
    "end": 1191.648
   }
- ]
+ ],
+ "music": {
+  "file": "music.wav",
+  "source": "tools/music.py key D seed 1203 (generated)"
+ }
 }
