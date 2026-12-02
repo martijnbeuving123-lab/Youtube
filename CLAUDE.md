@@ -39,6 +39,15 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
 
 ## Standing decisions
 
+- **The owner does nothing by hand** (owner's decision 2026-12-02). Claude produces, uploads,
+  schedules (19:00 / Shorts 12:00 next day), replies and learns on its own.
+- **Self-learning system** (owner's decisions 2026-11-30 and 2026-12-02): every daily run looks back
+  at the numbers first (`channel/learnings.md`, `channel/performance-log.csv`); the Sunday weekly
+  review analyses thoroughly and at length what works and what does not (titles, thumbnails, hooks,
+  topics, length, Shorts, retention, CTR, traffic sources), with evidence and sample sizes, turns
+  that into Rules, Hypotheses and next week's experiments, and improves the runbooks itself. The
+  vidIQ balance is no obstacle for this analysis (within the weekly review's credit cap).
+
 - One case, one video, about 20 minutes (~3,000 words of narration). No multi-part series.
 - Cadence: one new video **every day**, uploaded by 17:00 Amsterdam time. Owner's decision
   2026-12-02: the daily run **schedules it at upload** (private with `publishAt` today 19:00) and the

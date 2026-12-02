@@ -22,7 +22,9 @@ before every push. Read first: `CLAUDE.md`, `.claude/youtube/ceo-brief.md`,
   colour scheme or template, not even on one video.
 - No spending: never buy credits, plans or paid services. vidIQ: at most **60 credits** per
   review (analytics 5 per call, each title/description/tags update 5, each thumbnail 5); check
-  `vidiq_balance` first, and never let it drop below 550 (the daily Precinct video needs ~520).
+  `vidiq_balance` first. Owner's decision 2026-12-02: the balance is no obstacle ("het saldo is geen
+  probleem"); the old 550 floor no longer applies (uploads and scheduling at upload cost 0 credits).
+  Spend the 60 credits on the numbers that teach the most.
   Hermoso analytics and updates are free.
 - Do not touch the owner's standing decisions in `CLAUDE.md`, `defector-files/README.md` and the
   "Hard limits"/"Standing decisions" sections: private uploads only, daily cadence, voices, no AI
@@ -70,8 +72,8 @@ reported to double for new applicants from 2027-02-01).
   with `--flat-playlist -J --extractor-args youtubetab:approximate_date` per channel (gives a
   `timestamp`; approximate, ±1 day). yt-dlp needs a venv (`python3 -m venv`, `pip install
   yt-dlp pillow`) when `~/kvenv` is missing.
-- vidIQ budget: the 550 floor counts first. With a balance under 610 spend only on top_videos,
-  day, traffic_sources and the 365-day content split, then audit fixes; skip retention curves
+- vidIQ budget: within the 60-credit cap, first top_videos, day, traffic_sources and the 365-day
+  content split, then audit fixes; skip retention curves
   for videos under ~100 views (they carry no signal).
 
 Join the numbers to the repo: for each video find `videos/<slug>/` or
