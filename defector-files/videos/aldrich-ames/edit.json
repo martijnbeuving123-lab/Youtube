@@ -43,7 +43,9 @@
    "motion": "in",
    "caption": "II  ·  A CIA family",
    "pause_before": 1.2,
-   "fallback": "assets/cards/family.png"
+   "fallback": "assets/cards/family.png",
+   "visual2": "assets/img/donovan.jpg",
+   "motion2": "in"
   },
   {
    "id": "08",
@@ -57,7 +59,9 @@
    "visual": "assets/img/cia_ohb.jpg",
    "motion": "in",
    "caption": "CIA Original Headquarters Building, Langley",
-   "fallback": "assets/img/cia_loc.jpg"
+   "fallback": "assets/img/cia_loc.jpg",
+   "visual2": "assets/img/donovan.jpg",
+   "motion2": "out"
   },
   {
    "id": "10",
@@ -76,7 +80,9 @@
   {
    "id": "12",
    "visual": "assets/cards/map_career.png",
-   "motion": "in"
+   "motion": "in",
+   "visual2": "assets/img/x_mug_face.jpg",
+   "motion2": "in"
   },
   {
    "id": "13",
@@ -114,7 +120,9 @@
    "visual": "assets/cards/divorce.png",
    "motion": "still",
    "caption": "IV  ·  Fifty thousand dollars",
-   "pause_before": 1.2
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_mug_face.jpg",
+   "motion2": "out"
   },
   {
    "id": "18",
@@ -184,7 +192,9 @@
    "visual": "assets/cards/howard.png",
    "motion": "still",
    "caption": "VI  ·  Looking outward",
-   "pause_before": 1.2
+   "pause_before": 1.2,
+   "visual2": "assets/img/kremlin.jpg",
+   "motion2": "in"
   },
   {
    "id": "28",
@@ -221,7 +231,9 @@
    "motion": "in",
    "caption": "VII  ·  The mole hunters",
    "pause_before": 1.2,
-   "fallback": "assets/img/cia_loc.jpg"
+   "fallback": "assets/img/cia_loc.jpg",
+   "visual2": "assets/img/donovan.jpg",
+   "motion2": "left"
   },
   {
    "id": "33",
@@ -242,7 +254,9 @@
   {
    "id": "35",
    "visual": "assets/cards/magic.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/polygraph.jpg",
+   "motion2": "out"
   },
   {
    "id": "36",
@@ -263,7 +277,9 @@
   {
    "id": "38",
    "visual": "assets/cards/drapes.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/cia_ohb.jpg",
+   "motion2": "right"
   },
   {
    "id": "39",
@@ -289,7 +305,9 @@
    "visual": "assets/cards/ledger.png",
    "motion": "in",
    "caption": "X  ·  Lunch, then deposit",
-   "pause_before": 1.2
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_mug_face.jpg",
+   "motion2": "in"
   },
   {
    "id": "43",
@@ -340,12 +358,16 @@
    "id": "49",
    "visual": "assets/img/justice.jpg",
    "motion": "in",
-   "caption": "Figure of Justice (Carol M. Highsmith, Library of Congress)"
+   "caption": "Figure of Justice from the old U.S. Courthouse, Alexandria, Virginia (now in New York; Carol M. Highsmith, Library of Congress)",
+   "visual2": "assets/cards/map_dc.png",
+   "motion2": "in"
   },
   {
    "id": "50",
    "visual": "assets/cards/virtually.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/mugshot.jpg",
+   "motion2": "out"
   },
   {
    "id": "51",
@@ -366,7 +388,9 @@
   {
    "id": "53",
    "visual": "assets/cards/dissent.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/emb_antennas.jpg",
+   "motion2": "in"
   },
   {
    "id": "54",
@@ -399,7 +423,9 @@
   {
    "id": "58",
    "visual": "assets/img/mugshot.jpg",
-   "motion": "out"
+   "motion": "out",
+   "visual2": "assets/img/x_mug_face.jpg",
+   "motion2": "out"
   },
   {
    "id": "59",
