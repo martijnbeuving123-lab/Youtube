@@ -22,6 +22,16 @@ This documentary tells the case of George Chapman (Severino Klosowski), the Sout
 Chapman was convicted only of the murder of Maud Marsh; the earlier deaths were heard as evidence of system and never tried. Contested points are said as such: why Dr Stoker refused this time (his evidence points both ways), whether antimony alone preserved the bodies (the defence blamed soil, coffin and depth), and the later "Jack the Ripper" legend, which has no support in the trial record.
 
 CHAPTERS
+0:00 Three certificates
+1:44 The barber from Poland
+3:09 Hastings, 1897: the poisons register
+4:56 Mary Isabella Spink
+7:06 Bessie Taylor
+9:26 Maud Marsh and the Crown
+12:52 The certificate refused
+14:51 Godley and the exhumations
+18:09 Trial at the Old Bailey
+19:14 The legend and the record
 
 SOURCES
 - Old Bailey Proceedings Online, trial of Severino Klosowski alias George Chapman, March 1903 (t19030309-318): https://www.oldbaileyonline.org/record/t19030309-318
@@ -30,7 +40,30 @@ SOURCES
 - Alfred Swaine Taylor, On poisoning by tartarized antimony (1857), Wellcome Collection
 
 IMAGES (public domain / no known restrictions / CC BY as stated)
-CREDITS
+- Annibal Barlet; antimony emetic, Wellcome Collection (Public domain): https://wellcomecollection.org/works/sbxp8we8/images?id=w7mndmzd
+- Cross-sections of a furnace used in the processing of antimony. Engraving by Wilson Lowry, 1802. (1 September 1802), Wellcome Collection (Public domain): https://wellcomecollection.org/works/gkcbduat/images?id=g9h6h95w
+- On poisoning by tartarized antimony : with medico-legal observations on the cases of Ann Palmer and others / by Alfred S. Taylor. (1857), p. image 1, Wellcome Collection (Public domain): https://wellcomecollection.org/works/d5qmf8ty/items?canvas=1
+- Westminster and surrounding areas of London seen from a balloon. Coloured lithograph by Jules Arnout after himself. (1840-1849), Wellcome Collection (Public domain): https://wellcomecollection.org/works/j3hh2h2c/images?id=tvgjrzag
+- A lank old man at a bar asks a plump barmaid for a glass of gin. Coloured etching, c. 1830. (1830), Wellcome Collection (Public domain): https://wellcomecollection.org/works/xu5mxpx8/images?id=ggv65jn9
+- The entrance gateway of the City of London Cemetery. Wood engraving by W. E. Hodgkin after B. Sly., Wellcome Collection (Public domain): https://wellcomecollection.org/works/xyzzvspw/images?id=rub8gd5m
+- George chapman illo (Public domain): https://commons.wikimedia.org/wiki/File:George_chapman_illo.jpg
+- Interior of chemical laboratory in the 19th century, Wellcome Collection (CC BY 4.0): https://wellcomecollection.org/works/d2jpyjhd/images?id=snvkx5s5
+- Chemist and Druggist shop of N.J. Wooley, Piccadilly., Wellcome Collection (CC BY 4.0): https://wellcomecollection.org/works/kx7qqsxp/images?id=b9eshrum
+- Fleet Street, London, England (1901-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2003669946/
+- The Baths, White Rock, Hastings, Sussex. Process print after Perkins, Son & Venemore., Wellcome Collection (Public domain): https://wellcomecollection.org/works/uf88gypq/images?id=zf8ztsxy
+- [The parade, Hastings, England] (1890-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2002696789/
+- [The pier, Hastings, England] (1890-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2002696790/
+- London Bridge / by Louis K. Harlow. (1895-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2016652381/
+- The London Hospital, Whitechapel: seen from the northern side of the Whitechapel Road. Wood engraving, after an engraving of c.1753., Wellcome Collection (Public domain): https://wellcomecollection.org/works/akn5ay9u/images?id=auux9cjs
+- Ludgate Hill, London (1900-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/95507069/
+- Court sitting trying prisoners in the Justice Hall of Old Bailey. Engraving with etching., Wellcome Collection (Public domain): https://wellcomecollection.org/works/tqcf4sw5/images?id=sbgracfj
+- The Houses of Parliament, viewed from Lambeth Bridge. Photograph., Wellcome Collection (Public domain): https://wellcomecollection.org/works/f4uckcdg/images?id=gumzfd3t
+- Sir Thomas Stevenson. Colour lithograph by A.G. Witherby [Wag], 1899. (1899), Wellcome Collection (Public domain): https://wellcomecollection.org/works/gptyrymp/images?id=szwgz4r2
+- Tower Bridge, London, England (1901-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2003674146/
+- Villiers Street, Strand: the north-east part, including the shop of William Challice, chemist and druggist; Alsopp's dining and oyster rooms; and a cigar shop. Photograph, 189-. ([between 1890 and 1899?]), Wellcome Collection (Public domain): https://wellcomecollection.org/works/esgqpfru/images?id=sc8pmfr6
+- Warsaw -- Place Krasinski (1910-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html): https://www.loc.gov/item/2014699496/
+- Laboratory 2nd floor, Wellcome Chemical Research Laboratories. 19th C, Wellcome Collection (Public domain): https://wellcomecollection.org/works/bxr55c5q/images?id=pcakp5pp
+- Wentworth st, Whitechapel, Wellcome Collection (Public domain): https://wellcomecollection.org/works/hw56vnvj/images?id=k8jyhav9
 Maps, timelines, document and quote cards are our own; register, label, certificate and charge-sheet cards are reconstructions from the trial record, not facsimiles. Period images that are not of the actual people or places are labelled as such.
 Music: original instrumental score.
 Narration is AI-generated.
