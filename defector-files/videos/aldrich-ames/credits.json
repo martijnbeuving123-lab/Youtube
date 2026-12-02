@@ -1,0 +1,23 @@
+{
+ "mugshot": {
+  "title": "File:Aldrich Ames mugshot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aldrich_Ames_mugshot.jpg",
+  "license": "Public domain",
+  "artist": "staff, Federal Bureau of Investigation",
+  "credit": "https://www.fbi.gov/history/famous-cases/aldrich-ames"
+ },
+ "mailbox_drop": {
+  "title": "File:Aldrich Ames Drop Site Mailbox.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aldrich_Ames_Drop_Site_Mailbox.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "credit": "https://www.fbi.gov/image-repository/ames-drop-site.jpg/view"
+ },
+ "mailbox": {
+  "title": "File:Aldrich Ames mailbox.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aldrich_Ames_mailbox.jpg",
+  "license": "CC BY 2.0",
+  "artist": "dbking from Flickr",
+  "credit": "https://www.flickr.com/photo_zoom.gne?id=137924007&amp;size=o"
+ }
+}
