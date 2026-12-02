@@ -52,6 +52,8 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-11-30 | MGtmCx-sAgs Pearcey | outlier-sourced case (P2); thumb type object (P1) | a case that beat a competitor's median pulls more first-week views | views at 7 d vs the week's other long videos | 0 views at ~15 h (not public until 19:00 30 Nov); judge 7 Dec |
 | 2026-11-30 | hLK0oL9dApQ Pearcey Short | P3 statement hook | statement vs question | views at 48 h / 7 d | **Judged 2 Dec (48 h): 28 views**, vs the other statement Shorts 76 / 68 / 35 at the same age. Lowest so far; statement form alone is no guarantee. Question side: Cream IQVXZcxdq14 2 views at <24 h — compare 3 Dec. |
 | 2026-12-01 | QRmej7muRTo Cream | P1: thumbnail photo = archive **portrait** (face) | portrait vs evidence object on CTR | impressions CTR at 7 d vs Pearcey (object) and the week's others | pending |
+| 2026-12-02 | ycW3on613xY Chapman | P1: thumbnail photo = evidence **object** (Barlet's ANTIMOINE woodcut) | object vs portrait on CTR | impressions CTR at 7 d vs Cream (face) | pending (judge 9 Dec) |
+| 2026-12-02 | wXdy99f3Z1M Chapman Short | P3: **statement** (even day), written as a cause→consequence contrast: "Five years dead, her face perfect. The poison that killed her kept her." | contrast-statement beats plain object/person statements (H2 update) | views at 48 h vs the earlier Shorts at 48 h (76 / 68 / 35 / 28) | pending (judge 4 Dec) |
 | 2026-12-01 | IQVXZcxdq14 Cream Short | P3: **question** hook (odd day): "What did one letter know that her doctor didn't?" | question hooks vs statement hooks | views at 48 h / 7 d vs Pearcey/Seddon/Gutteridge Shorts | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
@@ -92,12 +94,16 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P12 (2 Dec): thumbnail.py crops a wide document strip to the tall right-hand panel, so a text page zooms
   into fragments (Taylor's antimony title page showed "Ann Palmer", another case). Fix: for 'object'
   thumbnails pick a tall image with a single readable object/label (today: Barlet's ANTIMOINE woodcut).
+- Time 2 Dec: 09:48 start → long video private ~10:40 → Short private ~10:45. Comfortable (script delegated to a subagent while images were gathered).
 - Time 1 Dec: 09:48 start → long video private ~10:50 → Short private ~10:55 (render ~20 min). Comfortable.
 
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
 ## Proposals for the runbook (the weekly review decides)
+- (2 Dec) Topic variety: three poisonings in five days (Seddon, Cream, Chapman). Proposal: selection step
+  penalises a theme used in 2 of the last 4 videos (−5 on Distinct), so the channel does not read as templated.
+- (2 Dec) Judge Shorts at 48 h (H3: Shorts stop growing after ~48 h), not 7 d, in experiment P3.
 - Step 0 of `daily-run.md`: add the Pillow fix (P1) to `tools/setup.sh`.
 - `daily-check.md`: append the evening public numbers to `channel/performance-log.csv` (the file
   did not exist for Precinct before 1 Dec; the daily runs started it).
