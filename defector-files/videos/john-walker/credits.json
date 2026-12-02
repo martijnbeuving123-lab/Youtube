@@ -110,5 +110,61 @@
   "license": "No known restrictions on images made by the U.S. Government; images     copied from other sources may be restricted.    https://www.loc.gov/rr/print/res/114_habs.html",
   "artist": "",
   "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "kw7": {
+  "title": "File:KW-7 ORESTES Teletype Security Device, 1960s to 1980s - National Cryptologic Museum - DSC08017.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:KW-7_ORESTES_Teletype_Security_Device,_1960s_to_1980s_-_National_Cryptologic_Museum_-_DSC08017.JPG",
+  "license": "CC0",
+  "artist": "Daderot",
+  "credit": "Own work"
+ },
+ "weinberger_loc": {
+  "title": "[Secretary of Defense Caspar Weinberger during an interview] / WKL. (1981)",
+  "page": "https://www.loc.gov/item/2026160396/",
+  "license": "No known restrictions on publication. For information see \"U.S. News & World Report Magazine Collection,\" https://hdl.loc.gov/loc.pnp/res.078.usnw",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "scranton_loc": {
+  "title": "Historic Electric City sign, restored in 2008, shines again. Scranton, Pennsylvania (2006-01-01)",
+  "page": "https://www.loc.gov/item/2010646302/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "niagara67": {
+  "title": "File:USS Niagara Falls (AFS-3) underway c1967.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Niagara_Falls_(AFS-3)_underway_c1967.jpg",
+  "license": "Public domain",
+  "artist": "U.S. Navy",
+  "credit": "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing."
+ },
+ "constellation78": {
+  "title": "File:USS Niagara Falls (AFS-3) replenishes USS Constellation (CV-64) and USS Leahy (CG-16) c1978.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Niagara_Falls_(AFS-3)_replenishes_USS_Constellation_(CV-64)_and_USS_Leahy_(CG-16)_c1978.jpeg",
+  "license": "Public domain",
+  "artist": "USN",
+  "credit": "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing."
+ },
+ "enterprise82": {
+  "title": "File:USS Enterprise (CVN-65) after refit 1982.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Enterprise_(CVN-65)_after_refit_1982.jpg",
+  "license": "Public domain",
+  "artist": "USN",
+  "credit": "U.S. Navy photo [1] from the USS Enterprise 1982-1983 cruise book [2]"
+ },
+ "diego": {
+  "title": "File:Diego Garcia (satellite).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Diego_Garcia_(satellite).jpg",
+  "license": "Public domain",
+  "artist": "NASA",
+  "credit": "http://www.oceandots.com/indian/chagos/diego-garcia.php"
+ },
+ "ntc74": {
+  "title": "File:Ntc 1974.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ntc_1974.jpg",
+  "license": "Public domain",
+  "artist": "United States Navy",
+  "credit": "https://www.flickr.com/photos/27667193@N03/42568712615/in/dateposted-public/"
  }
 }

@@ -240,7 +240,7 @@ Agents picked it up after he had gone. Inside were one hundred and twenty-four p
 
 Walker went looking for his side of the exchange, the Soviet package with his payment. He could not find it. Late that night he checked into a motel in Rockville, Maryland.
 
-### 3:30 a.m.
+### The motel
 
 **[49]** [ON SCREEN: Card: '3:30 A.M. · MAY 20, 1985'.]
 

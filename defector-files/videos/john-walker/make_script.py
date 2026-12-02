@@ -179,7 +179,7 @@ _CH = [("A chief warrant officer", "Four men"), ("John Anthony Walker Junior was
        ("In September 1969", "The friend"), ("In 1976 Walker left", "The family business"),
        ("Now the second question", "Why the Navy never noticed"), ("In May 1984, the FBI", "Letters from RUS"),
        ("Barbara Walker had tried", "The call"), ("In May 1985 the surveillance", "Poolesville"),
-       ("At about three thirty", "3:30 a.m."), ("Michael Walker was arrested", "The ring falls"),
+       ("At about three thirty", "The motel"), ("Michael Walker was arrested", "The ring falls"),
        ("What did Moscow get", "What it cost"), ("So what does the file say", "The verdict of the file")]
 for i, (sc, t) in enumerate(B):
     for k, name in _CH:
