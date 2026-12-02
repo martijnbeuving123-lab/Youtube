@@ -1,6 +1,6 @@
 # Production board — The Defector Files
 
-Updated 2026-12-01.
+Updated 2026-12-02.
 
 | Stage | Case | Folder | Status | Waiting on |
 |---|---|---|---|---|
@@ -13,7 +13,9 @@ Updated 2026-12-01.
 | Short (private, for tomorrow 12:00) | Robert Hanssen, Short 1 | `defector-files/videos/robert-hanssen/shorts/` | Short (private, for tomorrow 12:00): https://youtube.com/watch?v=5UZZeXAHHeU | daily check (1 Dec 12:00) |
 | Produced 1 Dec | Klaus Fuchs, the confession that was the whole case (1941–1950) | `defector-files/videos/klaus-fuchs/` | Uploaded PRIVATE via Hermoso 1 Dec: https://youtube.com/watch?v=Tbnw2iphMoA (19:21; captions serving, thumbnail set, AI disclosure Yes, not for kids, no notification). Experiment: D2 #2 person-centred title "The Physicist Who…" | daily check (19:00) |
 | Short (private, for tomorrow 12:00) | Klaus Fuchs, Short 1 | `defector-files/videos/klaus-fuchs/shorts/` | Short (private, for tomorrow 12:00): https://youtube.com/watch?v=z56lNv1VeCs (42 s; hook "MI5 knew he was the atom spy. / They couldn't prove it.") | daily check (2 Dec 12:00) |
-| Next up | Aldrich Ames (check images first via the Wikipedia image-list route, learnings P3) or John Walker ring; Toebbe (D4) retry Thu 3 Dec with DOJ exhibits; Blunt (D3) still needs 8+ images | | | — |
+| Produced 2 Dec | Aldrich Ames, the mole in the CIA's own paperwork (1985–1994) | `defector-files/videos/aldrich-ames/` | Uploaded PRIVATE via Hermoso 2 Dec: https://youtube.com/watch?v=wNM8wPzGJ8Q (18:41; captions serving, thumbnail set, AI disclosure Yes, not for kids, no notification). Experiment: first-30-s **cost-first** opening (judge avg % viewed + views at 48 h / 7 d) | daily check (19:00) |
+| Short (private, for tomorrow 12:00) | Aldrich Ames, Short 1 | `defector-files/videos/aldrich-ames/shorts/` | Short (private, for tomorrow 12:00): https://youtube.com/watch?v=n8iUkPdRWaE (40.5 s; **question** hook "Why did a $60,000 CIA officer pay cash for a $540,000 house?"; experiment vs contradiction hooks, judge views at 48 h) | daily check (3 Dec 12:00) |
+| Next up | John Walker spy ring (check images first: Wikipedia image-list route + LoC) or Toebbe (D4) retry Thu 3 Dec with DOJ exhibits; Blunt (D3) still needs 8+ images. **Hermoso posts: 0 left → from 3 Dec manual upload by the owner (step 8 fallback)** | | | — |
 
 ## Case log (everything looked at, so nothing is repeated)
 
@@ -24,7 +26,7 @@ Image sources: LoC = Library of Congress has full-size public-domain photos (che
 |---|---|---|---|---|---|
 | Julius and Ethel Rosenberg | 1950–1953 | US | Only US civilians executed for Cold War espionage; the brother who recanted | LoC (few full-size) | Candidate (pilot made) |
 | Robert Hanssen | 1979–2001 | US | FBI agent who spied for Moscow for 22 years | Commons (FBI set + affidavit) + LoC | Produced 30 Nov (RDvjdzvJNSQ) |
-| Aldrich Ames | 1985–1994 | US | CIA officer whose betrayal got CIA assets executed | ? | Candidate |
+| Aldrich Ames | 1985–1994 | US | CIA officer whose betrayal got CIA assets executed | Commons (FBI mugshot, drop-site mailbox) + LoC (CIA HQ, embassy) | Produced 2 Dec (wNM8wPzGJ8Q) |
 | Kim Philby and the Cambridge Five | 1934–1963 | UK | MI6 high-flyer who was Moscow's man; defected 1963 | ? | Candidate |
 | Operation Mincemeat | 1943 | UK/Spain | A dead man with fake papers fooled Hitler | ? | Candidate |
 | Juan Pujol García (Garbo) | 1941–1944 | UK/Spain | Double agent whose invented network shielded D-Day | ? | Candidate |
@@ -54,7 +56,7 @@ Image sources: LoC = Library of Congress has full-size public-domain photos (che
 | Bulgarian spy ring for Russia (Orlin Roussev) | 2020–2025 | UK | Six Bulgarians in Britain spying for Moscow | court documents, maps | Candidate (check sentencing is final) |
 | Artem and Anna Dultsev | 2022–2024 | Slovenia | Russian illegals posing as Argentines; children did not know; freed in the 2024 swap | official releases, maps | Candidate |
 
-Hermoso posts: 2 of 10 left after 1 Dec (were 4 of 10 after 30 Nov) (Free plan; the counter does not reset monthly). At 2 posts a day this lasts 2 more days (1 and 2 Dec); from 3 Dec the fallback (manual upload by the owner) applies unless the plan changes.
+Hermoso posts: **0 of 10 left after 2 Dec** (Ames long + Short used the last two). From 3 Dec every upload is the manual fallback unless the owner upgrades. Earlier: 2 of 10 left after 1 Dec (were 4 of 10 after 30 Nov) (Free plan; the counter does not reset monthly). At 2 posts a day this lasts 2 more days (1 and 2 Dec); from 3 Dec the fallback (manual upload by the owner) applies unless the plan changes.
 
 Notes 29 Nov: LoC answered 503/520 much of the run; Commons downloads work via `COMMONS_API=https://en.wikipedia.org/w/api.php` but are rate-limited (429, slow); start them first. `hermoso_stage.py` now prints a commit-pinned URL (the branch URL is CDN-cached and served the long video again for the Short).
 

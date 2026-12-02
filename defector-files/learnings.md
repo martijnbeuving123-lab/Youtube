@@ -74,6 +74,23 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   descriptions. Fix: `grep -c "[<>]" description.txt` must be 0 before post_to_youtube.
 - P8 (1 Dec): pasting a 22 KB SRT inline is slow; upload it with `upload_file getUploadUrl` + curl and
   pass `url` to manage_youtube_caption (worked first time).
+- P9 (2 Dec): from this cloud the official Ames sources (Senate report PDF, DOJ OIG, FBI.gov,
+  govinfo, globalsecurity, fas.org) were blocked (403/DNS); only Wikipedia and the CIA reading room
+  HTML answered. Fix: for US cases, try the source URLs once with `curl -m 30 -o /dev/null -w
+  "%{http_code}"` and, if blocked, research from the Wikipedia articles that cite those reports
+  (cite the reports in the description, note the limitation in research.md); do not spend more
+  than 5 minutes on blocked hosts.
+- P10 (2 Dec): Commons downloads hit 429 with a 600 s back-off after 3 files (mole-hunt team,
+  Vertefeuille, yearbook never arrived); direct upload.wikimedia.org also 429. Fix: start the
+  Commons job the moment the case is picked, give every Commons-only visual a LoC/card
+  `fallback` in edit.json, and use LoC for the bulk (11 of 14 today).
+- P11 (2 Dec): `basemap` was missing for maps.py after setup. Fix: add `basemap` to the P1 pip
+  line: `python3 -m pip install -q --ignore-installed pillow matplotlib basemap`.
+- P12 (2 Dec): beats > 16 s without a `visual2` (13 of them) were only caught after the voiceover.
+  Fix: give every beat a `visual2` up front unless it is a short card.
+- P13 (2 Dec): Hermoso free posts are now 0 of 10. From 3 Dec: produce as usual and deliver via
+  the step 8 fallback (upload.md + SendUserFile), and start the report with "📤 Handmatig uploaden".
+- Time 2 Dec: 08:24 start → long video private 09:12, Short 09:15 (render ~12 min). Comfortable.
 - Time today: 08:23 start → long video private ~09:09 (render ~20 min, staging ~3 min). Comfortable.
 
 ## Audience
@@ -82,7 +99,9 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
 ## Proposals for the runbook (the weekly review decides)
 - Step 4 of daily-run.md: add the Wikipedia-image-list route (P3) as the first route for Cold War
   cases, before LoC.
-- Step 0: add the Pillow fix (P1) to `tools/setup.sh`.
+- Step 0: add the Pillow fix (P1) and `basemap` (P11) to `tools/setup.sh`.
+- Step 8: Hermoso's free plan is used up (0/10, 2 Dec). Either the owner upgrades Hermoso, or the
+  runbook makes the manual fallback the default route (owner decides).
 
 ## Week scores
 | Week | Videos | Median views 7 d | Median CTR | Median % viewed | Subs gained | Best / worst and why |

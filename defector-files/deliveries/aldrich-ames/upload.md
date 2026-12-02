@@ -19,3 +19,5 @@ Manual fallback (Studio): 1. upload the MP4 → 2. title/description/tags → 3.
 - Category Education · made for kids No · AI disclosure Yes · Private, no schedule.
 
 ## YouTube links
+- Long video: https://youtube.com/watch?v=wNM8wPzGJ8Q (private, uploaded via Hermoso 2026-12-02; captions serving; thumbnail set; AI disclosure Yes; not for kids; no notification)
+- Short: https://youtube.com/watch?v=n8iUkPdRWaE (private, no schedule; the daily check schedules it for 2026-12-03 12:00)
