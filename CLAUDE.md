@@ -13,7 +13,8 @@ media company (full brief: `.claude/youtube/ceo-brief.md`). Since 2026-11-27 Cla
 showing the owner the draft. Since 2026-12-02 (owner's decision) the daily run sets the publish
 time **at upload**: the long video private with `publishAt` today **19:00** Amsterdam, the Short
 tomorrow **12:00** (free in the upload draft); the daily check (`channel/daily-check.md`) only
-verifies, and schedules only a video that was uploaded without a time. The owner does nothing by hand. Apart from that, never set a video to public or unlisted, schedule it, or change anything else on the
+verifies, and schedules only a video that was uploaded without a time. The owner does nothing by hand. The vidIQ balance is never a reason to skip scheduling (owner,
+2026-12-02). Apart from that, never set a video to public or unlisted, schedule it, or change anything else on the
 live channel (metadata edits, comments, social posts) unless the owner explicitly asks in that
 conversation. Exception: the Sunday weekly review's repackaging (see below).
 

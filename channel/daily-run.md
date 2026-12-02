@@ -184,7 +184,9 @@ Owner's decision 2026-12-02: Claude **schedules the long video for 19:00 today a
 12:00 tomorrow at upload time**; the owner does nothing. This replaces "upload as private without a
 publish time" (also where an older task prompt still says the daily check does the scheduling).
 Scheduling at upload is free (0 credits); scheduling afterwards with `vidiq_update_video` costs 5
-credits and is blocked when the balance is under the 550 floor (that is why it failed on 2 Dec).
+credits. Owner's decision 2026-12-02: the vidIQ balance is never a reason to skip scheduling; if the
+upload went out without a time, schedule it straight away with `vidiq_update_video` (privacy
+`private` + `publishAt`), whatever the balance, and read it back.
 - `vidiq_video_upload` with `localFile` (run the command it returns), then the thumbnail via
   `vidiq_upload_image` (a public raw GitHub URL of the pushed thumbnail works; mcp.vidiq.com is
   blocked here), then `vidiq_social_post_draft_create` with `privacyStatus: "private"`,
@@ -193,6 +195,7 @@ credits and is blocked when the balance is under the 550 floor (that is why it f
   summer). If 19:00 is less than 30 minutes away (late run), use the upload time + 30 minutes,
   rounded up to the quarter hour, and say so in the report. Then `vidiq_social_post_publish`, then
   `vidiq_social_post_status` until it shows the video id and `scheduledFor`.
+- Standard from 3 Dec 2026, every day: never leave a finished upload unscheduled.
 - Only schedule if the originality gate passed and the render QA passed (1080p, ~20 min, loudness,
   sampled frames, thumbnail looked at). If something is wrong that you cannot fix, upload as private
   **without** a publish time and put it at the top of the report.

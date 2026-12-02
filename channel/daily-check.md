@@ -28,6 +28,8 @@ channel is connected there (`list_connector_accounts`; Hermoso is free, prefer i
   Never make a video public immediately, never unlisted, never schedule any other video or time,
   never delete anything. If it is already past 18:55 Amsterdam time, do not schedule; report it.
 - vidIQ: at most 30 credits per day, and never below a balance of 550. Never buy anything.
+  **Exception (owner's decision 2026-12-02): scheduling and reading back today's video and Short is
+  always allowed, whatever the balance** ("het saldo is geen probleem, gewoon doen").
 - Only reply to comments; never delete, hide, hold, like-bomb or report them, never post to the
   community tab.
 
