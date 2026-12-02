@@ -1,6 +1,6 @@
 # Production board
 
-Updated 2026-12-01.
+Updated 2026-12-02.
 
 | Stage | Case | Folder | Status | Waiting on |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@ Updated 2026-12-01.
 | Uploaded (private) | Frederick Seddon, 1912: Willcox's arsenic arithmetic (Marsh mirrors) | `videos/seddon/` | On YouTube as private: https://www.youtube.com/watch?v=45-fUgJWkU8 (uploaded 29 Nov ~11:05 via vidIQ; no publish time). Set at upload: privacy private, category 27 (Education), custom thumbnail, tags, description with chapters/sources/credits ('Narration is AI-generated' in the description). **NOT settable via the vidIQ upload: AI disclosure (altered/synthetic), made for kids, captions** — the upload tool has no fields for them; captions in `deliveries/seddon/captions.srt` | Daily check: set AI disclosure Yes, not made for kids, captions if its tools allow, then schedule 19:00 |
 | Uploaded (private) | Mary Pearcey, 1890: "the blood of a mammal" — blood before any test could prove it human | `videos/pearcey/` | On YouTube as private: https://www.youtube.com/watch?v=MGtmCx-sAgs (uploaded 30 Nov ~10:50 via vidIQ; no publish time). Set at upload: privacy private, category 27 (Education), custom thumbnail, tags, description with chapters/sources/credits ('Narration is AI-generated' in the description). **NOT settable via the vidIQ upload: AI disclosure (altered/synthetic), made for kids, captions** — the upload tool has no fields for them; captions in `deliveries/pearcey/captions.srt` | Daily check: set AI disclosure Yes, not made for kids, captions if its tools allow, then schedule 19:00 |
 | Uploaded (private) | Dr Thomas Neill Cream, 1892: the letters that hanged him | `videos/cream/` | On YouTube as private: https://www.youtube.com/watch?v=QRmej7muRTo (uploaded 1 Dec ~10:50 via vidIQ; no publish time). Set at upload: privacy private, category 27 (Education), custom thumbnail, tags, description with chapters/sources/credits ('Narration is AI-generated' in the description). **NOT settable via the vidIQ upload: AI disclosure (altered/synthetic), made for kids, captions** — the upload tool has no fields for them; captions in `deliveries/cream/captions.srt` | Daily check: set AI disclosure Yes, not made for kids, captions if its tools allow, then schedule 19:00 |
-| Next up (daily run 2 Dec) | George Chapman (Severin Klosowski), 1903: antimony; Old Bailey t19030309-318 — decide by selection | — | — | — |
+| In production (daily run 2 Dec) | George Chapman (Severin Klosowski), 1902-03: three certificates, one refused; antimony preserved the bodies | `videos/chapman/` | Script, images, graphics, thumbnail done; voice rendering | Render, upload |
 | Shortlist | See `channel/shortlist-2026-11.md` | | | Owner may reorder |
 
 ## Case log (everything looked at, so nothing is repeated)
