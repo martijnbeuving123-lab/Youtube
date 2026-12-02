@@ -24,6 +24,17 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   (Crippen is 1 day older): weak. Test: keep a concrete object in the first 4 words of the next
   Shorts and compare at 48 h.
 
+- H3 (2026-12-02): **A Short gets its reach in the first ~48 h and then stops.** Evidence (yt-dlp, 1 → 2
+  Dec): Gutteridge Lt6eWgP37zY 76 → 76, Seddon pNbT_5rh3lk 68 → 68, Crippen mqsBx6G3Aa8 35 → 35,
+  Pearcey hLK0oL9dApQ 27 → 28. Not one Short gained more than 1 view in the last 24 h. Consequence: the
+  first-second hook and the title decide everything; judge Shorts at 48 h, not 7 d. n=4, all at
+  channel start (no subscribers): provisional.
+- H2 update (2026-12-02): **weakened.** Pearcey's hook also opens on a concrete object ("Blood on her
+  kitchen ceiling") and has 28 views at 48 h, the lowest of the four. Object-first alone does not
+  explain the Gutteridge/Seddon results; the two best both carry an *irony/contrast* ("two scratches
+  → two men hanged"; "lodger died → he joked over gold"). New wording to test: a hook with a
+  cause→consequence contrast in one line beats a hook that only shows an object or a person.
+
 ## Disproven
 - *(none yet)*
 
@@ -39,7 +50,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | Date | Video | Variable changed | Hypothesis | Judged by | Result |
 |---|---|---|---|---|---|
 | 2026-11-30 | MGtmCx-sAgs Pearcey | outlier-sourced case (P2); thumb type object (P1) | a case that beat a competitor's median pulls more first-week views | views at 7 d vs the week's other long videos | 0 views at ~15 h (not public until 19:00 30 Nov); judge 7 Dec |
-| 2026-11-30 | hLK0oL9dApQ Pearcey Short | P3 statement hook | statement vs question | views at 48 h / 7 d | 27 views on 1 Dec morning; judge 2 Dec (48 h) |
+| 2026-11-30 | hLK0oL9dApQ Pearcey Short | P3 statement hook | statement vs question | views at 48 h / 7 d | **Judged 2 Dec (48 h): 28 views**, vs the other statement Shorts 76 / 68 / 35 at the same age. Lowest so far; statement form alone is no guarantee. Question side: Cream IQVXZcxdq14 2 views at <24 h — compare 3 Dec. |
 | 2026-12-01 | QRmej7muRTo Cream | P1: thumbnail photo = archive **portrait** (face) | portrait vs evidence object on CTR | impressions CTR at 7 d vs Pearcey (object) and the week's others | pending |
 | 2026-12-01 | IQVXZcxdq14 Cream Short | P3: **question** hook (odd day): "What did one letter know that her doctor didn't?" | question hooks vs statement hooks | views at 48 h / 7 d vs Pearcey/Seddon/Gutteridge Shorts | pending |
 
