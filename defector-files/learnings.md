@@ -18,6 +18,16 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
 - H2 (2026-12-01): **A contradiction hook ("ordered to find the mole; he was the mole") is the
   strongest Short hook so far** (5UZZeXAHHeU, 4 views vs 1 for the two others at a later age).
   One data point; test again with Fuchs ("no evidence it could use").
+  Update 2026-12-02: Fuchs Short z56lNv1VeCs (contradiction "MI5 knew… couldn't prove it") 4 views
+  at 20 h, the same as Hanssen's Short at 20 h (4; now 6 at 44 h); the two non-contradiction
+  Shorts are at 1 view at 64 h and 92 h (HlfwwNPFhy4, 2uL5uAAYJ5M). 2 videos agree → still a
+  hypothesis (needs 3). Today's Short tests a question hook against it.
+- H3 (2026-12-02): **Long videos get no first-days traffic whatever the title formula.** All 5
+  long videos 0–1 views at 13–116 h (person-centred RDvjdzvJNSQ 0 at 37 h, Tbnw2iphMoA 0 at 13 h;
+  number + twist 4LnDmApRmXQ 0 at 61 h, fVR22wZ2I4s 1 at 85 h, yXKav7hNTro 1 at 116 h). YouTube
+  Analytics (youtube_video_insights) still returns all zeros for RDvjdzvJNSQ (reporting lag), so
+  impressions/CTR are not available yet. Packaging cannot be judged before the channel gets
+  impressions.
 
 ## Disproven
 - *(none yet)*
@@ -29,14 +39,17 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   views and impressions click-through at 48 h and 7 d, once YouTube returns them.
 - D3 — Anthony Blunt when 8+ usable images are found (still failing 1 Dec).
 - D4 — one recent case (2015+) this week; Toebbe blocked on images (retry Thu 3 Dec).
-- Next free slot (proposal): Short hook style — question hook vs contradiction hook.
+- Short hook style — question hook vs contradiction hook: started 2 Dec (Ames Short).
+- Long-video opening — cost-first: started 2 Dec (Ames).
 
 ### Log
 | Date | Video | Variable changed | Hypothesis | Judged by | Result |
 |---|---|---|---|---|---|
-| 2026-11-30 | RDvjdzvJNSQ Hanssen | Title "The Man Who…" (D2 #1) | Person-centred titles beat number + twist on CTR | CTR + views at 48 h / 7 d vs Pastorius, Duquesne, Abel | 0 views at 13 h; judge 2 Dec (48 h) |
+| 2026-11-30 | RDvjdzvJNSQ Hanssen | Title "The Man Who…" (D2 #1) | Person-centred titles beat number + twist on CTR | CTR + views at 48 h / 7 d vs Pastorius, Duquesne, Abel | 2 Dec (37 h): 0 views vs 0–1 for the number + twist videos at similar ages; no CTR yet (Analytics returns zeros). **Inconclusive** — no impressions to compare; re-judge at 7 d (7 Dec) |
 | 2026-12-01 | Tbnw2iphMoA Fuchs | Title person-centred "The Physicist Who Gave Stalin the Bomb Design in 1945" (D2 #2) | as above | CTR + views at 48 h (3 Dec) / 7 d (8 Dec) vs number + twist titles | pending |
-| 2026-12-01 | z56lNv1VeCs Fuchs Short | (no separate experiment) contradiction hook per H2 | contradiction hooks pull more Short views | views at 48 h vs Hanssen Short (4 at 20 h) | pending |
+| 2026-12-01 | z56lNv1VeCs Fuchs Short | (no separate experiment) contradiction hook per H2 | contradiction hooks pull more Short views | views at 48 h vs Hanssen Short (4 at 20 h) | 4 views at 20 h (= Hanssen at 20 h); judge 3 Dec (48 h) |
+| 2026-12-02 | Ames long | First-30-s structure: **cost first** (dead + dollars in sentences 1–2) | cost-first openings hold more viewers through 0:30 | avg % viewed + views at 48 h / 7 d vs the other long videos | pending (upload 2 Dec) |
+| 2026-12-02 | Ames Short | Short hook style: **question** (vs contradiction, H2) | a question hook pulls as many Short views as a contradiction hook | views at 48 h vs Hanssen (6 at 44 h) / Fuchs Shorts | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (30 Nov, 1 Dec): system Pillow broken. Fix: `python3 -m pip install --ignore-installed pillow
