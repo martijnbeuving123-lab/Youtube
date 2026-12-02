@@ -1,0 +1,6 @@
+{
+ "music": {
+  "file": "music.wav",
+  "source": "tools/music.py key D seed 1205 (generated)"
+ }
+}
