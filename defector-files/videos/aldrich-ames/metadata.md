@@ -36,7 +36,22 @@ evidence problem, Hanssen assignment contradiction, Abel object, Duquesne scene 
 Pastorius landing, Rosenberg pilot date lead; Precinct openings are crime scenes and courtrooms).
 Rule 4: archive photographs (FBI mugshot and drop-site photo, CIA HQ, Soviet embassy 1920 and
 1975, UN HQ, Moscow, Rome, Mexico City, a 1976 polygraph), close-up crops by us, two maps made by
-us, telegram/quote/text cards; every beat over 8 s has a second shot. Rule 5: only the channel
+us, telegram/quote/text cards; every beat over 16 s has a second shot (no single image over ~20 s); Commons portraits of the mole-hunt team, Vertefeuille and the 1958 yearbook could not be fetched (429) and fell back to LoC images without captions. Rule 5: only the channel
 sign-off is fixed. Rule 6: sources below; contested points said as such (motive, Gordievsky, the
 death toll, Bagley's dissent, the year of the breakthrough). Rule 8: Ames has not had his own
 video on the channel (he is mentioned in the Hanssen video, whose angle is the FBI's failures).
+
+## Description
+`description.txt` (chapters, sources, image credits, "Narration is AI-generated.")
+
+## Tags
+aldrich ames, cia mole, cia traitor, kgb spy, cold war spies, mole hunt, sandy grimes, jeanne vertefeuille, robert hanssen, dmitri polyakov, oleg gordievsky, polygraph, cia history, espionage documentary, spy history documentary, declassified, the defector files
+
+## Pinned comment
+The CIA had a colleague's report, a house bought for cash and credit-card bills larger than his salary, and it still took years to put them side by side. Was the Ames case a failure of spycraft, or of bookkeeping? The file is open in the comments.
+
+## Upload settings
+Category Education (27) · made for kids No · altered or synthetic content Yes · language English ·
+privacy PRIVATE (no schedule; the daily check schedules it for 19:00).
+
+Render: 18:41, 1920x1080, -14.8 LUFS. Images: 14 real archive images (LoC 11, Commons 3).

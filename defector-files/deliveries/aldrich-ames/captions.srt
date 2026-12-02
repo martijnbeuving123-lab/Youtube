@@ -1,0 +1,743 @@
+1
+00:00:01,000 --> 00:00:02,622
+Two columns of dates.
+
+2
+00:00:02,622 --> 00:00:10,427
+In the first, the days a CIA officer had lunch with a diplomat from the Soviet embassy in Washington.
+
+3
+00:00:10,427 --> 00:00:15,451
+In the second, the days he paid large sums of cash into his bank.
+
+4
+00:00:15,900 --> 00:00:17,252
+The dates line up.
+
+5
+00:00:17,252 --> 00:00:30,693
+Behind them are at least ten men executed in the Soviet Union, more than a hundred American operations exposed, and about four point six million dollars paid by Moscow to one man.
+
+6
+00:00:31,143 --> 00:00:33,051
+His name was Aldrich Ames.
+
+7
+00:00:33,051 --> 00:00:46,917
+For nine years he was the most damaging spy ever to work inside the Central Intelligence Agency, and for most of those nine years the evidence against him was sitting in ordinary paperwork.
+
+8
+00:00:47,368 --> 00:00:49,258
+A house bought for cash.
+
+9
+00:00:49,258 --> 00:00:50,282
+A new Jaguar.
+
+10
+00:00:50,282 --> 00:00:54,614
+Phone bills of more than five thousand dollars a month.
+
+11
+00:00:54,614 --> 00:00:58,001
+On a salary of about sixty thousand a year.
+
+12
+00:00:58,451 --> 00:01:01,799
+The question in this file is not how he did it.
+
+13
+00:01:01,799 --> 00:01:08,497
+It is why an agency built to read other people's secrets took so long to read its own records.
+
+14
+00:01:08,497 --> 00:01:09,638
+Hold on to that.
+
+15
+00:01:10,087 --> 00:01:12,336
+This is The Defector Files.
+
+16
+00:01:13,986 --> 00:01:21,226
+Aldrich Hazen Ames was born on May twenty-sixth, 1941, in River Falls, Wisconsin.
+
+17
+00:01:21,226 --> 00:01:23,460
+Everyone called him Rick.
+
+18
+00:01:23,460 --> 00:01:34,006
+His father, Carleton, joined the CIA's operations directorate in 1952 and took the family to Burma the following year.
+
+19
+00:01:34,456 --> 00:01:36,987
+The father's career did not go well.
+
+20
+00:01:36,987 --> 00:01:48,168
+According to the record, he received a particularly negative appraisal, in part because of serious drinking, and spent the rest of his service at headquarters.
+
+21
+00:01:48,168 --> 00:01:50,137
+Hold on to that detail, too.
+
+22
+00:01:50,137 --> 00:01:51,403
+It will come back.
+
+23
+00:01:51,852 --> 00:01:54,487
+The son came to the agency young.
+
+24
+00:01:54,487 --> 00:02:07,342
+From 1957, as a high school student, he spent three summers as a low-grade records clerk, in a program that gave temporary jobs to the children of CIA employees.
+
+25
+00:02:07,342 --> 00:02:11,573
+His work was marking classified documents for filing.
+
+26
+00:02:12,024 --> 00:02:15,671
+In 1962 he joined full time, still as a clerk.
+
+27
+00:02:15,671 --> 00:02:26,298
+During his first polygraph examination he admitted a crime: drunk, with a friend, he had taken a delivery boy's bicycle for a joyride.
+
+28
+00:02:26,298 --> 00:02:30,977
+It was not judged serious enough to cost him his clearance.
+
+29
+00:02:31,426 --> 00:02:44,988
+He finished a history degree at George Washington University and was accepted into the Career Trainee Program, despite several alcohol-related brushes with the police.
+
+30
+00:02:44,988 --> 00:02:49,291
+In 1969 he married a fellow officer, Nancy Segebarth.
+
+31
+00:02:49,741 --> 00:02:56,337
+His first field posting was Ankara, in Turkey, targeting Soviet intelligence officers.
+
+32
+00:02:56,337 --> 00:03:06,155
+He had some success, but his evaluation came back only satisfactory, with a line that would follow him: unsuited for field work.
+
+33
+00:03:07,805 --> 00:03:09,562
+New York went better.
+
+34
+00:03:09,562 --> 00:03:28,892
+From 1976 he handled important Soviet sources at the United Nations, among them a nuclear weapons expert named Sergey Fedorenko, and he helped Arkady Shevchenko, a United Nations under-secretary-general, defect to the West in 1978.
+
+35
+00:03:28,892 --> 00:03:31,152
+His ratings were excellent.
+
+36
+00:03:31,603 --> 00:03:34,153
+There were warning signs even then.
+
+37
+00:03:34,153 --> 00:03:40,202
+Once he left a briefcase of classified operational material on the New York subway.
+
+38
+00:03:40,202 --> 00:03:41,733
+The FBI recovered it.
+
+39
+00:03:41,733 --> 00:03:46,908
+Ames later said he received a verbal reprimand, and nothing in writing.
+
+40
+00:03:47,356 --> 00:03:51,218
+In 1981 he was posted to Mexico City, alone.
+
+41
+00:03:51,218 --> 00:03:55,080
+His evaluations there were mediocre at best.
+
+42
+00:03:55,080 --> 00:04:07,981
+In October 1982 he began an affair with María del Rosario Casas Dupuy, the cultural attaché at the Colombian embassy, who was also a CIA informant.
+
+43
+00:04:07,981 --> 00:04:13,072
+He did not report the relationship, as the rules required.
+
+44
+00:04:13,522 --> 00:04:27,969
+And then, in September 1983, the CIA brought him home and put him in one of the most sensitive offices it had: the branch responsible for counterintelligence against the Soviet Union.
+
+45
+00:04:27,969 --> 00:04:34,757
+From there he could see the agency's plans and operations against the KGB and the GRU.
+
+46
+00:04:36,408 --> 00:04:38,125
+His marriage was ending.
+
+47
+00:04:38,125 --> 00:04:44,281
+The settlement committed him to about forty-six thousand dollars in debts and support.
+
+48
+00:04:44,281 --> 00:04:53,014
+Rosario, by the record's account, spent freely, and her calls home to Colombia alone came to thousands of dollars a month.
+
+49
+00:04:53,463 --> 00:04:59,904
+Ames later said that this financial pressure was what first made him think of selling secrets.
+
+50
+00:04:59,904 --> 00:05:04,289
+That is his own explanation, and it is the only one in the file.
+
+51
+00:05:04,289 --> 00:05:07,509
+Whether it is the whole truth, nobody can test.
+
+52
+00:05:07,959 --> 00:05:17,525
+Part of his job was to meet Soviet embassy officials as possible recruits, with the knowledge of the CIA and the FBI.
+
+53
+00:05:17,525 --> 00:05:20,959
+In April 1985 he turned that cover around.
+
+54
+00:05:20,959 --> 00:05:30,688
+He offered the KGB the names of two CIA sources he believed were of little value, and asked for fifty thousand dollars.
+
+55
+00:05:31,139 --> 00:05:32,504
+Moscow paid quickly.
+
+56
+00:05:32,504 --> 00:05:41,451
+Ames would later describe it as a con game to clear his debts, and say that once he had crossed that line he could never step back.
+
+57
+00:05:41,901 --> 00:05:54,271
+Within weeks he gave the KGB something far larger: the identities of more than ten of the most important CIA and FBI sources reporting from inside the Soviet services.
+
+58
+00:05:54,271 --> 00:05:58,345
+His reasoning, in his own words afterwards, was simple.
+
+59
+00:05:58,345 --> 00:06:07,382
+The money would be more than he could ever use, and with those sources gone, no one would be left in Moscow to betray him.
+
+60
+00:06:07,831 --> 00:06:13,280
+The man he met was Sergey Chuvakhin, an official at the Soviet embassy.
+
+61
+00:06:13,280 --> 00:06:19,420
+To the CIA and the FBI, Ames described the lunches as an attempt to recruit him.
+
+62
+00:06:19,420 --> 00:06:25,483
+According to the record, each lunch was worth twenty to fifty thousand dollars.
+
+63
+00:06:27,132 --> 00:06:32,533
+Then Moscow did something that, by the rules of the trade, made no sense.
+
+64
+00:06:32,533 --> 00:06:35,197
+It arrested almost everyone at once.
+
+65
+00:06:35,197 --> 00:06:41,264
+One CIA officer said the Soviets were wrapping up our cases with reckless abandon.
+
+66
+00:06:41,714 --> 00:06:43,384
+Here is the first puzzle.
+
+67
+00:06:43,384 --> 00:06:50,130
+Rolling up every source at the same moment is the surest way to tell your enemy that you have a mole.
+
+68
+00:06:50,130 --> 00:06:59,079
+Ames's own handlers, he later said, apologized to him for it, and told him the decision had been taken at the highest political level.
+
+69
+00:06:59,079 --> 00:07:06,960
+That is his account, but it fits what happened next: the CIA knew, within months, that something had gone badly wrong.
+
+70
+00:07:07,411 --> 00:07:18,069
+Among the names were Valery Martynov and Sergei Motorin, two KGB officers at the Washington embassy who had been working for the FBI.
+
+71
+00:07:18,069 --> 00:07:24,560
+Martynov was ordered home to Moscow on a pretext; Motorin was already back there.
+
+72
+00:07:24,560 --> 00:07:27,365
+Both were arrested, tried and shot.
+
+73
+00:07:27,365 --> 00:07:31,292
+Martynov was executed on May twenty-eighth, 1987.
+
+74
+00:07:31,740 --> 00:07:44,568
+And there was Dmitri Polyakov, a major general of Soviet military intelligence who had helped the Americans for about two decades, asking almost nothing in return.
+
+75
+00:07:44,568 --> 00:07:54,326
+Sandy Grimes, one of the CIA officers who knew his file best, called him the best source American intelligence had ever had.
+
+76
+00:07:54,326 --> 00:07:59,206
+He was arrested in 1986 and executed on March fifteenth, 1988.
+
+77
+00:08:00,855 --> 00:08:03,972
+At first the CIA blamed another traitor.
+
+78
+00:08:03,972 --> 00:08:11,139
+Edward Lee Howard, a former officer who had fled to Moscow in 1985, had betrayed operations.
+
+79
+00:08:11,139 --> 00:08:16,514
+But the agency then lost sources Howard could never have known about.
+
+80
+00:08:16,514 --> 00:08:19,786
+The leaks had to come from somewhere else.
+
+81
+00:08:20,237 --> 00:08:30,076
+There were three possible explanations: the Soviets had bugged the CIA, broken its communications, or recruited someone inside.
+
+82
+00:08:30,076 --> 00:08:33,408
+The agency looked hardest at the first two.
+
+83
+00:08:33,859 --> 00:08:40,588
+This is an inference, not a fact from the file, but it is the one most historians draw.
+
+84
+00:08:40,588 --> 00:08:50,721
+The CIA had torn itself apart in the 1960s and 1970s hunting a mole who was never found, and careers had been wrecked by suspicion.
+
+85
+00:08:50,721 --> 00:08:56,599
+A generation later, the institution was reluctant to suspect its own people.
+
+86
+00:08:56,599 --> 00:09:00,854
+A technical leak was easier to accept than a colleague.
+
+87
+00:09:01,303 --> 00:09:04,137
+The KGB helped that instinct along.
+
+88
+00:09:04,137 --> 00:09:15,228
+In 1986 a Soviet officer told a CIA contact that the mole was at the Warrenton Training Center, a secret communications site in Virginia.
+
+89
+00:09:15,228 --> 00:09:21,380
+Investigators worked through about ninety employees there for almost a year.
+
+90
+00:09:21,380 --> 00:09:25,995
+They found plenty of difficult personalities, and no spy.
+
+91
+00:09:26,445 --> 00:09:29,443
+In 1986 the CIA sent Ames to Rome.
+
+92
+00:09:29,443 --> 00:09:38,084
+His performance there, once again, ranged from mediocre to poor, and his drinking was noted again.
+
+93
+00:09:38,084 --> 00:09:41,259
+He kept meeting his Soviet handlers.
+
+94
+00:09:42,908 --> 00:09:50,705
+Back at headquarters, a small team had been formed late in 1986 to find out what had gone wrong.
+
+95
+00:09:50,705 --> 00:09:52,897
+It was led by Paul Redmond.
+
+96
+00:09:52,897 --> 00:10:00,450
+Its lead investigator was Jeanne Vertefeuille, who had joined the agency as a typist in 1954.
+
+97
+00:10:00,450 --> 00:10:04,997
+With her were Sandy Grimes, Diana Worthen and Dan Payne.
+
+98
+00:10:05,447 --> 00:10:12,694
+Vertefeuille kept the team deliberately small, so that the mole, if there was one, would not hear of it.
+
+99
+00:10:12,694 --> 00:10:13,670
+Ames knew her.
+
+100
+00:10:13,670 --> 00:10:21,264
+At one point, according to the record, he even suggested to the KGB that she was someone who could be framed.
+
+101
+00:10:22,914 --> 00:10:30,321
+Twice while he was spying, in 1986 and 1991, Ames had to take the polygraph.
+
+102
+00:10:30,321 --> 00:10:33,440
+He was terrified the first time.
+
+103
+00:10:33,440 --> 00:10:36,363
+The KGB's advice was to relax.
+
+104
+00:10:36,812 --> 00:10:37,902
+He passed both.
+
+105
+00:10:37,902 --> 00:10:47,202
+The CIA later found that some of his answers had shown signs of deception, and concluded the examiners had been overly friendly.
+
+106
+00:10:47,202 --> 00:10:50,471
+Ames himself said there was no special magic.
+
+107
+00:10:50,471 --> 00:10:55,338
+Confidence, he said, and a friendly relationship with the examiner.
+
+108
+00:10:55,788 --> 00:10:58,587
+A polygraph measures stress, not lies.
+
+109
+00:10:58,587 --> 00:11:03,596
+That is the lesson the case file draws, and it is still argued over.
+
+110
+00:11:03,596 --> 00:11:11,477
+What is not in dispute is that the CIA leaned on it as a safety net, and in this case the net held nothing.
+
+111
+00:11:13,128 --> 00:11:17,079
+The money was the thing that should have caught him.
+
+112
+00:11:17,079 --> 00:11:30,225
+In November 1989 a fellow employee reported that Ames was living far beyond the means of a CIA officer, and that his wife's family in Colombia was not as rich as he claimed.
+
+113
+00:11:30,674 --> 00:11:34,118
+Diana Worthen had known Rosario before the marriage.
+
+114
+00:11:34,118 --> 00:11:42,859
+When the two women talked about curtains for the Ames house, Worthen, who had just paid for her own, asked which room to start with.
+
+115
+00:11:42,859 --> 00:11:50,012
+Rosario laughed and said not to worry about the price; they were going to have the whole house done at once.
+
+116
+00:11:50,461 --> 00:11:57,582
+The house in Arlington, Virginia, had cost five hundred and forty thousand dollars, paid in cash.
+
+117
+00:11:57,582 --> 00:12:04,410
+There was a Jaguar, ninety-nine thousand dollars of remodeling, tailored suits, capped teeth.
+
+118
+00:12:04,410 --> 00:12:10,650
+The minimum monthly payments on his credit cards were larger than his monthly salary.
+
+119
+00:12:11,100 --> 00:12:12,798
+So why did it take years?
+
+120
+00:12:12,798 --> 00:12:15,107
+The record gives ordinary answers.
+
+121
+00:12:15,107 --> 00:12:22,643
+The investigator assigned to look at his finances went on a two-month training course, and nobody replaced him.
+
+122
+00:12:22,643 --> 00:12:27,396
+Another false lead claimed the mole had been born in the Soviet Union.
+
+123
+00:12:27,396 --> 00:12:33,915
+And the story of the wealthy Colombian in-laws was accepted for longer than it should have been.
+
+124
+00:12:34,365 --> 00:12:36,652
+None of this required spycraft.
+
+125
+00:12:36,652 --> 00:12:41,078
+It required someone to compare a salary with a bank account.
+
+126
+00:12:41,078 --> 00:12:43,292
+The evidence was never hidden.
+
+127
+00:12:43,292 --> 00:12:46,021
+It was simply never put side by side.
+
+128
+00:12:47,672 --> 00:12:50,619
+Until Sandy Grimes did exactly that.
+
+129
+00:12:50,619 --> 00:13:06,091
+She took the dates of Ames's lunches with Chuvakhin, which he had dutifully reported himself, and laid them against the dates of large cash deposits into his bank accounts in 1985 and 1986.
+
+130
+00:13:06,541 --> 00:13:07,632
+They matched.
+
+131
+00:13:07,632 --> 00:13:09,311
+Lunch, then deposit.
+
+132
+00:13:09,311 --> 00:13:10,990
+Lunch, then deposit.
+
+133
+00:13:10,990 --> 00:13:20,142
+Grimes, who had worked on Polyakov's case for years, told her colleagues that Ames was a goddamn Russian spy.
+
+134
+00:13:20,142 --> 00:13:28,118
+The team's own accounts date that breakthrough to 1991 or 1992; the sources differ on the year.
+
+135
+00:13:29,768 --> 00:13:33,737
+In March 1993 the FBI opened a full investigation.
+
+136
+00:13:33,737 --> 00:13:38,897
+Agents watched his house, searched his trash and tracked his car.
+
+137
+00:13:38,897 --> 00:13:49,217
+On October thirteenth, 1993, they photographed a horizontal chalk mark on a mailbox at Thirty-Seventh and R Streets in Washington.
+
+138
+00:13:49,217 --> 00:13:54,139
+It was Ames's signal to the Russians that he wanted a meeting.
+
+139
+00:13:54,589 --> 00:13:59,766
+The original mailbox is now in the International Spy Museum.
+
+140
+00:13:59,766 --> 00:14:05,030
+From November 1993 he was under almost constant surveillance.
+
+141
+00:14:05,480 --> 00:14:09,691
+Then he was scheduled to travel to Moscow for a conference.
+
+142
+00:14:09,691 --> 00:14:13,190
+The FBI decided it could not risk letting him go.
+
+143
+00:14:14,840 --> 00:14:19,564
+February twenty-first, 1994, was Presidents' Day, a holiday.
+
+144
+00:14:19,564 --> 00:14:20,903
+Ames was at home.
+
+145
+00:14:20,903 --> 00:14:24,919
+His supervisor called him in for an urgent meeting.
+
+146
+00:14:24,919 --> 00:14:32,086
+Shortly after he drove off, his car was stopped in what looked like a routine traffic stop.
+
+147
+00:14:32,535 --> 00:14:40,035
+According to the record, he told the agents they were making a big mistake; they must have the wrong man.
+
+148
+00:14:40,035 --> 00:14:45,962
+Inside the house, an agent told Rosario, in Spanish, that she was under arrest too.
+
+149
+00:14:46,413 --> 00:14:53,804
+On April twenty-eighth, 1994, Ames pleaded guilty in federal court in Alexandria, Virginia.
+
+150
+00:14:53,804 --> 00:14:59,247
+Judge Claude Hilton sentenced him to life in prison without parole.
+
+151
+00:14:59,247 --> 00:15:07,776
+As part of his plea deal, Rosario received five years for tax evasion and conspiracy to commit espionage.
+
+152
+00:15:08,226 --> 00:15:18,758
+In court he admitted he had compromised virtually all Soviet agents of the CIA and other American and foreign services known to him.
+
+153
+00:15:18,758 --> 00:15:26,496
+Because his crimes came before the 1994 federal death penalty law, execution was never an option.
+
+154
+00:15:28,147 --> 00:15:29,795
+How many people died?
+
+155
+00:15:29,795 --> 00:15:37,488
+The usual figure is at least ten sources executed, and more than a hundred operations compromised.
+
+156
+00:15:37,488 --> 00:15:43,219
+The true number may never be known, because some of the names overlapped.
+
+157
+00:15:43,219 --> 00:15:52,326
+In October 1985 an FBI agent named Robert Hanssen, a separate mole working alone, gave the KGB some of the same men.
+
+158
+00:15:52,775 --> 00:16:01,245
+Then there is Oleg Gordievsky, the KGB officer in London who had worked for British intelligence for eleven years.
+
+159
+00:16:01,245 --> 00:16:07,337
+He was recalled to Moscow in May 1985 and later escaped across the Finnish border.
+
+160
+00:16:07,337 --> 00:16:17,590
+Ames was long suspected of betraying him, but by one FBI account he did not name Gordievsky until June thirteenth, weeks after the recall.
+
+161
+00:16:17,590 --> 00:16:20,858
+Who warned Moscow first is still unresolved.
+
+162
+00:16:21,308 --> 00:16:23,402
+And there is a minority view.
+
+163
+00:16:23,402 --> 00:16:33,798
+Tennent Bagley, a senior CIA counterintelligence officer, argued that some of the men Ames betrayed may have been working for the KGB all along.
+
+164
+00:16:33,798 --> 00:16:39,429
+Most historians do not accept that, and the men's executions argue against it.
+
+165
+00:16:39,429 --> 00:16:43,183
+But it is in the record, and it belongs in the file.
+
+166
+00:16:43,634 --> 00:16:46,231
+One more cost came out later.
+
+167
+00:16:46,231 --> 00:16:59,215
+With Ames inside, the KGB was able to run controlled sources that fed the CIA a mix of genuine intelligence and disinformation from 1986 to 1993.
+
+168
+00:16:59,215 --> 00:17:04,230
+Some of that material reached three American presidents.
+
+169
+00:17:04,680 --> 00:17:07,697
+In Washington the anger was considerable.
+
+170
+00:17:07,697 --> 00:17:16,527
+When the CIA director, James Woolsey, decided that no one would be fired or demoted over the case, Congress was furious.
+
+171
+00:17:16,527 --> 00:17:19,912
+Some have clamored for heads to roll, he said.
+
+172
+00:17:19,912 --> 00:17:21,752
+Sorry, that's not my way.
+
+173
+00:17:21,752 --> 00:17:23,739
+He resigned under pressure.
+
+174
+00:17:25,388 --> 00:17:27,299
+So what does the file say?
+
+175
+00:17:27,299 --> 00:17:30,605
+It says Aldrich Ames was not a brilliant spy.
+
+176
+00:17:30,605 --> 00:17:35,086
+He drank, he was careless, and he spent money in plain sight.
+
+177
+00:17:35,086 --> 00:17:42,506
+It says the CIA had the warnings, the forms and the reports, and for years did not put them together.
+
+178
+00:17:42,957 --> 00:17:58,006
+And it says the case was not broken by a defector or a codebreaker, but by a few veteran analysts with long memories, who did the simplest thing in counterintelligence: they compared what a man said with what he spent.
+
+179
+00:17:58,455 --> 00:18:03,183
+Aldrich Ames spent the rest of his life in federal prison.
+
+180
+00:18:03,183 --> 00:18:13,208
+He died at the Federal Correctional Institution in Cumberland, Maryland, on January fifth, 2026, at the age of eighty-four.
+
+181
+00:18:13,208 --> 00:18:16,468
+Sandy Grimes had died the summer before.
+
+182
+00:18:16,468 --> 00:18:19,158
+Jeanne Vertefeuille died in 2012.
+
+183
+00:18:19,607 --> 00:18:27,468
+The men he named, Polyakov, Martynov, Motorin and the others, have no such records of their final years.
+
+184
+00:18:27,468 --> 00:18:30,944
+Their files, on the other side, remain closed.
+
+185
+00:18:31,394 --> 00:18:32,968
+This file is closed.
+
+186
+00:18:32,968 --> 00:18:37,612
+New files are declassified every day on The Defector Files.
