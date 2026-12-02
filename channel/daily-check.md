@@ -31,6 +31,12 @@ channel is connected there (`list_connector_accounts`; Hermoso is free, prefer i
 - Only reply to comments; never delete, hide, hold, like-bomb or report them, never post to the
   community tab.
 
+## A0. Already scheduled at upload (owner's decision 2026-12-02)
+Since 2 Dec the daily run sets `publishAt` itself at upload (long video today 19:00, Short tomorrow
+12:00; `channel/daily-run.md` steps 6b and 8). If the pipeline says "Scheduled … (set at upload)",
+only verify (read-only, if the credit floor allows) and report it; do not schedule again. Use part A
+only for a video that was uploaded without a publish time.
+
 ## A. Readiness check for today's private upload
 For each channel, find today's upload (the newest private video; `channel/pipeline.md` /
 `defector-files/pipeline.md` and `deliveries/<slug>/` / `defector-files/deliveries/<slug>/` say

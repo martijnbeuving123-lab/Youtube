@@ -2,13 +2,15 @@
 
 A scheduled task starts a fresh session every morning (about 09:45 Amsterdam time). That session
 follows this runbook. **Deadline: the video is uploaded to YouTube as private by 17:00 Amsterdam
-time**. The daily check (`channel/daily-check.md`, ~17:40) then schedules it to go public at
-19:00 if it is fully ready (owner's decision, 2026-11-27).
+time**, **scheduled at upload to go public at 19:00 today**; the Short is scheduled at upload for
+**12:00 tomorrow** (owner's decision 2026-12-02; steps 6b and 8). The daily check (~17:40) only
+verifies.
 
 The owner decided on 2026-11-27:
 - one new 20-minute video every day;
 - no script approval in advance: the owner approves by watching the private upload in Studio;
-- Claude uploads as private only. Never public, unlisted or scheduled.
+- Claude uploads as private only. Never public or unlisted. (Since 2026-12-02 the upload itself
+  carries the publish time: long video today 19:00, Short tomorrow 12:00; no other times.)
 
 Read `CLAUDE.md`, `.claude/youtube/ceo-brief.md` and `.claude/youtube/voice.md` first.
 Work on branch `claude/pensive-cerf-dz4nqf` (the branch the scheduled task names), and commit and push after every step so a crashed
@@ -146,12 +148,16 @@ less than 90 minutes to the deadline; the long video always comes first.
    only, full-frame shots that change every 5-10 s, the house fonts and colours.
 4. **Check** 6 sampled frames (hook readable, captions inside the frame, no AI faces) and the
    length (under 60 s).
-5. **Upload as private** without a publish time, with: title = the hook as a sentence +
-   " #Shorts" (under 100 characters); description = one line of context, "Watch the full case:"
-   + the long video's link, image credits, "Narration is AI-generated."; category Education;
-   made for kids No; AI disclosure Yes where the tool allows it. Record the Short's video id in
-   the pipeline as "Short (private, for tomorrow 12:00)".
-   Upload route: Precinct Archive: `vidiq_video_upload` + `vidiq_social_post_draft_create` (YouTube, privacyStatus private, no publishAt) + `vidiq_social_post_publish`, as in step 8.
+5. **Upload scheduled for tomorrow 12:00** (owner's decision 2026-12-02: Claude schedules at upload;
+   the owner does nothing), with: title = the hook as a sentence + " #Shorts" (under 100
+   characters); description = one line of context, "Watch the full case:" + the long video's link,
+   image credits, "Narration is AI-generated."; category Education; made for kids No; AI disclosure
+   Yes where the tool allows it.
+   Upload route: Precinct Archive: `vidiq_video_upload` + `vidiq_social_post_draft_create` (YouTube,
+   `privacyStatus: "private"`, `publishAt` = **tomorrow 12:00 Europe/Amsterdam**:
+   `date -u -d 'TZ="Europe/Amsterdam" 12:00 tomorrow' +%Y-%m-%dT%H:%M:%SZ`) + `vidiq_social_post_publish`,
+   as in step 8. Check `vidiq_social_post_status`: the destination must show that `scheduledFor`.
+   Record the Short's video id in the pipeline as "Short (scheduled <date> 12:00)".
 
 ## 7. Package → `metadata.md` and `out/thumbnail.jpg`
 - 3 titles and 3 thumbnail concepts (scored with `yt-package`'s `title.py`), the winner used.
@@ -173,12 +179,25 @@ less than 90 minutes to the deadline; the long video always comes first.
   Pastorius thumbnail was replaced for this reason).
 - Description, chapters, sources, image credits, tags, pinned comment.
 
-## 8. Upload as private (by 17:00)
+## 8. Upload and schedule for 19:00 (by 17:00)
+Owner's decision 2026-12-02: Claude **schedules the long video for 19:00 today and the Short for
+12:00 tomorrow at upload time**; the owner does nothing. This replaces "upload as private without a
+publish time" (also where an older task prompt still says the daily check does the scheduling).
+Scheduling at upload is free (0 credits); scheduling afterwards with `vidiq_update_video` costs 5
+credits and is blocked when the balance is under the 550 floor (that is why it failed on 2 Dec).
 - `vidiq_video_upload` with `localFile` (run the command it returns), then the thumbnail via
   `vidiq_upload_image` (a public raw GitHub URL of the pushed thumbnail works; mcp.vidiq.com is
   blocked here), then `vidiq_social_post_draft_create` with `privacyStatus: "private"`,
-  `categoryId: 27`, then `vidiq_social_post_publish`, then `vidiq_social_post_status` until it is
-  completed.
+  `categoryId: 27` and `publishAt` = **today 19:00 Europe/Amsterdam**
+  (`date -u -d 'TZ="Europe/Amsterdam" 19:00 today' +%Y-%m-%dT%H:%M:%SZ`; 18:00Z in winter, 17:00Z in
+  summer). If 19:00 is less than 30 minutes away (late run), use the upload time + 30 minutes,
+  rounded up to the quarter hour, and say so in the report. Then `vidiq_social_post_publish`, then
+  `vidiq_social_post_status` until it shows the video id and `scheduledFor`.
+- Only schedule if the originality gate passed and the render QA passed (1080p, ~20 min, loudness,
+  sampled frames, thumbnail looked at). If something is wrong that you cannot fix, upload as private
+  **without** a publish time and put it at the top of the report.
+- Never public or unlisted immediately; never any other time.
+- Record in `channel/pipeline.md`: "Scheduled <date> 19:00 (set at upload)".
 - Push `out/captions.srt` and the thumbnail to `deliveries/<slug>/` so the owner can add the captions.
 
 ## 9. Report

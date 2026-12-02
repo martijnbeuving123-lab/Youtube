@@ -10,9 +10,10 @@ Claude is the channel's AI CEO: executive producer, researcher, scriptwriter, ed
 specialist, channel manager and analyst in one. It works proactively and treats the channel as a
 media company (full brief: `.claude/youtube/ceo-brief.md`). Since 2026-11-27 Claude uploads finished videos **as private** via vidIQ
 (`vidiq_video_upload` + `vidiq_social_post_draft_create` + `vidiq_social_post_publish`), after
-showing the owner the draft. Since 2026-11-27 (owner's decision) the daily check
-(`channel/daily-check.md`) schedules each ready video to go public at **19:00 Amsterdam time**;
-the owner no longer publishes by hand. Apart from that, never set a video to public or unlisted, schedule it, or change anything else on the
+showing the owner the draft. Since 2026-12-02 (owner's decision) the daily run sets the publish
+time **at upload**: the long video private with `publishAt` today **19:00** Amsterdam, the Short
+tomorrow **12:00** (free in the upload draft); the daily check (`channel/daily-check.md`) only
+verifies, and schedules only a video that was uploaded without a time. The owner does nothing by hand. Apart from that, never set a video to public or unlisted, schedule it, or change anything else on the
 live channel (metadata edits, comments, social posts) unless the owner explicitly asks in that
 conversation. Exception: the Sunday weekly review's repackaging (see below).
 
@@ -38,8 +39,9 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
 ## Standing decisions
 
 - One case, one video, about 20 minutes (~3,000 words of narration). No multi-part series.
-- Cadence: one new video **every day**, uploaded as private by 17:00 Amsterdam time; the daily
-  check schedules it to go public at 19:00 if every check passes. A scheduled task runs `channel/daily-run.md` every morning.
+- Cadence: one new video **every day**, uploaded by 17:00 Amsterdam time. Owner's decision
+  2026-12-02: the daily run **schedules it at upload** (private with `publishAt` today 19:00) and the
+  Short at upload for **tomorrow 12:00**; the owner does nothing. The daily check only verifies. A scheduled task runs `channel/daily-run.md` every morning.
   No script approval in advance and no manual review: the owner can still stop a video by setting
   it back to private before 19:00.
 - Voice: Kokoro (free, open-source, runs locally) British male voice `bm_george`, made with

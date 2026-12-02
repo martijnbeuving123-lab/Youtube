@@ -94,6 +94,11 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P12 (2 Dec): thumbnail.py crops a wide document strip to the tall right-hand panel, so a text page zooms
   into fragments (Taylor's antimony title page showed "Ann Palmer", another case). Fix: for 'object'
   thumbnails pick a tall image with a single readable object/label (today: Barlet's ANTIMOINE woodcut).
+- P13 (2 Dec, evening): scheduling afterwards failed. The balance fell to 440 (owner's own vidIQ
+  mobile use, 111 credits), under the 550 floor, so the daily check could not run `vidiq_update_video`
+  (5 credits); and by 20:25 both Chapman videos were already public, so a publish time was refused
+  (failed calls were refunded). Owner's decision 2026-12-02: set `publishAt` in the upload draft
+  itself (0 credits): long video today 19:00, Short tomorrow 12:00. Runbooks updated.
 - Time 2 Dec: 09:48 start → long video private ~10:40 → Short private ~10:45. Comfortable (script delegated to a subagent while images were gathered).
 - Time 1 Dec: 09:48 start → long video private ~10:50 → Short private ~10:55 (render ~20 min). Comfortable.
 
