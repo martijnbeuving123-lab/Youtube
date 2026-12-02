@@ -134,6 +134,8 @@ def contested(name, big, small, src):
         centered(d, 400 + i * 110, ln, font(SERIF_B, 90), INK)
     centered(d, 700, small, font(SERIF_I, 46), DIM)
     centered(d, 900, src, font(SERIF_I, 30), DIM)
+    save(img, name)
+
 
 def doc(name, head, rows, foot, hi=()):
     """Typed reconstruction of a record entry (not a facsimile)."""
