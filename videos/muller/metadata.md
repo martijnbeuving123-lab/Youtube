@@ -39,24 +39,9 @@ SOURCES
 - Wikipedia, "Regulation of Railways Act 1868": https://en.wikipedia.org/wiki/Regulation_of_Railways_Act_1868
 
 IMAGES
-- Mr Serjeant Ballantine — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- Sir R. P. Collier, Solicitor-General — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- "Leading Dates in the Müller Case" — "Trial of Franz Müller" (Notable English Trials, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- Introduction page quoting Müller's letter from the Victoria — "Trial of Franz Müller" (Notable English Trials, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- "The Sentence" page — "Trial of Franz Müller" (Notable English Trials, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- "The Trial" title page (Central Criminal Court, 27 October 1864) — "Trial of Franz Müller" (Notable English Trials, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- The temporary gallows in the Old Bailey, north of Newgate. Engraving with etching., Wellcome Collection (Public domain): https://wellcomecollection.org/works/butha6qw/images?id=gr486m93
-- Mr Hardinge Giffard — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- Mr James Hannen — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- Hat makers: interior view, various implements used in the making of hats. Engraving. (1750), Wellcome Collection (Public domain): https://wellcomecollection.org/works/vkbn2tjy/images?id=j4btnzmm
-- Franz Müller, full face (by permission of Madame Tussaud & Sons) — plate in "Trial of Franz Müller" (1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- A "Müller" hat — sketch and note by Harry Furniss, plate in "Trial of Franz Müller" (1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- Franz Müller, from a photograph taken by the New York Police — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- Franz Müller, profile (by permission of Madame Tussaud & Sons) — plate in "Trial of Franz Müller" (1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- Newgate Prison, London: visitors talking to prisoners through a grill. Wood engraving by W.B. Gardner, 1873, after M. Fitzgerald. ([1873]), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rh85ebu2/images?id=jpk92wwx
-- Newgate Prison, London: male prisoners taking exercise by walking around the prison yard. Wood engraving after M. Fitzgerald, 1873. (1873), Wellcome Collection (Public domain): https://wellcomecollection.org/works/ywqse52s/images?id=c9bxxm9f
-- Mr Serjeant Parry — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
-- Lord Chief Baron Pollock (photograph by Maull & Fox, London) — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- Trial of Franz Müller (Notable English Trials, ed. H. B. Irving, 1911), plates and pages, public domain, via Internet Archive: https://archive.org/details/trialoffranzmull00mulliala — Franz Müller (New York police photograph; Madame Tussaud & Sons, profile and full face); "A Müller hat", sketch by Harry Furniss; Lord Chief Baron Pollock; Sir R. P. Collier; Mr Serjeant Ballantine; Mr James Hannen; Mr Hardinge Giffard; Mr Serjeant Parry; trial, dates, letter and sentence pages
+- Wellcome Collection (public domain), https://wellcomecollection.org: Newgate Prison, the exercise yard; Newgate Prison, visitors at the grille; the temporary gallows in the Old Bailey, north of Newgate; hat makers at work
+Full image list with links: credits.md in the production files.
 Maps, timelines, document and quote cards are our own; the search list, exchange, pawn tickets and box contents are reconstructions from the trial record, not facsimiles. Period images that are not of the actual people or places are labelled as such.
 Music: original instrumental score.
 Narration is AI-generated.
