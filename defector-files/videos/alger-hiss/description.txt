@@ -21,7 +21,9 @@ SOURCES
 - Wikipedia overviews (as a map to the sources): https://en.wikipedia.org/wiki/Alger_Hiss , https://en.wikipedia.org/wiki/Whittaker_Chambers and https://en.wikipedia.org/wiki/Pumpkin_Papers
 
 IMAGES (crops, annotations, diagrams and maps are ours)
-IMAGE_CREDITS_HERE
+- Library of Congress, Prints & Photographs Division (no known restrictions; https://www.loc.gov/item/ + id): Whittaker Chambers, 1948, New York World-Telegram & Sun, Fred Palumbo (95512199); the House Committee on Un-American Activities, 1938 and 1939, Rep. Karl Mundt, 1940, Harry D. White, 1939, Assistant Secretary of State Francis B. Sayre, 1939, and Felix Frankfurter's 1939 Senate hearing, Harris & Ewing (2016874551, 2016873937, 2016877155, 2016875715, 2016875063, 2016874777); the State, War and Navy Building, 1906 stereograph, our crop (2017648860); Yalta, 1945, US Army Signal Corps (95501122, 96522032); Foley Square courthouses, 1954, Anthony Angel collection (2020636114); Eastman Kodak Park, Rochester, Detroit Publishing Co. (2016814737)
+- Wikimedia Commons, public domain: the Pumpkin Papers film canisters, National Archives (NAID 7797870); Alger Hiss testifying, 1948 (NEA), with our crop; Hiss with Stettinius at Yalta, 1945, National Archives (197289); Alger Hiss, Johns Hopkins yearbook 1926, our crop; Whittaker Chambers, 1948, Fred Palumbo, New York World-Telegram & Sun; Adolf A. Berle, Walter Albertin, New York World-Telegram & Sun; the FBI's Hiss chart, 1948, FBI; Meredith Gardner with cryptanalysts, NSA; Nixon 1946 campaign poster
+- Wikimedia Commons, licensed: Venona message 1822, photographed by ArnoldReinhold (CC BY-SA 4.0), with our crop; Whittaker Chambers Farm, Westminster, Maryland, Jerrye & Roy Klotz MD (CC BY-SA 4.0); Congressman Richard Nixon, Yorba Linda, about 1950, Orange County Archives (CC BY 2.0); Alger Hiss, 1965, Los Angeles Times photographic archive, UCLA (CC BY 4.0)
 Maps, diagrams and text cards: made for this video. Quotations on cards are from the sources above.
 
 Music: original instrumental score. Narration is AI-generated.

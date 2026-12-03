@@ -34,7 +34,7 @@ E = {
 "27": (C+"athome.png", "still", None, {"visual2": I+"x_state.jpg", "motion2": "out"}),
 "28": (C+"lied.png", "still", None, {"visual2": I+"chambers.jpg", "motion2": "in"}),
 "29": (C+"diag_dates.png", "still", None, {"visual2": C+"dates.png", "motion2": "still"}),
-"30": (I+"chambers_farm.jpg", "in", "VII  ·  The pumpkin — Whittaker Chambers's farm near Westminster, Maryland (HABS)", dict(P, fallback=I+"westminster_store.jpg", visual2=C+"map_evidence.png", motion2="in")),
+"30": (I+"chambers_farm.jpg", "in", "VII  ·  The pumpkin — Pipe Creek Farm, Chambers's farm near Westminster, Maryland (J. & R. Klotz, CC BY-SA 4.0)", dict(P, fallback=I+"westminster_store.jpg", visual2=C+"map_evidence.png", motion2="in")),
 "31": (C+"patch.png", "still", None, {"visual2": I+"canisters1.jpg", "motion2": "in"}),
 "32": (C+"afterdark.png", "still", None, {"visual2": I+"canisters2.jpg", "motion2": "in"}),
 "33": (I+"knap_nixon.jpg", "in", "Richard Nixon with the pumpkin-papers microfilm, 1950 (with journalist Ted Knap)", {"fallback": I+"canisters2.jpg", "visual2": I+"nixon_1950.jpg", "motion2": "in", "fallback2": I+"canisters1.jpg"}),

@@ -20,13 +20,16 @@
    "visual": "assets/img/canisters1.jpg",
    "motion": "in",
    "caption": "The pumpkin papers film canisters (National Archives)",
-   "visual2": "assets/img/westminster_store.jpg",
+   "visual2": "assets/img/chambers_farm.jpg",
    "motion2": "left"
   },
   {
    "id": "04",
-   "visual": "assets/img/foley_1954.jpg",
-   "motion": "in"
+   "visual": "assets/img/hiss_grandjury.jpg",
+   "motion": "in",
+   "caption": "Alger Hiss testifying, 1948",
+   "visual2": "assets/img/foley_1954.jpg",
+   "motion2": "in"
   },
   {
    "id": "05",
@@ -42,9 +45,9 @@
   },
   {
    "id": "07",
-   "visual": "assets/cards/map_case.png",
-   "motion": "still",
-   "caption": "II  ·  Two men",
+   "visual": "assets/img/x_yearbook.jpg",
+   "motion": "in",
+   "caption": "II  ·  Two men — Alger Hiss, Johns Hopkins yearbook, 1926",
    "pause_before": 1.2,
    "visual2": "assets/img/frankfurter_1939.jpg",
    "motion2": "left"
@@ -59,9 +62,9 @@
   },
   {
    "id": "09",
-   "visual": "assets/img/yalta_staff.jpg",
+   "visual": "assets/img/hiss_stettinius.jpg",
    "motion": "in",
-   "caption": "Yalta, February 1945: Secretary of State Stettinius with US commanders (Library of Congress)",
+   "caption": "Hiss (front row, second from left) with Secretary of State Stettinius, Yalta, 1945 (National Archives)",
    "visual2": "assets/img/yalta_big3b.jpg",
    "motion2": "in"
   },
@@ -77,7 +80,7 @@
    "id": "11",
    "visual": "assets/cards/courier.png",
    "motion": "still",
-   "visual2": "assets/img/stettinius_fdr.jpg",
+   "visual2": "assets/img/hiss_stettinius.jpg",
    "motion2": "in"
   },
   {
@@ -105,8 +108,9 @@
   },
   {
    "id": "15",
-   "visual": "assets/img/sayre_1939.jpg",
+   "visual": "assets/img/berle.jpg",
    "motion": "in",
+   "caption": "Adolf A. Berle, Assistant Secretary of State",
    "visual2": "assets/img/x_state.jpg",
    "motion2": "left"
   },
@@ -128,22 +132,24 @@
   },
   {
    "id": "18",
-   "visual": "assets/img/dies_hearing.jpg",
-   "motion": "in"
+   "visual": "assets/img/x_hiss_face.jpg",
+   "motion": "in",
+   "caption": "Alger Hiss, 1948",
+   "visual2": "assets/img/dies_hearing.jpg",
+   "motion2": "left"
   },
   {
    "id": "19",
-   "visual": "assets/cards/aug7.png",
-   "motion": "still",
+   "visual": "assets/img/nixon_1950.jpg",
+   "motion": "in",
+   "caption": "Congressman Richard Nixon, about 1950",
    "visual2": "assets/img/mundt_1940.jpg",
    "motion2": "in"
   },
   {
    "id": "20",
    "visual": "assets/cards/aug7.png",
-   "motion": "still",
-   "visual2": "assets/img/hiss_home.jpg",
-   "motion2": "in"
+   "motion": "still"
   },
   {
    "id": "21",
@@ -165,7 +171,7 @@
    "id": "23",
    "visual": "assets/cards/veryeasily.png",
    "motion": "still",
-   "visual2": "assets/img/chambers_bust.jpg",
+   "visual2": "assets/img/x_hiss_face.jpg",
    "motion2": "in"
   },
   {
@@ -214,9 +220,9 @@
   },
   {
    "id": "30",
-   "visual": "assets/img/westminster_store.jpg",
+   "visual": "assets/img/chambers_farm.jpg",
    "motion": "in",
-   "caption": "VII  ·  The pumpkin",
+   "caption": "VII  ·  The pumpkin — Pipe Creek Farm, Chambers's farm near Westminster, Maryland (J. & R. Klotz, CC BY-SA 4.0)",
    "pause_before": 1.2,
    "visual2": "assets/cards/map_evidence.png",
    "motion2": "in"
@@ -239,7 +245,7 @@
    "id": "33",
    "visual": "assets/img/canisters2.jpg",
    "motion": "in",
-   "visual2": "assets/img/canisters1.jpg",
+   "visual2": "assets/img/nixon_1950.jpg",
    "motion2": "in"
   },
   {
@@ -260,8 +266,11 @@
   },
   {
    "id": "36",
-   "visual": "assets/cards/indicted.png",
-   "motion": "still"
+   "visual": "assets/img/hiss_grandjury.jpg",
+   "motion": "in",
+   "caption": "Alger Hiss, 1948",
+   "visual2": "assets/cards/indicted.png",
+   "motion2": "still"
   },
   {
    "id": "37",
@@ -289,15 +298,13 @@
   {
    "id": "40",
    "visual": "assets/cards/woodstock.png",
-   "motion": "still",
-   "visual2": "assets/img/hiss_home.jpg",
-   "motion2": "in"
+   "motion": "still"
   },
   {
    "id": "41",
    "visual": "assets/cards/standards.png",
    "motion": "still",
-   "visual2": "assets/cards/baltimore.png",
+   "visual2": "assets/img/fbi_chart.jpg",
    "motion2": "in"
   },
   {
@@ -310,7 +317,9 @@
   {
    "id": "43",
    "visual": "assets/cards/guilty.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/x_hiss_face.jpg",
+   "motion2": "in"
   },
   {
    "id": "44",
@@ -344,7 +353,7 @@
    "id": "48",
    "visual": "assets/cards/fbidoubt.png",
    "motion": "still",
-   "visual2": "assets/cards/standards.png",
+   "visual2": "assets/img/fbi_chart.jpg",
    "motion2": "in"
   },
   {
@@ -357,9 +366,7 @@
   {
    "id": "50",
    "visual": "assets/cards/whofound.png",
-   "motion": "still",
-   "visual2": "assets/img/hiss_home.jpg",
-   "motion2": "out"
+   "motion": "still"
   },
   {
    "id": "51",
@@ -378,7 +385,9 @@
   {
    "id": "53",
    "visual": "assets/cards/papers.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/nixon_flyer.jpg",
+   "motion2": "in"
   },
   {
    "id": "54",
@@ -389,25 +398,25 @@
   },
   {
    "id": "55",
-   "visual": "assets/cards/ales.png",
-   "motion": "still",
-   "caption": "XII  ·  Ales",
+   "visual": "assets/img/venona_ales.jpg",
+   "motion": "in",
+   "caption": "XII  ·  Ales — Venona message 1822, March 30, 1945 (NSA)",
    "pause_before": 1.2,
-   "visual2": "assets/img/yalta_big3.jpg",
+   "visual2": "assets/img/x_venona.jpg",
    "motion2": "in"
   },
   {
    "id": "56",
    "visual": "assets/cards/ales.png",
    "motion": "still",
-   "visual2": "assets/img/yalta_staff.jpg",
+   "visual2": "assets/img/yalta_big3.jpg",
    "motion2": "in"
   },
   {
    "id": "57",
    "visual": "assets/cards/archives.png",
    "motion": "still",
-   "visual2": "assets/img/stettinius_fdr.jpg",
+   "visual2": "assets/img/gardner.jpg",
    "motion2": "in"
   },
   {
@@ -435,8 +444,10 @@
   },
   {
    "id": "61",
-   "visual": "assets/img/chambers.jpg",
-   "motion": "in"
+   "visual": "assets/img/hiss_1965.jpg",
+   "motion": "in",
+   "visual2": "assets/img/chambers.jpg",
+   "motion2": "out"
   },
   {
    "id": "62",
