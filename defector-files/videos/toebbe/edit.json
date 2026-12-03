@@ -85,7 +85,7 @@
    "visual": "assets/img/vermont20.jpg",
    "motion": "left",
    "caption": "USS Vermont (SSN-792), Virginia class, Groton, Connecticut, 2020 (U.S. Navy)",
-   "visual2": "assets/img/nd_sea.jpg",
+   "visual2": "assets/img/virginia04.jpg",
    "motion2": "in"
   },
   {
@@ -349,8 +349,8 @@
    "id": "47",
    "visual": "assets/img/houston.jpg",
    "motion": "in",
-   "caption": "Adm. William J. Houston, Director, Naval Nuclear Propulsion Program (U.S. Navy)",
-   "visual2": "assets/img/rickover58.jpg",
+   "caption": "William J. Houston, commander of US submarine forces in 2022, Director of Naval Reactors from 2024 (U.S. Navy)",
+   "visual2": "assets/img/rickover55.jpg",
    "motion2": "in"
   },
   {
@@ -406,7 +406,7 @@
    "id": "55",
    "visual": "assets/cards/danger.png",
    "motion": "still",
-   "visual2": "assets/img/vc_build.jpg",
+   "visual2": "assets/img/warner.jpg",
    "motion2": "in"
   },
   {

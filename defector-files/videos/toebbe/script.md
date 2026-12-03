@@ -244,9 +244,9 @@ One thing the search did not find was the money. At the time, the government sai
 
 In February 2022, both pleaded guilty to one count of conspiracy to communicate Restricted Data. Jonathan's deal set his sentence between about twelve and a half and seventeen and a half years. Diana's capped hers at three years.
 
-**[47]** [ON SCREEN: Admiral William J. Houston, Director of Naval Reactors (US Navy).]
+**[47]** [ON SCREEN: William J. Houston, later Admiral and Director of Naval Reactors (US Navy).]
 
-Then came the Navy's voice. Admiral William Houston, the director of Naval Reactors, Toebbe's own program, gave the court a victim impact statement. The judge, Gina Groh of the Northern District of West Virginia, said later that it had weighed heavily with her.
+Then came the Navy's voice. Vice Admiral William Houston, then commander of the Navy's submarine forces, and since 2024 the director of Naval Reactors, gave the court a victim impact statement. The judge, Gina Groh of the Northern District of West Virginia, said later that it had weighed heavily with her.
 
 **[48]** [ON SCREEN: Card: 'AUGUST 16, 2022 · REJECTED'.]
 

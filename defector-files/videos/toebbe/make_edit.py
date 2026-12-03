@@ -50,7 +50,7 @@ E = {
 "44": (C+"defense.png", "still", None, {"visual2": I+"annapolis_aerial.jpg", "motion2": "out"}),
 "45": (C+"notfound.png", "still", None, {"visual2": C+"monero.png", "motion2": "still"}),
 "46": (C+"guilty1.png", "still", "XII  ·  The deal the judge refused", dict(P, visual2=I+"martinsburg.jpg", motion2="in")),
-"47": (I+"houston.jpg", "in", "Adm. William J. Houston, Director, Naval Nuclear Propulsion Program (U.S. Navy)", {"visual2": I+"rickover55.jpg", "motion2": "in", "fallback2": I+"rickover58.jpg"}),
+"47": (I+"houston.jpg", "in", "William J. Houston, commander of US submarine forces in 2022, Director of Naval Reactors from 2024 (U.S. Navy)", {"visual2": I+"rickover55.jpg", "motion2": "in", "fallback2": I+"rickover58.jpg"}),
 "48": (C+"rejected.png", "still", None, {"visual2": I+"houston.jpg", "motion2": "out"}),
 "49": (C+"binding.png", "still", None, {"visual2": C+"guilty1.png", "motion2": "still"}),
 "50": (C+"guilty2.png", "still", None, {}),

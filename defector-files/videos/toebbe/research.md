@@ -17,8 +17,8 @@ not reopen the guilty pleas or the facts admitted in them; the script says the s
 as of the last public record" and does not claim nothing is pending.
 
 People named with care: only Jonathan and Diana Toebbe (defendants, both convicted on their own
-pleas), Judge Gina Groh, Vice Admiral William Houston (Director, Naval Reactors; victim impact
-statement), Diana's lawyer Barry Beck (quoted by the judge's remark to him) and the commentator
+pleas), Judge Gina Groh, Vice Admiral William Houston (commander, Naval Submarine Forces 2021–2023;
+Director, Naval Reactors from January 10, 2024, per navy.mil/USNI; victim impact statement 2022), Diana's lawyer Barry Beck (quoted by the judge's remark to him) and the commentator
 Michael Atkinson (former Intelligence Community Inspector General). Their two children are
 **not** named and nothing is said about them beyond what the court record makes relevant (the
 babysitter on the day of a drop, the children's passports found in the search, as reported). The

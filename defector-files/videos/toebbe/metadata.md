@@ -48,7 +48,7 @@ sworn-statement pair, Ames cost-first ledger, Fuchs evidence problem, Hanssen as
 contradiction, Abel object, Duquesne scene behind glass, Pastorius landing). Rule 4: archive
 photographs (Annapolis, Jefferson County, Harpers Ferry, Franklin Township, Martinsburg,
 Pittsburgh, the Pentagon/Arlington, FBI headquarters, Rickover 1958 and with Carter 1977,
-Skipjack 1959, Shippingport; US Navy photos of four Virginia-class boats and Adm. Houston), three
+Skipjack 1959, Shippingport plan, Rickover 1955; US Navy photos of five Virginia-class boats and Adm. Houston), three
 diagrams made by us (why a reactor matters; who controlled what, twice), two maps made by us
 (the drop regions; home and work), an email-transcript card, quote and text cards; every beat over
 16 s has a second shot. Rule 5: only the channel sign-off is fixed. Rule 6: sources in the
@@ -72,6 +72,12 @@ was not public" and does not claim the case has no open filings. The guilty plea
 final. The complaint PDF on Commons (with the FBI's photos) could not be downloaded (429); its
 page images are wired into edit.json with fallbacks (`cmpl_p1`, `cmpl_p2`) in case a later run
 fetches them.
+
+## Images
+`tools/image_check.py --min 12`: OK, 24 real archive images downloaded and used (Library of
+Congress 16, Wikimedia Commons 8), plus cards, 3 diagrams and 2 maps made by us. Not obtained: the
+complaint PDF's FBI exhibit photos (Commons 429 for 25 minutes); `cmpl_p1`/`cmpl_p2` fall back to
+FBI HQ / the offer card.
 
 ## Description
 `description.txt` (CHAPTERS_HERE placeholder, sources, image credits, "Narration is AI-generated.")

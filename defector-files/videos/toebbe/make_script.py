@@ -146,8 +146,8 @@ B = [
 # --- the deal the judge refused
 ("Card: 'FEBRUARY 2022 · GUILTY'.",
  "In February 2022, both pleaded guilty to one count of conspiracy to communicate Restricted Data. Jonathan's deal set his sentence between about twelve and a half and seventeen and a half years. Diana's capped hers at three years."),
-("Admiral William J. Houston, Director of Naval Reactors (US Navy).",
- "Then came the Navy's voice. Admiral William Houston, the director of Naval Reactors, Toebbe's own program, gave the court a victim impact statement. The judge, Gina Groh of the Northern District of West Virginia, said later that it had weighed heavily with her."),
+("William J. Houston, later Admiral and Director of Naval Reactors (US Navy).",
+ "Then came the Navy's voice. Vice Admiral William Houston, then commander of the Navy's submarine forces, and since 2024 the director of Naval Reactors, gave the court a victim impact statement. The judge, Gina Groh of the Northern District of West Virginia, said later that it had weighed heavily with her."),
 ("Card: 'AUGUST 16, 2022 · REJECTED'.",
  "On August sixteenth, 2022, Judge Groh did something judges rarely do. She rejected both plea agreements. The sentences, she said, were strikingly deficient for crimes this serious, committed, in her words, for selfish and greedy reasons."),
 ("Card: ANALYSIS · 'A BINDING DEAL · ALL OR NOTHING'.",
