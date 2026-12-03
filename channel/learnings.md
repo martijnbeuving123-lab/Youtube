@@ -41,6 +41,12 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   compare impressions CTR per video for the 7 days before and after 2 Dec in the weekly review. Note it
   confounds P1 (object vs face) for this week.
 
+- H5 (2026-12-03): **Question hooks on Shorts underperform statement hooks.** Evidence (yt-dlp 3 Dec): Cream
+  IQVXZcxdq14 (question) 2 views at ~2 days, vs statement Shorts at 48 h: Gutteridge 76, Seddon 68, Crippen 35,
+  Pearcey 28. n=1 question Short: very weak, but a 14× gap. Today (odd day) is the second question test (Müller);
+  if it also stays under ~20 views at 48 h, demote question hooks (P3 → statement only).
+- Long videos (3 Dec): all eight at 0–3 public views (median 1). No signal yet; still nothing to compare at 24h/48h/7d.
+
 ## Disproven
 - *(none yet)*
 
@@ -60,7 +66,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-01 | QRmej7muRTo Cream | P1: thumbnail photo = archive **portrait** (face) | portrait vs evidence object on CTR | impressions CTR at 7 d vs Pearcey (object) and the week's others | pending |
 | 2026-12-02 | ycW3on613xY Chapman | P1: thumbnail photo = evidence **object** (Barlet's ANTIMOINE woodcut) | object vs portrait on CTR | impressions CTR at 7 d vs Cream (face) | pending (judge 9 Dec) |
 | 2026-12-02 | wXdy99f3Z1M Chapman Short | P3: **statement** (even day), written as a cause→consequence contrast: "Five years dead, her face perfect. The poison that killed her kept her." | contrast-statement beats plain object/person statements (H2 update) | views at 48 h vs the earlier Shorts at 48 h (76 / 68 / 35 / 28) | pending (judge 4 Dec) |
-| 2026-12-01 | IQVXZcxdq14 Cream Short | P3: **question** hook (odd day): "What did one letter know that her doctor didn't?" | question hooks vs statement hooks | views at 48 h / 7 d vs Pearcey/Seddon/Gutteridge Shorts | pending |
+| 2026-12-01 | IQVXZcxdq14 Cream Short | P3: **question** hook (odd day): "What did one letter know that her doctor didn't?" | question hooks vs statement hooks | views at 48 h / 7 d vs Pearcey/Seddon/Gutteridge Shorts | **Judged 3 Dec (~48 h): 2 views** vs 28–76 for statement Shorts at 48 h. Question form lost clearly (n=1); see H5. |
+| 2026-12-03 | Müller (long) | P1: thumbnail = archive **portrait** (face; Müller full face, Tussaud plate), poster style | portrait vs object on CTR | impressions CTR at 7 d vs Chapman/Pearcey (object) and Cream (face) | pending (judge 10 Dec) |
+| 2026-12-03 | Müller Short | P3: **question** hook (odd day) | question vs statement (H5) | views at 48 h vs statement Shorts (76/68/35/28) | pending (judge 5 Dec) |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
