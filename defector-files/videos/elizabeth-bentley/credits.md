@@ -1,0 +1,5 @@
+# Image credits
+
+- **bentley_happy**: Elizabeth Bentley is happy to be herself once again / World Telegram photo by C.M. Stieglitz. (1948). Library of Congress, Prints & Photographs Division. No known restrictions on publication for NYWT&S staff photographs. For information see "New York World-Telegram & Sun..." https://hdl.loc.gov/loc.pnp/res.076.nyw. https://www.loc.gov/item/94504251/
+- **bentley_portrait**: [Elizabeth Bentley, head-and-shoulders portrait, turned to the left, full face] / World Telegram photo by C.M. Stieglitz. (1948). Library of Congress, Prints & Photographs Division. No known restrictions on publication for NYWT&S staff photographs. For information see "New York World-Telegram & Sun..." https://hdl.loc.gov/loc.pnp/res.076.nyw. https://www.loc.gov/item/94504253/
+- **chambers_bust**: [Whittaker Chambers, bust portrait, facing right] / World Telegram & Sun photo by Fred Palumbo. (1948). Library of Congress, Prints & Photographs Division. No known restrictions on publication for NYWT&S staff photographs. For information see "New York World-Telegram & Sun..." https://hdl.loc.gov/loc.pnp/res.076.nyw. https://www.loc.gov/item/95512199/
