@@ -1,6 +1,6 @@
 # Production board
 
-Updated 2026-12-02.
+Updated 2026-12-03.
 
 | Stage | Case | Folder | Status | Waiting on |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ Updated 2026-12-02.
 | Uploaded (private) | Mary Pearcey, 1890: "the blood of a mammal" — blood before any test could prove it human | `videos/pearcey/` | On YouTube as private: https://www.youtube.com/watch?v=MGtmCx-sAgs (uploaded 30 Nov ~10:50 via vidIQ; no publish time). Set at upload: privacy private, category 27 (Education), custom thumbnail, tags, description with chapters/sources/credits ('Narration is AI-generated' in the description). **NOT settable via the vidIQ upload: AI disclosure (altered/synthetic), made for kids, captions** — the upload tool has no fields for them; captions in `deliveries/pearcey/captions.srt` | Daily check: set AI disclosure Yes, not made for kids, captions if its tools allow, then schedule 19:00 |
 | Uploaded (private) | Dr Thomas Neill Cream, 1892: the letters that hanged him | `videos/cream/` | On YouTube as private: https://www.youtube.com/watch?v=QRmej7muRTo (uploaded 1 Dec ~10:50 via vidIQ; no publish time). Set at upload: privacy private, category 27 (Education), custom thumbnail, tags, description with chapters/sources/credits ('Narration is AI-generated' in the description). **NOT settable via the vidIQ upload: AI disclosure (altered/synthetic), made for kids, captions** — the upload tool has no fields for them; captions in `deliveries/cream/captions.srt` | Daily check: set AI disclosure Yes, not made for kids, captions if its tools allow, then schedule 19:00 |
 | Uploaded (private) | George Chapman (Severin Klosowski), 1902: three certificates, one refused; antimony preserved the bodies | `videos/chapman/` | Public by the evening of 2 Dec (seen in the public channel list at 20:25; went public without a recorded schedule): https://www.youtube.com/watch?v=ycW3on613xY (uploaded 2 Dec ~10:40 via vidIQ; no publish time). Set at upload: privacy private, category 27 (Education), custom thumbnail, tags, description with chapters/sources/credits ('Narration is AI-generated' in the description). **NOT settable via the vidIQ upload: AI disclosure (altered/synthetic), made for kids, captions** — the upload tool has no fields for them; captions in `deliveries/chapman/captions.srt`. Experiment: P1 thumb type object (antimony woodcut) | Daily check: set AI disclosure Yes, not made for kids, captions if its tools allow, then schedule 19:00 |
-| Next up (daily run 3 Dec) | Decide by selection; prefer a non-poison theme (3 poisonings in 5 days): candidates Road Hill House (Whicher, 1860), Franz Müller (first railway murder, 1864), Alfred Rouse (1931) | — | — | — |
+| In production (3 Dec) | Franz Müller, 1864: Britain's first railway murder — a case built from objects (two hats, a jeweller's box, a watch) | `videos/muller/` | Script, images, cards, maps done; voice-over running; render next. Experiment: P1 thumb face; Short P3 question | Upload private + publishAt 19:00 by 17:00 |
 | Shortlist | See `channel/shortlist-2026-11.md` | | | Owner may reorder |
 
 ## Case log (everything looked at, so nothing is repeated)
@@ -29,7 +29,7 @@ Updated 2026-12-02.
 | Thomas Neill Cream (Lambeth poisoner) | 1891-92 | UK | Poisoner convicted through his own letters; Stevenson's strychnine analysis of an exhumed body | Produced: private https://www.youtube.com/watch?v=QRmej7muRTo (selection `channel/selection/2026-12-01.md`; experiment P1 thumb type: face; Short P3: question hook) |
 | George Chapman (Klosowski) | 1902-03 | UK | Three certificates, the third refused; antimony preserved the bodies | Produced: private https://www.youtube.com/watch?v=ycW3on613xY (selection `channel/selection/2026-12-02.md`; experiment P1 thumb type: object; Short P3: statement hook) |
 | Road Hill House (Constance Kent; Inspector Whicher) | 1860 | UK | Early Scotland Yard detective; confession 1865 | Candidate (for 3 Dec) |
-| Franz Müller (first railway murder) | 1864 | UK | First murder on a British train; chase across the Atlantic | Candidate (for 3 Dec) |
+| Franz Müller (first railway murder) | 1864 | UK | First murder on a British train; chase across the Atlantic | In production 3 Dec (selection `channel/selection/2026-12-03.md`; experiment P1 thumb face; Short P3 question) |
 | Marie Lafarge | 1840 | France | Marsh test for arsenic at trial | Shortlisted |
 | Colin Pitchfork (Narborough murders) | 1988 | UK | First DNA conviction and first DNA exoneration | Produced as an older 3-part short series (22-24 Nov 2026); do not redo |
 | John George Haigh | 1949 | UK | Identification from gallstones and dentures | Parked: heavily covered |
