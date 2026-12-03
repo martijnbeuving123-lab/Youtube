@@ -173,5 +173,47 @@
   "license": "Public domain",
   "artist": "U.S. Federal Bureau of Investigation",
   "credit": "Federal Bureau of Investigation: J. Edgar Hoover, Official and Confidential file #34 (FBI Reading Room, J. Edgar Hoover Building, 935 Pennsylvania Avenue, NW, Washington, DC 20004)"
+ },
+ "hiss_grandjury": {
+  "title": "File:Alger Hiss Testifying Before Grand Jury.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alger_Hiss_Testifying_Before_Grand_Jury.jpg",
+  "license": "Public domain",
+  "artist": "NEA",
+  "credit": "Bettmann Archive/Library of Congress"
+ },
+ "hiss_stettinius": {
+  "title": "File:Stettinius and Alger Hiss - NARA - 197289.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stettinius_and_Alger_Hiss_-_NARA_-_197289.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author or not provided",
+  "credit": "U.S. National Archives and Records Administration"
+ },
+ "nixon_flyer": {
+  "title": "File:Nixonflyer1946.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nixonflyer1946.jpg",
+  "license": "Public domain",
+  "artist": "1946 Richard Nixon congressional campaign",
+  "credit": "At the Richard Nixon Presdential Library and Archive"
+ },
+ "hiss_1965": {
+  "title": "File:Alger Hiss 1965.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alger_Hiss_1965.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Los Angeles Times",
+  "credit": "https://digital.library.ucla.edu/catalog/ark:/21198/zz0002tctn"
+ },
+ "chambers_farm": {
+  "title": "File:WHITTAKER CHAMBERS FARM, WESTMINSTER, CARROLL COUNTY, MD.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WHITTAKER_CHAMBERS_FARM,_WESTMINSTER,_CARROLL_COUNTY,_MD.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "JERRYE &amp; ROY KLOTZ, M.D.",
+  "credit": "Own work"
+ },
+ "gardner": {
+  "title": "File:Meredith Gardner, at far left, working with cryptanalysts.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Meredith_Gardner,_at_far_left,_working_with_cryptanalysts.jpg",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Uploaded from http://www.mbe.doe.gov/me70/manhattan/images/GardnerTeamLarge.jpg"
  }
 }
