@@ -104,11 +104,25 @@
   "artist": "Unknown authorUnknown author or not provided",
   "credit": "U.S. National Archives and Records Administration"
  },
- "un_conf": {
-  "title": "File:UnitedNationsconference.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:UnitedNationsconference.jpg",
-  "license": "Public domain",
-  "artist": "Unknown photographer",
-  "credit": "[1]"
+ "frankfurter_1939": {
+  "title": "Crowd hears Frankfurter before Senate Judiciary Subcommittee. Washington, D.C., Jan. 12. The S.R.O sign was hung out today as Prof. Felix Frankfurter appeared before the Senate Judiciary Subcommittee considering his nomination to the Supreme Court. Frankfurter and his counsel, Dean Acheson, are shown in center of picture, 1/12/39 (1939-01-01)",
+  "page": "https://www.loc.gov/item/2016874777/",
+  "license": "No known restrictions on publication. For more information, see Harris & Ewing Photographs - Rights and Restrictions Information https://www.loc.gov/rr/print/res/140_harr.html",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "kodak_park": {
+  "title": "Eastman Kodak Co., Kodak Park plant, Rochester, N.Y. (1900-01-01)",
+  "page": "https://www.loc.gov/item/2016814737/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "westminster_store": {
+  "title": "[S.O. Grimes general store, Westminster, Md.] (1895-01-01)",
+  "page": "https://www.loc.gov/item/2016812121/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
  }
 }
