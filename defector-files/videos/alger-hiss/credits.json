@@ -159,5 +159,19 @@
   "license": "Public domain",
   "artist": "Johns Hopkins University",
   "credit": "https://jscholarship.library.jhu.edu/items/57e1092e-aa56-4181-a86f-27d0b10805b5"
+ },
+ "hiss_1950": {
+  "title": "File:Alger Hiss (1950).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alger_Hiss_(1950).jpg",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Library of Congress. New York World-Telegram &amp; Sun Collection. http://hdl.loc.gov/loc.pnp/cph.3c30365"
+ },
+ "fbi_chart": {
+  "title": "File:FBI-Hiss-chart.png",
+  "page": "https://commons.wikimedia.org/wiki/File:FBI-Hiss-chart.png",
+  "license": "Public domain",
+  "artist": "U.S. Federal Bureau of Investigation",
+  "credit": "Federal Bureau of Investigation: J. Edgar Hoover, Official and Confidential file #34 (FBI Reading Room, J. Edgar Hoover Building, 935 Pennsylvania Avenue, NW, Washington, DC 20004)"
  }
 }
