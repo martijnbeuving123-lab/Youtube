@@ -10,10 +10,10 @@
  "end_at": 39.6,
  "shots": [
   {"t0": 0, "t1": 8.0, "src": "defector-files/videos/john-walker/assets/img/fbi_hq.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.45]},
-  {"t0": 8.0, "t1": 16.5, "src": "frame:742", "mode": "card", "box": [6, 28, 88, 44], "zoom": [1.0, 1.08]},
+  {"t0": 8.0, "t1": 16.5, "src": "frame:742", "mode": "card", "box": [16, 36, 68, 28], "zoom": [1.0, 1.08]},
   {"t0": 16.5, "t1": 24.5, "src": "defector-files/videos/john-walker/assets/img/fbi2019.jpg", "mode": "fill", "sepia": true, "zoom": [1.25, 1.4], "center": [0.41, 0.6], "to": [0.41, 0.58]},
-  {"t0": 24.5, "t1": 32.0, "src": "frame:757", "mode": "card", "box": [6, 28, 88, 44], "zoom": [1.0, 1.08]},
-  {"t0": 32.0, "t1": 39.6, "src": "frame:770", "mode": "card", "box": [6, 28, 88, 44], "zoom": [1.0, 1.08]}
+  {"t0": 24.5, "t1": 32.0, "src": "frame:757", "mode": "card", "box": [16, 36, 68, 28], "zoom": [1.0, 1.08]},
+  {"t0": 32.0, "t1": 39.6, "src": "frame:770", "mode": "card", "box": [16, 36, 68, 28], "zoom": [1.0, 1.08]}
  ],
  "_note": "Short 1 for the John Walker video: beats 41-43 (the Boston office's doubt, the daughter confirms, the polygraphs). EXPERIMENT (week of 3-9 Dec): Short hook style = QUESTION hook. 5 scored with hookscore.py: 39 'Why did the FBI doubt the ex-wife who reported a Navy spy?' kept (The Question); 38 'How did the Navy miss a spy for seventeen years?'; 38 'What did his daughter tell the FBI about her father?'; 37 'Would the FBI believe an angry ex-wife...'; 35 'Who turned in a Navy spy after seventeen years? His own family.' Second question-hook test after Ames (2 Dec), vs the contradiction hooks of Hanssen/Fuchs (H2)."
 }

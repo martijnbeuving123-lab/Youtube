@@ -47,7 +47,7 @@
    "id": "07",
    "visual": "assets/img/scranton_loc.jpg",
    "motion": "in",
-   "caption": "II  ·  The radioman — Scranton, Pennsylvania: the Electric City sign, restored 2008 (Carol M. Highsmith, Library of Congress)",
+   "caption": "II  ·  The radioman — Scranton, Pennsylvania (Highsmith, Library of Congress)",
    "pause_before": 1.2,
    "fallback": "assets/cards/map_east.png",
    "visual2": "assets/cards/map_east.png",
@@ -71,7 +71,7 @@
    "id": "10",
    "visual": "assets/img/skipjack.jpg",
    "motion": "in",
-   "caption": "Aboard a U.S. nuclear submarine, 1959: USS Skipjack (U.S. News & World Report, Library of Congress)",
+   "caption": "Aboard a U.S. nuclear submarine, USS Skipjack, 1959 (Library of Congress)",
    "visual2": "assets/cards/map_east.png",
    "motion2": "in"
   },
@@ -92,7 +92,7 @@
    "id": "13",
    "visual": "assets/img/emb76.jpg",
    "motion": "in",
-   "caption": "III  ·  The walk-in — the Soviet embassy, 1125 16th Street NW, Washington, 1976 (Library of Congress)",
+   "caption": "III  ·  The walk-in — the Soviet embassy, Washington, 1976 (LoC)",
    "pause_before": 1.2,
    "visual2": "assets/cards/cipher.png",
    "motion2": "still"
@@ -180,7 +180,7 @@
    "id": "24",
    "visual": "assets/img/constellation78.jpg",
    "motion": "left",
-   "caption": "USS Niagara Falls (AFS-3) supplying the carrier USS Constellation, about 1978 (U.S. Navy)",
+   "caption": "USS Niagara Falls supplying USS Constellation, about 1978 (U.S. Navy)",
    "fallback": "assets/cards/map_world.png",
    "visual2": "assets/img/diego.jpg",
    "motion2": "in"
@@ -339,7 +339,7 @@
    "id": "46",
    "visual": "assets/img/poolesville_rd.jpg",
    "motion": "in",
-   "caption": "Kilmain, Whites Ferry Road, near Poolesville, Maryland (Historic American Buildings Survey, Library of Congress)",
+   "caption": "Whites Ferry Road, near Poolesville, Maryland (HABS, Library of Congress)",
    "visual2": "assets/img/poolesville.jpg",
    "motion2": "right"
   },
@@ -416,7 +416,7 @@
    "id": "56",
    "visual": "assets/img/weinberger_loc.jpg",
    "motion": "in",
-   "caption": "XIII  ·  What it cost — Caspar Weinberger, Secretary of Defense, 1981 (U.S. News & World Report, Library of Congress)",
+   "caption": "XIII  ·  What it cost — Caspar Weinberger, 1981 (Library of Congress)",
    "pause_before": 1.2,
    "fallback": "assets/cards/weinberger.png",
    "visual2": "assets/cards/weinberger.png",
