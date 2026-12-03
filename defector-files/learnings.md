@@ -22,6 +22,9 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   at 20 h, the same as Hanssen's Short at 20 h (4; now 6 at 44 h); the two non-contradiction
   Shorts are at 1 view at 64 h and 92 h (HlfwwNPFhy4, 2uL5uAAYJ5M). 2 videos agree → still a
   hypothesis (needs 3). Today's Short tests a question hook against it.
+  Update 2026-12-03 (10:30 UTC): Fuchs Short z56lNv1VeCs 6 views at 47 h, Hanssen Short 5UZZeXAHHeU 7
+  at 95 h; Ames question-hook Short n8iUkPdRWaE 0 views at 23 h (Fuchs and Hanssen had 4 at 20 h).
+  Still 2 supporting videos; the question-hook test leans against it but is judged at 48 h (4 Dec).
 - H3 (2026-12-02): **Long videos get no first-days traffic whatever the title formula.** All 5
   long videos 0–1 views at 13–116 h (person-centred RDvjdzvJNSQ 0 at 37 h, Tbnw2iphMoA 0 at 13 h;
   number + twist 4LnDmApRmXQ 0 at 61 h, fVR22wZ2I4s 1 at 85 h, yXKav7hNTro 1 at 116 h). YouTube
@@ -46,8 +49,8 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
 | Date | Video | Variable changed | Hypothesis | Judged by | Result |
 |---|---|---|---|---|---|
 | 2026-11-30 | RDvjdzvJNSQ Hanssen | Title "The Man Who…" (D2 #1) | Person-centred titles beat number + twist on CTR | CTR + views at 48 h / 7 d vs Pastorius, Duquesne, Abel | 2 Dec (37 h): 0 views vs 0–1 for the number + twist videos at similar ages; no CTR yet (Analytics returns zeros). **Inconclusive** — no impressions to compare; re-judge at 7 d (7 Dec) |
-| 2026-12-01 | Tbnw2iphMoA Fuchs | Title person-centred "The Physicist Who Gave Stalin the Bomb Design in 1945" (D2 #2) | as above | CTR + views at 48 h (3 Dec) / 7 d (8 Dec) vs number + twist titles | pending |
-| 2026-12-01 | z56lNv1VeCs Fuchs Short | (no separate experiment) contradiction hook per H2 | contradiction hooks pull more Short views | views at 48 h vs Hanssen Short (4 at 20 h) | 4 views at 20 h (= Hanssen at 20 h); judge 3 Dec (48 h) |
+| 2026-12-01 | Tbnw2iphMoA Fuchs | Title person-centred "The Physicist Who Gave Stalin the Bomb Design in 1945" (D2 #2) | as above | CTR + views at 48 h (3 Dec) / 7 d (8 Dec) vs number + twist titles | 3 Dec (40 h): 0 views, like every long video since 29 Nov (0–1). **Inconclusive** (H3: no impressions yet); re-judge 8 Dec |
+| 2026-12-01 | z56lNv1VeCs Fuchs Short | (no separate experiment) contradiction hook per H2 | contradiction hooks pull more Short views | views at 48 h vs Hanssen Short (4 at 20 h) | 3 Dec (47 h): 6 views, 1 like vs Hanssen 6 at 44 h. **Supports H2** (2 of 3 needed) |
 | 2026-12-02 | Ames long | First-30-s structure: **cost first** (dead + dollars in sentences 1–2) | cost-first openings hold more viewers through 0:30 | avg % viewed + views at 48 h / 7 d vs the other long videos | pending (upload 2 Dec) |
 | 2026-12-02 | Ames Short | Short hook style: **question** (vs contradiction, H2) | a question hook pulls as many Short views as a contradiction hook | views at 48 h vs Hanssen (6 at 44 h) / Fuchs Shorts | pending |
 
@@ -91,6 +94,11 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
 - P13 (2 Dec): Hermoso free posts are now 0 of 10. From 3 Dec: produce as usual and deliver via
   the step 8 fallback (upload.md + SendUserFile), and start the report with "📤 Handmatig uploaden".
 - Time 2 Dec: 08:24 start → long video private 09:12, Short 09:15 (render ~12 min). Comfortable.
+- P14 (3 Dec): the weekly run of 2 Dec was cut off by a container restart after scripting 4 of 7
+  videos; every render and voiceover (not in git) was lost and nothing reached the owner, so Thu 3
+  Dec's video (Rosenbergs) had no file. Fix: in the weekly run, finish and DELIVER video 1 (render,
+  SendUserFile) before scripting videos 2–7, then deliver each video as soon as it is rendered
+  instead of one package at the end.
 - Time today: 08:23 start → long video private ~09:09 (render ~20 min, staging ~3 min). Comfortable.
 
 ## Audience
