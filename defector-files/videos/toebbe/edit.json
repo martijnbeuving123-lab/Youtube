@@ -1,0 +1,473 @@
+{
+ "music_db": -23,
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/alicebob.png",
+   "motion": "still",
+   "visual2": "assets/img/fbi_hq.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "02",
+   "visual": "assets/cards/alice.png",
+   "motion": "still",
+   "visual2": "assets/img/vc_build.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "03",
+   "visual": "assets/cards/bob.png",
+   "motion": "still",
+   "visual2": "assets/img/fbi_hq.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/nd_sea.jpg",
+   "motion": "in",
+   "caption": "A Virginia-class attack submarine, USS North Dakota, 2014 (U.S. Navy)",
+   "visual2": "assets/cards/map_drops.png",
+   "motion2": "in"
+  },
+  {
+   "id": "05",
+   "visual": "assets/cards/buyer.png",
+   "motion": "still",
+   "visual2": "assets/cards/diag_control.png",
+   "motion2": "still"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/title.png",
+   "motion": "still"
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/annapolis_aerial.jpg",
+   "motion": "in",
+   "caption": "II  ·  The engineer — Annapolis, Maryland (Carol M. Highsmith, Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/img/usna.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "08",
+   "visual": "assets/cards/nr.png",
+   "motion": "still",
+   "visual2": "assets/img/pentagon.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/rickover58.jpg",
+   "motion": "in",
+   "caption": "Hyman G. Rickover, founder of Naval Reactors, 1958 (Library of Congress)",
+   "visual2": "assets/img/shippingport.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/born.png",
+   "motion": "still",
+   "visual2": "assets/img/skipjack_mach.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "11",
+   "visual": "assets/cards/diag_reactor.png",
+   "motion": "still",
+   "visual2": "assets/img/carter_rickover.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/vermont20.jpg",
+   "motion": "left",
+   "caption": "USS Vermont (SSN-792), Virginia class, Groton, Connecticut, 2020 (U.S. Navy)",
+   "visual2": "assets/img/virginia04.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/apr1.png",
+   "motion": "still",
+   "caption": "III  ·  The letter",
+   "pause_before": 1.2,
+   "visual2": "assets/img/pittsburgh.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/hoax.png",
+   "motion": "still",
+   "visual2": "assets/cards/offer.png",
+   "motion2": "in"
+  },
+  {
+   "id": "15",
+   "visual": "assets/cards/offer.png",
+   "motion": "still",
+   "visual2": "assets/img/pittsburgh.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/dec2020.png",
+   "motion": "still",
+   "caption": "IV  ·  The package changes hands",
+   "pause_before": 1.2,
+   "visual2": "assets/img/fbi_hq.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "17",
+   "visual": "assets/cards/why.png",
+   "motion": "still",
+   "visual2": "assets/cards/brazil.png",
+   "motion2": "still"
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/brazil.png",
+   "motion": "still",
+   "visual2": "assets/img/vc_build.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/fbi_hq.jpg",
+   "motion": "in",
+   "caption": "V  ·  Bob — FBI headquarters, Washington (Carol M. Highsmith, Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/alicebob.png",
+   "motion2": "still"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/names.png",
+   "motion": "still",
+   "visual2": "assets/cards/alicebob.png",
+   "motion2": "still"
+  },
+  {
+   "id": "21",
+   "visual": "assets/cards/monero.png",
+   "motion": "still",
+   "visual2": "assets/cards/diag_control.png",
+   "motion2": "still"
+  },
+  {
+   "id": "22",
+   "visual": "assets/cards/letrun.png",
+   "motion": "still",
+   "visual2": "assets/img/fbi_hq.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "23",
+   "visual": "assets/cards/flag.png",
+   "motion": "still",
+   "caption": "VI  ·  The signal",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/map_home.png",
+   "motion2": "in"
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/fbi_hq.jpg",
+   "motion": "left",
+   "visual2": "assets/cards/proves.png",
+   "motion2": "still"
+  },
+  {
+   "id": "25",
+   "visual": "assets/cards/proves.png",
+   "motion": "still",
+   "visual2": "assets/cards/diag_control.png",
+   "motion2": "still"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/goodfaith.png",
+   "motion": "still",
+   "caption": "VII  ·  Half a sandwich",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/map_drops.png",
+   "motion2": "in"
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/jefferson_farm.jpg",
+   "motion": "in",
+   "caption": "Farmland near Shenandoah Junction, Jefferson County, West Virginia (Highsmith, LoC)"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/sandwich.png",
+   "motion": "still",
+   "visual2": "assets/img/jefferson_barn.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/key.png",
+   "motion": "still",
+   "visual2": "assets/img/skipjack_mach.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/vc_build.jpg",
+   "motion": "in",
+   "caption": "A Virginia-class submarine under construction (U.S. Navy)",
+   "visual2": "assets/img/delaware19.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "31",
+   "visual": "assets/cards/sitter.png",
+   "motion": "still",
+   "caption": "VIII  ·  A Band-Aid and a packet of gum",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/map_drops.png",
+   "motion2": "in"
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/franklin_field.jpg",
+   "motion": "in",
+   "caption": "A cornfield in Franklin Township, Pennsylvania (Highsmith, LoC); the drop site itself is not public",
+   "visual2": "assets/cards/bandaid.png",
+   "motion2": "still"
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/gum.png",
+   "motion": "still",
+   "visual2": "assets/cards/map_drops.png",
+   "motion2": "in"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/partner.png",
+   "motion": "still"
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/careful.png",
+   "motion": "still",
+   "caption": "IX  ·  Careful in every way but one",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/alicebob.png",
+   "motion2": "still"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/diag_control.png",
+   "motion": "still",
+   "visual2": "assets/img/jefferson_barn.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/experts.png",
+   "motion": "still",
+   "visual2": "assets/img/franklin_field.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "38",
+   "visual": "assets/cards/engineer.png",
+   "motion": "still",
+   "visual2": "assets/img/nd_sea.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/shenandoah.jpg",
+   "motion": "in",
+   "caption": "X  ·  The last drop — the Shenandoah at Harpers Ferry, Jefferson County, W.Va. (Highsmith, LoC)",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/map_drops.png",
+   "motion2": "in"
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/arrest.png",
+   "motion": "still",
+   "visual2": "assets/img/jefferson_farm.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "41",
+   "visual": "assets/cards/notkgb.png",
+   "motion": "still",
+   "visual2": "assets/img/annapolis_harbor.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/spa_creek.jpg",
+   "motion": "in",
+   "caption": "XI  ·  The house in Annapolis — Spa Creek, Annapolis (Highsmith, LoC)",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/gobag.png",
+   "motion2": "still"
+  },
+  {
+   "id": "43",
+   "visual": "assets/cards/gobag.png",
+   "motion": "still",
+   "visual2": "assets/img/annapolis_harbor.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/defense.png",
+   "motion": "still",
+   "visual2": "assets/img/annapolis_aerial.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/notfound.png",
+   "motion": "still",
+   "visual2": "assets/cards/monero.png",
+   "motion2": "still"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/guilty1.png",
+   "motion": "still",
+   "caption": "XII  ·  The deal the judge refused",
+   "pause_before": 1.2,
+   "visual2": "assets/img/martinsburg.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/houston.jpg",
+   "motion": "in",
+   "caption": "William J. Houston, commander of US submarine forces in 2022, Director of Naval Reactors from 2024 (U.S. Navy)",
+   "visual2": "assets/img/rickover55.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "48",
+   "visual": "assets/cards/rejected.png",
+   "motion": "still",
+   "visual2": "assets/img/houston.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/binding.png",
+   "motion": "still",
+   "visual2": "assets/cards/guilty1.png",
+   "motion2": "still"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/guilty2.png",
+   "motion": "still"
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/martinsburg.jpg",
+   "motion": "in",
+   "caption": "XIII  ·  Two sentences — downtown Martinsburg, West Virginia (Highsmith, LoC)",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/guilty2.png",
+   "motion2": "still"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/s232.png",
+   "motion": "still",
+   "visual2": "assets/img/vermont20.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/s262.png",
+   "motion": "still",
+   "visual2": "assets/img/spa_creek.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/letters.png",
+   "motion": "still",
+   "visual2": "assets/img/martinsburg.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/danger.png",
+   "motion": "still",
+   "visual2": "assets/img/warner.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/whymore.png",
+   "motion": "still",
+   "visual2": "assets/cards/s262.png",
+   "motion2": "still"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/fair.png",
+   "motion": "still",
+   "visual2": "assets/img/houston.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "58",
+   "visual": "assets/cards/verdict.png",
+   "motion": "still",
+   "caption": "XIV  ·  The verdict of the file",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/diag_control_fbi.png",
+   "motion2": "still"
+  },
+  {
+   "id": "59",
+   "visual": "assets/cards/diag_control_fbi.png",
+   "motion": "still",
+   "visual2": "assets/img/rickover58.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "60",
+   "visual": "assets/img/delaware19.jpg",
+   "motion": "out",
+   "caption": "USS Delaware (SSN-791), Virginia class, sea trials, 2019 (U.S. Navy)",
+   "fallback": "assets/img/nd_sea.jpg",
+   "visual2": "assets/img/vermont20.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "61",
+   "visual": "assets/cards/signoff.png",
+   "motion": "still"
+  }
+ ],
+ "chapters": {
+  "01": "Alice and Bob",
+  "07": "The engineer",
+  "13": "The letter",
+  "16": "The package changes hands",
+  "19": "Bob",
+  "23": "The signal",
+  "26": "Half a sandwich",
+  "31": "A Band-Aid and a packet of gum",
+  "35": "Careful in every way but one",
+  "39": "The last drop",
+  "42": "The house in Annapolis",
+  "46": "The deal the judge refused",
+  "51": "Two sentences",
+  "58": "The verdict of the file"
+ }
+}

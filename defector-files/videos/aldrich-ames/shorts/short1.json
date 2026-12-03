@@ -1,0 +1,19 @@
+{
+ "video": "defector-files/videos/aldrich-ames/out/aldrich-ames.mp4",
+ "captions": "defector-files/videos/aldrich-ames/out/captions.srt",
+ "start": 690.4,
+ "end": 730.9,
+ "hook": ["WHY DID A $60,000", "CIA OFFICER"],
+ "hook_red": ["PAY CASH FOR A", "$540,000 HOUSE?"],
+ "end_card": ["HIS LUNCHES", "GAVE HIM", "AWAY..."],
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "end_at": 36.5,
+ "shots": [
+  {"t0": 0, "t1": 8.0, "src": "defector-files/videos/aldrich-ames/assets/img/mugshot.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.4]},
+  {"t0": 8.0, "t1": 16.0, "src": "frame:697", "mode": "card", "box": [8, 25, 84, 50], "zoom": [1.0, 1.08]},
+  {"t0": 16.0, "t1": 23.5, "src": "defector-files/videos/aldrich-ames/assets/img/cia_loc.jpg", "mode": "wide", "zoom": [1.2, 1.4], "pan": [0.2, 0.8]},
+  {"t0": 23.5, "t1": 31.0, "src": "frame:716", "mode": "card", "box": [8, 25, 84, 50], "zoom": [1.0, 1.08]},
+  {"t0": 31.0, "t1": 36.5, "src": "defector-files/videos/aldrich-ames/assets/img/x_mug_face.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.45]}
+ ],
+ "_note": "Short 1 for the Ames video: beats 38-39 (the drapes, the cash house). EXPERIMENT 2 Dec: question hook (5 scored with hookscore.py: 47 'Why did a $60,000 CIA officer pay cash for a $540,000 house?' kept; 43 'How do you catch a CIA mole?...'; 38; 38; 36) vs the contradiction hooks of Hanssen/Fuchs (H2)."
+}

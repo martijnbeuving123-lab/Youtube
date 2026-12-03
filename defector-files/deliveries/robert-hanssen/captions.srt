@@ -1,0 +1,843 @@
+1
+00:00:01,000 --> 00:00:06,765
+The assignment, in 1987, was simple to write down and very hard to do.
+
+2
+00:00:06,765 --> 00:00:14,837
+Somewhere inside the Federal Bureau of Investigation, someone had been selling secrets to the KGB.
+
+3
+00:00:14,837 --> 00:00:15,579
+Find him.
+
+4
+00:00:16,028 --> 00:00:24,034
+The agent given a large part of that job was a quiet, careful analyst in his forties named Robert Philip Hanssen.
+
+5
+00:00:24,034 --> 00:00:25,947
+He was good with computers.
+
+6
+00:00:25,947 --> 00:00:30,693
+He knew the Soviet files better than almost anyone in the building.
+
+7
+00:00:31,143 --> 00:00:34,486
+And he was the man he had been asked to find.
+
+8
+00:00:34,486 --> 00:00:35,897
+He wrote the study.
+
+9
+00:00:35,897 --> 00:00:38,646
+He made sure it did not point at him.
+
+10
+00:00:38,646 --> 00:00:43,697
+Then, according to the FBI's own account, he gave a copy to the KGB.
+
+11
+00:00:44,146 --> 00:00:49,820
+By then he had already handed Moscow the names of men secretly working for America.
+
+12
+00:00:49,820 --> 00:00:51,324
+Two of them were shot.
+
+13
+00:00:51,324 --> 00:01:00,689
+Before he was finished, the Justice Department would call his betrayal possibly the worst intelligence disaster in the country's history.
+
+14
+00:01:01,139 --> 00:01:07,033
+And for years, while the Bureau searched for its mole, it watched the wrong man.
+
+15
+00:01:07,033 --> 00:01:12,265
+An innocent officer of the CIA was followed, tested and nearly charged.
+
+16
+00:01:12,265 --> 00:01:18,085
+The real one went to Mass every morning and drove home to Virginia every night.
+
+17
+00:01:18,536 --> 00:01:25,618
+It ended under a wooden footbridge in a suburban park, on a Sunday evening in February 2001.
+
+18
+00:01:25,618 --> 00:01:31,237
+How it took twenty-two years to get there is the real story in this file.
+
+19
+00:01:31,688 --> 00:01:33,936
+This is The Defector Files.
+
+20
+00:01:35,587 --> 00:01:40,367
+Robert Hanssen was born in Chicago on April eighteenth, 1944.
+
+21
+00:01:40,367 --> 00:01:43,501
+His father was a Chicago police officer.
+
+22
+00:01:43,501 --> 00:01:51,181
+Later accounts, including those of people close to the family, describe a hard, belittling father.
+
+23
+00:01:51,181 --> 00:01:56,353
+That is what they say; the file itself is silent on his childhood.
+
+24
+00:01:56,802 --> 00:02:08,557
+He studied chemistry at Knox College, tried dentistry, switched to business, and earned an MBA in accounting and information systems in 1971.
+
+25
+00:02:08,557 --> 00:02:13,490
+He applied to the National Security Agency to work on codes.
+
+26
+00:02:13,490 --> 00:02:15,051
+He was turned down.
+
+27
+00:02:15,501 --> 00:02:22,721
+Instead he joined the Chicago Police Department, in internal affairs, investigating other officers.
+
+28
+00:02:22,721 --> 00:02:30,087
+His specialty was money: following it, through accounts and ledgers, to the person who was hiding it.
+
+29
+00:02:30,087 --> 00:02:31,253
+Hold on to that.
+
+30
+00:02:31,704 --> 00:02:36,132
+In January 1976 he became a special agent of the FBI.
+
+31
+00:02:36,132 --> 00:02:43,987
+By then he had married Bernadette Wauck, known as Bonnie, and converted to her Catholic faith.
+
+32
+00:02:43,987 --> 00:02:46,411
+They would have six children.
+
+33
+00:02:46,860 --> 00:02:50,067
+In 1978 the Bureau sent him to New York.
+
+34
+00:02:50,067 --> 00:02:59,047
+A year later he moved into counterintelligence, building a database on Soviet intelligence officers in the city.
+
+35
+00:02:59,047 --> 00:03:02,975
+He was, in other words, given a map of the enemy.
+
+36
+00:03:04,627 --> 00:03:15,439
+In 1979, three years after joining the FBI, he walked into the orbit of the GRU, Soviet military intelligence, and offered to sell.
+
+37
+00:03:15,439 --> 00:03:20,072
+He would later tell the FBI that he did it for the money.
+
+38
+00:03:20,072 --> 00:03:22,918
+He never claimed a political cause.
+
+39
+00:03:23,367 --> 00:03:27,990
+The most valuable thing he sold in that first round was a name.
+
+40
+00:03:27,990 --> 00:03:36,942
+Dmitri Polyakov was a general in the GRU who had been secretly working for American intelligence for nearly two decades.
+
+41
+00:03:36,942 --> 00:03:38,629
+Hanssen identified him.
+
+42
+00:03:39,080 --> 00:03:41,607
+Moscow did not act at once.
+
+43
+00:03:41,607 --> 00:03:53,774
+Polyakov was arrested in 1986, after a second American spy, the CIA's Aldrich Ames, also gave him up, and he was executed in 1988.
+
+44
+00:03:53,774 --> 00:03:58,079
+For years the loss was put down to Ames alone.
+
+45
+00:03:58,079 --> 00:04:02,385
+Hanssen's part in it only came out after 2001.
+
+46
+00:04:02,835 --> 00:04:11,715
+Around 1980, according to later accounts from the family, Bonnie Hanssen came across him with papers she did not understand.
+
+47
+00:04:11,715 --> 00:04:18,017
+He told her he had been feeding the Soviets worthless information, and went to a priest.
+
+48
+00:04:18,017 --> 00:04:18,805
+He stopped.
+
+49
+00:04:18,805 --> 00:04:19,665
+For a while.
+
+50
+00:04:19,665 --> 00:04:24,177
+That episode rests on their word; it was never tested in court.
+
+51
+00:04:24,627 --> 00:04:26,086
+So why did he do it?
+
+52
+00:04:26,086 --> 00:04:30,173
+The only motive in the record is the one he gave: money.
+
+53
+00:04:30,173 --> 00:04:38,566
+He was a junior agent on a government salary with a large family in an expensive city, and that is a real pressure.
+
+54
+00:04:39,016 --> 00:04:42,451
+But here the file and the commentators part company.
+
+55
+00:04:42,451 --> 00:04:57,713
+Several writers who studied him, including the journalist David Wise, argue that money was never enough to explain twenty-two years: that he wanted to be the cleverest man in the room, and that fooling both services was the reward.
+
+56
+00:04:57,713 --> 00:05:00,422
+That is an interpretation, not a finding.
+
+57
+00:05:00,422 --> 00:05:02,800
+What the record can show is simpler.
+
+58
+00:05:02,800 --> 00:05:03,989
+He kept the money.
+
+59
+00:05:03,989 --> 00:05:05,179
+And he kept going.
+
+60
+00:05:06,829 --> 00:05:17,787
+In 1981 the FBI brought him to headquarters in Washington, and the family settled in Vienna, Virginia, a quiet suburb across the Potomac.
+
+61
+00:05:17,787 --> 00:05:28,427
+His jobs gave him a view across the Bureau's most secret work: its wiretaps, its electronic surveillance, its files on Soviet agents.
+
+62
+00:05:28,877 --> 00:05:36,852
+On October first, 1985, a letter arrived at the home of a KGB officer in the Washington suburbs.
+
+63
+00:05:36,852 --> 00:05:42,751
+Inside was a second, sealed envelope for the KGB's top man in the city.
+
+64
+00:05:42,751 --> 00:05:45,492
+The writer did not give his name.
+
+65
+00:05:45,492 --> 00:05:48,982
+He asked for one hundred thousand dollars.
+
+66
+00:05:49,432 --> 00:06:01,838
+As proof of what he could deliver, he named three KGB officers who were secretly working for the FBI: Boris Yuzhin, Valery Martynov and Sergei Motorin.
+
+67
+00:06:01,838 --> 00:06:10,219
+It was, according to the FBI affidavit, the opening move of a relationship that would last until 2001.
+
+68
+00:06:10,668 --> 00:06:15,496
+Martynov and Motorin were recalled to Moscow, tried and executed.
+
+69
+00:06:15,496 --> 00:06:20,324
+Yuzhin was sent to prison and released years later in an amnesty.
+
+70
+00:06:20,324 --> 00:06:29,237
+What Hanssen did not know was that Ames, at the CIA, had already given Moscow the same three names a few months earlier.
+
+71
+00:06:29,687 --> 00:06:32,301
+The KGB never learned who he was.
+
+72
+00:06:32,301 --> 00:06:36,577
+He signed himself B, and later Ramon, or Ramon Garcia.
+
+73
+00:06:36,577 --> 00:06:38,636
+He refused to meet anyone.
+
+74
+00:06:38,636 --> 00:06:49,642
+He refused the drop sites the KGB proposed and chose his own: places in the parks of northern Virginia that he could check on the way home.
+
+75
+00:06:50,093 --> 00:06:51,905
+He even set the calendar.
+
+76
+00:06:51,905 --> 00:06:59,518
+Every date in their messages was shifted by six: six added to the month, six to the day, six to the hour.
+
+77
+00:06:59,518 --> 00:07:07,638
+A drop meant for January sixth at one in the afternoon would be written as July twelfth at seven in the evening.
+
+78
+00:07:08,088 --> 00:07:15,946
+One of his favorite sites was a wooden footbridge over a creek in Foxstone Park, a short drive from his house.
+
+79
+00:07:15,946 --> 00:07:18,160
+The code name for it was ELLIS.
+
+80
+00:07:18,160 --> 00:07:21,661
+A package went under the bridge, taped to a beam.
+
+81
+00:07:21,661 --> 00:07:23,947
+Cash came back by another route.
+
+82
+00:07:24,396 --> 00:07:25,679
+And the money came.
+
+83
+00:07:25,679 --> 00:07:40,258
+According to the FBI's affidavit, over the years he received more than six hundred thousand dollars in cash and diamonds, and was told that eight hundred thousand more was waiting for him in a bank account in Moscow.
+
+84
+00:07:40,258 --> 00:07:47,211
+That is where the often-quoted figure of one point four million comes from: paid and promised together.
+
+85
+00:07:48,860 --> 00:07:52,858
+In 1987 the Bureau called him back to Washington.
+
+86
+00:07:52,858 --> 00:08:06,810
+And there it handed him the assignment this file began with: to study every known and suspected penetration of the FBI, to work out how Martynov and Motorin had been lost.
+
+87
+00:08:07,261 --> 00:08:10,828
+In effect, he was asked to look for himself.
+
+88
+00:08:10,828 --> 00:08:12,126
+He did the work.
+
+89
+00:08:12,126 --> 00:08:13,991
+It did not lead to him.
+
+90
+00:08:13,991 --> 00:08:25,829
+And in 1988, according to the FBI, he passed the whole study to the KGB, including the list of Soviets who had offered to help the FBI find moles.
+
+91
+00:08:26,279 --> 00:08:34,232
+In 1989 the FBI began investigating a State Department official, Felix Bloch, on suspicion of spying.
+
+92
+00:08:34,232 --> 00:08:37,775
+Bloch suddenly found the KGB had cut contact.
+
+93
+00:08:37,775 --> 00:08:39,665
+Hanssen had warned them.
+
+94
+00:08:39,665 --> 00:08:44,074
+Bloch lost his job; he was never charged with any crime.
+
+95
+00:08:44,074 --> 00:08:45,728
+Hold on to that case.
+
+96
+00:08:45,728 --> 00:08:50,373
+It is the thread that would, years later, start to unravel.
+
+97
+00:08:50,823 --> 00:09:03,212
+The same year he gave away something the FBI had spent years and a great deal of money on: a tunnel dug beneath the new Soviet embassy in Washington, meant for eavesdropping.
+
+98
+00:09:03,212 --> 00:09:09,477
+A month later, according to the record, fifty-five thousand dollars was waiting for him.
+
+99
+00:09:09,927 --> 00:09:12,926
+Why did nobody look inside the FBI?
+
+100
+00:09:12,926 --> 00:09:18,496
+Part of the answer is that the Bureau already had an explanation.
+
+101
+00:09:18,496 --> 00:09:29,463
+When Aldrich Ames was arrested in 1994, his confession explained most of the disasters of 1985: the lost agents, the executions.
+
+102
+00:09:29,463 --> 00:09:32,890
+It was a relief, and it was mostly true.
+
+103
+00:09:33,341 --> 00:09:35,391
+But two losses did not fit.
+
+104
+00:09:35,391 --> 00:09:39,112
+Ames was stationed in Rome when Bloch was warned.
+
+105
+00:09:39,112 --> 00:09:43,669
+And Ames, a CIA man, had no way to know about an FBI tunnel.
+
+106
+00:09:43,669 --> 00:09:46,631
+Those two cases pointed somewhere else.
+
+107
+00:09:46,631 --> 00:09:57,947
+The Justice Department's Inspector General would later conclude that the FBI had been slow to accept that the somewhere else might be the FBI itself.
+
+108
+00:09:59,596 --> 00:10:02,662
+Meanwhile the warnings were piling up.
+
+109
+00:10:02,662 --> 00:10:18,714
+In 1990, Bonnie Hanssen's brother, Mark Wauck, himself an FBI agent, told a supervisor about a pile of unexplained cash his family had seen in the Hanssen house, and about talk of retiring to Poland.
+
+110
+00:10:18,714 --> 00:10:20,086
+Nothing followed.
+
+111
+00:10:20,535 --> 00:10:35,977
+In 1993, after the Soviet Union had collapsed and he had gone silent for a time, he walked up to a Russian military intelligence officer in a parking garage, gave the name Ramon Garcia, and offered his services.
+
+112
+00:10:35,977 --> 00:10:39,710
+The officer, who did not know the name, drove away.
+
+113
+00:10:39,710 --> 00:10:44,174
+Russia protested to the State Department about a provocation.
+
+114
+00:10:44,174 --> 00:10:46,442
+The FBI's inquiry went nowhere.
+
+115
+00:10:46,893 --> 00:10:58,769
+That same year he broke into a colleague's computer, printed a classified document from it, and carried it to the colleague to show, he said, how insecure the system was.
+
+116
+00:10:58,769 --> 00:11:01,494
+His superiors accepted the explanation.
+
+117
+00:11:01,943 --> 00:11:15,764
+In 1997 a different FBI agent, Earl Pitts, convicted of spying for Moscow, told investigators that he suspected Hanssen, because of that computer episode.
+
+118
+00:11:15,764 --> 00:11:18,187
+Again, no action was taken.
+
+119
+00:11:18,636 --> 00:11:22,652
+Lay those four warnings side by side and they look damning.
+
+120
+00:11:22,652 --> 00:11:25,238
+But they were never laid side by side.
+
+121
+00:11:25,238 --> 00:11:33,880
+Each was handled alone, in a different office, on a different day, and each had an innocent explanation if it was viewed alone.
+
+122
+00:11:33,880 --> 00:11:37,759
+This is our reading of the record, not a finding from it.
+
+123
+00:11:38,211 --> 00:11:42,042
+The Inspector General's review makes the deeper point.
+
+124
+00:11:42,042 --> 00:11:47,363
+In about twenty-five years at the FBI, Hanssen never took a polygraph test.
+
+125
+00:11:47,363 --> 00:11:51,053
+He went through a single background reinvestigation.
+
+126
+00:11:51,053 --> 00:11:59,638
+A man who had once followed money for a living for internal affairs knew exactly how little the Bureau was following his.
+
+127
+00:12:00,087 --> 00:12:02,075
+This is why the case matters.
+
+128
+00:12:02,075 --> 00:12:05,227
+Hanssen was careful, but he was also reckless.
+
+129
+00:12:05,227 --> 00:12:15,028
+In one letter he urged the KGB to copy the management style of Chicago's Mayor Daley, a clue that could have pointed straight at a Chicago man.
+
+130
+00:12:15,028 --> 00:12:18,043
+He walked up to a Russian officer in person.
+
+131
+00:12:18,043 --> 00:12:24,416
+What protected him was less his tradecraft than a system that did not look at its own people.
+
+132
+00:12:26,067 --> 00:12:32,451
+In 1994 the FBI and the CIA set up a joint team to find the second mole.
+
+133
+00:12:32,451 --> 00:12:37,151
+The FBI's code name for the unknown spy was GRAYSUIT.
+
+134
+00:12:37,151 --> 00:12:43,270
+They drew up a list of everyone with access to the compromised cases.
+
+135
+00:12:43,720 --> 00:12:45,927
+The hunt focused on the CIA.
+
+136
+00:12:45,927 --> 00:12:53,970
+By 1998 it had settled on one man: a CIA counterintelligence officer who had worked on the Bloch case.
+
+137
+00:12:53,970 --> 00:12:55,232
+He was innocent.
+
+138
+00:12:55,232 --> 00:13:01,776
+His name is left out of this file deliberately; he was never charged with anything.
+
+139
+00:13:02,226 --> 00:13:03,837
+His house was searched.
+
+140
+00:13:03,837 --> 00:13:05,307
+His phone was tapped.
+
+141
+00:13:05,307 --> 00:13:06,987
+His family was followed.
+
+142
+00:13:06,987 --> 00:13:16,718
+One night, a stranger with a foreign accent came to his door, warned him that the FBI knew he was a spy, and told him to flee the next day.
+
+143
+00:13:16,718 --> 00:13:19,658
+It was a test staged by the investigators.
+
+144
+00:13:19,658 --> 00:13:22,178
+He reported the stranger to the FBI.
+
+145
+00:13:22,178 --> 00:13:28,688
+He was placed on leave anyway, and stayed under suspicion until Hanssen's arrest cleared him.
+
+146
+00:13:29,139 --> 00:13:35,578
+All this time, the man who could have told them they were wrong was a few floors away.
+
+147
+00:13:35,578 --> 00:13:43,441
+In the autumn of 1999, after eight years of silence, Robert Hanssen contacted Russian intelligence again.
+
+148
+00:13:45,091 --> 00:13:49,300
+What broke the case was not a clue found in America.
+
+149
+00:13:49,300 --> 00:13:51,972
+It was a file bought from Russia.
+
+150
+00:13:51,972 --> 00:14:04,278
+In 2000, through a long operation to recruit former Soviet intelligence officers, the FBI obtained the KGB's own file on its unnamed American source, B.
+
+151
+00:14:04,727 --> 00:14:11,907
+The price was reportedly seven million dollars, and the seller has been named in books and news reports.
+
+152
+00:14:11,907 --> 00:14:17,567
+Neither the sum nor the seller has been officially confirmed by the US government.
+
+153
+00:14:17,567 --> 00:14:20,949
+What is in the record is what the file contained.
+
+154
+00:14:21,399 --> 00:14:23,284
+There was no name in it.
+
+155
+00:14:23,284 --> 00:14:32,234
+But there was a recording: a telephone call made on July twenty-first, 1986, between the source and a KGB officer.
+
+156
+00:14:32,234 --> 00:14:38,986
+An FBI agent, Michael Waguespack, listened and knew the voice, but could not place it.
+
+157
+00:14:39,437 --> 00:14:51,418
+In the letters, an analyst spotted a quotation from General George Patton's wartime speech to his troops, in a coarse turn of phrase that a colleague remembered Hanssen using.
+
+158
+00:14:51,418 --> 00:14:53,677
+Waguespack played the tape again.
+
+159
+00:14:53,677 --> 00:14:55,595
+This time he knew the voice.
+
+160
+00:14:56,044 --> 00:14:57,910
+Then the forensic proof.
+
+161
+00:14:57,910 --> 00:15:03,353
+Among the KGB's materials was a plastic bag from one of the old drops.
+
+162
+00:15:03,353 --> 00:15:06,540
+The FBI lab found two fingerprints on it.
+
+163
+00:15:06,540 --> 00:15:08,639
+They were Robert Hanssen's.
+
+164
+00:15:09,091 --> 00:15:11,662
+It is worth being precise about this.
+
+165
+00:15:11,662 --> 00:15:16,249
+The FBI did not find Hanssen by working out the pattern of losses.
+
+166
+00:15:16,249 --> 00:15:20,279
+It found him because someone in Moscow sold it the answer.
+
+167
+00:15:20,279 --> 00:15:24,936
+Investigators' persistence in recruiting that source was real work.
+
+168
+00:15:24,936 --> 00:15:30,774
+But the file is clear that, without it, the hunt was still pointed at the wrong man.
+
+169
+00:15:32,423 --> 00:15:35,599
+Now the Bureau had to catch him in the act.
+
+170
+00:15:35,599 --> 00:15:47,045
+In January 2001 it promoted him, to a new job at headquarters supervising computer security, with an office where he could be watched and nothing to steal.
+
+171
+00:15:47,045 --> 00:15:52,805
+He was given an assistant: a young surveillance specialist named Eric O'Neill.
+
+172
+00:15:53,255 --> 00:15:55,627
+O'Neill's task was to watch him.
+
+173
+00:15:55,627 --> 00:16:04,668
+At one point he managed to take Hanssen's personal organizer, a Palm III, long enough for agents to copy what was on it.
+
+174
+00:16:04,668 --> 00:16:10,523
+What they found, according to O'Neill's account, tied Hanssen to a coming drop.
+
+175
+00:16:10,972 --> 00:16:12,660
+Hanssen sensed something.
+
+176
+00:16:12,660 --> 00:16:15,630
+He thought he heard noises on his car radio.
+
+177
+00:16:15,630 --> 00:16:27,173
+In his last letter to the Russians, found when he was arrested, he complained that he had been given a do-nothing job, and wrote: Something has aroused the sleeping tiger.
+
+178
+00:16:27,624 --> 00:16:33,329
+On Sunday, February eighteenth, 2001, he drove a friend to Dulles Airport.
+
+179
+00:16:33,329 --> 00:16:35,719
+Then he drove to Foxstone Park.
+
+180
+00:16:35,719 --> 00:16:42,118
+He put a piece of white tape on a park sign, the signal that a package was waiting.
+
+181
+00:16:42,567 --> 00:16:49,569
+He walked into the woods to the footbridge and taped a package under it, as he had so many times before.
+
+182
+00:16:49,569 --> 00:16:56,100
+According to the FBI's affidavit, about nine minutes later he walked back out of the wooded area.
+
+183
+00:16:56,100 --> 00:16:59,600
+Agents were waiting, and he was placed under arrest.
+
+184
+00:17:00,051 --> 00:17:05,245
+According to FBI officials, his first words were: What took you so long?
+
+185
+00:17:05,245 --> 00:17:09,574
+Whether that was bravado or relief, the record does not say.
+
+186
+00:17:09,574 --> 00:17:16,572
+At the other drop site, LEWIS, agents found fifty thousand dollars the Russians had left for him.
+
+187
+00:17:18,221 --> 00:17:22,946
+On May sixteenth, 2001, he was indicted on twenty-one counts.
+
+188
+00:17:22,946 --> 00:17:26,123
+Prosecutors could seek the death penalty.
+
+189
+00:17:26,123 --> 00:17:37,898
+His lawyer, Plato Cacheris, negotiated a deal: a full guilty plea, and years of debriefing about everything he had given away, in exchange for his life.
+
+190
+00:17:38,348 --> 00:17:47,106
+On July sixth, 2001, he pleaded guilty to fifteen counts of espionage, attempted espionage and conspiracy.
+
+191
+00:17:47,106 --> 00:17:53,467
+On May tenth, 2002, Judge Claude Hilton sentenced him to life without parole.
+
+192
+00:17:53,467 --> 00:17:57,350
+He told the court: I apologize for my behavior.
+
+193
+00:17:57,350 --> 00:17:58,837
+I am shamed by it.
+
+194
+00:17:59,288 --> 00:18:09,150
+He was sent to the federal supermax prison at Florence, Colorado, where he spent twenty-three hours a day alone in his cell.
+
+195
+00:18:09,150 --> 00:18:14,081
+He died there on June fifth, 2023, at the age of seventy-nine.
+
+196
+00:18:15,730 --> 00:18:25,564
+In August 2003 the Justice Department's Inspector General published a summary of a review that runs to hundreds of classified pages.
+
+197
+00:18:25,564 --> 00:18:39,568
+Its central conclusion is the angle of this file: Hanssen's long career as a spy owed less to brilliant tradecraft than to long-standing weaknesses in the FBI's own security and oversight.
+
+198
+00:18:40,019 --> 00:18:50,581
+A year earlier, a commission led by William Webster, the former head of both the FBI and the CIA, had reached the same place by another road.
+
+199
+00:18:50,581 --> 00:19:00,394
+It found a pervasive inattention to security inside the Bureau, and recommended polygraph tests and an independent security office.
+
+200
+00:19:00,394 --> 00:19:05,413
+The FBI expanded polygraph testing and created a security division.
+
+201
+00:19:05,864 --> 00:19:08,356
+Declassified does not mean complete.
+
+202
+00:19:08,356 --> 00:19:15,003
+The full damage assessment remains secret, and so does much of what Hanssen told his debriefers.
+
+203
+00:19:15,003 --> 00:19:23,173
+How many people were exposed through his material, and what became of them, is not fully known from the public record.
+
+204
+00:19:23,624 --> 00:19:27,029
+What is known is the cost to the men he named.
+
+205
+00:19:27,029 --> 00:19:38,356
+Dmitri Polyakov, Valery Martynov and Sergei Motorin were executed by their own government after working for the West; Boris Yuzhin spent years in prison.
+
+206
+00:19:38,356 --> 00:19:44,945
+And an innocent CIA officer and his family lived under suspicion for more than two years.
+
+207
+00:19:45,394 --> 00:19:50,101
+Robert Hanssen spent much of his career studying how spies are caught.
+
+208
+00:19:50,101 --> 00:19:54,134
+In the end, he was not caught by the system he knew so well.
+
+209
+00:19:54,134 --> 00:20:02,000
+He was caught because that system finally paid for the one thing it could not find on its own: the other side's file.
+
+210
+00:20:02,451 --> 00:20:04,024
+This file is closed.
+
+211
+00:20:04,024 --> 00:20:08,668
+New files are declassified every day on The Defector Files.

@@ -1,0 +1,6 @@
+Short hooks (question style, experiment week of 3-9 Dec), scored with .claude/skills/yt-script/hookscore.py:
+1. Why did the FBI doubt the ex-wife who reported a Navy spy? — 39 (The Question) — KEPT
+2. How did the Navy miss a spy for seventeen years? — 38 (The Question)
+3. What did his daughter tell the FBI about her father? — 38 (The Question)
+4. Would the FBI believe an angry ex-wife who said her husband was a Soviet spy? — 37 (The Question)
+5. Who turned in a Navy spy after seventeen years? His own family. — 35 (unclassified)

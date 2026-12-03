@@ -1,0 +1,1039 @@
+1
+00:00:01,000 --> 00:00:07,344
+Why did a jury hang a man on two grains of arsenic that nobody had ever seen weighed?
+
+2
+00:00:07,794 --> 00:00:09,122
+The arsenic was real.
+
+3
+00:00:09,122 --> 00:00:15,379
+A Home Office analyst found it in almost every organ of a woman who had been buried for two months.
+
+4
+00:00:15,379 --> 00:00:23,469
+But he found it as a faint dark stain on the inside of glass tubes, so slight that, in his own words, it "could not be weighed".
+
+5
+00:00:23,469 --> 00:00:28,778
+From those stains he built a number: two point nought one grains, in the whole body.
+
+6
+00:00:28,778 --> 00:00:30,801
+A little over a tenth of a gram.
+
+7
+00:00:31,251 --> 00:00:40,510
+The man accused of putting it there was her landlord, a forty-year-old insurance superintendent from north London named Frederick Henry Seddon.
+
+8
+00:00:40,510 --> 00:00:42,646
+Nobody saw him give her anything.
+
+9
+00:00:42,646 --> 00:00:44,977
+Nobody proved he ever bought poison.
+
+10
+00:00:44,977 --> 00:00:52,229
+His defence called the number a guess dressed up as science, and asked the jury not to hang a man on arithmetic.
+
+11
+00:00:52,679 --> 00:00:54,523
+The jury took about an hour.
+
+12
+00:00:54,523 --> 00:00:59,921
+This is the story of how that number was made, where it was weak, and why it held.
+
+13
+00:00:59,921 --> 00:01:06,832
+And of the other witness who did the most damage to Frederick Seddon, which was Frederick Seddon himself.
+
+14
+00:01:07,283 --> 00:01:09,829
+This is Precinct Archive.
+
+15
+00:01:11,680 --> 00:01:19,860
+Tollington Park is a long road of tall terraced houses near Finsbury Park, in the north London borough of Islington.
+
+16
+00:01:19,860 --> 00:01:25,524
+In 1909 Seddon bought the lease of number sixty-three, a house of fourteen rooms.
+
+17
+00:01:25,524 --> 00:01:33,705
+According to the auctioneer who sold it to him, he paid the deposit from a bag of gold that he emptied onto his desk.
+
+18
+00:01:34,155 --> 00:01:41,906
+Seddon had worked for the same company since he was nineteen: the London and Manchester Industrial Assurance Company.
+
+19
+00:01:41,906 --> 00:01:48,664
+By 1911 he was superintendent of its collectors for the district, on a little over five pounds a week.
+
+20
+00:01:48,664 --> 00:01:57,012
+Every Thursday, the collectors brought the week's premiums to his house, and he counted them in an office on the ground floor.
+
+21
+00:01:57,460 --> 00:02:07,818
+He also bought and sold houses, ran a second-hand clothes business in his wife's name, and kept cash at home: never less than fifty pounds, he said.
+
+22
+00:02:07,818 --> 00:02:15,026
+Later he described himself to a visitor in one sentence: "I am always open to buy property at a price."
+
+23
+00:02:15,477 --> 00:02:20,148
+In July 1910, the Seddons let their top floor to a woman who lived nearby.
+
+24
+00:02:20,148 --> 00:02:23,684
+Eliza Mary Barrow was in her late forties and unmarried.
+
+25
+00:02:23,684 --> 00:02:29,618
+A man who had known her for years described her habits with money as "very close and careful".
+
+26
+00:02:29,618 --> 00:02:36,942
+She brought with her an orphan boy of about eight, Ernest Grant, known as Ernie, whose parents had been her friends.
+
+27
+00:02:36,942 --> 00:02:39,719
+She was, by every account, very fond of him.
+
+28
+00:02:40,170 --> 00:02:43,037
+She was also, for a lodger, unusually well off.
+
+29
+00:02:43,037 --> 00:02:45,233
+The trial record lists her property.
+
+30
+00:02:45,233 --> 00:02:48,709
+Sixteen hundred pounds in India Stock, a government bond.
+
+31
+00:02:48,709 --> 00:02:56,820
+The lease of a public house, the Buck's Head, and the barber's shop next door, worth about a hundred and fifty pounds a year in rent.
+
+32
+00:02:56,820 --> 00:02:59,382
+Over two hundred pounds in a savings bank.
+
+33
+00:02:59,382 --> 00:03:05,480
+And a cash box, which her cousin said he had once seen holding bags of coin and a roll of banknotes.
+
+34
+00:03:05,931 --> 00:03:09,253
+Within months, most of it belonged to Seddon.
+
+35
+00:03:09,253 --> 00:03:13,830
+In October 1910 the India Stock was transferred into his name.
+
+36
+00:03:13,830 --> 00:03:19,589
+In January 1911 he sold it, for one thousand five hundred and nineteen pounds.
+
+37
+00:03:19,589 --> 00:03:24,905
+The same month, she assigned him the public house and the barber's shop.
+
+38
+00:03:25,354 --> 00:03:31,112
+In return, Seddon agreed to pay her an annuity: a fixed income for the rest of her life.
+
+39
+00:03:31,112 --> 00:03:34,056
+He later put it at about three pounds a week.
+
+40
+00:03:34,056 --> 00:03:42,365
+She had her own solicitor for the property transfer, and the solicitor told the court she took "an intelligent interest" in it.
+
+41
+00:03:42,816 --> 00:03:45,337
+On paper, nothing about this was illegal.
+
+42
+00:03:45,337 --> 00:03:50,197
+People bought annuities every day, and a lodger was free to make a bad bargain.
+
+43
+00:03:50,197 --> 00:03:53,764
+But an annuity has one feature that matters to this story.
+
+44
+00:03:53,764 --> 00:03:57,086
+The payments stop when the person receiving them dies.
+
+45
+00:03:57,086 --> 00:04:00,038
+Every week Eliza Barrow lived cost Seddon money.
+
+46
+00:04:00,038 --> 00:04:03,852
+That is the prosecution's reading, not a fact from the record.
+
+47
+00:04:03,852 --> 00:04:07,358
+But it is the motive the Crown would put before the jury.
+
+48
+00:04:07,807 --> 00:04:10,160
+There was one more thing in her room.
+
+49
+00:04:10,160 --> 00:04:17,092
+In June 1911 there was a run on the Birkbeck Bank in London, and Eliza Barrow, like many savers, took fright.
+
+50
+00:04:17,092 --> 00:04:20,971
+She went to the Finsbury Savings Bank and closed her account.
+
+51
+00:04:20,971 --> 00:04:27,139
+She asked for the balance in gold: two hundred and sixteen pounds, nine shillings and sevenpence.
+
+52
+00:04:27,139 --> 00:04:32,989
+She carried it home in two bank bags of a hundred pounds each, and sixteen loose sovereigns.
+
+53
+00:04:33,439 --> 00:04:36,365
+Two bags of gold, kept in a lodger's room.
+
+54
+00:04:36,365 --> 00:04:37,758
+Remember those bags.
+
+55
+00:04:37,758 --> 00:04:43,262
+Three months later, they would be gone, and nobody would ever account for them.
+
+56
+00:04:43,711 --> 00:04:52,410
+In August 1911 the Seddons took a holiday at Southend, on the Essex coast, and Eliza Barrow and Ernie went with them.
+
+57
+00:04:52,410 --> 00:04:54,566
+It was a famously hot summer.
+
+58
+00:04:54,566 --> 00:05:01,555
+Back in Tollington Park, the boy later told the court, there were flies "all over the place".
+
+59
+00:05:02,004 --> 00:05:12,497
+On the twenty-sixth of August, a chemist named Walter Thorley, on Crouch Hill, a few streets away, sold a threepenny packet of six Mather's arsenical flypapers.
+
+60
+00:05:12,497 --> 00:05:14,530
+The packet was marked "Poison".
+
+61
+00:05:14,530 --> 00:05:16,891
+The papers were not the sticky kind.
+
+62
+00:05:16,891 --> 00:05:21,874
+They were soaked in water in a saucer, and the flies drank from it and died.
+
+63
+00:05:22,324 --> 00:05:29,052
+Thorley later identified the buyer, at the police court, as Seddon's eldest daughter, Maggie, who was about fifteen.
+
+64
+00:05:29,052 --> 00:05:29,864
+She denied it.
+
+65
+00:05:29,864 --> 00:05:37,056
+The defence fought hard to keep the identification out of the trial, arguing there was nothing to connect it to her parents.
+
+66
+00:05:37,056 --> 00:05:42,624
+It was never more than one shopkeeper's memory of a girl at his counter, months after the event.
+
+67
+00:05:42,624 --> 00:05:48,830
+Hold that thought, because it was the closest the Crown ever came to putting arsenic in the Seddons' hands.
+
+68
+00:05:50,680 --> 00:05:57,567
+On the first of September, Eliza Barrow fell ill: violent sickness, diarrhoea and pain in the stomach.
+
+69
+00:05:57,567 --> 00:06:01,685
+The next day the family doctor, Henry Sworn, came to see her.
+
+70
+00:06:01,685 --> 00:06:08,843
+He found what looked like a common summer illness, and prescribed bismuth, and later morphia for the pain.
+
+71
+00:06:09,293 --> 00:06:11,596
+For a few days she seemed to recover.
+
+72
+00:06:11,596 --> 00:06:22,678
+Between the seventh and the eleventh, Dr Sworn noted she was slowly improving, and he ordered light nourishment: Valentine's meat juice, a little brandy, milk and soda water.
+
+73
+00:06:22,678 --> 00:06:26,538
+Then, on the thirteenth, the diarrhoea and sickness came back.
+
+74
+00:06:26,538 --> 00:06:31,083
+He thought she was "in a little danger, but not in a critical condition".
+
+75
+00:06:31,533 --> 00:06:33,851
+In those last days she made a will.
+
+76
+00:06:33,851 --> 00:06:41,735
+It left what she owned to Ernie Grant and his sister Hilda, and it named one person as sole executor: Frederick Seddon.
+
+77
+00:06:41,735 --> 00:06:46,439
+By then, what she owned on paper was furniture, jewellery and clothing.
+
+78
+00:06:46,439 --> 00:06:49,355
+The stock and the property were already his.
+
+79
+00:06:49,805 --> 00:06:53,794
+Close to midnight on the thirteenth, Seddon was out at the theatre.
+
+80
+00:06:53,794 --> 00:07:02,665
+His wife, Margaret, was standing at the front gate with her sister-in-law, waiting for him, when Eliza Barrow called down from her room: "I'm dying."
+
+81
+00:07:02,665 --> 00:07:08,083
+Margaret Seddon went up, wrapped a flannel petticoat round her cold feet, and sat with her.
+
+82
+00:07:08,083 --> 00:07:11,894
+Seddon came home and the household was up for much of the night.
+
+83
+00:07:12,343 --> 00:07:18,879
+At about six in the morning of the fourteenth of September 1911, Eliza Mary Barrow died.
+
+84
+00:07:18,879 --> 00:07:22,147
+At seven, Seddon was at Dr Sworn's door.
+
+85
+00:07:22,147 --> 00:07:30,613
+The doctor wrote a certificate without going to see the body: "Cause of death, epidemic diarrhoea and exhaustion."
+
+86
+00:07:31,064 --> 00:07:33,394
+It is easy to blame the doctor for that.
+
+87
+00:07:33,394 --> 00:07:35,025
+The record is kinder to him.
+
+88
+00:07:35,025 --> 00:07:39,977
+That September, summer diarrhoea was everywhere in London, and it killed many people.
+
+89
+00:07:39,977 --> 00:07:44,696
+Dr Sworn had watched her for twelve days and seen exactly the symptoms of it.
+
+90
+00:07:44,696 --> 00:07:51,920
+Even the Crown's own analyst later agreed that, from everything the doctor could see, his certificate was "amply justified".
+
+91
+00:07:51,920 --> 00:07:55,998
+Acute arsenic poisoning looks almost exactly like a stomach infection.
+
+92
+00:07:55,998 --> 00:07:58,677
+That is what made it the poisoner's favourite.
+
+93
+00:07:59,127 --> 00:08:05,544
+That evening, two of Seddon's assistants were working in the office at sixty-three Tollington Park.
+
+94
+00:08:05,544 --> 00:08:10,742
+A little after nine, one of them, a man named Taylor, heard "the chink of money".
+
+95
+00:08:10,742 --> 00:08:15,811
+He turned his head and saw, on Seddon's desk, several piles of gold sovereigns.
+
+96
+00:08:15,811 --> 00:08:18,507
+He put the sum at over two hundred pounds.
+
+97
+00:08:18,956 --> 00:08:21,397
+Seddon packed the gold into four bags.
+
+98
+00:08:21,397 --> 00:08:28,269
+He put one of them down in front of the other assistant, Smith, and said, "Here, Smith, here's your wages."
+
+99
+00:08:28,269 --> 00:08:31,672
+Smith answered, "I wish you meant it, Mr Seddon."
+
+100
+00:08:31,672 --> 00:08:33,792
+Then the bags went into the safe.
+
+101
+00:08:34,243 --> 00:08:35,750
+How much gold was there?
+
+102
+00:08:35,750 --> 00:08:40,085
+Under cross-examination, Taylor admitted his estimate might be wrong.
+
+103
+00:08:40,085 --> 00:08:43,603
+Smith had seen about a hundred pounds loose on the desk.
+
+104
+00:08:43,603 --> 00:08:47,435
+Seddon said it was the insurance company's money and his own.
+
+105
+00:08:47,435 --> 00:08:49,633
+But both men were sure it was gold.
+
+106
+00:08:49,633 --> 00:08:57,612
+Smith saw no silver or copper at all, and the collectors' takings, half of them in silver, were kept in a till in the cupboard.
+
+107
+00:08:58,061 --> 00:09:06,904
+According to Seddon, when he searched her room after the death, he found two pounds ten shillings in a bag, and three pounds in a drawer.
+
+108
+00:09:06,904 --> 00:09:11,552
+The two bank bags of gold she had carried home in June were never found.
+
+109
+00:09:12,003 --> 00:09:18,838
+The day after the death, Seddon took a diamond ring to a jeweller to be enlarged so it would fit his middle finger.
+
+110
+00:09:18,838 --> 00:09:22,226
+He said Miss Barrow had given it to him to settle a bill.
+
+111
+00:09:22,226 --> 00:09:31,677
+On the sixteenth, two days after she died, she was buried in a common grave in Islington cemetery, grave number nineteen thousand four hundred and fifty-three.
+
+112
+00:09:31,677 --> 00:09:33,757
+Her family had a vault at Highgate.
+
+113
+00:09:33,757 --> 00:09:36,908
+Then the Seddons went back to Southend for a holiday.
+
+114
+00:09:37,356 --> 00:09:40,984
+Her cousins, the Vonderahes, lived a few minutes away.
+
+115
+00:09:40,984 --> 00:09:46,738
+They only learned she was dead on the twentieth of September, when they called at the house.
+
+116
+00:09:46,738 --> 00:09:51,429
+Seddon said he had written to tell them, and produced a copy of the letter.
+
+117
+00:09:51,429 --> 00:09:53,494
+The family said it never arrived.
+
+118
+00:09:53,943 --> 00:09:56,208
+Frank Vonderahe went to see Seddon.
+
+119
+00:09:56,208 --> 00:10:01,201
+He asked why his cousin was in a common grave when the family had a vault at Highgate.
+
+120
+00:10:01,201 --> 00:10:02,769
+"I thought it was full up,"
+
+121
+00:10:02,769 --> 00:10:03,466
+Seddon said.
+
+122
+00:10:03,466 --> 00:10:05,788
+He asked who had bought her India Stock.
+
+123
+00:10:05,788 --> 00:10:14,323
+Seddon told him he could write to the Governor of the Bank of England and ask him, but that everything had been done "in a perfectly legal manner".
+
+124
+00:10:14,323 --> 00:10:17,632
+The vault, Vonderahe told the court, was not full up.
+
+125
+00:10:18,082 --> 00:10:22,873
+Vonderahe took his suspicions to the Director of Public Prosecutions.
+
+126
+00:10:22,873 --> 00:10:26,941
+Within weeks a coroner had ordered the body out of the ground.
+
+127
+00:10:26,941 --> 00:10:30,419
+Which left one question that nobody could yet answer.
+
+128
+00:10:30,419 --> 00:10:36,587
+Could a poison be found, and measured, in a woman who had been dead and buried for two months?
+
+129
+00:10:38,437 --> 00:10:42,772
+On the fourteenth of November 1911, Eliza Barrow was exhumed.
+
+130
+00:10:42,772 --> 00:10:59,331
+The post-mortem was done the next day by Bernard Spilsbury, a young pathologist at St Mary's Hospital who had become known a year earlier in the Crippen case, with the Home Office's senior analyst, Dr William Willcox, beside him.
+
+131
+00:10:59,780 --> 00:11:05,755
+The first thing Spilsbury noticed was that the body was very well preserved, inside and out.
+
+132
+00:11:05,755 --> 00:11:10,105
+After two months in a common grave, he called that "very abnormal".
+
+133
+00:11:10,105 --> 00:11:16,469
+He found nothing in the organs that could account for death, except in the stomach and intestines.
+
+134
+00:11:16,469 --> 00:11:18,742
+Arsenic, it was known, slows decay.
+
+135
+00:11:18,742 --> 00:11:21,079
+The preservation was the first sign.
+
+136
+00:11:21,530 --> 00:11:29,699
+Willcox took samples of nearly everything: liver, stomach, intestines, kidneys, lungs, heart, muscle, brain, bone, hair and nails.
+
+137
+00:11:29,699 --> 00:11:33,658
+He tested them by Marsh's test, the classic method for arsenic.
+
+138
+00:11:33,658 --> 00:11:38,370
+The tissue is dissolved and placed in an apparatus that makes hydrogen gas.
+
+139
+00:11:38,370 --> 00:11:40,381
+Any arsenic leaves with the gas.
+
+140
+00:11:40,381 --> 00:11:46,665
+When the gas passes through a heated glass tube, the arsenic is deposited inside it as a black film.
+
+141
+00:11:46,665 --> 00:11:48,675
+The chemists called it a mirror.
+
+142
+00:11:49,125 --> 00:11:53,463
+As a test for whether arsenic is there, the mirror is very sensitive.
+
+143
+00:11:53,463 --> 00:11:59,437
+Willcox ran a control at the same time, using sheep's liver, to prove his chemicals were clean.
+
+144
+00:11:59,437 --> 00:12:01,512
+The sheep's liver gave no mirror.
+
+145
+00:12:01,512 --> 00:12:03,147
+Eliza Barrow's organs did.
+
+146
+00:12:03,147 --> 00:12:05,474
+He brought the actual tubes to court.
+
+147
+00:12:05,474 --> 00:12:07,989
+But there was a problem with the mirror.
+
+148
+00:12:07,989 --> 00:12:10,316
+It tells you that arsenic is present.
+
+149
+00:12:10,316 --> 00:12:12,642
+It does not easily tell you how much.
+
+150
+00:12:13,092 --> 00:12:14,749
+So Willcox made a ruler.
+
+151
+00:12:14,749 --> 00:12:25,031
+He put known amounts of arsenic into clean sheep's liver and made a series of standard mirrors: a fortieth, a fiftieth and a sixtieth of a milligram.
+
+152
+00:12:25,031 --> 00:12:30,206
+He matched each mirror from Eliza Barrow against them by eye, by its shade.
+
+153
+00:12:30,206 --> 00:12:31,725
+Then he multiplied up.
+
+154
+00:12:31,725 --> 00:12:40,075
+He had analysed only part of each organ, so the answer for the lungs was multiplied by fifty, the stomach by two hundred.
+
+155
+00:12:40,075 --> 00:12:47,527
+The muscle sample was six grams, and its result was multiplied by about one thousand nine hundred and forty.
+
+156
+00:12:47,977 --> 00:12:50,176
+Here is where the number was weakest.
+
+157
+00:12:50,176 --> 00:12:52,672
+Nobody could weigh every muscle in a body.
+
+158
+00:12:52,672 --> 00:13:00,575
+So Willcox assumed that muscle made up two-fifths of the body's weight, and he weighed the body: sixty-seven pounds after exhumation.
+
+159
+00:13:00,575 --> 00:13:05,032
+On that assumption, the muscle alone accounted for about half of the total.
+
+160
+00:13:05,032 --> 00:13:08,538
+Added together, the figure was two point nought one grains.
+
+161
+00:13:08,538 --> 00:13:13,351
+Willcox said plainly, "I do not claim that my results are more than approximate."
+
+162
+00:13:13,802 --> 00:13:15,595
+The defence saw it at once.
+
+163
+00:13:15,595 --> 00:13:24,496
+If the mirror could be misjudged by a shade, and the shade was multiplied nearly two thousand times, a small error became a large one.
+
+164
+00:13:24,496 --> 00:13:29,013
+But the arithmetic had a second layer that the muscle did not touch.
+
+165
+00:13:29,013 --> 00:13:34,792
+In the stomach and the intestines alone, Willcox found about three-quarters of a grain.
+
+166
+00:13:34,792 --> 00:13:44,490
+That poison, he said, must have been taken within two or three days of death, because the body expels arsenic fast through sickness and diarrhoea.
+
+167
+00:13:44,490 --> 00:13:48,342
+And this was a woman who had been violently sick for days.
+
+168
+00:13:48,793 --> 00:13:51,223
+That is the point many retellings miss.
+
+169
+00:13:51,223 --> 00:13:54,963
+The famous two grains was an estimate, and an uncertain one.
+
+170
+00:13:54,963 --> 00:13:57,643
+But Willcox did not rest his opinion on it.
+
+171
+00:13:57,643 --> 00:14:05,309
+In his words, "the chief reason for my opinion as to the cause of death is the amount found in the stomach and intestines".
+
+172
+00:14:05,309 --> 00:14:06,743
+The weak link was real.
+
+173
+00:14:06,743 --> 00:14:09,485
+It just was not the link that held the case.
+
+174
+00:14:09,485 --> 00:14:13,910
+That is an assessment of the record, and the defence never accepted it.
+
+175
+00:14:14,360 --> 00:14:16,173
+He closed the other doors too.
+
+176
+00:14:16,173 --> 00:14:21,006
+Bismuth, the medicine Dr Sworn had given her, can contain traces of arsenic.
+
+177
+00:14:21,006 --> 00:14:23,362
+Willcox tested the doctor's own supply.
+
+178
+00:14:23,362 --> 00:14:25,537
+It held about one part in a million.
+
+179
+00:14:25,537 --> 00:14:34,177
+To get two grains of arsenic from it, he said, she would have had to swallow at least two hundredweight, about a hundred kilograms, of bismuth.
+
+180
+00:14:34,177 --> 00:14:40,097
+And she showed none of the signs of slow, chronic poisoning: no thickened nails, no darkened skin.
+
+181
+00:14:40,548 --> 00:14:44,307
+Then came the hair, and here the Crown's expert gave ground.
+
+182
+00:14:44,307 --> 00:14:50,448
+There was arsenic at the root end of her hair, as he expected, but there was also some at the tip.
+
+183
+00:14:50,448 --> 00:14:56,276
+Hair grows slowly, so arsenic at the tip suggested she had been taking it for a year or more.
+
+184
+00:14:56,276 --> 00:15:00,161
+That fitted the defence, who said she had been dosing herself.
+
+185
+00:15:00,161 --> 00:15:10,312
+Willcox conceded that the hair he tested had lain in the coffin, "more or less soaked in the juices from the body", and that the results "may be a little higher".
+
+186
+00:15:10,312 --> 00:15:13,508
+Hair taken at the undertaker's gave a lower figure.
+
+187
+00:15:13,508 --> 00:15:18,395
+It was the most honest moment of his evidence, and Marshall Hall would use it.
+
+188
+00:15:18,846 --> 00:15:30,900
+On the fourth of December 1911, at seven in the evening, Chief Inspector Alfred Ward stopped Seddon in the street in Tollington Park and arrested him for wilful murder by arsenic.
+
+189
+00:15:30,900 --> 00:15:31,503
+"Absurd,"
+
+190
+00:15:31,503 --> 00:15:32,306
+Seddon said.
+
+191
+00:15:32,306 --> 00:15:33,914
+"What a terrible charge.
+
+192
+00:15:33,914 --> 00:15:34,851
+Wilful murder.
+
+193
+00:15:34,851 --> 00:15:39,807
+It is the first of our family that has ever been accused of such a crime."
+
+194
+00:15:39,807 --> 00:15:42,620
+Later, his wife Margaret was arrested too.
+
+195
+00:15:44,470 --> 00:15:50,366
+The trial opened at the Old Bailey on the fourth of March 1912, and it drew crowds.
+
+196
+00:15:50,366 --> 00:15:55,623
+The prosecution was led by the Attorney-General himself, Sir Rufus Isaacs.
+
+197
+00:15:55,623 --> 00:16:01,306
+For Frederick Seddon, the most famous defender in England, Edward Marshall Hall.
+
+198
+00:16:01,306 --> 00:16:05,000
+Margaret Seddon had her own counsel, Gervais Rentoul.
+
+199
+00:16:05,451 --> 00:16:08,104
+The Crown's case was all circumstance.
+
+200
+00:16:08,104 --> 00:16:12,434
+Motive: the money, and the annuity that stopped when she died.
+
+201
+00:16:12,434 --> 00:16:17,462
+Opportunity: the Seddons controlled her food, her medicine and her room.
+
+202
+00:16:17,462 --> 00:16:21,652
+Means: arsenical flypapers, of a kind sold two streets away.
+
+203
+00:16:21,652 --> 00:16:27,518
+And conduct: the gold on the desk, the common grave, the silence towards the family.
+
+204
+00:16:27,969 --> 00:16:31,197
+Willcox showed the jury how easy it would have been.
+
+205
+00:16:31,197 --> 00:16:39,206
+He had boiled Mather's flypapers in water: one paper gave up more than six grains of arsenic, three times the amount in her body.
+
+206
+00:16:39,206 --> 00:16:43,489
+He produced the liquid: the colour of the paper, and slightly bitter.
+
+207
+00:16:43,489 --> 00:16:49,387
+And next to it, a bottle of Valentine's meat juice, the drink Dr Sworn had ordered for her.
+
+208
+00:16:49,387 --> 00:16:52,554
+The two, he said, were "exactly similar in colour".
+
+209
+00:16:53,003 --> 00:16:58,294
+When the Crown closed its case, Marshall Hall stood up and asked the judge to stop the trial.
+
+210
+00:16:58,294 --> 00:17:04,040
+In every earlier poisoning case, he argued, the poison had been traced into the hands of the accused.
+
+211
+00:17:04,040 --> 00:17:09,160
+Here there was "not a tittle of evidence" that either prisoner had ever possessed arsenic.
+
+212
+00:17:09,160 --> 00:17:13,427
+And the Marsh test, he said, "was a qualitative, not a quantitative, test".
+
+213
+00:17:13,427 --> 00:17:20,083
+The quantities were so tiny that "the minutest fraction of margin of error would altogether vitiate the calculation".
+
+214
+00:17:20,534 --> 00:17:24,723
+It was the arithmetic argument, put as plainly as it could be.
+
+215
+00:17:24,723 --> 00:17:30,736
+Mr Justice Bucknill heard it, and did not even call on the Attorney-General to reply.
+
+216
+00:17:30,736 --> 00:17:32,898
+The case, he said, must proceed.
+
+217
+00:17:32,898 --> 00:17:42,628
+The defence's alternative was simple: Eliza Barrow had taken the arsenic herself, perhaps by drinking from the flypaper saucers in her own room.
+
+218
+00:17:42,628 --> 00:17:54,115
+Margaret Seddon told the court she had put the papers in a soup plate on a little table between the windows, and that it stayed there until the morning Eliza Barrow died.
+
+219
+00:17:54,565 --> 00:17:57,765
+Then Frederick Seddon went into the witness box.
+
+220
+00:17:57,765 --> 00:18:01,499
+By most accounts he did so against his counsel's advice.
+
+221
+00:18:01,499 --> 00:18:08,367
+He was precise about every pound and shilling, and, by the accounts of those in court, sure of himself.
+
+222
+00:18:08,367 --> 00:18:13,367
+Under cross-examination by Rufus Isaacs, that certainty became the problem.
+
+223
+00:18:13,818 --> 00:18:19,247
+Asked about the gold he had counted on the night she died, he answered: "I am not a degenerate.
+
+224
+00:18:19,247 --> 00:18:29,360
+That would make it out that I was a greedy, inhuman monster, and that having stolen this woman's money I should bring it down and count it in the presence of my two assistants."
+
+225
+00:18:29,360 --> 00:18:31,303
+He meant it as proof of innocence.
+
+226
+00:18:31,303 --> 00:18:38,445
+Writers on the case have read it differently: as a man who had already thought very carefully about how the scene would look.
+
+227
+00:18:38,895 --> 00:18:47,601
+Marshall Hall believed for the rest of his life that Seddon would have been acquitted if he had stayed silent, and he used the case to warn later clients.
+
+228
+00:18:47,601 --> 00:18:49,240
+That is one barrister's view.
+
+229
+00:18:49,240 --> 00:18:51,728
+The record suggests something more specific.
+
+230
+00:18:51,728 --> 00:18:57,890
+The jury acquitted Margaret Seddon, who had nursed Eliza Barrow, prepared her food and handled the flypapers.
+
+231
+00:18:57,890 --> 00:19:01,677
+What they did not acquit was the man with the motive and the money.
+
+232
+00:19:01,677 --> 00:19:05,464
+Whatever weight they gave his manner, the verdicts follow the gold.
+
+233
+00:19:05,914 --> 00:19:11,728
+On the fourteenth of March 1912, after about an hour, the jury returned.
+
+234
+00:19:11,728 --> 00:19:15,119
+Frederick Seddon, guilty of wilful murder.
+
+235
+00:19:15,119 --> 00:19:17,380
+Margaret Seddon, not guilty.
+
+236
+00:19:17,828 --> 00:19:22,802
+Asked if he had anything to say, Seddon spoke at length, as calmly as before.
+
+237
+00:19:22,802 --> 00:19:32,297
+"The prosecution has never traced the money to me," he said, and he declared, "before the Great Architect of the Universe", that he was not guilty.
+
+238
+00:19:32,297 --> 00:19:34,170
+The phrase was a Masonic one.
+
+239
+00:19:34,170 --> 00:19:37,399
+Seddon had been a Freemason, and so was the judge.
+
+240
+00:19:37,851 --> 00:19:48,091
+According to later accounts, Seddon made a Masonic sign, and Mr Justice Bucknill, visibly moved, told him that their brotherhood "does not encourage crime, it condemns it".
+
+241
+00:19:48,091 --> 00:19:54,317
+Those words come from Masonic histories, not from the official record, so they should be treated with care.
+
+242
+00:19:54,317 --> 00:19:58,098
+Then the judge put on the black cap and passed sentence of death.
+
+243
+00:19:58,098 --> 00:20:00,019
+A photographer caught the moment.
+
+244
+00:20:00,019 --> 00:20:04,441
+It is one of only two known photographs of a British judge in the black cap.
+
+245
+00:20:04,891 --> 00:20:07,198
+Seddon's appeal was dismissed.
+
+246
+00:20:07,198 --> 00:20:12,505
+On the eighteenth of April 1912, he was hanged at Pentonville Prison.
+
+247
+00:20:12,505 --> 00:20:19,044
+Margaret Seddon remarried later that year and emigrated to America with the children.
+
+248
+00:20:20,893 --> 00:20:23,360
+The case made Willcox's method famous.
+
+249
+00:20:23,360 --> 00:20:34,983
+A poison found as an invisible trace had been turned into a quantity, explained step by step to twelve laymen, and the explanation had survived the best cross-examiner in England.
+
+250
+00:20:34,983 --> 00:20:48,293
+The method, a standard to compare against, a multiplying factor and an honest margin of error, is widely described as the model for how poison evidence was put to British juries in the years that followed.
+
+251
+00:20:48,743 --> 00:20:52,020
+It is worth being exact about what was proved.
+
+252
+00:20:52,020 --> 00:20:56,936
+Nobody showed that Seddon bought arsenic, and nobody saw him give it.
+
+253
+00:20:56,936 --> 00:20:59,216
+The two grains were an estimate.
+
+254
+00:20:59,216 --> 00:21:12,964
+What the jury had was arsenic in a body where no natural cause could explain it, a poison close at hand, a man with a strong reason to want her dead, and gold that vanished on the day she died.
+
+255
+00:21:12,964 --> 00:21:21,940
+In 2020 the case was re-examined for a BBC series, and a retired judge, David Radford, concluded that the conviction was safe.
+
+256
+00:21:22,391 --> 00:21:29,524
+Eliza Mary Barrow was buried twice: once in a common grave, and again, after the inquiry, in December 1911.
+
+257
+00:21:29,524 --> 00:21:39,724
+She was careful with money all her life, and she was devoted to the orphan boy she brought up, Ernie Grant, who was with her in that house until the end.
+
+258
+00:21:39,724 --> 00:21:47,125
+She is remembered here, with respect, by her name, and not by the number that convicted the man who killed her.
+
+259
+00:21:47,575 --> 00:21:49,600
+This case file is closed.
+
+260
+00:21:49,600 --> 00:21:53,813
+New case files arrive every day on Precinct Archive.

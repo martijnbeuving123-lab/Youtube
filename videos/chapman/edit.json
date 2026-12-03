@@ -1,0 +1,365 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "Three certificates",
+  "07": "The barber from Poland",
+  "11": "Hastings, 1897: the poisons register",
+  "16": "Mary Isabella Spink",
+  "22": "Bessie Taylor",
+  "29": "Maud Marsh and the Crown",
+  "39": "The certificate refused",
+  "44": "Godley and the exhumations",
+  "52": "Trial at the Old Bailey",
+  "55": "The legend and the record"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/cemetery_gate.jpg",
+   "motion": "in",
+   "caption": "A London cemetery gateway \u00b7 period engraving (City of London Cemetery, for illustration)",
+   "visual2": "assets/img/hastings_pier.jpg"
+  },
+  {
+   "id": "02",
+   "visual": "assets/cards/c02_perfect.png",
+   "motion": "in"
+  },
+  {
+   "id": "03",
+   "visual": "assets/cards/c03_cert1.png",
+   "motion": "in",
+   "visual2": "assets/img/stevenson.jpg"
+  },
+  {
+   "id": "04",
+   "visual": "assets/cards/c04_three.png",
+   "motion": "in"
+  },
+  {
+   "id": "05",
+   "visual": "assets/cards/c05_register.png",
+   "motion": "in",
+   "visual2": "assets/img/antimony_paper.jpg"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/c06_title.png",
+   "motion": "still"
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/chapman_portrait.jpg",
+   "motion": "in",
+   "caption": "George Chapman \u00b7 contemporary press drawing",
+   "visual2": "assets/img/warsaw.jpg",
+   "pause_before": 1.4
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/wentworth_st.jpg",
+   "motion": "right",
+   "caption": "Wentworth Street, Whitechapel \u00b7 Gustave Dor\u00e9, 1872 (period illustration)",
+   "visual2": "assets/img/tower_bridge.jpg"
+  },
+  {
+   "id": "09",
+   "visual": "assets/cards/m09_leytonstone.png",
+   "motion": "in",
+   "visual2": "assets/img/cemetery_gate.jpg"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/c10_ward.png",
+   "motion": "in"
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/hastings_parade.jpg",
+   "motion": "left",
+   "caption": "The parade, Hastings \u00b7 about 1890",
+   "visual2": "assets/img/hastings_baths.jpg"
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/villiers_chemist.jpg",
+   "motion": "in",
+   "caption": "A London chemist's shop, 1890s \u00b7 period example"
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/c13_register.png",
+   "motion": "in",
+   "visual2": "assets/img/villiers_chemist.jpg"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/c14_label.png",
+   "motion": "in",
+   "visual2": "assets/img/antimony_emetic.jpg"
+  },
+  {
+   "id": "15",
+   "visual": "assets/cards/c15_grains.png",
+   "motion": "in",
+   "visual2": "assets/img/antimony_emetic.jpg"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/m16_moves.png",
+   "motion": "in",
+   "pause_before": 1.4
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/barmaid_gin.jpg",
+   "motion": "in",
+   "caption": "A London bar \u00b7 period caricature, about 1830"
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/c18_doctor.png",
+   "motion": "in",
+   "visual2": "assets/img/barmaid_gin.jpg"
+  },
+  {
+   "id": "19",
+   "visual": "assets/cards/c19_knew.png",
+   "motion": "in",
+   "visual2": "assets/img/chapman_portrait.jpg"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/c20_plate.png",
+   "motion": "in"
+  },
+  {
+   "id": "21",
+   "visual": "assets/cards/c21_analysis.png",
+   "motion": "still",
+   "visual2": "assets/img/antimony_paper.jpg"
+  },
+  {
+   "id": "22",
+   "visual": "assets/cards/m22_pubs.png",
+   "motion": "in",
+   "pause_before": 1.4
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/london_bridge.jpg",
+   "motion": "left",
+   "caption": "London Bridge, 1895 \u00b7 Borough High Street runs south from here",
+   "visual2": "assets/img/balloon_view.jpg"
+  },
+  {
+   "id": "24",
+   "visual": "assets/cards/c24_capital.png",
+   "motion": "in"
+  },
+  {
+   "id": "25",
+   "visual": "assets/cards/c25_four.png",
+   "motion": "in",
+   "visual2": "assets/img/london_hospital.jpg"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/c26_pocket.png",
+   "motion": "in",
+   "visual2": "assets/img/chapman_portrait.jpg"
+  },
+  {
+   "id": "27",
+   "visual": "assets/cards/c27_cert2.png",
+   "motion": "in"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/c28_analysis.png",
+   "motion": "still",
+   "visual2": "assets/img/wellcome_lab.jpg"
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/ludgate_hill.jpg",
+   "motion": "right",
+   "caption": "Ludgate Hill, London, about 1900 \u00b7 period photograph",
+   "pause_before": 1.4
+  },
+  {
+   "id": "30",
+   "visual": "assets/cards/c30_crown.png",
+   "motion": "in",
+   "visual2": "assets/img/balloon_view.jpg"
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/london_hospital.jpg",
+   "motion": "left",
+   "caption": "A London hospital \u00b7 period engraving (The London Hospital, Whitechapel; not Guy's)",
+   "visual2": "assets/img/london_bridge.jpg"
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/m32_stoker.png",
+   "motion": "in"
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/chemist_piccadilly.jpg",
+   "motion": "in",
+   "caption": "A London chemist and druggist \u00b7 period engraving",
+   "visual2": "assets/img/villiers_chemist.jpg"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/c34_rabbit.png",
+   "motion": "in"
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/c35_water.png",
+   "motion": "in",
+   "visual2": "assets/img/ludgate_hill.jpg"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/c36_never.png",
+   "motion": "in"
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/fleet_street_1901.jpg",
+   "motion": "right",
+   "caption": "London, 1901 \u00b7 period photograph",
+   "visual2": "assets/img/parliament_lambeth.jpg"
+  },
+  {
+   "id": "38",
+   "visual": "assets/cards/c38_analysis.png",
+   "motion": "still",
+   "visual2": "assets/img/fleet_street_1901.jpg"
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/c39_dead.png",
+   "motion": "in"
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/c40_landing.png",
+   "motion": "in",
+   "visual2": "assets/img/chapman_portrait.jpg"
+  },
+  {
+   "id": "41",
+   "visual": "assets/cards/c41_why.png",
+   "motion": "still",
+   "visual2": "assets/img/london_bridge.jpg"
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/wellcome_lab.jpg",
+   "motion": "in",
+   "caption": "A chemical laboratory, about 1900 \u00b7 period photograph",
+   "pause_before": 1.4,
+   "visual2": "assets/img/chem_lab.jpg"
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/chem_lab.jpg",
+   "motion": "in",
+   "caption": "A 19th-century chemical laboratory \u00b7 period illustration",
+   "visual2": "assets/img/antimony_paper.jpg"
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/c44_procession.png",
+   "motion": "in",
+   "visual2": "assets/img/tower_bridge.jpg"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/c45_godley.png",
+   "motion": "in"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/c46_found.png",
+   "motion": "in"
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/stevenson.jpg",
+   "motion": "in",
+   "caption": "Dr Thomas Stevenson \u00b7 Vanity Fair, 1899",
+   "visual2": "assets/cards/c47_marsh.png"
+  },
+  {
+   "id": "48",
+   "visual": "assets/cards/c48_lymm.png",
+   "motion": "in",
+   "visual2": "assets/img/cemetery_gate.jpg"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/c49_fresh.png",
+   "motion": "in",
+   "visual2": "assets/img/stevenson.jpg"
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/cemetery_gate.jpg",
+   "motion": "out",
+   "caption": "A London cemetery gateway \u00b7 period engraving (for illustration)",
+   "visual2": "assets/cards/c50_bodies.png"
+  },
+  {
+   "id": "51",
+   "visual": "assets/cards/c51_analysis.png",
+   "motion": "still",
+   "visual2": "assets/img/antimony_furnace.jpg"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/c52_charge.png",
+   "motion": "in",
+   "pause_before": 1.4
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/old_bailey_court.jpg",
+   "motion": "left",
+   "caption": "The Old Bailey \u00b7 period engraving"
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/c54_davidson.png",
+   "motion": "in",
+   "visual2": "assets/img/hastings_pier.jpg"
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/c55_legend.png",
+   "motion": "still",
+   "visual2": "assets/img/wentworth_st.jpg"
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/c56_three.png",
+   "motion": "in",
+   "pause_before": 1.4
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/c57_names.png",
+   "motion": "still"
+  },
+  {
+   "id": "58",
+   "visual": "assets/cards/c58_end.png",
+   "motion": "still"
+  }
+ ]
+}

@@ -1,0 +1,835 @@
+1
+00:00:01,000 --> 00:00:07,031
+In the winter of 1949, British security had a spy and no evidence it could use.
+
+2
+00:00:07,031 --> 00:00:08,481
+They knew his name.
+
+3
+00:00:08,481 --> 00:00:11,306
+They knew, roughly, what he had done.
+
+4
+00:00:11,306 --> 00:00:14,513
+They could not tell a court how they knew.
+
+5
+00:00:14,962 --> 00:00:23,450
+The man was Klaus Fuchs, the head of theoretical physics at Britain's atomic research establishment at Harwell.
+
+6
+00:00:23,450 --> 00:00:26,967
+A quiet, polite, chain-smoking German refugee.
+
+7
+00:00:26,967 --> 00:00:30,331
+One of the best bomb physicists in the West.
+
+8
+00:00:30,780 --> 00:00:42,629
+So the case came down to one MI5 officer with a soft voice and a great deal of patience, sitting across a table from Fuchs, waiting for him to say it himself.
+
+9
+00:00:43,079 --> 00:00:44,016
+He did say it.
+
+10
+00:00:44,016 --> 00:00:48,300
+He confessed to handing Moscow the design of the plutonium bomb.
+
+11
+00:00:48,300 --> 00:00:58,405
+And the trial that followed lasted less than ninety minutes, because his own words were the only evidence the Crown would ever put in front of a judge.
+
+12
+00:00:58,856 --> 00:01:01,767
+That confession did not stay in London.
+
+13
+00:01:01,767 --> 00:01:12,966
+Within months it had led the FBI to a chemist in Philadelphia, then to a machinist in New York, and then to a couple named Julius and Ethel Rosenberg.
+
+14
+00:01:13,415 --> 00:01:23,194
+This is the story of how the most damaging atomic spy of the war was caught, and why, in the end, the whole case rested on a conversation.
+
+15
+00:01:23,644 --> 00:01:25,893
+This is The Defector Files.
+
+16
+00:01:27,543 --> 00:01:38,131
+Klaus Emil Julius Fuchs was born on December twenty-ninth, 1911, in Rüsselsheim, in Germany, the son of a Lutheran pastor named Emil Fuchs.
+
+17
+00:01:38,131 --> 00:01:44,834
+His father was a socialist and later a Quaker, a man who said unpopular things out loud.
+
+18
+00:01:44,834 --> 00:01:48,491
+At school the Fuchs children were mocked for it.
+
+19
+00:01:48,491 --> 00:01:50,852
+They were called the red foxes.
+
+20
+00:01:50,852 --> 00:01:53,365
+Fuchs is the German word for fox.
+
+21
+00:01:53,816 --> 00:01:56,657
+In 1931 his mother took her own life.
+
+22
+00:01:56,657 --> 00:02:05,564
+A year later, as a student at Kiel, Fuchs broke with the Social Democrats and joined the Communist Party of Germany.
+
+23
+00:02:05,564 --> 00:02:07,176
+He spoke at meetings.
+
+24
+00:02:07,176 --> 00:02:14,625
+At one Nazi gathering, according to his own later account, he was beaten and thrown into a river.
+
+25
+00:02:15,074 --> 00:02:24,119
+On February twenty-eighth, 1933, he was on a train to Berlin for a party meeting when he read that the Reichstag had burned.
+
+26
+00:02:24,119 --> 00:02:27,183
+He understood at once who would be blamed.
+
+27
+00:02:27,183 --> 00:02:30,684
+He took the hammer-and-sickle pin off his lapel.
+
+28
+00:02:30,684 --> 00:02:34,987
+He spent five months in hiding, then left Germany for good.
+
+29
+00:02:35,437 --> 00:02:44,363
+He landed in England on September twenty-fourth, 1933, twenty-one years old, a refugee with a gift for mathematics.
+
+30
+00:02:44,363 --> 00:02:45,993
+Hold on to that date.
+
+31
+00:02:45,993 --> 00:02:52,746
+British security would be asked, more than once, what it knew about him from the start.
+
+32
+00:02:53,197 --> 00:02:55,405
+Bristol gave him a doctorate.
+
+33
+00:02:55,405 --> 00:02:59,898
+Edinburgh, under the physicist Max Born, gave him a second.
+
+34
+00:02:59,898 --> 00:03:05,534
+In 1940 he was interned as an enemy alien and shipped to a camp in Canada.
+
+35
+00:03:05,534 --> 00:03:19,317
+Born campaigned for his release, and in 1941 he was back, and recruited by Rudolf Peierls in Birmingham for the most secret project in Britain: Tube Alloys, the British atomic bomb.
+
+36
+00:03:19,768 --> 00:03:27,696
+On July thirty-first, 1942, Klaus Fuchs became a British subject and signed the Official Secrets Act.
+
+37
+00:03:27,696 --> 00:03:36,330
+By then, according to his own confession, he had already begun passing the project's work to the Soviet Union.
+
+38
+00:03:37,980 --> 00:03:41,483
+Here is the first question the file raises.
+
+39
+00:03:41,483 --> 00:03:46,695
+MI5 had been told, as early as 1934, that Fuchs was a communist.
+
+40
+00:03:46,695 --> 00:03:53,699
+The information came from the German consulate in Bristol, and behind it, the Gestapo.
+
+41
+00:03:53,699 --> 00:04:00,134
+It was put aside, as the word of a Nazi state about an enemy of the Nazi state.
+
+42
+00:04:00,584 --> 00:04:02,031
+Was that a mistake?
+
+43
+00:04:02,031 --> 00:04:04,925
+This is interpretation, not a finding.
+
+44
+00:04:04,925 --> 00:04:11,475
+In 1934 it was a reasonable call; the Gestapo called most of its opponents communists.
+
+45
+00:04:11,475 --> 00:04:20,615
+The harder question is why, when he was cleared for atomic work during the war, no one went back and asked him directly.
+
+46
+00:04:20,615 --> 00:04:22,138
+Hold on to that too.
+
+47
+00:04:22,588 --> 00:04:29,233
+His first Soviet contact was a military intelligence officer at the Soviet embassy in London.
+
+48
+00:04:29,233 --> 00:04:42,378
+Then a courier was found so that he would not have to keep traveling to the capital: Ursula Kuczynski, codenamed Sonya, a German communist and a major in Soviet military intelligence.
+
+49
+00:04:42,378 --> 00:04:45,164
+They met on country lanes near Banbury.
+
+50
+00:04:45,164 --> 00:04:46,736
+He handed over papers.
+
+51
+00:04:46,736 --> 00:04:48,880
+She took them to Moscow's men.
+
+52
+00:04:49,331 --> 00:04:50,474
+Why did he do it?
+
+53
+00:04:50,474 --> 00:04:54,575
+Here the record has his own answer, written after his arrest.
+
+54
+00:04:54,575 --> 00:05:01,501
+He said he believed knowledge of atomic research should not be the private property of any one country.
+
+55
+00:05:01,501 --> 00:05:08,628
+He said the Soviet Union was carrying the war against Hitler and was being kept in the dark by its allies.
+
+56
+00:05:08,628 --> 00:05:11,653
+He did it for no money that the record shows.
+
+57
+00:05:13,303 --> 00:05:21,010
+At the end of 1943 Fuchs sailed to New York with the British mission to the Manhattan Project.
+
+58
+00:05:21,010 --> 00:05:28,143
+His Soviet handling moved from military intelligence to the NKGB, the civilian service.
+
+59
+00:05:28,143 --> 00:05:35,029
+And in early 1944 he met the man who would carry his secrets for the next two years.
+
+60
+00:05:35,480 --> 00:05:36,309
+Harry Gold.
+
+61
+00:05:36,309 --> 00:05:45,438
+A small, nervous chemist from Philadelphia, born in Switzerland, raised in the poor Jewish streets of South Philadelphia.
+
+62
+00:05:45,438 --> 00:05:48,531
+To the Soviets he was a reliable courier.
+
+63
+00:05:48,531 --> 00:05:50,869
+To Fuchs he was simply Raymond.
+
+64
+00:05:51,319 --> 00:05:57,986
+According to Gold's later statements, their first meeting in New York was arranged with props.
+
+65
+00:05:57,986 --> 00:05:59,972
+Fuchs carried a tennis ball.
+
+66
+00:05:59,972 --> 00:06:05,220
+Gold wore gloves and carried a second pair, and a book with a green cover.
+
+67
+00:06:05,220 --> 00:06:06,710
+Nobody needed a name.
+
+68
+00:06:08,360 --> 00:06:15,543
+In August 1944 Fuchs was moved to the secret laboratory at Los Alamos, in New Mexico.
+
+69
+00:06:15,543 --> 00:06:19,938
+He joined the Theoretical Division under Hans Bethe.
+
+70
+00:06:19,938 --> 00:06:25,179
+His specialty was implosion, the hardest problem on the mesa.
+
+71
+00:06:25,629 --> 00:06:28,638
+Here is the mechanism, because it matters.
+
+72
+00:06:28,638 --> 00:06:34,514
+A plutonium bomb could not be built like a gun, with one piece fired into another.
+
+73
+00:06:34,514 --> 00:06:37,166
+The plutonium would go off too early.
+
+74
+00:06:37,166 --> 00:06:45,191
+Instead, a sphere of explosives had to crush the core inward, perfectly evenly, in a few millionths of a second.
+
+75
+00:06:45,191 --> 00:06:47,270
+Fuchs worked on exactly that.
+
+76
+00:06:47,720 --> 00:06:49,637
+At Los Alamos he was liked.
+
+77
+00:06:49,637 --> 00:06:52,903
+He went to parties and babysat for colleagues.
+
+78
+00:06:52,903 --> 00:07:00,715
+He lent his Buick to Richard Feynman, so that Feynman could visit his dying wife in a hospital in Albuquerque.
+
+79
+00:07:00,715 --> 00:07:12,005
+The laboratory's later director, Norris Bradbury, called him a very popular, very reticent bachelor, who worked very hard for us, and very hard for Russia too.
+
+80
+00:07:12,456 --> 00:07:17,950
+On June second, 1945, Fuchs drove into Santa Fe and met Gold near a bridge.
+
+81
+00:07:17,950 --> 00:07:21,687
+He handed over a description of the plutonium bomb.
+
+82
+00:07:21,687 --> 00:07:37,658
+According to his later statement to British officials, it included a sketch of the bomb and its parts with the important dimensions, the core, the initiator at its center, and the news that a test was planned for July.
+
+83
+00:07:38,108 --> 00:07:40,288
+Gold did not go straight home.
+
+84
+00:07:40,288 --> 00:07:54,022
+The next day, in Albuquerque, he knocked on the door of a young army machinist at Los Alamos named David Greenglass, and matched a torn piece of a Jell-O box with the piece Greenglass held.
+
+85
+00:07:54,022 --> 00:07:55,476
+Hold on to that box.
+
+86
+00:07:55,476 --> 00:07:56,783
+It will come back.
+
+87
+00:07:57,235 --> 00:08:08,015
+On July sixteenth, 1945, before dawn, the first atomic bomb was exploded at a site called Trinity, in the New Mexico desert.
+
+88
+00:08:08,015 --> 00:08:11,579
+Fuchs was one of the scientists watching.
+
+89
+00:08:12,028 --> 00:08:20,322
+The device that lit that desert was, in its essentials, the design he had described to Gold six weeks earlier.
+
+90
+00:08:20,322 --> 00:08:27,334
+In September, after Hiroshima and Nagasaki, he met Gold in Santa Fe again, and told him more.
+
+91
+00:08:27,783 --> 00:08:31,677
+After the war he stayed at Los Alamos into 1946.
+
+92
+00:08:31,677 --> 00:08:37,598
+He sat in on the first secret conference on the hydrogen bomb, the Super.
+
+93
+00:08:37,598 --> 00:08:42,789
+He even filed a patent with John von Neumann on a design for it.
+
+94
+00:08:44,440 --> 00:08:47,969
+In the summer of 1946 Britain called him home.
+
+95
+00:08:47,969 --> 00:08:57,636
+He became head of the Theoretical Physics Division at the new Atomic Energy Research Establishment at Harwell, in Oxfordshire.
+
+96
+00:08:57,636 --> 00:09:01,473
+He was trusted with almost everything Britain had.
+
+97
+00:09:01,923 --> 00:09:03,217
+And he went on.
+
+98
+00:09:03,217 --> 00:09:13,657
+Between late 1947 and the spring of 1949 he met a Soviet officer, Alexander Feklisov, about half a dozen times in London.
+
+99
+00:09:13,657 --> 00:09:20,128
+He passed what he knew about the hydrogen bomb work and the American tests.
+
+100
+00:09:20,128 --> 00:09:25,909
+The last handover, he later said, was in February or March of 1949.
+
+101
+00:09:26,360 --> 00:09:33,709
+On August twenty-ninth, 1949, the Soviet Union tested its first atomic bomb in Kazakhstan.
+
+102
+00:09:33,709 --> 00:09:39,343
+American weather flights picked up the radioactive debris days later.
+
+103
+00:09:39,343 --> 00:09:44,161
+On September twenty-third, President Truman told the world.
+
+104
+00:09:44,610 --> 00:09:48,339
+Western estimates had put a Soviet bomb years away.
+
+105
+00:09:48,339 --> 00:09:54,845
+The Soviet device, it emerged much later, followed the American implosion design closely.
+
+106
+00:09:54,845 --> 00:10:00,839
+The question in Washington and London was no longer whether there had been a leak.
+
+107
+00:10:00,839 --> 00:10:01,643
+It was who.
+
+108
+00:10:03,293 --> 00:10:07,385
+The answer was already sitting in a room in Virginia.
+
+109
+00:10:07,385 --> 00:10:17,810
+At Arlington Hall, American codebreakers had been working since 1943 on Soviet intelligence telegrams, a project later known as Venona.
+
+110
+00:10:17,810 --> 00:10:26,149
+A flaw in how the Soviets reused their one-time pads let them read fragments of messages from the war years.
+
+111
+00:10:26,600 --> 00:10:38,755
+Some of those fragments, from 1944 and 1945, described a British scientist on the Manhattan Project, under the cover names Rest and then Charles.
+
+112
+00:10:38,755 --> 00:10:41,186
+One quoted a technical paper.
+
+113
+00:10:41,186 --> 00:10:50,072
+In the late summer of 1949, the FBI and British codebreakers matched the paper and the details to one man.
+
+114
+00:10:50,072 --> 00:10:51,077
+Klaus Fuchs.
+
+115
+00:10:51,528 --> 00:10:54,916
+And here is the problem at the center of this case.
+
+116
+00:10:54,916 --> 00:11:00,298
+The decrypts were among the most closely guarded secrets of the Western alliance.
+
+117
+00:11:00,298 --> 00:11:07,074
+To use them in court would tell Moscow its codes had been broken, and burn every other lead they held.
+
+118
+00:11:07,074 --> 00:11:09,201
+So the proof could not be shown.
+
+119
+00:11:09,650 --> 00:11:11,409
+There was nothing else.
+
+120
+00:11:11,409 --> 00:11:14,466
+No one had photographed Fuchs with Gold.
+
+121
+00:11:14,466 --> 00:11:17,141
+No documents had been found on him.
+
+122
+00:11:17,141 --> 00:11:20,352
+The Soviets had cut contact in early 1949.
+
+123
+00:11:20,352 --> 00:11:30,288
+Without a confession there was no case, and the histories written from the MI5 files show that both sides of the Atlantic knew it.
+
+124
+00:11:30,739 --> 00:11:33,853
+Then Fuchs gave them an opening himself.
+
+125
+00:11:33,853 --> 00:11:40,392
+In October 1949 he went to Harwell's security officer, Henry Arnold, with a problem.
+
+126
+00:11:40,392 --> 00:11:47,088
+His father had been offered a professorship in Leipzig, in the Soviet zone of Germany.
+
+127
+00:11:47,088 --> 00:11:48,411
+Should he resign?
+
+128
+00:11:50,061 --> 00:11:52,382
+MI5 sent its best interviewer.
+
+129
+00:11:52,382 --> 00:11:58,805
+William Skardon, a former detective, was known for a mild manner and a long memory.
+
+130
+00:11:58,805 --> 00:12:00,121
+He did not shout.
+
+131
+00:12:00,121 --> 00:12:02,443
+He listened, and he came back.
+
+132
+00:12:02,893 --> 00:12:09,812
+On December twenty-first, 1949, Skardon met Fuchs at Harwell, ostensibly about his father.
+
+133
+00:12:09,812 --> 00:12:17,193
+Then, without warning, he asked whether Fuchs had passed information to the Soviets in New York.
+
+134
+00:12:17,193 --> 00:12:18,270
+Fuchs said no.
+
+135
+00:12:18,270 --> 00:12:19,807
+He was not arrested.
+
+136
+00:12:19,807 --> 00:12:22,422
+He was allowed to go back to work.
+
+137
+00:12:22,871 --> 00:12:27,065
+Over the following weeks Skardon came back, again and again.
+
+138
+00:12:27,065 --> 00:12:37,338
+Meanwhile Harwell told Fuchs that, because of his father, he would have to leave the establishment, and offered to help him find a university post.
+
+139
+00:12:37,338 --> 00:12:41,461
+He was a man about to lose the only home he had in England.
+
+140
+00:12:41,912 --> 00:12:52,823
+On January twenty-fourth, 1950, at their fourth meeting, Fuchs told Skardon he had been passing information to the Soviets since 1942.
+
+141
+00:12:52,823 --> 00:12:59,094
+Three days later, at the War Office in London, he signed a written statement.
+
+142
+00:12:59,543 --> 00:13:04,058
+One sentence in that statement has troubled historians ever since.
+
+143
+00:13:04,058 --> 00:13:10,624
+In his own words: I was given the chance of admitting it and staying at Harwell or clearing out.
+
+144
+00:13:11,075 --> 00:13:12,384
+Was that a promise?
+
+145
+00:13:12,384 --> 00:13:18,446
+Skardon's written report on the meeting did not mention any offer that Fuchs could stay.
+
+146
+00:13:18,446 --> 00:13:31,675
+The historian Nancy Thorndike Greenspan, who worked through the files, argues that something very like that offer was made, and that MI5 then agreed to keep Fuchs in his present state of mind.
+
+147
+00:13:31,675 --> 00:13:35,808
+Other historians read the same pages more kindly to Skardon.
+
+148
+00:13:36,259 --> 00:13:38,571
+Here is what the record does show.
+
+149
+00:13:38,571 --> 00:13:43,809
+Under English law a confession obtained by an inducement could be thrown out.
+
+150
+00:13:43,809 --> 00:13:47,958
+Fuchs accepted his lawyer's advice not to raise the question.
+
+151
+00:13:47,958 --> 00:13:50,339
+The court never heard the argument.
+
+152
+00:13:50,339 --> 00:13:57,686
+Our reading, and it is only a reading, is that the one piece of evidence the case stood on was never tested.
+
+153
+00:13:59,336 --> 00:14:07,614
+On February second, 1950, Fuchs was arrested at an office in London and charged under the Official Secrets Act.
+
+154
+00:14:07,614 --> 00:14:20,742
+When his old friend Rudolf Peierls visited him in custody and asked why, Fuchs answered that knowledge of atomic research should not be the private property of any one country.
+
+155
+00:14:21,192 --> 00:14:26,610
+On March first, 1950, at the Old Bailey, he pleaded guilty to four counts.
+
+156
+00:14:26,610 --> 00:14:31,224
+The prosecutor was the Attorney General, Sir Hartley Shawcross.
+
+157
+00:14:31,224 --> 00:14:36,936
+The judge, Lord Goddard, gave him fourteen years, the maximum the law allowed.
+
+158
+00:14:36,936 --> 00:14:44,625
+It could not be treason, which carried death, because in the war years the Soviet Union had been an ally.
+
+159
+00:14:45,075 --> 00:14:47,816
+The trial took less than ninety minutes.
+
+160
+00:14:47,816 --> 00:14:49,804
+No codebreaker gave evidence.
+
+161
+00:14:49,804 --> 00:14:54,876
+The secret that had caught him stayed secret for another forty-five years.
+
+162
+00:14:56,524 --> 00:14:59,442
+But the Americans wanted the courier.
+
+163
+00:14:59,442 --> 00:15:02,674
+Fuchs had described Raymond only vaguely.
+
+164
+00:15:02,674 --> 00:15:07,563
+In May 1950 FBI agents were allowed to question him in prison.
+
+165
+00:15:07,563 --> 00:15:11,268
+He was shown photographs and film of a suspect.
+
+166
+00:15:11,268 --> 00:15:13,870
+At first he did not identify him.
+
+167
+00:15:13,870 --> 00:15:16,629
+Then, after more prompting, he did.
+
+168
+00:15:17,080 --> 00:15:18,397
+It was Harry Gold.
+
+169
+00:15:18,397 --> 00:15:25,791
+Searched and questioned in Philadelphia, Gold had insisted he had never been west of the Mississippi.
+
+170
+00:15:25,791 --> 00:15:32,307
+Then, according to the FBI's own account, agents found a Santa Fe street map in his home.
+
+171
+00:15:32,307 --> 00:15:33,259
+He confessed.
+
+172
+00:15:33,708 --> 00:15:42,967
+And Gold remembered the other errand of June 1945: the machinist in Albuquerque and the torn Jell-O box.
+
+173
+00:15:42,967 --> 00:15:46,261
+That led the FBI to David Greenglass.
+
+174
+00:15:46,711 --> 00:15:52,235
+Greenglass confessed and named his brother-in-law, Julius Rosenberg.
+
+175
+00:15:52,235 --> 00:15:57,028
+Julius was arrested in July 1950, his wife Ethel in August.
+
+176
+00:15:57,028 --> 00:15:59,221
+In 1953 both were executed.
+
+177
+00:15:59,221 --> 00:16:10,187
+Ethel's part in the case is still disputed, and Greenglass later admitted that part of his testimony against his sister had been false.
+
+178
+00:16:10,636 --> 00:16:14,923
+We will not retell that case here; it deserves its own file.
+
+179
+00:16:14,923 --> 00:16:17,352
+The point for this one is simpler.
+
+180
+00:16:17,352 --> 00:16:24,854
+The chain that ended in Sing Sing began with a confession taken at Harwell, which no court ever examined.
+
+181
+00:16:26,504 --> 00:16:29,410
+How much did Fuchs actually give Moscow?
+
+182
+00:16:29,410 --> 00:16:32,970
+Here the sources disagree, and we should say how.
+
+183
+00:16:32,970 --> 00:16:41,979
+Fuchs himself told British officials his information had speeded the Soviet bomb by several years, and by one year at least.
+
+184
+00:16:42,428 --> 00:16:49,775
+Hans Bethe, his old boss, said Fuchs was the only physicist he knew who had truly changed history.
+
+185
+00:16:50,226 --> 00:17:02,710
+But when the Soviet archives opened in the 1990s, historians found that Lavrenti Beria, who ran the Soviet bomb project, distrusted both his spies and his scientists.
+
+186
+00:17:02,710 --> 00:17:06,997
+He used the stolen material as a check on his own people.
+
+187
+00:17:06,997 --> 00:17:10,531
+Most Soviet physicists did not know it existed.
+
+188
+00:17:10,531 --> 00:17:17,676
+On the hydrogen bomb, Bethe concluded that Fuchs's information was too early to be of real use.
+
+189
+00:17:17,676 --> 00:17:23,842
+So: a head start of perhaps a year or two on the first bomb, little on the second.
+
+190
+00:17:23,842 --> 00:17:28,053
+That is the balance of the evidence, not a settled fact.
+
+191
+00:17:28,502 --> 00:17:30,413
+There was another cost.
+
+192
+00:17:30,413 --> 00:17:37,642
+Fuchs's arrest wrecked the plans for close Anglo-American atomic cooperation for years.
+
+193
+00:17:37,642 --> 00:17:42,377
+In February 1951 Britain stripped him of his citizenship.
+
+194
+00:17:42,828 --> 00:17:49,817
+He served nine years, mostly at Wakefield Prison, and was released on June twenty-third, 1959.
+
+195
+00:17:49,817 --> 00:17:52,271
+He flew straight to East Germany.
+
+196
+00:17:52,271 --> 00:18:03,125
+He married a friend from his student days, became deputy director of a nuclear research institute near Dresden, and collected the state's honors.
+
+197
+00:18:03,575 --> 00:18:11,318
+Klaus Fuchs died in East Berlin on January twenty-eighth, 1988, and was buried with honors.
+
+198
+00:18:11,318 --> 00:18:13,759
+He never returned to Britain.
+
+199
+00:18:15,410 --> 00:18:17,432
+So what does the file say?
+
+200
+00:18:17,432 --> 00:18:22,255
+It says the codebreakers found him, but could not convict him.
+
+201
+00:18:22,255 --> 00:18:28,867
+It says MI5 had a warning in 1934 that it had reason to discount and never revisited.
+
+202
+00:18:28,867 --> 00:18:37,967
+And it says the case was made, in the end, by a patient man asking a lonely man the same questions until he answered.
+
+203
+00:18:38,417 --> 00:18:42,916
+Some of the British files on Fuchs were released in 2003.
+
+204
+00:18:42,916 --> 00:18:47,256
+Others, on the atomic project itself, are still closed.
+
+205
+00:18:47,256 --> 00:18:55,620
+Until they open, the exact terms of that conversation at Harwell remain a matter of judgment, not record.
+
+206
+00:18:56,070 --> 00:19:03,200
+He gave away the most dangerous secret of his age because he believed no single country should own it.
+
+207
+00:19:03,200 --> 00:19:10,329
+And he was caught, not by the secret the West had stolen back, but by his own need to explain himself.
+
+208
+00:19:10,780 --> 00:19:12,354
+This file is closed.
+
+209
+00:19:12,354 --> 00:19:16,998
+New files are declassified every day on The Defector Files.

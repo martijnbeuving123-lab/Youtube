@@ -1,0 +1,486 @@
+{
+ "music_db": -23,
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/h21.png",
+   "motion": "in",
+   "visual2": "assets/cards/map_europe.png",
+   "motion2": "in"
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/eiffel_wireless.jpg",
+   "motion": "in",
+   "caption": "Guard at the Eiffel Tower wireless station, Paris, 1914 (Bain Collection, Library of Congress)",
+   "visual2": "assets/img/x_eiffel_station.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/mh_lady_macleod.jpg",
+   "motion": "in",
+   "caption": "Mata Hari, press photograph, about 1915 (Bain Collection, Library of Congress)",
+   "visual2": "assets/img/mh_1910.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "04",
+   "visual": "assets/cards/legend.png",
+   "motion": "still",
+   "visual2": "assets/img/x_mug_front.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/mh_arrest.jpg",
+   "motion": "out",
+   "caption": "Said to be taken on the day of her arrest, February 13, 1917",
+   "visual2": "assets/cards/h21.png",
+   "motion2": "in"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/title.png",
+   "motion": "still"
+  },
+  {
+   "id": "07",
+   "visual": "assets/cards/map_europe.png",
+   "motion": "in",
+   "caption": "II  ·  Margaretha Zelle",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_scrapbook_page.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "08",
+   "visual": "assets/cards/bankrupt.png",
+   "motion": "still",
+   "visual2": "assets/img/hague_street.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/mh_family.jpg",
+   "motion": "in",
+   "caption": "Rudolf MacLeod with their son, Norman-John",
+   "visual2": "assets/cards/norman.png",
+   "motion2": "still"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/norman.png",
+   "motion": "still",
+   "visual2": "assets/img/mh_family.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "11",
+   "visual": "assets/cards/divorce.png",
+   "motion": "still",
+   "visual2": "assets/img/hague_street.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/champs.jpg",
+   "motion": "left",
+   "caption": "III  ·  The invented princess — the Champs-Élysées, Paris (Photochrom, Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_champs.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/mh_guimet.jpg",
+   "motion": "in",
+   "caption": "Mata Hari dancing at the Musée Guimet, Paris, 1905",
+   "visual2": "assets/img/mh_15.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/mh_1910.jpg",
+   "motion": "in",
+   "caption": "Mata Hari in a jeweled headdress, about 1910",
+   "visual2": "assets/img/mh_15.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/mh_15.jpg",
+   "motion": "left",
+   "caption": "Mata Hari in costume, about 1910",
+   "visual2": "assets/img/mh_guimet.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/lastshow.png",
+   "motion": "still",
+   "visual2": "assets/img/mh_merkelbach.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/crown_prince.jpg",
+   "motion": "in",
+   "caption": "Crown Prince Wilhelm of Germany (Bain Collection, Library of Congress)",
+   "visual2": "assets/img/mh_1910.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/hague_street.jpg",
+   "motion": "left",
+   "caption": "IV  ·  German money — a street car in The Hague, about 1915 (Bain Collection, Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/img/mh_merkelbach.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "19",
+   "visual": "assets/cards/kroemer.png",
+   "motion": "still",
+   "visual2": "assets/img/mh_merkelbach.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/compensation.png",
+   "motion": "still",
+   "visual2": "assets/img/mh_merkelbach.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/x_hague_market.jpg",
+   "motion": "left",
+   "caption": "The market place, The Hague (stereograph, Library of Congress)",
+   "visual2": "assets/cards/interp.png",
+   "motion2": "still"
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/gare_du_nord.jpg",
+   "motion": "in",
+   "caption": "V  ·  Captain Ladoux — Gare du Nord, Paris, 1917 (Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/img/poincare.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/x_troops.jpg",
+   "motion": "in",
+   "caption": "French soldiers back from the trenches, 1917 (Keystone stereograph, Library of Congress)",
+   "visual2": "assets/cards/map_europe.png",
+   "motion2": "in"
+  },
+  {
+   "id": "24",
+   "visual": "assets/cards/ladoux.png",
+   "motion": "still",
+   "visual2": "assets/img/x_eiffel_station.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "25",
+   "visual": "assets/cards/million.png",
+   "motion": "still",
+   "visual2": "assets/img/crown_prince.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/money.png",
+   "motion": "still",
+   "visual2": "assets/img/mh_merkelbach.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "27",
+   "visual": "assets/cards/interp.png",
+   "motion": "still",
+   "visual2": "assets/img/x_arrest_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/falmouth.png",
+   "motion": "still",
+   "caption": "VI  ·  Falmouth and Madrid",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/map_europe.png",
+   "motion2": "in"
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/thomson.png",
+   "motion": "still",
+   "visual2": "assets/img/mh_lady_macleod.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "30",
+   "visual": "assets/cards/kv21.png",
+   "motion": "still",
+   "visual2": "assets/img/mh_merkelbach.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/madrid_palace.jpg",
+   "motion": "left",
+   "caption": "The Royal Palace, Madrid (Bain Collection, Library of Congress)",
+   "visual2": "assets/cards/kalle.png",
+   "motion2": "still"
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/kalle.png",
+   "motion": "still",
+   "visual2": "assets/img/madrid_palace.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/x_eiffel_station.jpg",
+   "motion": "in",
+   "caption": "VII  ·  The intercepts — the Eiffel Tower wireless station, 1914 (detail)",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/h21.png",
+   "motion2": "in"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/match.png",
+   "motion": "in",
+   "visual2": "assets/img/mh_lady_macleod.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/broken.png",
+   "motion": "still",
+   "visual2": "assets/img/eiffel_wireless.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/tworeadings.png",
+   "motion": "still",
+   "visual2": "assets/cards/map_europe.png",
+   "motion2": "in"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/translations.png",
+   "motion": "still",
+   "visual2": "assets/cards/h21.png",
+   "motion2": "out"
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/x_champs.jpg",
+   "motion": "in",
+   "caption": "VIII  ·  The arrest — the Champs-Élysées (Photochrom, detail)",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/legend.png",
+   "motion2": "still"
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/mh_arrest.jpg",
+   "motion": "in",
+   "caption": "Said to be taken on the day of her arrest, February 13, 1917",
+   "visual2": "assets/img/x_arrest_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/mh_execday.jpg",
+   "motion": "in",
+   "caption": "Police identification photograph, 1917",
+   "visual2": "assets/img/x_mug_profile.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "41",
+   "visual": "assets/cards/bouchardon.png",
+   "motion": "still",
+   "visual2": "assets/img/x_mug_front.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "42",
+   "visual": "assets/cards/didnotspy.png",
+   "motion": "still",
+   "visual2": "assets/img/x_mug_profile.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/poincare.jpg",
+   "motion": "in",
+   "caption": "IX  ·  France in 1917 — President Poincaré at the front (Bain Collection, Library of Congress)",
+   "pause_before": 1.2
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/nivelle.jpg",
+   "motion": "left",
+   "caption": "General Robert Nivelle among officers (Bain Collection, Library of Congress)",
+   "visual2": "assets/img/x_troops.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/scapegoat.png",
+   "motion": "still",
+   "visual2": "assets/img/x_mug_front.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/otherside.png",
+   "motion": "still",
+   "visual2": "assets/img/x_eiffel_station.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/degradation.jpg",
+   "motion": "in",
+   "caption": "X  ·  The trial — French military justice: a degradation ceremony, 1914 (Bain Collection, Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/counsel.png",
+   "motion2": "still"
+  },
+  {
+   "id": "48",
+   "visual": "assets/cards/counsel.png",
+   "motion": "still",
+   "visual2": "assets/img/degradation.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/borntobe.png",
+   "motion": "still",
+   "visual2": "assets/img/x_mug_profile.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/guilty.png",
+   "motion": "still",
+   "visual2": "assets/img/poincare.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/vincennes_1850.jpg",
+   "motion": "left",
+   "caption": "XI  ·  Vincennes — the Château de Vincennes (print, about 1850, Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_vincennes_keep.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/vincennes_castle.jpg",
+   "motion": "right",
+   "caption": "The castle at Vincennes, etching by Israël Silvestre, 17th century (Wellcome Collection)",
+   "visual2": "assets/img/x_mug_front.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/unclaimed.png",
+   "motion": "still",
+   "visual2": "assets/img/x_vincennes_keep.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/ladoux2.png",
+   "motion": "still",
+   "visual2": "assets/img/degradation.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/mh_execution.jpg",
+   "motion": "left",
+   "caption": "XII  ·  Myth against file — FILM SCENE from a 1920 film about Mata Hari, not a photograph of her execution",
+   "pause_before": 1.2,
+   "visual2": "assets/img/mh_15.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/mythfile.png",
+   "motion": "in",
+   "visual2": "assets/cards/legend.png",
+   "motion2": "still"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/wheelwright.png",
+   "motion": "still",
+   "visual2": "assets/img/madrid_palace.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "58",
+   "visual": "assets/cards/released.png",
+   "motion": "still",
+   "visual2": "assets/img/mh_scrapbook.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "59",
+   "visual": "assets/img/mh_scrapbook.jpg",
+   "motion": "in",
+   "caption": "Mata Hari's scrapbook, Fries Museum, Leeuwarden",
+   "visual2": "assets/img/x_scrapbook_page.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "60",
+   "visual": "assets/cards/verdict.png",
+   "motion": "still",
+   "visual2": "assets/img/mh_execday.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "61",
+   "visual": "assets/img/mh_portrait.jpg",
+   "motion": "in",
+   "caption": "Statue of Mata Hari, Leeuwarden (photo CC BY 2.0, Wikimedia Commons)",
+   "visual2": "assets/img/mh_guimet.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "62",
+   "visual": "assets/cards/signoff.png",
+   "motion": "still"
+  }
+ ],
+ "chapters": {
+  "01": "H twenty-one",
+  "07": "Margaretha Zelle",
+  "12": "The invented princess",
+  "18": "German money",
+  "22": "Captain Ladoux",
+  "28": "Falmouth and Madrid",
+  "33": "The intercepts",
+  "38": "The arrest",
+  "43": "France in 1917",
+  "47": "The trial",
+  "51": "Vincennes",
+  "55": "Myth against file"
+ }
+}

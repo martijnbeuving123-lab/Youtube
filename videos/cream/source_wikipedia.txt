@@ -1,0 +1,171 @@
+{{Short description|Scottish-Canadian serial murderer (1850–1892)}}
+{{More citations needed|date=July 2019}}
+{{Use dmy dates|date=June 2021}}
+{{Use British English|date=May 2012}}
+{{Infobox criminal
+| name            = Thomas Neill Cream
+| image           = Neil-cream.jpg
+| caption         = Cream {{Circa|1890}}
+| birth_date      = {{birth date|1850|05|27|df=y}}
+| birth_place     = [[Glasgow]], Scotland
+| death_date      = {{nowrap|{{death date and age|1892|11|15|1850|05|27|df=y}}}}
+| death_place     = [[Newgate Prison]], England
+| victims         = 5 known
+| country         = United States and England
+| states          = [[Illinois]] and [[Middlesex]]
+| spouse          = {{marriage|Flora Brooks|1876|1877|end=her death}}
+| begin_year      = 1881
+| end_year        = 1892
+| apprehended     = 3 June 1892
+| penalty         = [[Life imprisonment]] (Illinois)<br />[[Capital punishment|Death]] (England)
+| convictions     = [[Murder]] (Illinois)<br />[[Murder]] (England)
+| criminal_status = [[Execution by hanging|Executed by hanging]]
+}}
+{{Jack the Ripper series}}
+'''Thomas Neill Cream''' (27 May 1850 –&nbsp;15 November 1892), also known as the '''Lambeth Poisoner''', was a Scottish-Canadian medical doctor and [[serial killer]] who poisoned his victims with [[strychnine]]. Cream murdered up to ten people in three countries, targeting mostly lower-class women, [[prostitution|sex workers]] and pregnant women seeking [[abortion]]s. He was convicted and [[Capital punishment in the United Kingdom|sentenced to death]], and was hanged on 15 November 1892.
+
+A popular rumour, started by hangman [[James Billington (executioner)|James Billington]], claims that Cream's last words were "I am Jack the...", seemingly a confession to being [[Jack the Ripper]]. However, Billington is the only source for this alleged statement, and official records show that Cream was incarcerated in [[Illinois]] during the Ripper murders.
+
+== Early life ==
+Thomas Neill Cream was born in [[Glasgow]] on 27 May 1850. Cream's family moved to Canada, then still a dominion of the [[British Empire]], in 1854; he was raised outside [[Quebec City]]. Cream attended the now-defunct Lachute Academy before becoming a student at [[McGill University]] in [[Montreal]], graduating with an [[Doctor of Medicine#Canada|MDCM degree]] in 1876.
+
+In 1876, while living in [[Waterloo, Quebec|Waterloo]], [[Quebec]], Cream met and courted a woman named Flora Brooks. When Brooks became pregnant a few months later after Cream had promised to marry her, he attempted to perform an [[abortion]] but failed. With Brooks left severely ill, Cream attempted to escape to Montreal but was caught by Brooks' father, who forced him to return and to marry her. The day after the wedding, Cream left for England to continue his medical education. The Brooks family never saw or heard from him again. Brooks herself almost fully recovered but died of [[Tuberculosis|consumption]] in 1877.<ref name=":0">{{Cite book|last=Jobb|first=Dean|author-link=Dean Jobb|title=The Case of the Murderous Dr. Cream|publisher=HarperCollins|year=2021|isbn=9781443453325|location=Toronto, Ontario, Canada|pages=28–322|language=English}}</ref>
+
+Cream, having gone to Great Britain, received his post-graduate training at [[St Thomas's Hospital Medical School]] in [[London]], and in 1878 obtained additional qualifications as a physician and surgeon in [[Edinburgh]]. Cream then returned to North America seeking to practise in a community in need of physicians; after a brief experience in [[Des Moines]], [[Iowa]], he relocated to [[London, Ontario|London]], [[Ontario]].{{citation needed|date=May 2021}}
+
+== Murders ==
+=== London, Ontario ===
+Cream returned to North America in 1878 and established a medical practice in London, Ontario. He was charged under Ontario's Medical Act with practising without a license and later pleaded guilty. However, this did not deter patients from visiting his office.
+
+In 1879, Catharine Hutchinson Gardner was found dead in a [[outhouse|privy]] behind Cream's office at 204 Dundas Street. She was pregnant and had been murdered with a handkerchief soaked in [[chloroform]]. Cream had refused to help her with an abortion, instead urging her to accuse a local businessman of being the father. Cream claimed Gardner had threatened to poison herself when he had not agreed to perform the abortion, and that she had written him a letter in which she named the businessman as the father. However, Gardner's family and roommate denied that she had written it, as the signature and handwriting on the letter did not match her own, and it was dismissed as [[forgery]]. Despite rumours and overwhelming evidence against Cream, authorities took no further action and the case was never solved.
+
+Shortly after this incident, Cream relocated to Chicago.
+
+=== Chicago ===
+Cream established a medical practice not far from the [[red-light district]] in [[Chicago]], offering illegal abortions to sex workers. He was investigated in August 1880, after the death of Mary Anne Faulkner, a woman on whom he had allegedly operated; he escaped prosecution due to lack of evidence.<ref>McLaren (1995) pp. 38–39, 156.</ref> In December 1880, another patient, Miss Stack, died after treatment by Cream, and he subsequently attempted to [[blackmailing|blackmail]] the pharmacist who had filled the prescription.<ref>{{Cite web |date=2013-08-06 |title=The Lambeth Poisoner |url=http://www.murderbygaslight.com/2010/08/lambeth-poisoner.html |access-date=2022-05-29 |website=Murder by Gaslight |archive-url=https://web.archive.org/web/20130806111409/http://www.murderbygaslight.com/2010/08/lambeth-poisoner.html |archive-date=6 August 2013 |url-status=dead}}</ref>
+
+In April 1881, a woman named Alice Montgomery died of strychnine poisoning following an abortion in a rooming house barely a block from Cream's office. The case was ruled a murder but never solved. The location, time period, and method make Cream a likely suspect.<ref>{{cite web |date=September 2015 |title=Did Dr Thomas Neill Cream Kill Alice? |url=http://www.mysteriouschicagoblog.com/2015/09/did-dr-thomas-neill-cream-kill-alice.html |url-status=dead |website=Mysterious Chicago Blog |archiveurl=https://web.archive.org/web/20150919033519/http://www.mysteriouschicagoblog.com/2015/09/did-dr-thomas-neill-cream-kill-alice.html |archivedate=19 September 2015}}</ref>
+
+On 14 July 1881, Daniel Stott died of strychnine poisoning at his home in [[Boone County, Illinois]], after Cream supplied him with an alleged remedy for [[epilepsy]]. The death was attributed to natural causes, but Cream wrote to the coroner blaming the pharmacist for the death after he again attempted blackmail. This time, Cream was arrested, along with Julia A. (Abbey) Stott, who had allegedly become Cream's mistress and procured poison from Cream to kill her husband. She turned [[state's evidence]] to avoid jail, laying the blame on Cream, which left him to face a murder conviction on his own. He was sentenced to [[life imprisonment]] in [[Joliet Prison]].<ref>Shore (1955) pp. 17–18.</ref> Daniel Stott's friends erected a tombstone at his grave, which reads: "Daniel Stott Died June 12, 1881 Aged 61 Years, poisoned by his wife and Dr Cream."<ref>{{Cite web |title=Daniel Stott Jr. (1820-1881) - Find a Grave... |url=https://www.findagrave.com/memorial/18266219/daniel-stott |access-date=2022-05-29 |website=www.findagrave.com |language=en}}</ref>
+
+After 10 years in prison, Cream was released in July 1891. Governor [[Joseph W. Fifer]] had commuted his sentence after Cream's brother pleaded for leniency and allegedly bribed the authorities.<ref>''Chilling Historical Crimes'': Volume 1, {{ISBN|0-425-21782-5}} Ch. 5.</ref>
+
+=== London ===
+Using money inherited from his father, who had died in 1887, Cream sailed for England, arriving in [[Liverpool]] on 1 October 1891 (three years after the [[Jack the Ripper]] killings had been committed). He went to London and took lodgings at 103 [[Lambeth Palace Road]]. At the time, [[Lambeth]] was riddled with poverty, petty crime, and sex work.
+
+On 13 October 1891, Ellen "Nellie" Donworth, a 19-year-old sex worker, received two letters from Cream, and agreed to meet him. He offered her a drink from a bottle. She became severely ill that night and died from what was later found to be strychnine poisoning. During her inquest, Cream wrote to the coroner under the pseudonym A. O'Brien, Detective, offering to name the murderer in return for a £300,000 reward. He also wrote to [[Frederick Smith, 2nd Viscount Hambleden|W. F. D. Smith]], owner of the [[W H Smith]] bookstalls, accusing him of the murder and demanding money for his silence.<ref>Shore (1955) p. 22.</ref>
+
+On 20 October, Cream met a 27-year-old sex worker named Matilda Clover, and offered her pills, instructing her to take four before bed. She began experiencing violent, painful spasms later that night and died two hours later. Her death was assumed to be heart failure due to alcohol withdrawal. Cream, under the name M. Malone, wrote a letter to the prominent physician [[William Broadbent]], claiming to have evidence of his involvement in Clover's death and demanding £25,000 for his silence. Broadbent contacted [[Scotland Yard]], and they set a trap for the blackmailer when he would come to collect the money. However, no one was caught.<ref name=":0" /><ref name=wallace>{{cite book|last=Edwards|first=Wallace|title=I am Jack The…|year=2013|publisher=Absolute Crime}}</ref>
+
+On 2 April 1892, after a vacation in Canada, Cream returned to London, where he met Louise Harvey (née Harris), a sex worker. He offered her two pills, insisting she swallow them right away. Harvey, suspicious of him, pretended to swallow the pills he had given her but palmed them and secretly threw them away.<ref>{{cite news |title=The Lambeth Poisoning Cases |url=https://www.newspapers.com/article/the-guardian-the-lambeth-poisoning-cases/159910308/ |work=The Guardian |date=10 August 1892 |pages=8|via=newspapers.com}}</ref>
+
+On 11 April, Cream met two sex workers, Alice Marsh, 21, and Emma Shrivell, 18, and spent the night with them in their flat, then before leaving offered them three pills each and a can of tinned salmon. Both women died later that night from strychnine poisoning.{{citation needed|date=May 2021}}
+
+=== Capture ===
+Through his blackmail letters, Cream succeeded in drawing close attention to himself. Not only did the police quickly determine the innocence of those accused, but they noticed something telling in the accusations made by the anonymous letter-writer: he had referred to the murder of Matilda Clover. Clover's death had been registered under natural causes, related to her drinking. The police quickly realised that the false accuser who had written the letter was the serial killer now referred to in the newspapers as the "Lambeth Poisoner".{{citation needed|date=May 2021}}
+
+Not long afterwards, Cream met a policeman from [[New York City]] who was visiting London. The policeman had heard of the Lambeth Poisoner, and Cream gave him a brief tour of where the various victims had lived. The American happened to mention it to a British policeman who found Cream's detailed knowledge of the case suspicious.{{citation needed|date=May 2021}}
+
+The police at Scotland Yard put Cream under [[surveillance]] and soon discovered his habit of visiting sex workers. They also conducted an investigation in the United States and Canada and learned about their suspect's history, including the conviction for a murder by poison in 1881.{{citation needed|date=May 2021}}
+
+On 3 June 1892, Cream was arrested for the murder of Matilda Clover, and on 13 July he was formally charged with the murders of Clover, Donworth, Marsh, and Shrivell, the attempted murder of Harvey, and [[extortion]]; his medicine/poisoning kit (taken in as evidence) is now in the [[Crime Museum]].<ref name=wallace/> From the start, he insisted he was only "Dr Thomas Neill", not Thomas Neill Cream, and the newspapers usually referred to him as "Dr Neill" in their coverage of the proceedings.
+
+At the inquest into Matilda Clover's death that was held by [[Athelstan Braxton Hicks]] in July 1892, he read out a letter signed by Jack the Ripper, declaring "Dr Neill" innocent, which produced laughter, including from "Neill". The jury returned the verdict that Matilda Clover died from strychnine poisoning administered by "Thomas Neill".<ref>{{Cite news|url=http://find.galegroup.com/ttda/infomark.do?&source=gale&prodId=TTDA&userGroupName=rtl_ttda&tabID=T003&docPage=article&searchType=AdvancedSearchForm&docId=CS202036974&type=multipage&contentSet=LTO&version=1.0|title=The Lambeth Poisoning Case|date=14 July 1892|work=The Times |page=12}}</ref>
+
+==Trial and execution ==
+His trial lasted from 17 to 21 October 1892. After a deliberation lasting only 12 minutes, the jury found him guilty of all counts, and Justice [[Henry Hawkins, 1st Baron Brampton|Henry Hawkins]] sentenced him to death.<ref name=wallace/>
+
+The day before his execution, he made a new will leaving his estate to his solicitors. This will revoked a previous will he had made on 7 January 1892, naming Miss Laura Sabatini of [[Berkhamsted]], who he had become engaged to marry on 23 December 1891, as his executor and heir.<ref>{{cite news |title=The Lambeth Murders: Neill's Wills |url=https://www.newspapers.com/article/evening-chronicle-neills-wills/159909391/ |work=Evening Chronicle|location=Newcastle upon Tyne, Tyne and Wear, England|date=15 November 1892 |pages=3|via=newspapers.com}}</ref>
+
+Less than a month after his conviction, on 15 November, Cream was hanged at [[Newgate Prison]] by [[James Billington (executioner)|James Billington]].<ref>{{cite book|title=A history of capital punishment: with special reference to capital punishment in Great Britain | first=John | last=Laurence | publisher=S. Low, Marston & Co. | year=1932 | page=125 }}</ref> As was customary with all executed criminals, his body was buried on the same day beneath the flagstones of the prison – along with other executed criminals – marked by one initial. His body was disinterred in 1902 and moved to [[City of London Cemetery and Crematorium|City of London Cemetery]]. He is now buried in an unmarked grave in section 339.<ref name=":0" />
+
+=== "I am Jack the..." ===
+{{Further|Jack the Ripper suspects}}
+Billington claimed that Cream's last words on the scaffold were "I am Jack the..."<ref>{{Cite book| title=Ripper Notes: Suspects & Witnesses | volume=23 | first1=Dan | last1=Norder | first2=Wolf | last2=Vanderlinden | first3=Stewart P. | last3=Evans | publisher=Inklings Press | year=2005 | isbn=978-0-9759129-4-2 | page=58 }}</ref> Billington promoted this alleged incident as proof that he was responsible for executing the notorious Victorian serial killer [[Jack the Ripper]]. These claims are unsubstantiated, as police officials and others who attended the execution made no mention of any such event. Moreover, Cream was in prison at the time of the Ripper murders in 1888, so it would have been impossible for him to be Jack the Ripper.
+
+Ripperologist [[Donald Bell (writer)|Donald Bell]] speculated that Cream had bribed officials and been let out of prison before his official release,<ref>Bell, Donald (1974), "Jack the Ripper – The Final Solution?", ''The Criminologist'' vol. 9, no. 33, quoted in Evans and Skinner, ''Jack the Ripper: Letters from Hell'', p. 212 and Rumbelow, pp. 206–207</ref> and Sir [[Edward Marshall-Hall]] speculated that Cream's prison term had been served by a look-alike in his place.<ref>[[Edward Marjoribanks (Conservative politician)|Marjoribanks, Edward]], ''The Life of Sir Edward Marshall Hall'', quoted in Rumbelow, p. 208</ref> Such notions are extremely unlikely and contradict all known evidence given by the Illinois authorities, newspapers of the time, Cream's solicitors, Cream's family, and Cream himself.<ref>Rumbelow, pp. 206–208.</ref>
+
+One of Cream's biographers suggested that Cream, on the scaffold and about to be hanged, was so frightened that he lost control of his bodily functions and stammered "I am ejaculating", which could have been mistaken for "I am Jack".<ref>Jonathan Goodman with Bill Waddell (Curator):, The Black Museum: Scotland Yard's Chamber of Crime (London: Harrap, Ltd, 1987)</ref>
+
+English-Canadian writer [[Chris Scott (writer)|Chris Scott]] won an [[Arthur Ellis Awards|Arthur Ellis Award]] for Best Crime Novel in 1989 for ''Jack'', a novel based on the premise that Cream was Jack the Ripper.<ref name=farmer>{{cite news | title=Farmer in spring, award-winning writer in winter | newspaper=[[Ottawa Citizen]] | date=15 June 1989}}</ref>
+
+== Analysis ==
+The motivation for the series of poisonings has never been settled. It has generally been assumed that Cream was a [[Sadistic personality disorder|sadist]] who enjoyed the thought of his victims' agonised deaths, and his control over them (even if he was not physically present to witness these). However, Cream was also interested in money, as evidenced by his attempts at extortion in almost all of his crimes, so it remains a possibility that he committed the murders as part of ill-planned attempts to profit from them. From the start of the series of crimes Cream wrote blackmail notes to prominent people, and the poisoning of his one known male victim, Daniel Stott, was committed with the hope that Stott's wealthy widow would share the deceased's estate with him.{{citation needed|date=May 2021}}
+
+In addition to the five poisonings Cream was convicted of, he is suspected of the murder of his wife Flora Brooks in 1877,{{citation needed|date=September 2022}} and of at least four other women who died in his care while undergoing abortions.<ref>Robert M. Kaplan, ''Medical Murder: Disturbing Cases of Doctors Who Kill'' {{ISBN|978-0-857-65415-1}} p. 83.</ref>
+
+== In popular culture ==
+[[Charles Laughton]] played Dr. Neil Cream in episode #438 of the  [[CBS Radio]] series [[Suspense (radio drama)|Suspense]], which aired September 17, 1951.
+ 
+Cream was the main antagonist of the 1990 [[BBC Four]] radio play, ''Sherlock Holmes: The Adventure Of The Pimlico Poisoner''.<ref>{{cite web | url=https://www.bbc.co.uk/programmes/m000k263 | title=BBC Radio 4 Extra - Sherlock Holmes, the Adventure of the Pimlico Poisoner }}</ref>
+
+In the first episode (in 2000) of ''[[Murder Rooms: Mysteries of the Real Sherlock Holmes]]'', the young [[Arthur Conan Doyle]] and [[Joseph Bell]] pursue a murder case that involves a Thomas Neill, played by  [[Alec Newman]].<ref>{{cite web|title=Murder Rooms: The Dark Beginnings of Sherlock Holmes|url=http://mpt-legacy.wgbhdigital.org/wgbh/mystery/programs/holmes/episodes.html|publisher=[[Mystery!]]|accessdate=19 January 2019|archive-date=20 January 2019|archive-url=https://web.archive.org/web/20190120043207/http://mpt-legacy.wgbhdigital.org/wgbh/mystery/programs/holmes/episodes.html|url-status=dead}}</ref> At the end, a postscript further identifies him as Thomas Neill Cream, who attended medical school alongside Conan Doyle.
+
+In the 2015 [[BBC One]] television series ''[[River (TV series)|River]]'', Cream appears frequently to and converses with D.I. John River as a "manifest".<ref>{{cite news |last= Wollaston |first= Sam |title= River review – pairing personal demons with a peculiar police partnership |url= https://www.theguardian.com/tv-and-radio/2015/oct/13/river-review-police-abi-morgan-stellan-skarsgard| date= 13 October 2015 |newspaper= [[The Guardian]] | accessdate= 19 January 2019}}</ref>
+
+== See also ==
+* [[List of serial killers in the United Kingdom]]
+
+== References ==
+
+=== Notes ===
+{{Reflist|30em}}
+
+=== Bibliography ===
+* {{Cite book |last=McLaren |first=Angus |title=A Prescription For Murder: The Victorian Serial Killings of Dr. Thomas Neill Cream |series=Chicago series on sexuality, history, and society |publisher=The University of Chicago Press |year=1995 |isbn=978-0-226-56068-7}}
+* {{Cite book |last=Shore |first=W. Teignmouth |contribution=Thomas Neill Cream |title=Famous Trials 5 |editor-last=Hodge |editor-first=James H. |publisher=Penguin |year=1955}}
+* Fennario, David. Doctor Thomas Neill Cream—Mystery at McGill. Vancouver: Talonbooks, 1993
+*[[Dean Jobb|Jobb, Dean]], ''The Case of the Murderous Dr. Cream: The Hunt for a Victorian Era Serial Killer'', Harper Avenue ([[HarperCollins]] Canada), June 1, 2021. {{ISBN|978-1443453325}}
+
+== Further reading ==
+* Bloomfield, Jeffrey: "Gallows Humor: The Alleged Ripper Confession of Dr. Cream." Dan Norder (ed.) ''Ripper Notes'', July 2005, Issue #23
+* Bloomfield, Jeffrey: "The Dr Wrote Some Letters." R.W.Stone, Q.P.M. (ed.), ''The Criminologist'', Winter 1991, Volume 15, Number 4
+* Jenkins, Elizabeth: "Neill Cream, Poisoner." Reader's Digest Association, ''Great Cases of Scotland Yard'', 1978
+* [[F. Tennyson Jesse|Jesse, F. Tennyson]], ''Murder and Its Motives'', Chapter V: "Murder for the Lust of Killing: Neill Cream", p.&nbsp;184-215, Garden City, N.Y.: Doubleday & Co., Inc. – Dolphin Books, 1924, 1958.
+* [[Dean Jobb|Jobb, Dean]], ''The Case of the Murderous Dr. Cream: The Hunt for a Victorian Era Serial Killer'', HarperCollins. London. 2021
+* [[Edgar Lustgarten|Lustgarten, Edgar]], ''The Murder and the Trial'', "3. Neill Cream", pp.&nbsp;59–62, New York: Charles Scribner's Sons, 1958.
+* [[Donald Rumbelow|Rumbelow, Donald]], ''The Complete Jack the Ripper (True Crime)'', [[Penguin Books]] Ltd: 1988. {{ISBN|0-14-017395-1}}
+* Shore, W. Teignmouth, ed.: ''Trial of Thomas Neill Cream'', (Notable British Trials series), London and Edinburgh: W. Hodge, [1923].
+
+{{Authority control}}
+
+{{DEFAULTSORT:Cream, Thomas Neill}}
+[[Category:1850 births]]
+[[Category:1891 murders in the United Kingdom]]
+[[Category:1892 deaths]]
+[[Category:19th-century Scottish criminals]]
+[[Category:19th-century British murderers]]
+[[Category:19th-century Canadian murderers]]
+[[Category:19th-century executions by England and Wales]]
+[[Category:19th-century Scottish medical doctors]]
+[[Category:Abortion providers]]
+[[Category:Canadian male criminals]]
+[[Category:Canadian people imprisoned in the United States]]
+[[Category:Crimes against sex workers]]
+[[Category:Criminals from Glasgow]]
+[[Category:Executed British serial killers]]
+[[Category:Executed Canadian serial killers]]
+[[Category:Executed Scottish people]]
+[[Category:McGill Faculty of Medicine and Health Sciences alumni]]
+[[Category:Medical doctors from Glasgow]]
+[[Category:Medical doctors convicted of murdering their patients]]
+[[Category:Medical serial killers]]
+[[Category:People convicted of murder by England and Wales]]
+[[Category:People convicted of murder by Illinois]]
+[[Category:Prisoners sentenced to life imprisonment by Illinois]]
+[[Category:People from Quebec City]]
+[[Category:Poisoners]]
+[[Category:Recipients of gubernatorial clemency in Illinois]]
+[[Category:Scottish emigrants to Canada]]
+[[Category:Scottish male criminals]]
+[[Category:Scottish people convicted of murder]]
+[[Category:Scottish people imprisoned abroad]]
+[[Category:Scottish serial killers]]
+[[Category:Strychnine poisoning]]
+[[Category:Scottish expatriates in the United States]]
+[[Category:Scottish prisoners sentenced to life imprisonment]]
+[[Category:People convicted of blackmail]]
+[[Category:British extortionists]]
+[[Category:Burials at the City of London Cemetery and Crematorium]]
+[[Category:Jack the Ripper suspects]]
+[[Category:Male murderers]]

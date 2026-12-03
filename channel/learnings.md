@@ -1,0 +1,156 @@
+# Learnings — Precinct Archive
+
+Self-learning log (owner's decision 2026-11-30). Every daily run reads this first (L1) and
+updates it (L2/L4). Numbers: public counts in `channel/performance-log.csv` (yt-dlp, free) and,
+within the credit limit, vidIQ read tools. Nothing is estimated. **Sample sizes are tiny: treat
+everything below as provisional.** Sister channel: `defector-files/learnings.md`.
+
+## Rules (proven: ≥3 videos agree)
+- *(none yet — the first long videos are 1–4 days old with 0–3 views; first fair judgements
+  around 4–8 Dec)*
+- House rules that are owner decisions, not learnings (never experimented with): house thumbnail
+  style, voice, ethics and image rules, originality rules, daily cadence, deadlines.
+
+## Hypotheses (1–2 videos, still to test)
+- H1 (2026-12-01): **Shorts are the channel's discovery engine; long videos are not found yet.**
+  Evidence 1 Dec (yt-dlp public counts): 4 Shorts 27–76 views (mqsBx6G3Aa8 35, Lt6eWgP37zY 76,
+  pNbT_5rh3lk 68, hLK0oL9dApQ 27); 6 long videos 0–3 views (zfbMUna7tSM 3, the rest 0–1). Same on
+  the Defector Files (its H1). Consequence for now: never skip the Short; make its hook the best
+  writing of the day.
+- H2 (2026-12-01): **Shorts whose hook names a concrete object or number keep growing; a
+  person/disguise hook stalls.** Evidence: on 29 Nov the three Shorts were level (34/39/36). On
+  1 Dec Gutteridge "Two Scratches On A Revolver…" 76 (+37) and Seddon "…Joked Over a Pile of
+  Gold" 68 (+32), but Crippen "He Disguised His Lover as a Boy…" 35 (+1). n=3, different ages
+  (Crippen is 1 day older): weak. Test: keep a concrete object in the first 4 words of the next
+  Shorts and compare at 48 h.
+
+- H3 (2026-12-02): **A Short gets its reach in the first ~48 h and then stops.** Evidence (yt-dlp, 1 → 2
+  Dec): Gutteridge Lt6eWgP37zY 76 → 76, Seddon pNbT_5rh3lk 68 → 68, Crippen mqsBx6G3Aa8 35 → 35,
+  Pearcey hLK0oL9dApQ 27 → 28. Not one Short gained more than 1 view in the last 24 h. Consequence: the
+  first-second hook and the title decide everything; judge Shorts at 48 h, not 7 d. n=4, all at
+  channel start (no subscribers): provisional.
+- H2 update (2026-12-02): **weakened.** Pearcey's hook also opens on a concrete object ("Blood on her
+  kitchen ceiling") and has 28 views at 48 h, the lowest of the four. Object-first alone does not
+  explain the Gutteridge/Seddon results; the two best both carry an *irony/contrast* ("two scratches
+  → two men hanged"; "lodger died → he joked over gold"). New wording to test: a hook with a
+  cause→consequence contrast in one line beats a hook that only shows an object or a person.
+
+- H4 (2026-12-02): **The new "poster" thumbnail style raises CTR.** Owner's decision: all 8 Precinct
+  videos switched on 2 Dec ~20:45 (ycW3on613xY, e9Aa2dWmvo4, x_-Mk9eLR3Y, Q0gsB1qvbN0, 45-fUgJWkU8,
+  MGtmCx-sAgs, QRmej7muRTo, zfbMUna7tSM). Not an experiment we chose, but a clean before/after point:
+  compare impressions CTR per video for the 7 days before and after 2 Dec in the weekly review. Note it
+  confounds P1 (object vs face) for this week.
+
+- H5 (2026-12-03): **Question hooks on Shorts underperform statement hooks.** Evidence (yt-dlp 3 Dec): Cream
+  IQVXZcxdq14 (question) 2 views at ~2 days, vs statement Shorts at 48 h: Gutteridge 76, Seddon 68, Crippen 35,
+  Pearcey 28. n=1 question Short: very weak, but a 14× gap. Today (odd day) is the second question test (Müller);
+  if it also stays under ~20 views at 48 h, demote question hooks (P3 → statement only).
+- Long videos (3 Dec): all eight at 0–3 public views (median 1). No signal yet; still nothing to compare at 24h/48h/7d.
+
+## Disproven
+- *(none yet)*
+
+## Experiments
+### Planned (from the weekly review of 29 Nov, `channel/daily-run.md`)
+- P1 — thumbnail photo: evidence object (3 of 7 this week) vs archive portrait (4 of 7). Done
+  so far this week: Pearcey = object. Judge on impressions CTR at ≥7 days.
+- P2 — one outlier-sourced case this week: done (Pearcey, 30 Nov).
+- P3 — Short hook form: odd days a question, even days a flat statement of the twist. Judge on
+  views per Short at 7 days. 30 Nov (even) = statement (Pearcey).
+
+### Log
+| Date | Video | Variable changed | Hypothesis | Judged by | Result |
+|---|---|---|---|---|---|
+| 2026-11-30 | MGtmCx-sAgs Pearcey | outlier-sourced case (P2); thumb type object (P1) | a case that beat a competitor's median pulls more first-week views | views at 7 d vs the week's other long videos | 0 views at ~15 h (not public until 19:00 30 Nov); judge 7 Dec |
+| 2026-11-30 | hLK0oL9dApQ Pearcey Short | P3 statement hook | statement vs question | views at 48 h / 7 d | **Judged 2 Dec (48 h): 28 views**, vs the other statement Shorts 76 / 68 / 35 at the same age. Lowest so far; statement form alone is no guarantee. Question side: Cream IQVXZcxdq14 2 views at <24 h — compare 3 Dec. |
+| 2026-12-01 | QRmej7muRTo Cream | P1: thumbnail photo = archive **portrait** (face) | portrait vs evidence object on CTR | impressions CTR at 7 d vs Pearcey (object) and the week's others | pending |
+| 2026-12-02 | ycW3on613xY Chapman | P1: thumbnail photo = evidence **object** (Barlet's ANTIMOINE woodcut) | object vs portrait on CTR | impressions CTR at 7 d vs Cream (face) | pending (judge 9 Dec) |
+| 2026-12-02 | wXdy99f3Z1M Chapman Short | P3: **statement** (even day), written as a cause→consequence contrast: "Five years dead, her face perfect. The poison that killed her kept her." | contrast-statement beats plain object/person statements (H2 update) | views at 48 h vs the earlier Shorts at 48 h (76 / 68 / 35 / 28) | pending (judge 4 Dec) |
+| 2026-12-01 | IQVXZcxdq14 Cream Short | P3: **question** hook (odd day): "What did one letter know that her doctor didn't?" | question hooks vs statement hooks | views at 48 h / 7 d vs Pearcey/Seddon/Gutteridge Shorts | **Judged 3 Dec (~48 h): 2 views** vs 28–76 for statement Shorts at 48 h. Question form lost clearly (n=1); see H5. |
+| 2026-12-03 | Müller (long) | P1: thumbnail = archive **portrait** (face; Müller full face, Tussaud plate), poster style | portrait vs object on CTR | impressions CTR at 7 d vs Chapman/Pearcey (object) and Cream (face) | pending (judge 10 Dec) |
+| 2026-12-03 | Müller Short | P3: **question** hook (odd day) | question vs statement (H5) | views at 48 h vs statement Shorts (76/68/35/28) | pending (judge 5 Dec) |
+
+## Process (what went wrong or cost time, and the fix — follow at the start of every run)
+- P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
+  Fix: `python3 -m pip install -q --ignore-installed pillow matplotlib` straight after
+  `bash tools/setup.sh`.
+- P2 (1 Dec): Wikimedia (API, raw pages via api.php) answered 429 at 10:00; `index.php?action=raw`
+  still worked. Fix: get the article text via `action=raw` with curl; start `commons_get.py` for the
+  portrait as a background job immediately after picking the case; never wait on it.
+- P3 (1 Dec): vidIQ balance was 551 — one 5-credit read would break the 550 floor, so the deeper
+  numbers (CTR, AVD, impressions) were skipped. Until the bucket resets (16 Dec) the look-back uses
+  yt-dlp public counts only (`yt-dlp --flat-playlist -J` on /videos and /shorts gives views in one
+  call; per-video `-J` gives likes; comments come back empty).
+- P4 (1 Dec): yt-dlp `-J` on a single video (x_-Mk9eLR3Y) sometimes returns nothing. Use the
+  flat-playlist count instead.
+- P5 (1 Dec): the Pearcey Short (hLK0oL9dApQ) had 27 public views on 1 Dec before 12:00 and
+  yt-dlp dates it 30 Nov — it seems to have gone public the same day as its long video, not
+  "tomorrow 12:00" (same as the Defector Files' P5). Check the daily check's scheduling.
+
+- P6 (1 Dec): the YouTube description was refused by vidIQ (over 5,000 bytes: 21 image credits with full
+  URLs). The refused destination is dropped from the draft, so it must be re-added in full with
+  `draft_update`. Fix: before drafting, `wc -c` the description; over ~4,800 bytes, group image credits
+  by collection (one link per collection, Commons file links kept) — the full list stays in `credits.md`.
+- P7 (1 Dec): letter-transcription cards overflowed the paper box at 52 characters a line; 46 fits.
+  Fix: view the card contact sheet before rendering (done today; caught before render).
+- P8 (1 Dec): Cream's only reachable portrait is 148×216 px (Commons). It works on the thumbnail as a
+  coarse halftone but not full-screen for long. Fix: for P1 'face' thumbnails, check the portrait's pixel
+  size at selection time; prefer a case whose portrait is ≥600 px, or use an object.
+- P9 (2 Dec): `head -N` copy of another video's `make_graphics.py` cut the `contested()` helper before its
+  `save()`, so two cards were silently missing (caught by the edit.json existence check). Fix: copy
+  helpers by function, and always assert every edit.json visual exists before rendering (done today).
+- P10 (2 Dec): the delegated script agent was told "only the last doctor refused"; the record showed the
+  *same* Dr Stoker signed in 1901 and refused in 1902, and that the father (not the mother) called Dr Grapel.
+  The agent corrected the brief from the primary source. Keep doing this: brief the angle as a hypothesis
+  and ask the agent to verify it against the Old Bailey text.
+- P11 (2 Dec): Kokoro voiceover takes ~17 min for 58 beats; start it the moment beats.json is committed and
+  do graphics/thumbnail/metadata meanwhile (done today).
+- P12 (2 Dec): thumbnail.py crops a wide document strip to the tall right-hand panel, so a text page zooms
+  into fragments (Taylor's antimony title page showed "Ann Palmer", another case). Fix: for 'object'
+  thumbnails pick a tall image with a single readable object/label (today: Barlet's ANTIMOINE woodcut).
+- P13 (2 Dec, evening): scheduling afterwards failed. The balance fell to 440 (owner's own vidIQ
+  mobile use, 111 credits), under the 550 floor, so the daily check could not run `vidiq_update_video`
+  (5 credits); and by 20:25 both Chapman videos were already public, so a publish time was refused
+  (failed calls were refunded). Owner's decision 2026-12-02: set `publishAt` in the upload draft
+  itself (0 credits): long video today 19:00, Short tomorrow 12:00. Runbooks updated.
+- Time 2 Dec: 09:48 start → long video private ~10:40 → Short private ~10:45. Comfortable (script delegated to a subagent while images were gathered).
+- Time 1 Dec: 09:48 start → long video private ~10:50 → Short private ~10:55 (render ~20 min). Comfortable.
+
+- P14 (3 Dec): the session's worker restarted mid-run and the owner had to say "probeer het opnieuw"; the
+  previous attempt left nothing on the branch. Fix: commit and push after every step (done today; ~15 pushes), so a
+  restart resumes instead of restarting.
+- P15 (3 Dec): Wikimedia (thumbs and API) gave 429 on most requests again, and LoC search timed out. The
+  **Internet Archive IIIF endpoint works**: `https://iiif.archive.org/iiif/<id>$<page>/full/<w>,/0/default.jpg`
+  (follow redirects). A Notable British Trials volume gives the case's own plates (defendant, judges, counsel)
+  in minutes: fetch all pages at 150 px in parallel (`xargs -P 10`), contact sheets, then the plates at 1400 px.
+  Proposal: make this a tool (`tools/ia_get.py`) and list it as source 1 in step 4.
+- P16 (3 Dec): the vidIQ draft with `publishAt` (19:00) was refused by the session's permission check, because
+  the stored scheduled-task prompt still says "never scheduled; the daily check schedules". Uploaded private
+  without a time instead (pipeline note for the daily check). Fix: the owner must replace the task prompt with
+  `channel/scheduled-task-prompt.md` (schedule at upload); until then the daily check must schedule.
+- P17 (3 Dec): maps rendered through the grade lose their red route (looks grey) and the 8% zoom crops edge
+  labels. Fix: keep labels 5% inside the frame; check a map frame in QA.
+- Time 3 Dec: restart ~11:15 → long video private ~12:05 → Short private ~12:10.
+- P18 (3 Dec): the scheduled daily-run task (new prompt) fired a second time at 17:37 Amsterdam, after the
+  deadline and after today's video (Müller, JBLxLU0e-uU, scheduled 19:00) was already done. That run made no
+  second video (one video per day; 17:00 passed) and added no duplicate L1 rows (today's rows already logged).
+  Fix: at the start of every run, check `channel/pipeline.md` for a video already uploaded today and stop if so;
+  owner: check the task's trigger time (should be morning, not ~17:30).
+
+## Audience
+- 0 comments on every public video and Short (1 Dec). No requests yet.
+
+## Proposals for the runbook (the weekly review decides)
+- (3 Dec) Step 4: add Internet Archive IIIF (Notable British Trials volumes) as image source 1 for cases with an NBT volume (P15).
+- (3 Dec) Owner: install the new task prompt (`channel/scheduled-task-prompt.md`) so scheduling at upload is permitted (P16).
+- (2 Dec) Topic variety: three poisonings in five days (Seddon, Cream, Chapman). Proposal: selection step
+  penalises a theme used in 2 of the last 4 videos (−5 on Distinct), so the channel does not read as templated.
+- (2 Dec) Judge Shorts at 48 h (H3: Shorts stop growing after ~48 h), not 7 d, in experiment P3.
+- Step 0 of `daily-run.md`: add the Pillow fix (P1) to `tools/setup.sh`.
+- `daily-check.md`: append the evening public numbers to `channel/performance-log.csv` (the file
+  did not exist for Precinct before 1 Dec; the daily runs started it).
+
+## Week scores
+| Week | Videos | Median views 7 d | Median CTR | Median % viewed | Subs gained | Best / worst and why |
+|---|---|---|---|---|---|---|
+| (first row on Mon 7 Dec) | | | | | | |

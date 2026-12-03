@@ -1,0 +1,312 @@
+[
+ {
+  "id": "01",
+  "screen": "Card: radio telegram — 'MADRID → BERLIN · AGENT H-21' (our reconstruction, not the original text).",
+  "text": "A radio message, sent from Madrid to Berlin in the winter of 1917. A German officer reports on an agent with a code name. Two letters and a number: H twenty-one."
+ },
+ {
+  "id": "02",
+  "screen": "Eiffel Tower wireless station, Paris (Bain, 1914), slow push.",
+  "text": "The message never reaches only Berlin. In Paris, French operators are listening to German traffic, and the wireless station on the Eiffel Tower picks it up. French codebreakers can read it."
+ },
+ {
+  "id": "03",
+  "screen": "Mata Hari, 1915 press portrait (Bain), slow push.",
+  "text": "From the details in the message, French counterintelligence decides that H twenty-one is a woman they already know. A Dutch dancer, forty years old, famous across Europe under a stage name. Mata Hari."
+ },
+ {
+  "id": "04",
+  "screen": "Card: 'THE LEGEND · 50,000 DEAD' vs 'THE FILE · ONE CODE NAME'.",
+  "text": "Eight months later she is shot by a French firing squad. The legend that grew around her says she was the most dangerous seductress of the war, and that her secrets cost the lives of tens of thousands of soldiers. The file says something much smaller."
+ },
+ {
+  "id": "05",
+  "screen": "Arrest-day photograph, February 1917, slow pull out.",
+  "text": "The case against her was built, above all, on that code name. The question in this file is not whether she took German money. She admitted that. It is whether she ever gave Germany anything worth having. Hold on to that."
+ },
+ {
+  "id": "06",
+  "screen": "Card: title — THE DEFECTOR FILES.",
+  "text": "This is The Defector Files."
+ },
+ {
+  "id": "07",
+  "screen": "Map: Leeuwarden, The Hague, Java, Paris.",
+  "text": "She was born Margaretha Geertruida Zelle on August seventh, 1876, in Leeuwarden, a provincial town in the north of the Netherlands. Her father owned a hat shop and did well, for a while. Both her parents were Dutch. Hold on to that, too."
+ },
+ {
+  "id": "08",
+  "screen": "Card: 'BANKRUPT 1889 · MOTHER DIES 1891'.",
+  "text": "In 1889 her father went bankrupt. Her parents divorced, and two years later her mother died. At eighteen, Margaretha answered a newspaper advertisement placed by an officer of the Dutch colonial army who was looking for a wife."
+ },
+ {
+  "id": "09",
+  "screen": "Rudolf MacLeod with their son Norman-John (archive photograph).",
+  "text": "His name was Rudolf MacLeod, and he was twenty years older. They married in Amsterdam on July eleventh, 1895, and in 1897 sailed for Java, in the Dutch East Indies. According to the record, he drank, he was violent, and he kept a concubine openly."
+ },
+ {
+  "id": "10",
+  "screen": "Card: 'NORMAN-JOHN · 1897–1899'.",
+  "text": "They had two children. Their son, Norman-John, died in 1899, at the age of two. The cause is disputed: the family blamed poison, later researchers point to the treatment of an illness passed on by the parents. Their daughter, Jeanne, survived."
+ },
+ {
+  "id": "11",
+  "screen": "Card: 'SEPARATED 1902 · DIVORCED 1906'.",
+  "text": "Back in the Netherlands, the couple separated in 1902. MacLeod kept their daughter and never paid the support he owed. Margaretha had no money and no way to fight him."
+ },
+ {
+  "id": "12",
+  "screen": "Champs-Élysées, Paris (Photochrom), slow pan.",
+  "text": "In 1903 she went to Paris. She rode horses in a circus as Lady MacLeod and posed as an artist's model. Then she invented a new person."
+ },
+ {
+  "id": "13",
+  "screen": "Mata Hari dancing at the Musée Guimet, 1905.",
+  "text": "On March thirteenth, 1905, at the Musée Guimet, a private museum of Asian art, a dancer called Mata Hari performed for an invited audience. The name is Malay for the sun, literally the eye of the day."
+ },
+ {
+  "id": "14",
+  "screen": "Portrait with jeweled headdress, around 1910, slow push.",
+  "text": "She said she was a Javanese princess, raised in a temple and trained in sacred dance. None of it was true. But Europe knew almost nothing about Java, and Paris believed her. Within months she was famous. Her bookings were handled by Gabriel Astruc, one of the most powerful impresarios in Paris, and newspapers wrote about her as if she had stepped out of a temple frieze."
+ },
+ {
+  "id": "15",
+  "screen": "Portrait in costume, c. 1910 (second image), slow pan.",
+  "text": "Her act was a slow shedding of veils, down to a jeweled breastplate. Critics later sneered that she could not really dance. Audiences did not care. She toured Europe. A journalist in Vienna described her face as making a strange foreign impression."
+ },
+ {
+  "id": "16",
+  "screen": "Card: 'LAST PERFORMANCE · MARCH 13, 1915'.",
+  "text": "By 1912 the imitators had caught up with her and the bookings were thinning. Her last performance on stage came on March thirteenth, 1915, ten years to the day after her debut. She lived, more and more, on gifts from wealthy lovers, many of them officers, and her friendships with men in uniform crossed national lines. In peacetime that was gossip. In wartime it would look like something else."
+ },
+ {
+  "id": "17",
+  "screen": "Crown Prince Wilhelm of Germany (Bain), slow push.",
+  "text": "Before the war, her admirers had included men of rank in Germany. She had performed several times for Crown Prince Wilhelm, the Kaiser's eldest son. That connection will matter later."
+ },
+ {
+  "id": "18",
+  "screen": "The Hague, street scene, 1915 (Bain).",
+  "text": "In August 1914 the war began. The Netherlands stayed neutral, and a Dutch passport let her cross borders that were closed to almost everyone else. She settled in The Hague, short of money."
+ },
+ {
+  "id": "19",
+  "screen": "Card: 'THE HAGUE · FALL 1915 · CONSUL KARL KROEMER'.",
+  "text": "In the fall of 1915, according to most accounts, she was visited by Karl Kroemer, the honorary German consul in Amsterdam. He offered her twenty thousand francs to gather information in France. And he gave her a code name. H twenty-one."
+ },
+ {
+  "id": "20",
+  "screen": "Card: '20,000 FRANCS · \"COMPENSATION\"'.",
+  "text": "She took the money. She later admitted this herself. But she gave a reason. When war broke out, she said, she had been in Berlin, and the German authorities had kept her furs, her trunks and her money. The twenty thousand francs, in her telling, was the Germans paying her back."
+ },
+ {
+  "id": "21",
+  "screen": "The Hague, market place, 1915 (stereograph).",
+  "text": "Did she ever intend to spy for Germany? There is no record that she sent anything useful from that money. By some accounts she threw away the secret ink she was given. That detail comes from her side, and cannot be checked."
+ },
+ {
+  "id": "22",
+  "screen": "Paris, Gare du Nord, 1917 (Bain).",
+  "text": "In 1916 she was back in Paris, and in love. Vadim Maslov was a young Russian captain serving with the Russian troops in France. She later called him the love of her life."
+ },
+ {
+  "id": "23",
+  "screen": "French soldiers back from the trenches, 1917 (stereograph, cropped).",
+  "text": "Maslov was wounded at the front and lost the sight of one eye. He was sent to recover near the spa town of Vittel, inside the military zone. A neutral foreigner needed a special pass to go there."
+ },
+ {
+  "id": "24",
+  "screen": "Card: 'CAPT. GEORGES LADOUX · FRENCH COUNTERINTELLIGENCE'.",
+  "text": "To get it, she came into contact with Captain Georges Ladoux, a senior officer in French counterintelligence. Accounts differ on where they first met. They agree on what happened next. Ladoux suggested that she could work for France. He had run counter-espionage against Germany since the first weeks of the war, and he knew exactly how a neutral woman with famous lovers might be used."
+ },
+ {
+  "id": "25",
+  "screen": "Card: 'ONE MILLION FRANCS'.",
+  "text": "She named a price: one million francs. And she proposed a target: the German Crown Prince, the man she had once danced for. She would go to occupied Belgium, reach him, and bring back his secrets. She was never paid."
+ },
+ {
+  "id": "26",
+  "screen": "Card: 'ANALYSIS · WHAT THE MONEY PROVES'.",
+  "text": "Stop here, because this is the first place the legend and the file split. By the end of 1916 she had taken money from Germany and offered herself to France. To the French prosecutors, that made her a double agent. To her, it made her a woman selling the only thing she had, her access to powerful men, to whoever would pay."
+ },
+ {
+  "id": "27",
+  "screen": "Card: 'INTERPRETATION · NOT A FACT FROM THE FILE'.",
+  "text": "What the record shows is that she asked both sides for money. What it does not show, at this point, is any secret delivered to either of them. That gap is the whole case. Everything that follows is an attempt, by one side or the other, to fill it. Keep it in mind."
+ },
+ {
+  "id": "28",
+  "screen": "Card: 'FALMOUTH · NOVEMBER 1916 · SS ZEELANDIA'.",
+  "text": "In November 1916, on her way north to the Netherlands, her ship, the Dutch steamer Zeelandia, called at Falmouth in England. British officers took her off the ship and sent her to London."
+ },
+ {
+  "id": "29",
+  "screen": "Card: 'SIR BASIL THOMSON · SCOTLAND YARD'.",
+  "text": "There she was questioned by Sir Basil Thomson, an Assistant Commissioner at Scotland Yard in charge of counter-espionage. According to his own account, published in 1922, she told him she was working for French intelligence."
+ },
+ {
+  "id": "30",
+  "screen": "Card: 'MI5 FILE KV 2/1 · RELEASED 1999'.",
+  "text": "The British record of that interview survives in her MI5 file, released at the National Archives in 1999. The British did not charge her. She was released, and went back to Spain. Whether she told Thomson the truth, or a story that made her sound more important, is one of the things the file cannot settle."
+ },
+ {
+  "id": "31",
+  "screen": "Royal Palace, Madrid (Bain).",
+  "text": "So in December 1916 she was in Madrid, the busiest neutral capital in the spy war. There she sought out Major Arnold Kalle, the German military attaché."
+ },
+ {
+  "id": "32",
+  "screen": "Card: 'MAJOR ARNOLD KALLE · GERMAN EMBASSY, MADRID'.",
+  "text": "What passed between them is disputed. By her own account she was working for France, trying to draw information out of him. By the French account she was selling him what she had heard in Paris. Money changed hands. She said it was a lover's gift."
+ },
+ {
+  "id": "33",
+  "screen": "Eiffel Tower wireless station (detail crop).",
+  "text": "And then the messages. Kalle reported to Berlin by radio. French listening stations, the Eiffel Tower among them, picked up the traffic, and French codebreakers decoded it. The messages described the useful work of an agent called H twenty-one."
+ },
+ {
+  "id": "34",
+  "screen": "Card: 'H-21 = ?' with matching details: Dutch, dancer, Paris, Madrid.",
+  "text": "The messages did not use her name. They did not need to. The details, where the agent had been and where the agent was going, fitted her life so closely that French counterintelligence was certain. H twenty-one was Mata Hari."
+ },
+ {
+  "id": "35",
+  "screen": "Card: 'ANALYSIS · A CODE THE ENEMY KNEW WAS BROKEN · CONTESTED'.",
+  "text": "Here is the problem. Several historians point out that Kalle sent these messages in a code that German intelligence had reason to believe the French could already read. If that is right, the messages may have been meant to be overheard. A German officer would not normally name a valuable agent where the enemy was listening."
+ },
+ {
+  "id": "36",
+  "screen": "Card: 'WHY BURN AN AGENT? · TWO READINGS'.",
+  "text": "There are two readings. One: German intelligence had decided she was worthless, a source of Paris gossip and nothing more, and gave her away. Two: Kalle had guessed she was working for France and wanted the French to destroy her for him. Either way, the messages say more about German intentions than about anything she had done."
+ },
+ {
+  "id": "37",
+  "screen": "Card: 'THE TRANSLATIONS · WHO HELD THEM?'.",
+  "text": "And there is a further doubt. The versions of the intercepts used against her came through Ladoux's counterintelligence office. Some researchers say the wording was sharpened along the way. That is contested, and the original German texts are not in the sources this file could reach. It is an open question, not a finding."
+ },
+ {
+  "id": "38",
+  "screen": "Champs-Élysées (Photochrom, detail), slow push.",
+  "text": "On February thirteenth, 1917, police came to her room at the Hotel Élysée Palace on the Champs-Élysées. She was arrested on a charge of espionage for Germany. Ladoux's office had been watching her for months. Now the French had what they considered proof, and they moved."
+ },
+ {
+  "id": "39",
+  "screen": "Arrest-day photograph, February 13, 1917, slow push.",
+  "text": "This photograph is said to have been taken that day. Fur coat, a veil, a large hat. The last image of Mata Hari as she wanted to be seen."
+ },
+ {
+  "id": "40",
+  "screen": "Police identification photograph, 1917 (front and profile).",
+  "text": "The next one is the image France kept. Front and profile, hair pinned back, no costume. She was taken to Saint-Lazare, the women's prison of Paris, a damp old building where she would spend the rest of her life."
+ },
+ {
+  "id": "41",
+  "screen": "Card: 'CAPT. PIERRE BOUCHARDON · EXAMINING MAGISTRATE'.",
+  "text": "Her examining magistrate was Captain Pierre Bouchardon. Over months of interviews he took the stage story apart. There was no Javanese princess, only a Dutch hatter's daughter from Leeuwarden. In court he used that against her, as proof that she lied by nature. She admitted the money from Kroemer, and kept to her explanation. She admitted meeting Kalle, and said she had been working for France. She never admitted spying for Germany."
+ },
+ {
+  "id": "42",
+  "screen": "Card: '\"BECAUSE I REALLY DID NOT SPY...\"'.",
+  "text": "She wrote to the Dutch legation in Paris. My international connections are due to my work as a dancer, nothing else, she wrote. Because I really did not spy, it is terrible that I cannot defend myself."
+ },
+ {
+  "id": "43",
+  "screen": "Poincaré at the front (Bain).",
+  "text": "To understand what happened next, look at France in the spring of 1917. Nearly three years of war. Around a million French soldiers dead."
+ },
+ {
+  "id": "44",
+  "screen": "General Robert Nivelle (Bain).",
+  "text": "In April, General Robert Nivelle's great offensive on the Aisne, promised as the breakthrough, failed with enormous losses. In the weeks that followed, units of the French army refused to attack. The mutinies were kept out of the newspapers."
+ },
+ {
+  "id": "45",
+  "screen": "Card: 'ANALYSIS · THE SCAPEGOAT ARGUMENT · BOTH SIDES'.",
+  "text": "This is where historians divide. One view, put by the Canadian historian Wesley Wark, is blunt: They needed a scapegoat, and she was a notable target for scapegoating. A foreign woman, a divorcee, a dancer with lovers in uniform on both sides of the war."
+ },
+ {
+  "id": "46",
+  "screen": "Card: 'THE OTHER SIDE'.",
+  "text": "The other view is that the French were not inventing a spy but over-reading a real one. She had taken German money. She had met a German attaché. To a counterintelligence officer in 1917, that was enough to act. The doubt is not whether she was reckless. It is what she actually passed on."
+ },
+ {
+  "id": "47",
+  "screen": "Degradation ceremony, French military court-martial, 1914 (Bain).",
+  "text": "Her trial opened on July twenty-fourth, 1917, before a French military court, behind closed doors. It lasted two days. There were eight counts of espionage and passing intelligence to the enemy."
+ },
+ {
+  "id": "48",
+  "screen": "Card: 'PROSECUTOR ANDRÉ MORNET · DEFENSE ÉDOUARD CLUNET'.",
+  "text": "The prosecution, led by André Mornet, claimed that her information had cost the lives of tens of thousands of French soldiers. No evidence for that figure has ever been produced. Her lawyer, Édouard Clunet, was a veteran specialist in international law, and was not allowed to cross-examine the prosecution's witnesses."
+ },
+ {
+  "id": "49",
+  "screen": "Card: '\"BORN TO BE A SPY\" · BOUCHARDON'.",
+  "text": "Bouchardon set out his view of her in plain words. Without scruples, accustomed to making use of men, she is the type of woman who is born to be a spy. It is a judgment on her character. It is not evidence of a secret. Notice how much of the prosecution rested on who she was, rather than on what she had done."
+ },
+ {
+  "id": "50",
+  "screen": "Card: 'GUILTY · DEATH'.",
+  "text": "On July twenty-fifth the court found her guilty and sentenced her to death. Accounts of how long the officers deliberated range from ten minutes to under an hour. By some accounts, when she learned that Maslov would not testify for her, she fainted. The President of France, Raymond Poincaré, refused clemency."
+ },
+ {
+  "id": "51",
+  "screen": "Château de Vincennes (print, 1850), slow pan.",
+  "text": "Before dawn on October fifteenth, 1917, she was driven from Saint-Lazare to Vincennes, on the eastern edge of Paris. Sources disagree on the exact spot: the moat of the old fortress, or the army firing range nearby."
+ },
+ {
+  "id": "52",
+  "screen": "Château de Vincennes (17th-century etching, detail).",
+  "text": "Twelve soldiers formed the firing squad. According to the American reporter Henry Wales, she was not tied to the post and refused a blindfold. She was forty-one. She never confessed to spying for Germany."
+ },
+ {
+  "id": "53",
+  "screen": "Card: 'BODY UNCLAIMED'.",
+  "text": "Nobody claimed her body. It was given to medical science. Her head was preserved at the Museum of Anatomy in Paris, and when archivists looked for it in 2000, it was gone."
+ },
+ {
+  "id": "54",
+  "screen": "Card: 'CAPT. LADOUX · ARRESTED · ACQUITTED'.",
+  "text": "There is one more twist in the file. Georges Ladoux, the officer who had recruited her and then helped build the case against her, was himself later arrested, suspected of being a double agent. A court-martial acquitted him. His judgment of her was never retried."
+ },
+ {
+  "id": "55",
+  "screen": "Scene from a 1920 film about Mata Hari — clearly labeled: FILM, NOT A PHOTOGRAPH.",
+  "text": "The legend started almost at once. A film about her was made by 1920. This image is a scene from it, not a photograph of the execution. In the decades after, she became a byword for the beautiful spy."
+ },
+ {
+  "id": "56",
+  "screen": "Card: 'MYTH vs FILE' — three rows.",
+  "text": "So, myth against file. The myth: a master spy. The file: an agent number, twenty thousand francs she admitted taking, and German messages that named her. The myth: fifty thousand dead. The file: no secret that anyone has ever traced to a death."
+ },
+ {
+  "id": "57",
+  "screen": "Card: 'ANALYSIS · WHAT HISTORIANS SAY'.",
+  "text": "The British historian Julie Wheelwright put it this way: She really did not pass on anything that you couldn't find in the local newspapers in Spain. Others are less sure, and say she was willing, if not able. That is the honest range of opinion. Few historians now argue that her information changed the course of a battle. The argument is about how far she meant to go, and whether intent alone should have cost her life."
+ },
+ {
+  "id": "58",
+  "screen": "Card: 'MI5 · 1999 · FRENCH ARMY FILE · 2017 · 1,275 PAGES'.",
+  "text": "Two releases changed the debate. The British MI5 file came out in 1999, and in 2001 a Dutch foundation used it to ask France to reopen the case. Then, in 2017, a hundred years after her death, the French army declassified the trial file, one thousand two hundred and seventy-five pages. That October, the Fries Museum in her home town opened the largest exhibition ever held about her, with her own scrapbooks on display."
+ },
+ {
+  "id": "59",
+  "screen": "Scrapbook of Mata Hari, Fries Museum, Leeuwarden.",
+  "text": "The released file did not produce the stolen plan or the betrayed attack that the legend needs. Many historians who have studied it see a case of German money, French fear and very little intelligence. The conviction still stands. It has never been overturned."
+ },
+ {
+  "id": "60",
+  "screen": "Card: 'THE VERDICT OF THE FILE'.",
+  "text": "So what does the file say? It says Margaretha Zelle lied about almost everything in her stage life, took money from both sides and was reckless in a war that punished recklessness. It also says that the court that killed her proved a code name, not a crime."
+ },
+ {
+  "id": "61",
+  "screen": "Statue of Mata Hari, Leeuwarden.",
+  "text": "In Leeuwarden, the town where she was born, a statue of the dancer stands in the old town. Her daughter, Jeanne, died in 1919, at twenty-one, two years after her mother."
+ },
+ {
+  "id": "62",
+  "screen": "Card: sign-off.",
+  "text": "This file is closed. New files are declassified every day on The Defector Files."
+ }
+]

@@ -1,0 +1,355 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "The letter only the killer could write",
+  "07": "Lambeth, 1891",
+  "17": "Matilda Clover",
+  "28": "Loo Harvey",
+  "31": "Spring 1892: Stamford Street",
+  "38": "Six months in a file",
+  "45": "The man who kept talking",
+  "50": "The trial",
+  "55": "The legend and the record"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/c01_onlyone.png",
+   "motion": "in"
+  },
+  {
+   "id": "02",
+   "visual": "assets/cards/c02_certificate.png",
+   "motion": "in"
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/broadbent.jpg",
+   "motion": "in",
+   "caption": "Sir William Broadbent · Vanity Fair, 1902",
+   "visual2": "assets/img/strychnine_paper.jpg"
+  },
+  {
+   "id": "04",
+   "visual": "assets/cards/c04_letter.png",
+   "motion": "in",
+   "visual2": "assets/img/strychnine_paper.jpg"
+  },
+  {
+   "id": "05",
+   "visual": "assets/cards/c05_gap.png",
+   "motion": "in"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/c06_title.png",
+   "motion": "still"
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/st_thomas_river.jpg",
+   "motion": "left",
+   "caption": "St Thomas's Hospital, Lambeth · period photograph",
+   "pause_before": 1.4
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/balloon_view.jpg",
+   "motion": "in",
+   "caption": "Westminster and Lambeth from a balloon · period lithograph"
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/cream_portrait.jpg",
+   "motion": "in",
+   "caption": "Thomas Neill Cream, about 1890 · public domain"
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/joliet.jpg",
+   "motion": "right",
+   "caption": "Illinois State Penitentiary, Joliet · about 1890 · Library of Congress"
+  },
+  {
+   "id": "11",
+   "visual": "assets/cards/c11_illinois.png",
+   "motion": "in",
+   "visual2": "assets/img/strychnine_page.jpg"
+  },
+  {
+   "id": "12",
+   "visual": "assets/cards/c12_hold.png",
+   "motion": "in"
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/canterbury_bill.jpg",
+   "motion": "in",
+   "caption": "Canterbury music hall, Westminster Bridge Road · handbill, 1886"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/m14_lambeth.png",
+   "motion": "in"
+  },
+  {
+   "id": "15",
+   "visual": "assets/cards/c15_letters1.png",
+   "motion": "in",
+   "visual2": "assets/img/fleet_street_crop.jpg"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/c16_analysis.png",
+   "motion": "in",
+   "visual2": "assets/img/st_thomas_north.jpg"
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/villiers_chemist.jpg",
+   "motion": "in",
+   "caption": "A London street of the period · not 27 Lambeth Road",
+   "pause_before": 1.4
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/c18_rose.png",
+   "motion": "in"
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/st_thomas_upstream.jpg",
+   "motion": "in",
+   "caption": "St Thomas's Hospital from upstream · period watercolour"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/c20_baby.png",
+   "motion": "still"
+  },
+  {
+   "id": "21",
+   "visual": "assets/cards/c21_graham.png",
+   "motion": "in",
+   "visual2": "assets/img/st_thomas_river.jpg"
+  },
+  {
+   "id": "22",
+   "visual": "assets/cards/c22_analysis.png",
+   "motion": "in",
+   "visual2": "assets/img/villiers_chemist.jpg"
+  },
+  {
+   "id": "23",
+   "visual": "assets/cards/c23_letterfull.png",
+   "motion": "in",
+   "visual2": "assets/img/broadbent.jpg"
+  },
+  {
+   "id": "24",
+   "visual": "assets/cards/c24_dates.png",
+   "motion": "in"
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/embankment_1890.jpg",
+   "motion": "left",
+   "caption": "The Thames Embankment, about 1890 · Library of Congress"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/m26_walk.png",
+   "motion": "in",
+   "visual2": "assets/img/balloon_view.jpg"
+  },
+  {
+   "id": "27",
+   "visual": "assets/cards/c27_russell.png",
+   "motion": "in"
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/embankment_1897_crop.jpg",
+   "motion": "in",
+   "caption": "The Thames Embankment · stereograph, 1897 · Library of Congress",
+   "pause_before": 1.4
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/c29_harvey.png",
+   "motion": "in",
+   "visual2": "assets/img/embankment_1890.jpg"
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/westminster_bridge_crop.jpg",
+   "motion": "right",
+   "caption": "Westminster Bridge and St Thomas's Hospital · stereograph, 1887 · Library of Congress"
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/quebec.jpg",
+   "motion": "left",
+   "caption": "Quebec, about 1890 · Library of Congress",
+   "pause_before": 1.4
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/c32_mcculloch.png",
+   "motion": "in",
+   "visual2": "assets/img/quebec.jpg"
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/m33_stamford.png",
+   "motion": "in",
+   "visual2": "assets/img/st_thomas_north.jpg"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/c34_cumley.png",
+   "motion": "in"
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/fleet_street_crop.jpg",
+   "motion": "in",
+   "caption": "Fleet Street · stereograph, 1896 · Library of Congress"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/c36_letters2.png",
+   "motion": "in",
+   "visual2": "assets/img/fleet_street_crop.jpg"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/c37_harper.png",
+   "motion": "in"
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/parliament_lambeth.jpg",
+   "motion": "left",
+   "caption": "Westminster from the Lambeth side · period photograph",
+   "visual2": "assets/img/st_thomas_north.jpg",
+   "pause_before": 1.4
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/c39_analysis.png",
+   "motion": "in",
+   "visual2": "assets/img/embankment_1897_crop.jpg"
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/c40_exhume.png",
+   "motion": "in"
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/stevenson.jpg",
+   "motion": "in",
+   "caption": "Dr (later Sir) Thomas Stevenson · Vanity Fair, 1899",
+   "visual2": "assets/img/strychnine_page.jpg"
+  },
+  {
+   "id": "42",
+   "visual": "assets/cards/c42_frog.png",
+   "motion": "in"
+  },
+  {
+   "id": "43",
+   "visual": "assets/cards/c43_dose.png",
+   "motion": "in"
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/c44_dt.png",
+   "motion": "in",
+   "visual2": "assets/img/stevenson.jpg"
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/westminster_bridge.jpg",
+   "motion": "in",
+   "caption": "Westminster Bridge · stereograph, 1887 · Library of Congress",
+   "pause_before": 1.4
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/c46_haynes.png",
+   "motion": "in",
+   "visual2": "assets/img/westminster_bridge_crop.jpg"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/c47_mcintyre.png",
+   "motion": "in",
+   "visual2": "assets/img/embankment_1897_crop.jpg"
+  },
+  {
+   "id": "48",
+   "visual": "assets/cards/c48_names.png",
+   "motion": "in"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/c49_hand.png",
+   "motion": "in",
+   "visual2": "assets/img/cream_portrait.jpg"
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/old_bailey_court.jpg",
+   "motion": "in",
+   "caption": "The Old Bailey courtroom · earlier engraving",
+   "pause_before": 1.4
+  },
+  {
+   "id": "51",
+   "visual": "assets/cards/c51_kept.png",
+   "motion": "in",
+   "visual2": "assets/img/old_bailey_court.jpg"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/c52_witness.png",
+   "motion": "in"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/c53_verdict.png",
+   "motion": "in",
+   "visual2": "assets/img/newgate.jpg"
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/newgate.jpg",
+   "motion": "left",
+   "caption": "Newgate Gaol · period engraving"
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/c55_legend.png",
+   "motion": "in",
+   "pause_before": 1.4
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/c56_caught.png",
+   "motion": "in",
+   "visual2": "assets/img/cream_portrait.jpg"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/c57_names.png",
+   "motion": "still"
+  },
+  {
+   "id": "58",
+   "visual": "assets/cards/c58_end.png",
+   "motion": "still"
+  }
+ ]
+}
