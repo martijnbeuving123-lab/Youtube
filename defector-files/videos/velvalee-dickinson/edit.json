@@ -1,0 +1,498 @@
+{
+ "music_db": -23,
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/dancer.png",
+   "motion": "still",
+   "visual2": "assets/img/saratoga.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "02",
+   "visual": "assets/cards/carrier.png",
+   "motion": "still",
+   "visual2": "assets/img/x_shaw_fire.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/saratoga.jpg",
+   "motion": "in",
+   "caption": "USS Saratoga (CV-3), 1942 (U.S. Navy, National Archives)",
+   "fallback": "assets/img/honolulu.jpg",
+   "visual2": "assets/img/x_window.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/mugshot.jpg",
+   "motion": "in",
+   "caption": "Velvalee Dickinson, FBI New York photograph, January 24, 1944 (FBI)",
+   "visual2": "assets/img/x_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "05",
+   "visual": "assets/cards/sentenced.png",
+   "motion": "still",
+   "visual2": "assets/img/x_placard.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/title.png",
+   "motion": "still"
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/x_sacramento.jpg",
+   "motion": "in",
+   "caption": "II  ·  The doll dealer — California State Capitol, Sacramento (Keystone View Co., Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/img/sacramento.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "08",
+   "visual": "assets/cards/early.png",
+   "motion": "still",
+   "visual2": "assets/img/x_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "09",
+   "visual": "assets/cards/society.png",
+   "motion": "still",
+   "visual2": "assets/img/x_sign.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/consulate.png",
+   "motion": "still",
+   "visual2": "assets/img/x_face.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/dollshop.jpg",
+   "motion": "in",
+   "caption": "718 Madison Avenue, New York — Velvalee Dickinson's doll shop (FBI)",
+   "visual2": "assets/img/x_sign.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/antique_shop.jpg",
+   "motion": "in",
+   "caption": "Dolls in an antique shop window, East 51st Street, New York, 1953 — not her shop (Anthony Angel collection, Library of Congress)",
+   "visual2": "assets/img/x_window.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/letters.png",
+   "motion": "still",
+   "visual2": "assets/img/typewriter.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/loans.png",
+   "motion": "still",
+   "visual2": "assets/img/x_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "15",
+   "visual": "assets/cards/honolulu_q.png",
+   "motion": "still",
+   "caption": "III  ·  Not Honolulu",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_window.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/story.png",
+   "motion": "still",
+   "visual2": "assets/img/x_placard.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/shaw_ablaze.jpg",
+   "motion": "in",
+   "caption": "IV  ·  The trip west — Pearl Harbor and USS Shaw ablaze, December 7, 1941 (Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_shaw_fire.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/censor.jpg",
+   "motion": "in",
+   "caption": "A letter from Sweden, opened by the censor, Minneapolis, 1942 (OWI, Library of Congress)",
+   "visual2": "assets/img/sf_dec8.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "19",
+   "visual": "assets/cards/map_coast.png",
+   "motion": "in",
+   "visual2": "assets/img/sf_sentries.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/bremerton_yard.jpg",
+   "motion": "left",
+   "caption": "Puget Sound Navy Yard, Bremerton, 1913 — an earlier view (Library of Congress)",
+   "visual2": "assets/img/x_yard.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/typewriter.jpg",
+   "motion": "in",
+   "caption": "A typist, 1942 — illustrative (OWI, Library of Congress)",
+   "visual2": "assets/img/ba_docks.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "22",
+   "visual": "assets/cards/map_route.png",
+   "motion": "in",
+   "visual2": "assets/img/ba_docks.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "23",
+   "visual": "assets/cards/opencode.png",
+   "motion": "still",
+   "caption": "V  ·  The doll code",
+   "pause_before": 1.2,
+   "visual2": "assets/img/typewriter.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "24",
+   "visual": "assets/cards/code.png",
+   "motion": "still",
+   "visual2": "assets/img/saratoga.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/saratoga.jpg",
+   "motion": "in",
+   "caption": "USS Saratoga (CV-3), 1942 (U.S. Navy, National Archives)",
+   "fallback": "assets/img/pacific_sq.jpg",
+   "visual2": "assets/img/pugetsound_yard.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/plaindoll.png",
+   "motion": "still",
+   "visual2": "assets/img/pacific_sq.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/honolulu.jpg",
+   "motion": "left",
+   "caption": "USS Honolulu (CL-48) off Mare Island, October 26, 1942 (U.S. Navy, National Archives)",
+   "visual2": "assets/img/x_yard.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/worked.png",
+   "motion": "still",
+   "visual2": "assets/img/censor.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/return.png",
+   "motion": "still",
+   "caption": "VI  ·  Return to sender",
+   "pause_before": 1.2,
+   "visual2": "assets/img/grandcentral_po.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/springfield.jpg",
+   "motion": "in",
+   "caption": "Street scene, Springfield, Ohio, 1938 (FSA, Library of Congress)",
+   "visual2": "assets/cards/letters.png",
+   "motion2": "still"
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/grandcentral_po.jpg",
+   "motion": "in",
+   "caption": "Grand Central Post Office Annex, Lexington Avenue, New York (HABS, Library of Congress)",
+   "visual2": "assets/img/shaw_explodes.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/shaw.jpg",
+   "motion": "in",
+   "caption": "USS Shaw (DD-373) (U.S. Navy)",
+   "fallback": "assets/img/shaw_explodes.jpg",
+   "visual2": "assets/img/x_shaw_fire.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/dates.png",
+   "motion": "still",
+   "visual2": "assets/img/mareisland.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/mareisland.jpg",
+   "motion": "left",
+   "caption": "Mare Island Navy Yard and harbor, Vallejo, California, 1911 (Library of Congress)",
+   "visual2": "assets/img/mareisland_habs.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/colorado.png",
+   "motion": "still",
+   "visual2": "assets/img/honolulu.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/map_senders.png",
+   "motion": "in",
+   "visual2": "assets/img/springfield.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/hoover.jpg",
+   "motion": "in",
+   "caption": "VII  ·  Following the typewriters — J. Edgar Hoover, director of the FBI (Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/img/typewriter.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "38",
+   "visual": "assets/cards/knew.png",
+   "motion": "still",
+   "visual2": "assets/img/springfield.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/spite.png",
+   "motion": "still",
+   "visual2": "assets/img/x_window.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/trail.png",
+   "motion": "still",
+   "visual2": "assets/cards/map_senders.png",
+   "motion2": "out"
+  },
+  {
+   "id": "41",
+   "visual": "assets/cards/bills.png",
+   "motion": "still",
+   "visual2": "assets/img/x_sign.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "42",
+   "visual": "assets/cards/chase.png",
+   "motion": "still",
+   "visual2": "assets/cards/map_coast.png",
+   "motion2": "out"
+  },
+  {
+   "id": "43",
+   "visual": "assets/cards/box.png",
+   "motion": "still",
+   "caption": "VIII  ·  The safe deposit box",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/x_placard.jpg",
+   "motion": "in",
+   "caption": "FBI New York, file 65-11186, January 24, 1944 (FBI)",
+   "visual2": "assets/img/mugshot.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/twothirds.png",
+   "motion": "still",
+   "visual2": "assets/img/shaw_ablaze.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/whoread.png",
+   "motion": "still",
+   "caption": "IX  ·  Who read the code",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/dancer.png",
+   "motion2": "still"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/friedman.png",
+   "motion": "still",
+   "visual2": "assets/cards/map_route.png",
+   "motion2": "in"
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/ba_docks.jpg",
+   "motion": "in",
+   "caption": "Docks, Buenos Aires, early 1900s (National Photo Company, Library of Congress)",
+   "visual2": "assets/cards/map_route.png",
+   "motion2": "out"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/argentina.png",
+   "motion": "still",
+   "visual2": "assets/img/ba_docks.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/reach.png",
+   "motion": "still",
+   "visual2": "assets/img/shaw_explodes.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/foley.jpg",
+   "motion": "in",
+   "caption": "X  ·  The plea — Foley Square, New York: the federal courthouse, 1954 (Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_placard.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/trial.png",
+   "motion": "still",
+   "visual2": "assets/img/foley.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/husband.png",
+   "motion": "still",
+   "visual2": "assets/img/x_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/plea.png",
+   "motion": "still",
+   "visual2": "assets/img/foley.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/mareisland_habs.jpg",
+   "motion": "in",
+   "caption": "Mare Island Navy Yard, Vallejo, California (HABS, Library of Congress)",
+   "visual2": "assets/img/bremerton_yard.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/disbelief.png",
+   "motion": "still",
+   "visual2": "assets/img/x_face.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/sentence.png",
+   "motion": "still",
+   "visual2": "assets/img/mugshot.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "58",
+   "visual": "assets/cards/spyor.png",
+   "motion": "still",
+   "caption": "XI  ·  Spy or censorship case",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_placard.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "59",
+   "visual": "assets/cards/before.png",
+   "motion": "still",
+   "visual2": "assets/img/shaw_ablaze.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "60",
+   "visual": "assets/cards/released.png",
+   "motion": "still",
+   "visual2": "assets/img/dollshop.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "61",
+   "visual": "assets/cards/verdict.png",
+   "motion": "still",
+   "caption": "XII  ·  The verdict of the file",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/return.png",
+   "motion2": "still"
+  },
+  {
+   "id": "62",
+   "visual": "assets/img/dollshop.jpg",
+   "motion": "out",
+   "caption": "718 Madison Avenue, New York (FBI)",
+   "visual2": "assets/img/x_face.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "63",
+   "visual": "assets/cards/signoff.png",
+   "motion": "still"
+  }
+ ],
+ "chapters": {
+  "01": "The temple dancer",
+  "07": "The doll dealer",
+  "15": "Not Honolulu",
+  "17": "The trip west",
+  "23": "The doll code",
+  "29": "Return to sender",
+  "37": "Following the typewriters",
+  "43": "The safe deposit box",
+  "46": "Who read the code",
+  "51": "The plea",
+  "58": "Spy or censorship case",
+  "61": "The verdict of the file"
+ }
+}
