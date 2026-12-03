@@ -151,6 +151,8 @@ def main():
             d1 = d2 = dur / 2 + X / 2
             a = one_clip(dict(b), d1, b["id"] + "a")
             c = {k: v for k, v in b.items() if k != "caption"}
+            if b.get("caption2"):
+                c["caption"] = b["caption2"]
             c["visual"], c["motion"] = v2, b.get("motion2", "out" if b.get("motion", "in") == "in" else "in")
             z = one_clip(c, d2, b["id"] + "b")
             out = f"{work}/clip_{b['id']}.mp4"
