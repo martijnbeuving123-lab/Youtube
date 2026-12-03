@@ -50,6 +50,24 @@ Decide on data, not on a fixed order:
    accusation of anyone not convicted, advertiser-safe enough to monetise, not already Produced.
    Fit with the channel (historical cases, any country) counts as a criterion, not a ban.
 4. Add new candidates to the case log so they are not researched twice.
+5. **YouTube check (owner's rule, 3 Dec): never make a video that already exists in this form.**
+   Before any research or script, search YouTube for the chosen case (its common name plus 2-3
+   variants, e.g. the victim's or killer's name and "case"/"murder"). Use
+   `yt-dlp --flat-playlist -J "ytsearch20:<query>"` (`pip install yt-dlp` if missing), the
+   tubealfred `youtube_search_query` tool, or WebSearch. Not the vidIQ research tools.
+   For the long-form videos that are really about this case, note the title, channel, views,
+   upload date and **angle** (what the video is built around). Then decide:
+   - **Little or nothing on YouTube** → make it.
+   - **Good views, but no video tells it from our angle** (the forensic or policing first) → make it:
+     the demand is proven and ours is new.
+   - **A strong video with the same angle already exists** (built around the same forensic or
+     policing first, at least 100k views, uploaded in the last 3 years) → skip it and run this
+     check on the next-highest candidate.
+   - **Many videos, but the best one has under 10k views** → skip it: too little demand.
+   Write the results (links, views, dates, angles and the decision) under a "YouTube check"
+   heading in `channel/selection/<date>.md`, and mark a skipped case "Skipped: YouTube check"
+   in the case log. If no candidate passes, take the best one that has a clearly different angle
+   and say so in the report.
 
 Packaging and scripts also use the repo skills: `/yt-script` (hookscore.py), `/yt-package`
 (title.py), `/yt-seo`, `/yt-chapters`.
@@ -114,6 +132,7 @@ link), and set tomorrow's case as "Next up". Never produce a case that is alread
 Then end with a short report in Dutch:
 - the YouTube link;
 - the title and the case;
+- the YouTube check in one line (what already exists on the case, and why ours is different);
 - the owner's tasks in Studio: AI disclosure **Yes**, not made for kids, upload the captions,
   make it public at 19:00;
 - the credits left;
