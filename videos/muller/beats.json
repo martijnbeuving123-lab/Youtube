@@ -1,0 +1,292 @@
+[
+ {
+  "id": "01",
+  "screen": "reconstruction (ours, labelled): an empty first-class compartment of the 1860s, gaslit; slow push-in to a crushed black hat under the seat. Caption: North London Railway, carriage No. 69",
+  "text": "The hat under the seat is not the dead man's. It is a black beaver hat, crushed flat, lying beside a walking stick under the cushions of an empty first-class compartment. A black bag lies on the seat. There is blood on all three, blood on the cushion nearest the engine, and blood running down the glass."
+ },
+ {
+  "id": "02",
+  "screen": "archive engraving: a North London Railway station platform at night, 1860s (period, captioned). A guard's hand-lamp glows.",
+  "text": "The compartment has just come into Hackney station, a little after ten at night. Two young bank clerks open the door, find it empty and climb in. Before the train moves, one of them notices blood on his hand. The guard comes with his lamp, looks underneath the seat, and locks the door."
+ },
+ {
+  "id": "03",
+  "screen": "quote card: 'he said it was not his father's hat' · PC Lewis Lambert · Old Bailey Proceedings, t18641024-920",
+  "text": "The stick belongs to a man already lying on the track further back, between Bow and Hackney Wick, alive but unconscious. He works at the same City bank as the two clerks who found his blood. The next day his son is shown the hat. As the constable who carried it there put it, he said it was not his father's hat."
+ },
+ {
+  "id": "04",
+  "screen": "object strip (ours): silhouettes in a row: a crushed hat · a small jeweller's box · a gold chain · a watch · a second hat, cut down. Title: THE FIRST MURDER ON A BRITISH TRAIN",
+  "text": "This is what is widely described as the first murder on a British railway train. Nobody saw it. Within weeks two detectives would be racing a sailing ship across the Atlantic on a steamer. And a jury would be asked to hang a man on a row of objects: two hats, a jeweller's box, a chain and a watch."
+ },
+ {
+  "id": "05",
+  "screen": "title card: PRECINCT ARCHIVE · Thomas Briggs and Franz Müller · North London Railway, 1864",
+  "text": "This is Precinct Archive. The file is the murder of Thomas Briggs, and the trial of a young German tailor named Franz Muller. No witness ever put Muller in that carriage. So the question in this file is how strong a chain of objects really is, when the defence pulls on every link."
+ },
+ {
+  "id": "06",
+  "screen": "archive: Peckham / Old Kent Road, 1860s (period, captioned). Caption: Saturday 9 July 1864",
+  "text": "Saturday, the 9th of July, 1864. Thomas Briggs, sixty-nine, dined that day in Peckham with David Buchan, whose wife was a relation of his. He arrived at almost exactly five o'clock. \"He came very punctually,\" Buchan told the court. At about half past eight, Buchan walked him to the omnibus on the Old Kent Road."
+ },
+ {
+  "id": "07",
+  "screen": "quote card: 'from his referring to it before he left my house to see whether he was in time for the train' · David Buchan",
+  "text": "There was one detail Buchan was certain of. Briggs had his gold watch with him, in his waistcoat pocket, on a chain fixed to a buttonhole. Buchan was sure, he said, \"from his referring to it before he left my house to see whether he was in time for the train.\""
+ },
+ {
+  "id": "08",
+  "screen": "map (ours): North London Railway · Fenchurch Street – Bow – Hackney Wick (Victoria Park) – Hackney – Chalk Farm · Clapton Square marked",
+  "text": "The train was the North London Railway, from Fenchurch Street in the City, out through Bow and Hackney Wick to Hackney, the station for his home in Clapton Square. The ticket collector at Fenchurch Street, Thomas Fishbourne, knew him by sight, and marked his first-class ticket at a quarter to ten. The guard said the train left at nine-fifty, five minutes late."
+ },
+ {
+  "id": "09",
+  "screen": "diagram (ours): side view of an 1860s compartment carriage · separate doors to the outside · no corridor · no way to reach the guard",
+  "text": "There is one more thing about that train that matters to this story. A carriage of 1864 was a row of separate compartments, each with its own doors to the outside, and no corridor. Once the train was moving, a passenger had no way to reach the guard, the driver, or the people next door until the next station."
+ },
+ {
+  "id": "10",
+  "screen": "timetable card (ours): left Bow 10.01 · left Hackney Wick 10.05 · 1 mile 414 yards · 'three minutes or three minutes and a half' · guard Benjamin Ames",
+  "text": "The guard, Benjamin Ames, gave the times that frame the whole case. The train left Bow at one minute past ten and Hackney Wick at five past. Between those two stations, he said, the run took \"three minutes or three minutes and a half.\" Whatever happened to Thomas Briggs happened inside that window."
+ },
+ {
+  "id": "11",
+  "screen": "map (ours) over a period Ordnance Survey sheet: the canal bridge by Victoria Park · body 1,434 yards from Bow, 740 yards from Hackney Wick · Mitford Castle public house",
+  "text": "A few minutes later, a train of empty carriages came the other way. Its driver, Alfred Ekin, saw a black object in the six-foot, the space between the lines, just as he reached the canal bridge. The guard, William Timms, ran back. It was a man, on his back, his head towards Hackney. He was alive. A constable later measured the spot: fourteen hundred and thirty-four yards from Bow, seven hundred and forty from Hackney Wick."
+ },
+ {
+  "id": "12",
+  "screen": "archive: an East End public house, 1860s (period, captioned). Caption: the Mitford Castle, Old Ford",
+  "text": "Four or five men carried him down the embankment to the Mitford Castle public house. A surgeon, Alfred Brereton, worked on him through the night. Thomas Briggs never regained consciousness. He was taken home to Clapton Square, and died there at a quarter to midnight on Sunday, the 10th of July. His doctor said the wounds to his head were made by a blunt instrument, used with considerable force."
+ },
+ {
+  "id": "13",
+  "screen": "document card (ours, reconstruction from the record): PC Dougan's search · four sovereigns · florin · 10s 6d · silver snuff-box · diamond ring, little finger · half a first-class ticket · gold fastening: 'a patent fastening'",
+  "text": "At the public house, Constable Edward Dougan searched him. Four sovereigns and some keys. A florin, ten shillings and sixpence in silver and copper, a silver snuff-box, letters, and a diamond ring on his little finger. On the waistcoat was a gold fastening Dougan could not undo. \"It was a patent fastening,\" he said. There was no watch, and no chain."
+ },
+ {
+  "id": "14",
+  "screen": "analysis card (ours): TAKEN: gold watch · gold chain — LEFT: four sovereigns · diamond ring · snuff-box · and on the floor mat: one small link",
+  "text": "This is the first place to separate fact from inference. The record shows what was taken and what was left: the watch and chain gone, the money and the ring still there. It does not say why. Brereton found one small link of a chain on the floor mat of the compartment, and the fastening was still on the buttonhole. That suggests a chain wrenched off rather than unhooked. That is an inference, not a fact from the file."
+ },
+ {
+  "id": "15",
+  "screen": "document close-up (ours): Dr Henry Letheby, London Hospital · carriage No. 69, first compartment · 'all the characteristics of human blood' · off-side door: handle, step, footboard",
+  "text": "The carriage gave up the rest. Henry Letheby, professor of chemistry at the London Hospital, measured the blood under a microscope and said it had \"all the characteristics of human blood.\" There were splashes on the window beside the seat nearest the engine. And there was blood on the handle, the step and the footboard of the door on the far side."
+ },
+ {
+  "id": "16",
+  "screen": "quote card: 'as if the hat had been pressed down hard on the head, and pulled off' · George Greenwood, station-master, Chalk Farm",
+  "text": "And there was the hat. The station-master at Chalk Farm, George Greenwood, took it from the locked compartment that night. Its lining was pulled upwards, he said, \"as if the hat had been pressed down hard on the head, and pulled off, and the lining taken out with it.\" Two hats had been in that compartment. Only one was still there."
+ },
+ {
+  "id": "17",
+  "screen": "card (ours, reconstruction): REWARD · £100 Government · £100 Robarts & Co · £100 North London Railway · = £300. Zoom on the total.",
+  "text": "Within days, rewards were up at the stations and in the papers: a hundred pounds from the government, a hundred from the bank, and soon a hundred more from the railway company. A journeyman tailor in this case told the court he earned thirty to thirty-six shillings a week. Three hundred pounds was more than three years of that. Hold on to that figure, because the defence would make the most important witness in the case answer for every pound of it."
+ },
+ {
+  "id": "18",
+  "screen": "archive: Cheapside, 1860s engraving (period, captioned). Caption: Monday 11 July · just before 10 a.m. · 55 Cheapside",
+  "text": "About ten hours after Thomas Briggs died, just before ten on Monday morning, a young man walked into a jeweller's shop at fifty-five Cheapside. He had a gold chain he wanted to exchange. The jeweller's name was John Death."
+ },
+ {
+  "id": "19",
+  "screen": "document card (ours, reconstruction from the record): THE EXCHANGE · chain valued £3 10s · new chain £3 5s · 'A finger ring' · white cornelian, a head rudely engraved",
+  "text": "Death examined the chain with a magnifying glass, weighed it, and offered three pounds ten in trade. The customer took a chain priced at three pounds five. \"What will you take for the five shillings?\" Death asked. \"A finger ring,\" came the answer: a ring with a white cornelian stone, a head rudely engraved on it."
+ },
+ {
+  "id": "20",
+  "screen": "period example: a small Victorian jeweller's card box (captioned 'period example, not the exhibit'); our caption overlay: DEATH · 55 CHEAPSIDE",
+  "text": "Death packed the new chain into one of his small boxes, with his name on it, and handed it over. That afternoon he wrote to Inspector Walter Kerressey at Bow. The chain left on his counter was later identified by Briggs's son as his father's. Where a small jump-ring should have joined it, there was a bent pin without a head."
+ },
+ {
+  "id": "21",
+  "screen": "archive: Victoria Park, Hackney, 1860s (period, captioned); map pin: 16 Park Terrace, Old Ford Road",
+  "text": "But Death did not know his customer's name. Close to Victoria Park, at sixteen Park Terrace on the Old Ford Road, a German tailor named Franz Muller rented a room from George and Ellen Blyth. The record gives his age as twenty-three. He had walked out of his last job on the 2nd of July, and for a fortnight he had been telling everyone he was going to America."
+ },
+ {
+  "id": "22",
+  "screen": "quote card: 'he went out with a slipper on his foot' · John Haffa, journeyman tailor",
+  "text": "That week he was lame. A cart had run against his foot on the Thursday, and he went about in a carpet slipper. On the Saturday he worked at the shop of a friend, Godfrey Repsh, a tailor in Jewry Street, Aldgate. Another tailor, John Haffah, saw him leave between seven and eight that evening. He said he was going to see his sweetheart. The Blyths waited up until eleven. He had not come in."
+ },
+ {
+  "id": "23",
+  "screen": "quote card: 'his old one was smashed, and he had thrown it in the dust-hole' · Elizabeth Repsch",
+  "text": "On Monday morning he was back at the Repshes', in a new hat. Elizabeth Repsh told him he was extravagant. He said his old one was smashed, and he had thrown it in the dust-hole. He said he paid fourteen and six. Her husband said it looked more like a guinea hat. Then he showed them a gold chain, bought, he said, in the docks that morning, and a ring with a white stone."
+ },
+ {
+  "id": "24",
+  "screen": "quote card: 'It is a different hat.' · Eliza Matthews, wife of Jonathan Matthews, cab driver",
+  "text": "That afternoon he called on the family of a cab driver, Jonathan Matthews, to say goodbye. He showed Eliza Matthews the chain, and took a little box from his pocket and gave it to her ten-year-old daughter. As he picked up his hat to leave, she said how well it had worn. His reply, as she gave it in court: \"It is a different hat.\""
+ },
+ {
+  "id": "25",
+  "screen": "document card (ours, reconstruction): PAWN TICKETS · own watch and chain, Cox's, Leicester Square, £4 · coat, Minories, 6s · passage to New York, Grinnell & Co, London Docks, £4 · ship: Victoria, sailed Friday 15 July",
+  "text": "He was short of money. On the Wednesday a workmate, John Henry Glass, went with him to pawn his own gold watch and chain for four pounds. That afternoon he paid four pounds for a passage to New York at a shipping office in the London Docks. Mrs Repsh pawned a coat for him for six shillings. The sailing ship Victoria left on Friday morning, the 15th of July, with Franz Muller on board."
+ },
+ {
+  "id": "26",
+  "screen": "analysis card (ours): TWO READINGS · 'he had not money enough to go to America' · John Henry Glass",
+  "text": "That pawning can be read two ways. A man who has to pawn his own watch to pay his fare looks like a man with no other watch to sell. But a stolen gold watch is a dangerous thing to sell in the week a reward is posted for it. Neither reading is in the record as fact. Both are inferences, and the jury heard only the dates."
+ },
+ {
+  "id": "27",
+  "screen": "archive: the Great Western Royal Hotel, Paddington, 1860s (period, captioned). Caption: Monday 18 July · nine days after",
+  "text": "On Monday, the 18th of July, nine days after the murder, Jonathan Matthews stopped his cab at the Great Western Hotel in Paddington to water his horse. A handbill was on the wall, and he read it. He asked the waterman the name of the jeweller in the case, and was told: Death. He drove home and fetched a small box."
+ },
+ {
+  "id": "28",
+  "screen": "quote card: 'it is the box that I put my foot on, on the Tuesday morning' · Jonathan Matthews · then the box (period example) beside a slip of paper (our card): 'address in Müller's hand'",
+  "text": "It was the box Muller had given his daughter. Matthews took it to the police station in Paddington, with a slip of paper in Muller's handwriting giving his address. And he described a hat. Because the hat in the carriage, if it was what he thought, was one he had bought for Muller himself."
+ },
+ {
+  "id": "29",
+  "screen": "archive: Crawford Street, Marylebone (period map, captioned) · card: Walker, hatter, 49 Crawford Street",
+  "text": "Late in 1863, he said, Muller had tried on Matthews's new hat and liked it, but it was a little tight. So Matthews went back to the same hatter, Walker's of Crawford Street, Marylebone, bought one a little larger for ten and six, and gave it to him. Muller paid him back by making him a black waistcoat. Matthews was wearing it in court."
+ },
+ {
+  "id": "30",
+  "screen": "archive: emigrant sailing ship at the London Docks, 1860s (period, captioned)",
+  "text": "By then the Victoria had been at sea for three days. A warrant was issued. On the 20th of July, Inspector Richard Tanner and Sergeant George Clarke of the detective police sailed from Liverpool, taking two witnesses with them: John Death, the jeweller, and Jonathan Matthews, the cabman."
+ },
+ {
+  "id": "31",
+  "screen": "animated map (ours): London Docks → New York, Victoria under sail, dotted line from 15 July · Liverpool → New York, steamer, solid line from 20 July · steamer arrives first",
+  "text": "Later accounts name their ship as the Inman Line steamer City of Manchester. It was steam against sail, and by those accounts the detectives reached New York about three weeks ahead of the Victoria. Then they waited, while the London papers followed the chase. And everything came down to one question. When the Victoria finally came in, would anything of Thomas Briggs's still be in Franz Muller's box?"
+ },
+ {
+  "id": "32",
+  "screen": "archive: New York harbour, 1860s (period, captioned). Caption: 24 August 1864",
+  "text": "On the 24th of August, Sergeant Clarke went aboard the Victoria in New York with a New York police officer named Tierman. The captain called a passenger to the after part of the ship. Clarke took him by the arms. Told the charge, the passenger said, in the words of Clarke's own deposition, \"I know nothing about it; I never was on the line.\""
+ },
+ {
+  "id": "33",
+  "screen": "document card (ours, reconstruction): BERTH No. 9 · large black box · key from waistcoat pocket · watch 'sewn up in a piece of leather' · hat 'standing in the box'",
+  "text": "In his waistcoat pocket was a key. It opened a large black box in berth number nine. In one corner was a watch, sewn up in a piece of leather. Standing in the box was a hat. Asked how long he had owned them, he answered readily: \"I have had the watch about two years, and the hat about twelve months.\""
+ },
+ {
+  "id": "34",
+  "screen": "diagram (ours): nine figures below decks, one highlighted · caption: 'there were eight others' · Inspector Richard Tanner",
+  "text": "The next morning Inspector Tanner placed the prisoner among eight other men below decks, and brought John Death down. The jeweller picked him out. Then Tanner asked about a ring Muller said had been stolen from him on the voyage."
+ },
+ {
+  "id": "35",
+  "screen": "quote card: 'I bought it in Cheapside, and gave seven shillings and sixpence for it' · Franz Müller, as reported by Inspector Tanner",
+  "text": "Muller described it: a gold ring, with a white stone, and a head on it. \"I bought it in Cheapside,\" he said, \"and gave seven shillings and sixpence for it.\" The watch in the leather was identified by Briggs's son, and by Samuel Tidmarsh, a watchmaker who had repaired it twice and kept its number in his book."
+ },
+ {
+  "id": "36",
+  "screen": "analysis card (ours): ONE RING, TWO SHOPS · London, to the Repsches: the docks · New York, to Tanner: Cheapside · John Death: 55 Cheapside, price 5s",
+  "text": "Set the two answers side by side. In London, Muller had told the Repshes the chain and ring came from the docks. In New York, he told Tanner the ring came from Cheapside, where Death's shop was. Death had charged five shillings, not seven and six. Small details, but they came from his own mouth, and the jury heard both."
+ },
+ {
+  "id": "37",
+  "screen": "diagram (ours): cut-down bell-crowned hat · '1 to 1½ inches removed' · band cut away · 'silk pasted down to hide the stitching'",
+  "text": "Then the hat in the box. Daniel Digance, a hatter at the Royal Exchange, had made Thomas Briggs's hats to order for twenty-five years or more. This one matched in every way but one. It had been cut down by an inch to an inch and a half, sewn, and the silk pasted down to hide the stitching. The piece removed was the band, where a hatter writes the customer's name."
+ },
+ {
+  "id": "38",
+  "screen": "archive: Franz Müller, c. 1864 (Wikimedia Commons 'franzmuller.jpg', captioned)",
+  "text": "Muller fought extradition in New York before a commissioner named Newton, helped by German supporters there. According to later accounts, his lawyers even raised a quarrel between Britain and the Union over Confederate sailors from the Alabama. The commissioner sent him back. He reached England on the 17th of September."
+ },
+ {
+  "id": "39",
+  "screen": "archive: the Old Bailey Sessions House, 1860s engraving (period, captioned). Caption: 27 to 29 October 1864",
+  "text": "The trial opened at the Old Bailey on Thursday, the 27th of October, before, by contemporary accounts, the Lord Chief Baron, Sir Frederick Pollock. The Solicitor-General prosecuted, with Sergeant Ballantine. Muller was defended by Sergeant Parry, instructed by a solicitor acting for the German Legal Protection Society."
+ },
+ {
+  "id": "40",
+  "screen": "diagram (ours): THE CROWN'S CHAIN · Briggs's chain → Death's counter → Death's box → Matthews's daughter · carriage hat → Matthews → Walker's lining · Briggs's watch + cut-down hat → Müller's box",
+  "text": "The Crown's case was a chain in the most literal sense. Briggs's gold chain to Death's counter. Death's box to the cabman's daughter. The hat in the carriage to the cabman and his hatter. Briggs's watch and his cut-down hat to Muller's box in New York. Sergeant Parry set out to test every link, starting with the hat left behind."
+ },
+ {
+  "id": "41",
+  "screen": "card (ours): THE LINING · 'one of about 500 linings that I bought, all French samples' · Thomas Henry Walker, hatter",
+  "text": "The hatter, Thomas Walker, said the striped lining came from a lot of about five hundred French samples. \"I don't think there would be two alike,\" he said. Elizabeth Repsh had described that lining to the police before she saw the exhibit. \"I believe I never saw a lining to a hat like this in my life.\" And Tanner tried the hat on Muller's head. It fitted."
+ },
+ {
+  "id": "42",
+  "screen": "analysis card (ours): STRONGEST LINK · rare lining · described in advance · it fitted",
+  "text": "This is the second place to weigh the evidence, and here the record is at its strongest. A lining the maker thought had no twin, described in advance by a witness who had handled the hat, on a hat that fitted the prisoner. That is not proof that Muller wore it on the 9th of July. It is strong proof that it was his hat."
+ },
+ {
+  "id": "43",
+  "screen": "analysis card (ours): AND ITS LIMITS · Walker's former foreman: 'three or four of that particular pattern' · Matthews: 'I find I am in error about my hats altogether'",
+  "text": "But it has limits. Walker's former foreman thought there had been three or four linings of that pattern, not one. And Matthews, cross-examined, got lost among his own hats. A hat shop he had named turned out to have been shut for some time. \"I find I am in error about my hats altogether,\" he said. And he told the court the brim had been turned up at his own request, something he admitted he had never mentioned before that day."
+ },
+ {
+  "id": "44",
+  "screen": "quote card: 'If I am entitled to it, I shall expect it.' · Jonathan Matthews, cross-examined by Serjeant Parry",
+  "text": "Then Parry came to the reward. Did Matthews expect a share of the three hundred pounds? He said he left that \"entirely if I have done my duty to the country.\" Parry pressed. \"If I am entitled to it,\" Matthews said, \"I shall expect it.\" Parry also put to him a conviction from 1850, over a book, a pair of spurs and a padlock, for which he served twenty-one days. And he asked where Matthews himself had been on the night of the murder."
+ },
+ {
+  "id": "45",
+  "screen": "analysis card (ours): WHAT A DOUBTFUL WITNESS CAN AND CANNOT REMOVE · the box: Eliza Matthews · John Death · the watch and the cut-down hat: found by the police",
+  "text": "Here the evidence has to be weighed again. Matthews had money in view and a past to explain, and the jury heard all of it. But the box did not rest on his word alone. His wife described Muller giving it to her daughter, and Death described selling it. The watch and the cut-down hat were found by the police, not by Matthews. The defence could shake the man. That is our reading of the record, not the jury's stated reasons, but the objects did not depend on him."
+ },
+ {
+  "id": "46",
+  "screen": "quote card: 'if the piece which has been cut off had been now on it, it would have enabled me to speak positively' · Daniel Digance, hatter",
+  "text": "Briggs's hat had its own weakness. With the band cut away, Digance would not swear to it. \"If the piece which has been cut off had been now on it,\" he agreed, \"it would have enabled me to speak positively.\" Two hatters for the defence said cutting down and stitching hats was everyday work in the second-hand trade. The Crown's hatters said no hatter would do it that way."
+ },
+ {
+  "id": "47",
+  "screen": "archive: Bow station, North London Railway, 1860s (period, captioned) · quote card: 'Good-night, Tom' · Thomas Lee",
+  "text": "Then the defence called a passenger. Thomas Lee said he saw Thomas Briggs at Bow that night, in a first-class compartment, and wished him good night. Briggs answered, \"Good-night, Tom.\" There were two men in the compartment with him, Lee said: one stoutish and thick-set, with light whiskers; the other tall, thin and dark. Was the prisoner either of them? \"I cannot swear to him,\" Lee said. \"I should rather think he was not.\""
+ },
+ {
+  "id": "48",
+  "screen": "analysis card (ours): THOMAS LEE · saw two men with the victim minutes before · did not go to the police · 'I know what a bother it is in prosecution cases'",
+  "text": "That could have broken the Crown's case. But the Solicitor-General asked why a man who had seen two strangers beside the victim minutes before the murder never went to the police. \"Because I did not want to be brought up,\" Lee said, and later, \"I know what a bother it is in prosecution cases.\" He had gone to Bow, he said, only for a stroll. The jury had to decide what his description was worth."
+ },
+ {
+  "id": "49",
+  "screen": "map (ours): Jewry Street, Aldgate → Vassall Road, Camberwell → Camberwell Gate → London Bridge → Fenchurch Street",
+  "text": "The last link was time. Haffah had said Muller left Aldgate between seven and eight to see his sweetheart. Her landlady in Camberwell, Elizabeth Jones, said Muller called at about half past nine, in a slipper, and stood talking at the door for five or ten minutes. She fixed the date by a telegram the young woman, Mary Ann Eldred, received that day."
+ },
+ {
+  "id": "50",
+  "screen": "timeline card (ours): 9.30 Camberwell door (Jones) · 9.45 Briggs's ticket marked, Fenchurch Street · 9.50 train leaves · 9.55 last omnibus from Camberwell Gate (Foreman)",
+  "text": "Set against the railway's timetable, that was the defence. If Muller was at a door in Camberwell at half past nine, could he reach Fenchurch Street, across the river, for a train that left at nine-fifty? An omnibus conductor, Charles Foreman, remembered a lame passenger in a slipper on his last journey from Camberwell Gate, at five to ten. But he could not say the day, or the month."
+ },
+ {
+  "id": "51",
+  "screen": "analysis card (ours): THE ALIBI WEIGHED · a kitchen clock · a telegram found 'two or three weeks ago' · not called at the police court or the inquest",
+  "text": "This is the last passage to weigh. The alibi rested on one landlady's kitchen clock, and on a telegram that, by her own account, was found only two or three weeks before the trial, weeks after the defence first called. Neither woman had been called at the police court or the inquest, and the defence solicitor said that was his decision. None of that proves the alibi false. It shows why a jury could set it aside."
+ },
+ {
+  "id": "52",
+  "screen": "quote card: 'GUILTY.— DEATH.' · Old Bailey Proceedings, t18641024-920",
+  "text": "On Saturday, the 29th of October, the jury gave its verdict. The record prints it in two words. Guilty. Death."
+ },
+ {
+  "id": "53",
+  "screen": "archive: Newgate Prison, exterior, 1860s engraving (period, captioned). Caption: 14 November 1864",
+  "text": "German supporters had paid for his defence, and by later accounts the King of Prussia asked for a delay. None came. On the morning of the 14th of November 1864, Franz Muller was hanged outside Newgate, before a crowd that accounts put at about fifty thousand people."
+ },
+ {
+  "id": "54",
+  "screen": "quote card: 'Ich habe es gethan' · 'I have done it' · reported by Dr Louis Cappel · not in the trial record",
+  "text": "At the last moment, according to the German Lutheran minister who attended him, Dr Louis Cappel, he was asked whether he had done it. He answered in German: \"Ish hah-beh ess geh-tahn.\" I have done it."
+ },
+ {
+  "id": "55",
+  "screen": "analysis card (ours): THE CONFESSION · one witness · reported after the execution · never tested in court · the verdict came first",
+  "text": "That line is in almost every telling of the case, so it is worth being exact about what it is. It comes from one man, reported after the execution. It was never tested in court, and the jury convicted without it. It may well be true. But the conviction stands on the hats, the box, the chain and the watch, not on those four words."
+ },
+ {
+  "id": "56",
+  "screen": "period railway photograph: compartment partition with a small round window (captioned 'period example'); diagram (ours): passenger-to-guard communication, Regulation of Railways Act 1868",
+  "text": "The legacy ran along the rails. The Regulation of Railways Act of 1868 required a means of communication between passengers and the crew of a train. Some companies cut small round windows into the walls between compartments, so passengers could see their neighbours. They were called Muller's lights. And for a while, a low-crowned hat was simply called a Muller."
+ },
+ {
+  "id": "57",
+  "screen": "closing card (ours): TWO HATS · one left behind · one cut down · then a slow fade to the name card: Thomas Briggs, 1864",
+  "text": "The hat under the seat became a turning point because no one saw the murder, and the objects had to do the seeing. One hat left behind, and one kept. A box given to a child. A steamship that let the police arrive first. Remember him with respect: Thomas Briggs, sixty-nine, of Clapton Square, who checked his watch at a family dinner so that he would not miss his train home."
+ },
+ {
+  "id": "58",
+  "screen": "end card: PRECINCT ARCHIVE · case file closed",
+  "text": "This case file is closed. New case files arrive every day on Precinct Archive."
+ }
+]

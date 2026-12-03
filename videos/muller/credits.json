@@ -96,5 +96,47 @@
   "license": "Public domain",
   "artist": "",
   "credit": "Wellcome Collection"
+ },
+ "hatmakers": {
+  "title": "Hat makers: interior view, various implements used in the making of hats. Engraving. (1750)",
+  "page": "https://wellcomecollection.org/works/vkbn2tjy/images?id=j4btnzmm",
+  "license": "Public domain",
+  "artist": "Hinton, J.",
+  "credit": "Wellcome Collection"
+ },
+ "doc_letter": {
+  "title": "Introduction page quoting M\u00fcller's letter from the Victoria \u2014 \"Trial of Franz M\u00fcller\" (Notable English Trials, 1911)",
+  "page": "https://archive.org/details/trialoffranzmull00mulliala",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "doc_dates": {
+  "title": "\"Leading Dates in the M\u00fcller Case\" \u2014 \"Trial of Franz M\u00fcller\" (Notable English Trials, 1911)",
+  "page": "https://archive.org/details/trialoffranzmull00mulliala",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "doc_trial": {
+  "title": "\"The Trial\" title page (Central Criminal Court, 27 October 1864) \u2014 \"Trial of Franz M\u00fcller\" (Notable English Trials, 1911)",
+  "page": "https://archive.org/details/trialoffranzmull00mulliala",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "doc_sentence": {
+  "title": "\"The Sentence\" page \u2014 \"Trial of Franz M\u00fcller\" (Notable English Trials, 1911)",
+  "page": "https://archive.org/details/trialoffranzmull00mulliala",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "doc_appendix": {
+  "title": "Appendix page \u2014 \"Trial of Franz M\u00fcller\" (Notable English Trials, 1911)",
+  "page": "https://archive.org/details/trialoffranzmull00mulliala",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
  }
 }

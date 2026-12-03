@@ -31,7 +31,7 @@ The compartment has just come into Hackney station, a little after ten at night.
 
 **03** [ON SCREEN: quote card: 'he said it was not his father's hat' · PC Lewis Lambert · Old Bailey Proceedings, t18641024-920]
 
-The stick belongs to a man already lying on the line a mile behind them, alive but unconscious. He works at the same City bank as the two clerks who found his blood. The next day his son is shown the hat. As the constable who carried it there put it, he said it was not his father's hat.
+The stick belongs to a man already lying on the track further back, between Bow and Hackney Wick, alive but unconscious. He works at the same City bank as the two clerks who found his blood. The next day his son is shown the hat. As the constable who carried it there put it, he said it was not his father's hat.
 
 **04** [ON SCREEN: object strip (ours): silhouettes in a row: a crushed hat · a small jeweller's box · a gold chain · a watch · a second hat, cut down. Title: THE FIRST MURDER ON A BRITISH TRAIN]
 
@@ -43,7 +43,7 @@ This is Precinct Archive. The file is the murder of Thomas Briggs, and the trial
 
 **06** [ON SCREEN: archive: Peckham / Old Kent Road, 1860s (period, captioned). Caption: Saturday 9 July 1864]
 
-Saturday, the 9th of July, 1864. Thomas Briggs, sixty-nine, dined that day in Peckham with a relation of his wife's, David Buchan. He arrived at almost exactly five o'clock. "He came very punctually," Buchan told the court. At about half past eight, Buchan walked him to the omnibus on the Old Kent Road.
+Saturday, the 9th of July, 1864. Thomas Briggs, sixty-nine, dined that day in Peckham with David Buchan, whose wife was a relation of his. He arrived at almost exactly five o'clock. "He came very punctually," Buchan told the court. At about half past eight, Buchan walked him to the omnibus on the Old Kent Road.
 
 **07** [ON SCREEN: quote card: 'from his referring to it before he left my house to see whether he was in time for the train' · David Buchan]
 
@@ -99,15 +99,15 @@ Death examined the chain with a magnifying glass, weighed it, and offered three 
 
 **20** [ON SCREEN: period example: a small Victorian jeweller's card box (captioned 'period example, not the exhibit'); our caption overlay: DEATH · 55 CHEAPSIDE]
 
-Death packed the new chain into one of his small boxes, with his name on it, and handed it over. That afternoon he wrote to Inspector Walter Kerressey at Bow. The chain left on his counter was later sworn to by Briggs's son as his father's. Where a small jump-ring should have joined it, there was a bent pin without a head.
+Death packed the new chain into one of his small boxes, with his name on it, and handed it over. That afternoon he wrote to Inspector Walter Kerressey at Bow. The chain left on his counter was later identified by Briggs's son as his father's. Where a small jump-ring should have joined it, there was a bent pin without a head.
 
 **21** [ON SCREEN: archive: Victoria Park, Hackney, 1860s (period, captioned); map pin: 16 Park Terrace, Old Ford Road]
 
-But Death did not know his customer's name. Less than a mile from the railway line, at sixteen Park Terrace on the Old Ford Road, a German tailor named Franz Müller rented a room from George and Ellen Blyth. The record gives his age as twenty-three. He had walked out of his last job on the 2nd of July, and for a fortnight he had been telling everyone he was going to America.
+But Death did not know his customer's name. Close to Victoria Park, at sixteen Park Terrace on the Old Ford Road, a German tailor named Franz Müller rented a room from George and Ellen Blyth. The record gives his age as twenty-three. He had walked out of his last job on the 2nd of July, and for a fortnight he had been telling everyone he was going to America.
 
 **22** [ON SCREEN: quote card: 'he went out with a slipper on his foot' · John Haffa, journeyman tailor]
 
-That week he was lame. A cart had run against his foot on the Thursday, and he went about in a carpet slipper. On the Saturday he worked at the house of a friend, Godfrey Repsch, a tailor in Jewry Street, Aldgate. Another tailor, John Haffa, saw him leave between seven and eight that evening. He said he was going to see his sweetheart. The Blyths waited up until eleven. He had not come in.
+That week he was lame. A cart had run against his foot on the Thursday, and he went about in a carpet slipper. On the Saturday he worked at the shop of a friend, Godfrey Repsch, a tailor in Jewry Street, Aldgate. Another tailor, John Haffa, saw him leave between seven and eight that evening. He said he was going to see his sweetheart. The Blyths waited up until eleven. He had not come in.
 
 **23** [ON SCREEN: quote card: 'his old one was smashed, and he had thrown it in the dust-hole' · Elizabeth Repsch]
 
@@ -163,7 +163,7 @@ Müller described it: a gold ring, with a white stone, and a head on it. "I boug
 
 **36** [ON SCREEN: analysis card (ours): ONE RING, TWO SHOPS · London, to the Repsches: the docks · New York, to Tanner: Cheapside · John Death: 55 Cheapside, price 5s]
 
-Set the two answers side by side. In London, Müller had told the Repsches the chain and ring came from the docks. In New York, he told Tanner the ring came from Cheapside, where Death's shop was. Death had charged five shillings, not seven and six. Small details, but they are the kind a jury notices, because nobody had to remember them for him.
+Set the two answers side by side. In London, Müller had told the Repsches the chain and ring came from the docks. In New York, he told Tanner the ring came from Cheapside, where Death's shop was. Death had charged five shillings, not seven and six. Small details, but they came from his own mouth, and the jury heard both.
 
 **37** [ON SCREEN: diagram (ours): cut-down bell-crowned hat · '1 to 1½ inches removed' · band cut away · 'silk pasted down to hide the stitching']
 
@@ -231,7 +231,7 @@ On Saturday, the 29th of October, the jury gave its verdict. The record prints i
 
 **53** [ON SCREEN: archive: Newgate Prison, exterior, 1860s engraving (period, captioned). Caption: 14 November 1864]
 
-Germans in London petitioned for him, and by later accounts the King of Prussia asked for a delay. None came. On the morning of the 14th of November 1864, Franz Müller was hanged outside Newgate, before a crowd that accounts put at about fifty thousand people.
+German supporters had paid for his defence, and by later accounts the King of Prussia asked for a delay. None came. On the morning of the 14th of November 1864, Franz Müller was hanged outside Newgate, before a crowd that accounts put at about fifty thousand people.
 
 **54** [ON SCREEN: quote card: 'Ich habe es gethan' · 'I have done it' · reported by Dr Louis Cappel · not in the trial record]
 
