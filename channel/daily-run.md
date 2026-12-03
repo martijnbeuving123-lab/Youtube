@@ -65,10 +65,21 @@ Packaging and scripts also use the repo skills: `/yt-script` (hookscore.py), `/y
 - `beats.json`: `[{"id": "01", "screen": "...", "text": "narration"}]`, as in `videos/crippen/`.
 
 ## 4. Images (start early; runs in the background)
-- Find public-domain or CC images on Wikimedia Commons. Download with `tools/commons_get.py`
-  (it honours 429 Retry-After; Commons allows only about one file per 20 minutes from here).
-  Start this the moment the case is chosen. Anything still missing at render time falls back to
-  cards, maps and images that did arrive.
+- **Search with the Wikimedia connector** (`mcp__wikimedia__wikimedia_search_images`; load it
+  with ToolSearch "wikimedia"). Owner's rule (3 Dec 2026): every video's archive images are found
+  this way. Use `include_thumbnails: false` (the thumbnail sheet trips Commons' rate limit here),
+  `limit` 10-20, and try several short keyword queries per person, place and document (name,
+  "<name> 1910", the street, the ship, the newspaper, the courtroom). Prefer
+  `license: "no_restrictions"`; CC BY / BY-SA is fine with credit. Skip "Own work" drawings or
+  reconstructions of real people and anything that looks AI-made. Aim for 15+ candidates.
+  If the connector is missing, use the Commons API search
+  (`https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srsearch=...`)
+  and say so in the report.
+- Download the picks with `tools/commons_get.py` (it honours 429 Retry-After and writes
+  `credits.json` / `credits.md`; Commons allows only about one file per 20 minutes from here).
+  Start this the moment the case is chosen. **Every archive image in the video must be in
+  `credits.json`**: the render refuses otherwise. Anything still missing at render time falls
+  back to cards, maps and images that did arrive.
 - **Prefetch:** at the end of the run, start downloads for tomorrow's case so they are there
   in the morning.
 - Cards with `tools/cards.py` (title, text, quote, telegram); maps with `tools/maps.py`
@@ -81,11 +92,33 @@ Packaging and scripts also use the repo skills: `/yt-script` (hookscore.py), `/y
 - `vidiq_generate_music`: low, sombre instrumental bed. Poll with `vidiq_job_poll`.
 - Download the files to `videos/<slug>/assets/audio/`.
 
-## 6. Edit and render (40 min)
+## 6. Animated scenes, edit and render (55 min)
+**Owner's rule (3 Dec 2026): every video uses HyperFrames animated scenes**, not only stills with
+pans and zooms. `render.py` refuses a full render that does not meet the rules below
+(`tools/check_visuals.py`).
+- Write `scenes.json` (format and scene types: `python3 tools/scenes.py --list` and the top of
+  `tools/scenes.py`). At least **12 scenes**, at least 3 types, always including:
+  - a `chapter` scene for every act opening (no act titles as captions any more);
+  - a `casefile` for each key person (victim, perpetrator, detective, scientist), on a real
+    archive photo;
+  - at least one `timeline` (the chase, the investigation, the trial);
+  - `quote` for the strongest real quotes (telegrams, testimony, verdicts) and `date` for the
+    turning points; `document` to push into a newspaper, letter or record scan.
+  Use only real names, dates and quotes from `research.md`.
+- `python3 tools/scenes.py videos/<slug>` renders them to `assets/motion/<name>.mp4`
+  (8 s each, house style; about 50 s per scene, so start it while the voiceover is generating).
+  Look at a frame of each before using it.
 - `edit.json` (beats with visual, motion, caption, pause_before 1.4 at act changes, fallback;
-  `music_db` -23; `chapters`), as in `videos/crippen/edit.json`.
-- `python3 tools/render.py videos/<slug>`, then `python3 tools/finalize_metadata.py videos/<slug>`.
+  `music_db` -23; `chapters`), as in `videos/crippen/edit.json`. A scene is used as
+  `"visual": "assets/motion/<name>.mp4"`; it plays, then holds its last frame for the rest of
+  the beat. Never more than 4 static cards in a row.
+- `python3 tools/check_visuals.py videos/<slug>`, fix what it reports, then
+  `python3 tools/render.py videos/<slug>`, then `python3 tools/finalize_metadata.py videos/<slug>`.
 - QA: duration, 1080p, loudness about -14 LUFS, look at sampled frames.
+- HyperFrames here runs **only through `tools/scenes.py`** (template `tools/hyperframes/`, CLI
+  pinned to 0.10.10, telemetry off, no HeyGen account, no cloud render). The `/hyperframes` skills
+  in `.claude/skills/` are the reference for changing or adding scene types; in this unattended
+  run skip their usage note, `events`, `feedback`, preview-and-wait and storyline-choice steps.
 
 ## 7. Package → `metadata.md` and `out/thumbnail.jpg`
 - 3 titles and 3 thumbnail concepts (scored with `yt-package`'s `title.py`), the winner used.
@@ -117,5 +150,6 @@ Then end with a short report in Dutch:
 - the owner's tasks in Studio: AI disclosure **Yes**, not made for kids, upload the captions,
   make it public at 19:00;
 - the credits left;
+- how many HyperFrames scenes and Wikimedia images the video uses;
 - anything that went wrong or is uncertain;
 - tomorrow's case.

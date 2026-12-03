@@ -3,9 +3,10 @@
 
     python3 tools/render.py videos/<slug> [--preview N]   # N = only first N beats
 
-edit.json: {"beats": [{"id": "01", "visual": "assets/img/x.jpg" | "assets/cards/x.png",
+edit.json: {"beats": [{"id": "01", "visual": "assets/img/x.jpg" | "assets/cards/x.png" | "assets/motion/x.mp4",
              "motion": "in|out|left|right|still", "caption": "optional text",
              "pause_before": 1.8, "grade": true}], "music_db": -24}
+            (assets/motion/*.mp4 = animated HyperFrames scenes from tools/scenes.py; motion is ignored)
 audio.json: voiceover parts with per-line start times (from vidIQ), plus music.
 Output: <video_dir>/out/<slug>.mp4, narration.wav, timeline.json, captions.srt
 """
@@ -83,6 +84,13 @@ def main():
     slug = os.path.basename(vdir)
     preview = int(sys.argv[sys.argv.index("--preview") + 1]) if "--preview" in sys.argv else None
     edit = json.load(open(sys.argv[sys.argv.index("--edit") + 1] if "--edit" in sys.argv else f"{vdir}/edit.json"))
+    if not preview and "--edit" not in sys.argv:
+        # owner's rule (3 Dec 2026): no full render without HyperFrames scenes and Wikimedia images
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from check_visuals import check
+        errs, _, _ = check(vdir)
+        if errs:
+            sys.exit("visual check failed (tools/check_visuals.py):\n  - " + "\n  - ".join(errs))
     audio = json.load(open(f"{vdir}/audio.json"))
     beats_txt = {b["id"]: b["text"] for b in json.load(open(f"{vdir}/beats.json"))}
     work = f"{vdir}/assets/build"
@@ -145,11 +153,17 @@ def main():
     def clip(i):
         b, tl = beats[i], timeline[i]
         dur = tl["vis"] + (X if i < len(beats) - 1 else 0)
-        img = f"{work}/img_{b['id']}.jpg"
-        prep_image(f"{vdir}/{b['visual']}", img, b.get("grade", not b["visual"].startswith("assets/cards")))
         out = f"{work}/clip_{b['id']}.mp4"
-        vf = motion_filter(b.get("motion", "in"), dur)
-        cmd = ["ffmpeg", "-y", "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", img]
+        if b["visual"].endswith((".mp4", ".mov", ".webm")):
+            # animated HyperFrames scene (tools/scenes.py): play it, then hold its last frame
+            vf = (f"fps={FPS},scale={W}:{H}:flags=lanczos,setsar=1,"
+                  f"tpad=stop_mode=clone:stop_duration={dur:.3f},format=yuv420p")
+            cmd = ["ffmpeg", "-y", "-i", f"{vdir}/{b['visual']}"]
+        else:
+            img = f"{work}/img_{b['id']}.jpg"
+            prep_image(f"{vdir}/{b['visual']}", img, b.get("grade", not b["visual"].startswith("assets/cards")))
+            vf = motion_filter(b.get("motion", "in"), dur)
+            cmd = ["ffmpeg", "-y", "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", img]
         if b.get("caption"):
             cap = f"{work}/cap_{b['id']}.png"
             caption_png(b["caption"], cap)

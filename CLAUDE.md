@@ -30,9 +30,13 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
   `onwK4e9ZLuTAKqWW03F9`.
 - Voice profile: `.claude/youtube/voice.md`. The yt-* skills read it from
   `~/.claude/youtube/voice.md`, which the SessionStart hook symlinks to the repo copy.
-- Visuals: public-domain archive images from Wikimedia Commons (record the source and
-  licence of each one in `credits.md`), animated with slow pans and zooms, under a low music
-  bed. No AI imagery of real victims or perpetrators.
+- Visuals: public-domain archive images from Wikimedia Commons, found with the **Wikimedia search
+  connector** (`.mcp.json`, tool `mcp__wikimedia__wikimedia_search_images`) and downloaded with
+  `tools/commons_get.py` (source and licence of each one in `credits.json`/`credits.md`), animated
+  with slow pans and zooms, plus **HyperFrames animated scenes** (case files, chapter titles,
+  timelines, quotes, dates, document zooms) made with `tools/scenes.py`, under a low music bed.
+  Since 2026-12-03 every video needs 12+ HyperFrames scenes and 10+ credited archive images;
+  `render.py` checks this (`tools/check_visuals.py`). No AI imagery of real victims or perpetrators.
 - Budget: vidIQ credits are limited (renewable bucket resets around the 16th of each month).
   Check `vidiq_balance` before a credit-heavy step, and say what it will cost.
 
@@ -43,7 +47,8 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
 3. **Script** — `/yt-script`, saved as `script.md`. (Daily cadence: no advance approval.)
 4. **Package** — `/yt-package` and `/yt-seo`, saved as `metadata.md` (title, description,
    chapters, tags).
-5. **Assets** — voiceover, music, archive images and thumbnail.
+5. **Assets** — voiceover, music, archive images (Wikimedia connector), HyperFrames scenes
+   (`scenes.json` → `tools/scenes.py`) and thumbnail.
 6. **Render** — ffmpeg locally to `out/<slug>.mp4` (1080p). Large media stays out of git;
    the owner gets the files directly.
 7. **Hand-off** — Claude uploads the video as private via vidIQ; the owner reviews and publishes.

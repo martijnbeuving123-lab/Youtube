@@ -1,0 +1,217 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"scene","type":"enum","label":"Scene","default":"casefile","options":[
+      {"value":"casefile","label":"Case file (photo + name)"},
+      {"value":"date","label":"Date / place"},
+      {"value":"quote","label":"Quote"},
+      {"value":"chapter","label":"Chapter title"},
+      {"value":"timeline","label":"Timeline"},
+      {"value":"document","label":"Document zoom"}]},
+    {"id":"kicker","type":"string","label":"Small label","default":"CASE FILE"},
+    {"id":"title","type":"string","label":"Main text","default":"HAWLEY HARVEY CRIPPEN"},
+    {"id":"subtitle","type":"string","label":"Second line","default":"Homeopath. Hilldrop Crescent, London."},
+    {"id":"note","type":"string","label":"Typed note","default":"Arrested at sea, 31 July 1910"},
+    {"id":"items","type":"string","label":"Timeline items (YEAR|text;YEAR|text)","default":"1900|Moves to London;1910|Cora vanishes;1910|Arrested at sea"},
+    {"id":"focus","type":"string","label":"Document focus x,y,zoom (0-1, 0-1, 1-3)","default":"0.5,0.4,1.8"},
+    {"id":"image","type":"string","label":"Image","default":"assets/photo.jpg"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0e0c0b;
+        --ink: #efe6d2;
+        --dim: #a89c86;
+        --red: #b03a2e;
+        --paper: #e6dcc4;
+        --serif: "Playfair Display", serif;
+        --body: "EB Garamond", serif;
+        --mono: "IBM Plex Mono", monospace;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 100%; height: 100%; background: var(--ground); }
+      #stage { position: absolute; inset: 0; overflow: hidden; }
+      .scene { position: absolute; inset: 0; }
+      .vignette {
+        position: absolute; inset: 0; pointer-events: none; z-index: 50;
+        background: radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.6) 100%);
+      }
+      .kicker { font-family: var(--mono); color: var(--red); font-size: 30px; letter-spacing: 0.35em; }
+      .bar { height: 10px; width: 300px; background: var(--red); transform-origin: left center; }
+      .typed {
+        display: inline-block; background: var(--paper); color: #1a1612;
+        font-family: var(--mono); font-size: 34px; padding: 14px 26px; letter-spacing: 0.04em;
+        white-space: nowrap; overflow: hidden;
+      }
+
+      /* casefile: photo pinned on the right, name on the left */
+      #casefile .photo-wrap {
+        position: absolute; right: 170px; top: 120px; width: 620px; height: 800px;
+        background: #d9cdb2; padding: 22px 22px 90px; box-shadow: 0 30px 80px rgba(0,0,0,0.7);
+      }
+      #casefile .photo { width: 100%; height: 100%; object-fit: cover; display: block; }
+      #casefile .stamp {
+        position: absolute; right: 230px; bottom: 178px; border: 6px solid var(--red); background: rgba(217,205,178,0.35); color: var(--red);
+        font-family: var(--mono); font-weight: 700; font-size: 44px; padding: 8px 26px; letter-spacing: 0.2em;
+        transform: rotate(-9deg);
+      }
+      #casefile .left { position: absolute; left: 150px; top: 300px; width: 900px; }
+      #casefile h1 { font-family: var(--serif); color: var(--ink); font-size: 96px; line-height: 1.02; margin: 26px 0 34px; font-weight: 700; }
+      #casefile .sub { font-family: var(--body); color: var(--dim); font-size: 40px; margin: 34px 0 40px; font-style: italic; }
+
+      /* date */
+      #date .wrap { position: absolute; left: 0; right: 0; top: 330px; text-align: center; }
+      #date h1 { font-family: var(--serif); color: var(--ink); font-size: 170px; font-weight: 700; letter-spacing: 0.02em; }
+      #date .bar { margin: 30px auto 40px; transform-origin: center center; }
+      #date .sub { font-family: var(--mono); color: var(--dim); font-size: 40px; letter-spacing: 0.3em; }
+
+      /* quote: aged paper card */
+      #quote .card {
+        position: absolute; left: 260px; right: 260px; top: 200px; bottom: 200px; background: var(--paper);
+        box-shadow: 0 40px 100px rgba(0,0,0,0.7); padding: 110px 130px;
+      }
+      #quote .mark { position: absolute; left: 80px; top: -10px; font-family: var(--serif); color: var(--red); font-size: 220px; }
+      #quote p { font-family: var(--body); color: #1d1814; font-size: 62px; line-height: 1.32; margin: 70px 0 0 30px; }
+      #quote p span { opacity: 0; }
+      #quote .who { position: absolute; left: 130px; bottom: 80px; font-family: var(--mono); color: #5a4c3c; font-size: 30px; letter-spacing: 0.12em; }
+
+      /* chapter */
+      #chapter .wrap { position: absolute; left: 180px; top: 380px; width: 1560px; }
+      #chapter .num { font-family: var(--mono); color: var(--red); font-size: 40px; letter-spacing: 0.5em; }
+      #chapter h1 { font-family: var(--serif); color: var(--ink); font-size: 118px; font-weight: 700; margin: 24px 0 36px; }
+
+      /* timeline */
+      #timeline .head { position: absolute; left: 150px; top: 150px; }
+      #timeline .line { position: absolute; left: 150px; right: 150px; top: 560px; height: 4px; background: var(--dim); transform-origin: left center; }
+      #timeline .ev { position: absolute; top: 470px; width: 380px; }
+      #timeline .dot { width: 30px; height: 30px; border-radius: 50%; background: var(--red); margin: 76px 0 0 -13px; }
+      #timeline .yr { position: absolute; top: 0; left: -2px; font-family: var(--serif); color: var(--ink); font-size: 64px; font-weight: 700; }
+      #timeline .tx { font-family: var(--body); color: var(--dim); font-size: 38px; margin-top: 34px; line-height: 1.2; }
+
+      /* document: slow push into a detail, then a red box around it */
+      #document .doc { position: absolute; inset: 0; transform-origin: 50% 40%; }
+      #document .doc img { width: 100%; height: 100%; object-fit: contain; display: block; }
+      #document .box { position: absolute; border: 6px solid var(--red); width: 520px; height: 200px; opacity: 0; }
+      #document .label { position: absolute; left: 120px; bottom: 110px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="8" data-fps="25" data-width="1920" data-height="1080">
+      <div id="stage" class="clip" data-start="0" data-duration="8" data-track-index="0">
+        <div id="casefile" class="scene">
+          <div class="photo-wrap"><img class="photo" id="cf-photo" src="assets/photo.jpg" data-var-src="image" alt="" /></div>
+          <div class="stamp" id="cf-stamp">FILED</div>
+          <div class="left">
+            <div class="kicker" id="cf-kicker" data-var-text="kicker">CASE FILE</div>
+            <h1 id="cf-title" data-var-text="title">HAWLEY HARVEY CRIPPEN</h1>
+            <div class="bar" id="cf-bar"></div>
+            <div class="sub" id="cf-sub" data-var-text="subtitle">Homeopath.</div>
+            <div class="typed" id="cf-note" data-var-text="note">Arrested at sea</div>
+          </div>
+        </div>
+        <div id="date" class="scene">
+          <div class="wrap">
+            <h1 id="dt-title" data-var-text="title">1910</h1>
+            <div class="bar" id="dt-bar"></div>
+            <div class="sub" id="dt-sub" data-var-text="subtitle">LONDON</div>
+          </div>
+        </div>
+        <div id="quote" class="scene">
+          <div class="card" id="qt-card">
+            <div class="mark">&ldquo;</div>
+            <p id="qt-text"></p>
+            <div class="who" id="qt-who" data-var-text="subtitle">-</div>
+          </div>
+        </div>
+        <div id="chapter" class="scene">
+          <div class="wrap">
+            <div class="num" id="ch-num" data-var-text="kicker">PART I</div>
+            <h1 id="ch-title" data-var-text="title">The man with many names</h1>
+            <div class="bar" id="ch-bar"></div>
+          </div>
+        </div>
+        <div id="timeline" class="scene">
+          <div class="head">
+            <div class="kicker" id="tl-kicker" data-var-text="kicker">TIMELINE</div>
+          </div>
+          <div class="line" id="tl-line"></div>
+          <div id="tl-events"></div>
+        </div>
+        <div id="document" class="scene">
+          <div class="doc" id="dc-doc"><img id="dc-img" src="assets/photo.jpg" data-var-src="image" alt="" /></div>
+          <div class="box" id="dc-box"></div>
+          <div class="label"><div class="typed" id="dc-note" data-var-text="note">Note</div></div>
+        </div>
+        <div class="vignette"></div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        const v = (window.__hyperframes && window.__hyperframes.getVariables && window.__hyperframes.getVariables()) || {};
+        const scene = v.scene || "casefile";
+        document.querySelectorAll(".scene").forEach((el) => { el.style.display = el.id === scene ? "block" : "none"; });
+
+        // quote: one span per word so the words can rise in turn
+        const words = String(v.title || "").split(/\s+/).filter(Boolean);
+        document.getElementById("qt-text").innerHTML = words.map((w) => "<span>" + w.replace(/</g, "&lt;") + " </span>").join("");
+
+        // timeline: up to five events spread across the line
+        const evs = String(v.items || "").split(";").map((s) => s.split("|")).filter((p) => p.length === 2).slice(0, 5);
+        const host = document.getElementById("tl-events");
+        const span = 1620 / Math.max(1, evs.length);
+        host.innerHTML = evs.map((p, i) =>
+          '<div class="ev" style="left:' + Math.round(150 + i * span) + 'px"><div class="yr">' + p[0] +
+          '</div><div class="dot"></div><div class="tx">' + p[1].replace(/</g, "&lt;") + "</div></div>").join("");
+
+        const tl = gsap.timeline({ paused: true });
+        const ease = "power3.out";
+        if (scene === "casefile") {
+          tl.fromTo(".photo-wrap", { y: 60, rotation: 4, opacity: 0 }, { y: 0, rotation: 1.5, opacity: 1, duration: 1.4, ease }, 0.1)
+            .fromTo("#cf-photo", { scale: 1.12 }, { scale: 1.0, duration: 7.8, ease: "none" }, 0)
+            .fromTo("#cf-kicker", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.8, ease }, 0.5)
+            .fromTo("#cf-title", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 1.0, ease }, 0.8)
+            .fromTo("#cf-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease }, 1.4)
+            .fromTo("#cf-sub", { opacity: 0 }, { opacity: 1, duration: 0.8 }, 1.8)
+            .fromTo("#cf-note", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 1.6, ease: "steps(28)" }, 2.4)
+            .fromTo("#cf-stamp", { opacity: 0, scale: 2.2 }, { opacity: 0.9, scale: 1, duration: 0.35, ease: "power4.in" }, 4.2);
+        } else if (scene === "date") {
+          tl.fromTo("#dt-title", { opacity: 0, scale: 1.25, y: -20 }, { opacity: 1, scale: 1, y: 0, duration: 2.0, ease }, 0.2)
+            .fromTo("#dt-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease }, 1.2)
+            .fromTo("#dt-sub", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 1.0, ease }, 1.7)
+            .fromTo("#date .wrap", { scale: 1.0 }, { scale: 1.04, duration: 7.8, ease: "none" }, 0);
+        } else if (scene === "quote") {
+          tl.fromTo("#qt-card", { opacity: 0, y: 40, rotation: -1 }, { opacity: 1, y: 0, rotation: 0, duration: 1.0, ease }, 0.1)
+            .fromTo("#qt-text span", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, stagger: Math.min(0.22, 4.2 / Math.max(1, words.length)), ease }, 0.8)
+            .fromTo("#qt-who", { opacity: 0 }, { opacity: 1, duration: 0.8 }, 5.2)
+            .fromTo("#qt-card", { scale: 1.0 }, { scale: 1.03, duration: 7.8, ease: "none" }, 0);
+        } else if (scene === "chapter") {
+          tl.fromTo("#ch-num", { opacity: 0 }, { opacity: 1, duration: 0.8 }, 0.3)
+            .fromTo("#ch-title", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 1.3, ease }, 0.7)
+            .fromTo("#ch-bar", { scaleX: 0 }, { scaleX: 1, duration: 1.0, ease }, 1.5)
+            .fromTo("#chapter .wrap", { x: 0 }, { x: 30, duration: 7.8, ease: "none" }, 0);
+        } else if (scene === "timeline") {
+          tl.fromTo("#tl-kicker", { opacity: 0 }, { opacity: 1, duration: 0.8 }, 0.2)
+            .fromTo("#tl-line", { scaleX: 0 }, { scaleX: 1, duration: 2.2, ease: "power2.inOut" }, 0.4)
+            .fromTo("#tl-events .ev", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.8, stagger: 0.9, ease }, 0.9);
+        } else if (scene === "document") {
+          const f = String(v.focus || "0.5,0.4,1.8").split(",").map(Number);
+          const fx = f[0], fy = f[1], z = f[2] || 1.8;
+          tl.fromTo("#dc-doc", { scale: 1.0, xPercent: 0, yPercent: 0 },
+            { scale: z, xPercent: (0.5 - fx) * 100 * z, yPercent: (0.5 - fy) * 100 * z, duration: 3.9, ease: "power2.inOut" }, 0.3);
+          gsap.set("#dc-box", { left: 960 - 260, top: 540 - 100 });
+          tl.fromTo("#dc-box", { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.6, ease }, 4.3)
+            .fromTo("#dc-note", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 1.3, ease: "steps(24)" }, 4.8);
+        }
+        tl.to({}, { duration: 0.01 }, 7.98);
+        window.__timelines["main"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>
