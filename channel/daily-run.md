@@ -158,9 +158,26 @@ less than 90 minutes to the deadline; the long video always comes first.
    `date -u -d 'TZ="Europe/Amsterdam" 12:00 tomorrow' +%Y-%m-%dT%H:%M:%SZ`) + `vidiq_social_post_publish`,
    as in step 8. Check `vidiq_social_post_status`: the destination must show that `scheduledFor`.
    Record the Short's video id in the pipeline as "Short (scheduled <date> 12:00)".
+   **Never let a Short go public on upload day** (on 2 and 3 Dec the Shorts went public within the
+   hour). The publish time must be TOMORROW 12:00, not today. After upload, read it back
+   (`vidiq_user_videos`, videoType short): `privacyStatus` private and `scheduledPublishAt` tomorrow
+   11:00Z (winter) / 10:00Z (summer). If the draft with a publish time is refused, do NOT upload the
+   Short without one: keep the file in `deliveries/<slug>/short1.mp4`, mark it "Short ready, not
+   uploaded" in the pipeline, and the daily check uploads/schedules it.
 
 ## 7. Package → `metadata.md` and `out/thumbnail.jpg`
 - 3 titles and 3 thumbnail concepts (scored with `yt-package`'s `title.py`), the winner used.
+- **First look at the previous 7 videos' thumbnails** (owner's decision 2026-12-03, every run, before
+  designing): take the 7 most recent long videos from the case log in `channel/pipeline.md`, download
+  their live thumbnails from YouTube (`curl -s -o prev/<id>.jpg https://i.ytimg.com/vi/<id>/maxresdefault.jpg`,
+  free; fall back to `deliveries/<slug>/thumbnail.jpg`) and make one contact sheet
+  (`ffmpeg -i ... -filter_complex tile=4x2` or ImageMagick `montage`). Look at it together with their
+  CTR and views in `channel/performance-log.csv`. Today's thumbnail must (a) follow the style those
+  videos share (the current house style below), so the channel page reads as one series; (b) not
+  repeat their headline words, portraits, framing or dominant colour, so it stands out in the row;
+  (c) lean towards the word and image choices of the best performers among them. After making it,
+  view it next to those 7 in one contact sheet before uploading, and write one line in `metadata.md`:
+  "Thumbnail vs previous 7: <how it fits, how it differs, which performer it leans on>".
 - **Thumbnail: the "poster" style** (owner's decision 2026-12-02, replaces the "case file" style for
   Precinct Archive; layout reference `channel/style/thumbnail-reference-poster.png`, examples
   `deliveries/*/thumbnail.jpg`). Make it with
