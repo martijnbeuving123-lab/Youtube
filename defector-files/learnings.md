@@ -115,6 +115,11 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   Hermoso `list_youtube_videos` within 5 min, and keep the SendUserFile fallback ready.
   Staging large files: split into <95 MB parts on `upload-staging`, the Composio workbench
   downloads and joins them (no re-encode), then clear the branch.
+- P16b (3 Dec, retry on owner's request): Short re-uploaded via Composio (l579wNJhyIk) went PUBLIC at
+  17:25:45Z right after processing, before any schedule call (not by Claude). Long video re-uploaded
+  (JXOBSUm0zYE), scheduled via Composio proxy PUT (publishAt 18:00Z, accepted), thumbnail set, then
+  "Deleted video" within ~1 min. Pattern: every scheduled upload this evening vanished; the one
+  unscheduled one went public. Cause unknown; stopped uploading and asked the owner.
 
 ## Audience
 - 0 comments on every video so far (1 Dec). No requests yet.
