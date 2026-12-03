@@ -116,10 +116,28 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Time 2 Dec: 09:48 start → long video private ~10:40 → Short private ~10:45. Comfortable (script delegated to a subagent while images were gathered).
 - Time 1 Dec: 09:48 start → long video private ~10:50 → Short private ~10:55 (render ~20 min). Comfortable.
 
+- P14 (3 Dec): the session's worker restarted mid-run and the owner had to say "probeer het opnieuw"; the
+  previous attempt left nothing on the branch. Fix: commit and push after every step (done today; ~15 pushes), so a
+  restart resumes instead of restarting.
+- P15 (3 Dec): Wikimedia (thumbs and API) gave 429 on most requests again, and LoC search timed out. The
+  **Internet Archive IIIF endpoint works**: `https://iiif.archive.org/iiif/<id>$<page>/full/<w>,/0/default.jpg`
+  (follow redirects). A Notable British Trials volume gives the case's own plates (defendant, judges, counsel)
+  in minutes: fetch all pages at 150 px in parallel (`xargs -P 10`), contact sheets, then the plates at 1400 px.
+  Proposal: make this a tool (`tools/ia_get.py`) and list it as source 1 in step 4.
+- P16 (3 Dec): the vidIQ draft with `publishAt` (19:00) was refused by the session's permission check, because
+  the stored scheduled-task prompt still says "never scheduled; the daily check schedules". Uploaded private
+  without a time instead (pipeline note for the daily check). Fix: the owner must replace the task prompt with
+  `channel/scheduled-task-prompt.md` (schedule at upload); until then the daily check must schedule.
+- P17 (3 Dec): maps rendered through the grade lose their red route (looks grey) and the 8% zoom crops edge
+  labels. Fix: keep labels 5% inside the frame; check a map frame in QA.
+- Time 3 Dec: restart ~11:15 → long video private ~12:05 → Short private ~12:10.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
 ## Proposals for the runbook (the weekly review decides)
+- (3 Dec) Step 4: add Internet Archive IIIF (Notable British Trials volumes) as image source 1 for cases with an NBT volume (P15).
+- (3 Dec) Owner: install the new task prompt (`channel/scheduled-task-prompt.md`) so scheduling at upload is permitted (P16).
 - (2 Dec) Topic variety: three poisonings in five days (Seddon, Cream, Chapman). Proposal: selection step
   penalises a theme used in 2 of the last 4 videos (−5 on Distinct), so the channel does not read as templated.
 - (2 Dec) Judge Shorts at 48 h (H3: Shorts stop growing after ~48 h), not 7 d, in experiment P3.
