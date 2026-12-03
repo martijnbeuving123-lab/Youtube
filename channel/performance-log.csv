@@ -23,3 +23,17 @@ date,video_id,type,title,published_at,age_h,views,impressions,ctr,avg_view_s,pct
 2026-12-02,IQVXZcxdq14,short,What Did One Letter Know That Her Doctor Didn't? #Shorts,2026-12-01,,2,,,,,,,,cream,,question,P3 question (odd day)
 2026-12-02,ycW3on613xY,long,George Chapman: The Poison That Preserved His Victims (1902),,,,,,,,,,,chapman,FIVE YEARS / UNTOUCHED,paradox cold open (five years dead; face perfect),P1 thumb object
 2026-12-02,wXdy99f3Z1M,short,"Five Years Dead, Her Face Perfect: The Poison That Killed Her Kept Her #Shorts",,,,,,,,,,,chapman,,statement (contrast),P3 statement (even day)
+2026-12-03,ycW3on613xY,long,George Chapman: The Poison That Preserved His Victims (1902),2026-12-02,,1,,,,,,,,chapman,FIVE YEARS / UNTOUCHED,paradox cold open,P1 thumb object
+2026-12-03,QRmej7muRTo,long,Dr Thomas Neill Cream: The Letters That Hanged Him (1892),,,0,,,,,,,,cream,,,P1 thumb face
+2026-12-03,MGtmCx-sAgs,long,Mary Pearcey: The Blood No Test Could Name (1890),,,3,,,,,,,,pearcey,,,P2 outlier-sourced; P1 object
+2026-12-03,Q0gsB1qvbN0,long,The Murder of PC Gutteridge: Hanged by a Microscope (1927),,,1,,,,,,,,gutteridge,,,
+2026-12-03,45-fUgJWkU8,long,The Seddon Poisoning: The Arsenic Nobody Could Weigh (1912),,,1,,,,,,,,seddon,,,
+2026-12-03,x_-Mk9eLR3Y,long,The Deptford Murders: Caught by One Thumbprint (1905),,,1,,,,,,,,deptford,,,
+2026-12-03,e9Aa2dWmvo4,long,Brides in the Bath: How a Pathologist Proved Murder (1915),,,2,,,,,,,,brides-in-the-bath,,,
+2026-12-03,zfbMUna7tSM,long,Dr Crippen: The Wireless Chase Across the Atlantic (1910),,,3,,,,,,,,crippen,,,
+2026-12-03,wXdy99f3Z1M,short,"Five Years Dead, Her Face Perfect: The Poison That Killed Her Kept Her #Shorts",2026-12-02,,,,,,,,,,chapman,,statement (contrast),P3 statement (even day)
+2026-12-03,IQVXZcxdq14,short,What Did One Letter Know That Her Doctor Didn't? #Shorts,2026-12-01,,2,,,,,,,,cream,,question,P3 question (odd day)
+2026-12-03,hLK0oL9dApQ,short,Blood on Her Kitchen Ceiling. She Blamed the Mice. #Shorts,2026-11-30,,28,,,,,,,,pearcey,,statement (object + excuse),P3 statement (even day)
+2026-12-03,pNbT_5rh3lk,short,"Hours After His Lodger Died, He Joked Over a Pile of Gold #Shorts",2026-11-29,,68,,,,,,,,seddon,,statement (contrast),
+2026-12-03,Lt6eWgP37zY,short,Two Scratches On A Revolver Sent Two Men To The Gallows #Shorts,2026-11-28,,76,,,,,,,,gutteridge,,statement (contrast),
+2026-12-03,mqsBx6G3Aa8,short,He Disguised His Lover as a Boy. A Telegram Still Caught Him. #Shorts,2026-11-27,,35,,,,,,,,crippen,,statement (person),
