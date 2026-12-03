@@ -124,6 +124,10 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   during processing (~1.5 min). So the long video itself is rejected/removed when uploaded via
   Composio; the 48-s Short is not. Suspects: >15-min uploads via an unverified API client, or a
   rejection YouTube Studio would show. Do not retry the long video via Composio until the cause is known.
+- P16d (3 Dec 18:41): a 91 MB 720p copy (SDLCMmTO7Vc) also vanished during processing. Channel
+  longUploadsStatus = allowed. So neither size, schedule, thumbnail nor length permission is the
+  cause; the Short from the same video survives. Suspect the content of the long Rosenbergs file
+  (YouTube Studio may show a removal reason). Stopped after 4 removed uploads to protect the channel.
 
 ## Audience
 - 0 comments on every video so far (1 Dec). No requests yet.
