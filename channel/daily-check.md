@@ -108,7 +108,7 @@ For each channel, find today's private Short (pipeline: "Short (private, for tom
 Check: vertical, under 60 seconds, processing finished, title with the case, description with
 the link to the full video, made for kids No. If all pass, set `publishAt` to tomorrow 12:00
 Amsterdam (privacy stays private) and read it back; update the pipeline line to "Short
-(scheduled <date> 12:00)". If a check fails and you cannot fix it from the repo files, leave it
+(scheduled <date> 12:00)". If the pipeline says "Short ready, not uploaded" (owner's decision 2026-12-03), upload `deliveries/<slug>/short1.mp4` via vidIQ as in `channel/daily-run.md` step 6b with `privacyStatus` private and `publishAt` tomorrow 12:00, and read it back; never upload a Short without that publish time. If a check fails and you cannot fix it from the repo files, leave it
 private and report it. No Short today is not an error; just report "geen Short".
 
 ## B. Comment replies (Claude posts them)
