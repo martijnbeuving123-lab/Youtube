@@ -100,6 +100,13 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   SendUserFile) before scripting videos 2–7, then deliver each video as soon as it is rendered
   instead of one package at the end.
 - Time today: 08:23 start → long video private ~09:09 (render ~20 min, staging ~3 min). Comfortable.
+- P15 (3 Dec): first Composio run started 17:35 Amsterdam (after the 15:00 deadline) and the Composio
+  YouTube toolkit had NO connected account; Composio upload tools also have no `publishAt`
+  field; Hermoso posts 0 of 10; the Rosenbergs mp4 was not in the container (renders are not in
+  git), so it had to be re-rendered (~25 min). Fix: (a) the owner connects YouTube in Composio
+  once (link sent by push); (b) schedule via Hermoso `update_youtube_video` publishAt (free, no
+  post used) right after the Composio upload; (c) every rendered mp4 that is not yet on YouTube is
+  uploaded as private the same run, never left only in a container.
 
 ## Audience
 - 0 comments on every video so far (1 Dec). No requests yet.
