@@ -36,7 +36,7 @@ See hooks.txt for scores. Kept: the headline hook.
 
 Red Ring Bared by Blond Queen. That was the front page of the New York World-Telegram on July twenty-first, 1948. The paper did not print the woman's name. Within ten days the whole country knew it.
 
-**[02]** [ON SCREEN: Bentley at the committee table, 1948 (LoC), slow push.]
+**[02]** [ON SCREEN: Press photos of Bentley at her 1948 testimony (Commons), slow push.]
 
 Elizabeth Bentley. A Vassar graduate from Connecticut, and for seven years a courier for Soviet intelligence. She told Congress that during the war she had carried secrets out of Washington, sometimes in a knitting bag, from sources in the Treasury, the War Production Board and the Pentagon.
 
@@ -48,7 +48,7 @@ She gave the FBI nearly one hundred and fifty names. About two hundred and fifty
 
 Her critics said that proved she was making it up. Half a century later, decoded Soviet cables backed her on the main points.
 
-**[05]** [ON SCREEN: Bentley portrait 1948, close crop.]
+**[05]** [ON SCREEN: Bentley portrait, 1948 (World-Telegram, LoC), slow push.]
 
 This file is about the distance between those two facts. A story that was largely true, and almost impossible to prove. And about the man in London who made sure the proof would never be found. Hold on to him.
 
@@ -58,11 +58,11 @@ This is The Defector Files.
 
 ### Vassar to the party
 
-**[07]** [ON SCREEN: Vassar College, main building (LoC).]
+**[07]** [ON SCREEN: Vassar College panoramas (LoC).]
 
 Elizabeth Terrill Bentley was born on January first, 1908, in New Milford, Connecticut, the daughter of a dry-goods merchant and a schoolteacher. The family was strict, Episcopalian and New England to the bone. She went to Vassar and graduated in 1930 with degrees in English, Italian and French.
 
-**[08]** [ON SCREEN: Map: New Milford, New York, Florence.]
+**[08]** [ON SCREEN: Map: New York, Florence (and the later London-Moscow line).]
 
 In 1933, as a graduate student at Columbia, she won a fellowship to the University of Florence. There, by the record's account, she briefly joined a fascist student group. It is the first of many turns in her life that do not fit the legend.
 
@@ -84,7 +84,7 @@ In 1938 her contact became a man named Jacob Golos. Born Yakov Reizen in the Rus
 
 They became lovers. According to her own later testimony, it was more than a year before she learned his real name, and two years before she understood that he worked for Soviet intelligence. That is her account. It cannot be checked, and it served her well in court.
 
-**[13]** [ON SCREEN: Card: '1940 · FOREIGN AGENTS REGISTRATION ACT'.]
+**[13]** [ON SCREEN: Department of Justice building, 1935 (LoC); card '1940 · FOREIGN AGENTS REGISTRATION ACT'.]
 
 In 1940 the Justice Department forced Golos to register as an agent of the Soviet government. Every meeting with an American source was now a risk. So he began to hand the meetings to her. She also became vice president of a front company, the U.S. Service and Shipping Corporation, at eight hundred dollars a month. The Soviets gave her a code name of her own: Umnitsa, roughly, clever girl.
 
@@ -94,7 +94,7 @@ In 1940 the Justice Department forced Golos to register as an agent of the Sovie
 
 Most of her sources were in Washington, in a circle around an economist named Nathan Gregory Silvermaster. Every two weeks, according to her biographer Kathryn Olmsted, she took the train down, collected documents and party dues, and took the train back to New York.
 
-**[15]** [ON SCREEN: Silvermaster sworn in before the House committee, 1948 (LoC).]
+**[15]** [ON SCREEN: Nathan Gregory Silvermaster, 1948 (Commons).]
 
 In the Silvermasters' basement, another member of the circle, Ludwig Ullmann, had set up a darkroom. She usually came away with two or three rolls of microfilm. Once, she said, there were forty. The films went into a knitting bag, or some other ordinary bag, and onto the train.
 
@@ -120,7 +120,7 @@ In late November 1943, Golos died of a heart attack, in her presence. According 
 
 Moscow now wanted her sources handled by its own officers. The man pressing for it was Iskhak Akhmerov, the senior Soviet illegal in the United States. Bentley refused, with the backing of the American party leader, Earl Browder. Browder even gave her a second group, around an economist named Victor Perlo, with contacts in the War Production Board, the Senate and the Treasury.
 
-**[21]** [ON SCREEN: Earl Browder at a radio broadcast, 1939 (LoC).]
+**[21]** [ON SCREEN: Earl Browder, 1939 (Commons); card with the grand-jury quote.]
 
 In June 1944 Browder gave way. Bentley later told a grand jury what that taught her: I discovered then that Earl Browder was just a puppet, that somebody pulled the strings in Moscow. Her biographers suspect the ideology came later, and that what she hated was being given orders and losing her place.
 
@@ -194,7 +194,7 @@ There was, in fact, a second witness. In December 1946 an American codebreaker, 
 
 But Venona was one of the most closely guarded secrets in Washington. An FBI memo of 1956 argued against ever using it in court: the translations were partial, the code names uncertain, and almost anything in them might later be radically revised. So the one proof that existed was locked away, and the government was left with a single witness.
 
-**[38]** [ON SCREEN: Harry Dexter White at his desk (LoC).]
+**[38]** [ON SCREEN: Harry Dexter White at the Treasury, 1939 (Harris & Ewing, LoC).]
 
 Meanwhile, life in Washington went on. In January 1946, six weeks after the FBI's report reached the White House, President Truman nominated Harry Dexter White to be the American director of the new International Monetary Fund. The Senate confirmed him without knowing of the allegations. White left in June 1947, after a federal grand jury began to hear the Bentley case.
 
@@ -208,15 +208,15 @@ Bentley testified to that grand jury several times. No one was indicted for espi
 
 So Bentley decided to tell the story herself, on her terms. She went to two reporters at the New York World-Telegram. On four days in July 1948 the paper ran front-page stories about an unnamed beautiful young blonde who had exposed a ring of spies.
 
-**[41]** [ON SCREEN: Bentley seated at the committee table, flanked by guards (LoC).]
+**[41]** [ON SCREEN: Press photos of Bentley at her July 1948 testimony (Commons).]
 
 On July thirtieth she testified before a Senate subcommittee, and on July thirty-first before the House Committee on Un-American Activities, in a public hearing. The papers that liked her story called her shapely and blue-eyed. A. J. Liebling of The New Yorker called her the Nutmeg Mata Hari. President Truman dismissed the hearings as a red herring.
 
-**[42]** [ON SCREEN: Whittaker Chambers takes the stand, 1948 (LoC).]
+**[42]** [ON SCREEN: Whittaker Chambers, 1948 (World-Telegram, LoC); quote card from Witness.]
 
 Three days later the committee called another former courier, Whittaker Chambers. He confirmed that he had known Victor Perlo as a communist, and that he believed Harry Dexter White sympathized with the cause. In his memoir he described his role exactly: I knew that I was simply back-stopping Miss Bentley, that hers was the current testimony. Chambers went on to the Alger Hiss case, and the country followed him.
 
-**[43]** [ON SCREEN: Harry Dexter White testifies before the House committee (LoC).]
+**[43]** [ON SCREEN: A House committee hearing room, 1938, labeled as such (Harris & Ewing, LoC); White at the Treasury.]
 
 On August thirteenth, 1948, Harry Dexter White appeared before the committee and denied everything. That afternoon he had a heart attack. He went to rest at his farm in New Hampshire, had another, and died on August sixteenth, aged fifty-five. He was never charged with anything.
 
@@ -226,11 +226,11 @@ On August thirteenth, 1948, Harry Dexter White appeared before the committee and
 
 On September twelfth, 1948, Bentley was the first guest on the first television broadcast of Meet the Press. Pressed three times, she repeated without congressional protection that a Commerce Department economist named William Remington had been a communist. He sued her and NBC for libel. NBC settled for ten thousand dollars.
 
-**[45]** [ON SCREEN: William Remington testifying before a Senate subcommittee, 1948 (LoC).]
+**[45]** [ON SCREEN: Card: 'WILLIAM REMINGTON · PERJURY, 1953'.]
 
 Remington was the one case where her word came closest to a conviction. He was tried twice for perjury. The first verdict was overturned on appeal. In 1953 a second jury convicted him on two counts, including lying when he said he had never given secret information to Bentley. Perjury, not espionage.
 
-**[46]** [ON SCREEN: Remington with his lawyer at the federal courthouse, 1951 (LoC).]
+**[46]** [ON SCREEN: Quote card: Gary May on Remington.]
 
 In November 1954 two fellow inmates at Lewisburg prison attacked Remington in his cell with a brick in a sock. He died two days later. His biographer, Gary May, concluded that his perjury conviction seems justified, but that not even the FBI, at least privately, was willing to classify him as a Russian spy.
 
@@ -252,7 +252,7 @@ Worse, her story grew with each telling. Information on a synthetic rubber proce
 
 And then there are the printing plates. In 1953 she told Senator Joseph McCarthy's subcommittee that she had helped arrange, through White, for the Treasury to give the Soviets the plates for printing occupation money in Germany. She had never mentioned it before. Her biographer concluded she was lying. Then, in 2002, a Soviet archive memo surfaced, citing a 1944 report that White, following our instructions, had secured the Treasury's decision to provide the plates. Who did what is still argued over.
 
-**[51]** [ON SCREEN: Bentley portrait, 1948 (LoC).]
+**[51]** [ON SCREEN: Bentley with her cat, 1948 (World-Telegram, LoC).]
 
 Her own life after 1948 was hard. She converted to Catholicism under Fulton Sheen, taught, did secretarial work and gave paid lectures on communism. From 1952 the FBI paid her as an informant. She published a memoir, Out of Bondage. She still drank, and was in and out of trouble.
 
@@ -292,7 +292,7 @@ So what does the file say? It says that in America, a true story is not the same
 
 That gap had a cost on both sides. Without proof, the guilty were never tried. And without proof, the argument moved out of the courtroom and into hearings and headlines, where accusation alone could end a career. That is the era her testimony helped to open, and it is an inference, not a fact from the file, that real evidence in 1946 might have made it shorter.
 
-**[60]** [ON SCREEN: Bentley at the committee table, 1948 (LoC), slow pull out.]
+**[60]** [ON SCREEN: Bentley portrait, 1948 (LoC), slow pull out.]
 
 Harry Dexter White died three days after he denied it. William Remington died in a prison cell. Others she named lived out their lives under suspicion that no court ever tested, in either direction. Kim Philby, the man who warned Moscow, fled there in 1963, the year Elizabeth Bentley died.
 

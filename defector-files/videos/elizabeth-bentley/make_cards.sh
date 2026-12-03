@@ -49,3 +49,5 @@ $T text $C/mainpoints.png "The main points held" "The networks were real · the 
 $T text $C/verdict.png "The verdict of the file" "Case file: Elizabeth Bentley"
 $T text $C/cost.png "The cost of no proof" "Analysis · an inference, not a fact from the file"
 $T title $C/signoff.png "THE DEFECTOR FILES" "This file is closed."
+$T text $C/remington.png "William Remington · perjury, 1953" "Convicted of lying under oath · not of espionage"
+$T quote $C/may.png "Not even the FBI, at least privately, was willing to classify him as a Russian spy." "Gary May, Un-American Activities: The Trials of William Remington (1994)"
