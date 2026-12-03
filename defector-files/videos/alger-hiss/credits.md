@@ -1,5 +1,6 @@
 # Image credits
 
+- **berle**: Adolf Augustus Berle NYWTS cropped — Walter Albertin. New York World-Telegram and the Sun staff photographer. This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID cph.3c23963.This tag does not indicate the copyright status of the attached wo. Public domain. https://commons.wikimedia.org/wiki/File:Adolf_Augustus_Berle_NYWTS_cropped.jpg
 - **canisters1**: Pumpkin Papers Canisters - NARA - 7797870 (page 1) — Unknown authorUnknown author or not provided. U.S. National Archives and Records Administration. Public domain. https://commons.wikimedia.org/wiki/File:Pumpkin_Papers_Canisters_-_NARA_-_7797870_(page_1).jpg
 - **canisters2**: Pumpkin Papers Canisters - NARA - 7797870 (page 2) — Unknown authorUnknown author or not provided. U.S. National Archives and Records Administration. Public domain. https://commons.wikimedia.org/wiki/File:Pumpkin_Papers_Canisters_-_NARA_-_7797870_(page_2).jpg
 - **chambers**: Whittaker Chambers — Fred Palumbo. Library of Congress. New York World-Telegram &amp; Sun Collection. http://hdl.loc.gov/loc.pnp/cph.3c14739. Public domain. https://commons.wikimedia.org/wiki/File:Whittaker_Chambers.jpg
