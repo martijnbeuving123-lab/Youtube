@@ -20,6 +20,17 @@ The hat under the seat was not the dead man's. On the night of 9 July 1864, Thom
 This documentary tells the case of Franz Müller, a 23-year-old German tailor, from the verbatim Old Bailey trial record (October 1864). No witness put him in carriage No. 69. The case was built from objects: a hat, a jeweller's box with the name Death on the lid, a gold chain exchanged in Cheapside, a watch sewn into leather and a hat cut down by an inch and a half, and from a steamship that was bound to beat Müller's sailing ship to New York. We test that chain link by link, as the defence did: a hat lining with perhaps no twin, a cab driver with £300 of reward in view, a passenger who was not sure, and an alibi that rested on a kitchen clock. Contested points are said as such, including the scaffold confession, which rests on one witness and came after the verdict.
 
 CHAPTERS
+0:00 The hat under the seat
+1:21 The 9.50 from Fenchurch Street
+3:45 What the robber took
+5:30 Death, jeweller, 55 Cheapside
+6:26 The tailor of Park Terrace
+8:28 The cabman's handbill
+9:27 The race to New York
+12:07 Trial at the Old Bailey
+15:18 The alibi
+17:09 Verdict and the scaffold
+18:13 Müller's lights
 
 SOURCES
 - Old Bailey Proceedings Online, trial of Franz Muller, 24 October 1864 sessions (t18641024-920): https://www.oldbaileyonline.org/record/t18641024-920
@@ -28,7 +39,24 @@ SOURCES
 - Wikipedia, "Regulation of Railways Act 1868": https://en.wikipedia.org/wiki/Regulation_of_Railways_Act_1868
 
 IMAGES
-CREDITS
+- Mr Serjeant Ballantine — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- Sir R. P. Collier, Solicitor-General — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- "Leading Dates in the Müller Case" — "Trial of Franz Müller" (Notable English Trials, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- Introduction page quoting Müller's letter from the Victoria — "Trial of Franz Müller" (Notable English Trials, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- "The Sentence" page — "Trial of Franz Müller" (Notable English Trials, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- "The Trial" title page (Central Criminal Court, 27 October 1864) — "Trial of Franz Müller" (Notable English Trials, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- The temporary gallows in the Old Bailey, north of Newgate. Engraving with etching., Wellcome Collection (Public domain): https://wellcomecollection.org/works/butha6qw/images?id=gr486m93
+- Mr Hardinge Giffard — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- Mr James Hannen — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- Hat makers: interior view, various implements used in the making of hats. Engraving. (1750), Wellcome Collection (Public domain): https://wellcomecollection.org/works/vkbn2tjy/images?id=j4btnzmm
+- Franz Müller, full face (by permission of Madame Tussaud & Sons) — plate in "Trial of Franz Müller" (1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- A "Müller" hat — sketch and note by Harry Furniss, plate in "Trial of Franz Müller" (1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- Franz Müller, from a photograph taken by the New York Police — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- Franz Müller, profile (by permission of Madame Tussaud & Sons) — plate in "Trial of Franz Müller" (1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- Newgate Prison, London: visitors talking to prisoners through a grill. Wood engraving by W.B. Gardner, 1873, after M. Fitzgerald. ([1873]), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rh85ebu2/images?id=jpk92wwx
+- Newgate Prison, London: male prisoners taking exercise by walking around the prison yard. Wood engraving after M. Fitzgerald, 1873. (1873), Wellcome Collection (Public domain): https://wellcomecollection.org/works/ywqse52s/images?id=c9bxxm9f
+- Mr Serjeant Parry — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
+- Lord Chief Baron Pollock (photograph by Maull & Fox, London) — plate in "Trial of Franz Müller" (Notable English Trials, ed. H. B. Irving, 1911) (Public domain): https://archive.org/details/trialoffranzmull00mulliala
 Maps, timelines, document and quote cards are our own; the search list, exchange, pawn tickets and box contents are reconstructions from the trial record, not facsimiles. Period images that are not of the actual people or places are labelled as such.
 Music: original instrumental score.
 Narration is AI-generated.
