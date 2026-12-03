@@ -131,6 +131,11 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P17 (3 Dec): maps rendered through the grade lose their red route (looks grey) and the 8% zoom crops edge
   labels. Fix: keep labels 5% inside the frame; check a map frame in QA.
 - Time 3 Dec: restart ~11:15 → long video private ~12:05 → Short private ~12:10.
+- P18 (3 Dec): the scheduled daily-run task (new prompt) fired a second time at 17:37 Amsterdam, after the
+  deadline and after today's video (Müller, JBLxLU0e-uU, scheduled 19:00) was already done. That run made no
+  second video (one video per day; 17:00 passed) and added no duplicate L1 rows (today's rows already logged).
+  Fix: at the start of every run, check `channel/pipeline.md` for a video already uploaded today and stop if so;
+  owner: check the task's trigger time (should be morning, not ~17:30).
 
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
