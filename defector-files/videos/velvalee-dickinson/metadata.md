@@ -81,9 +81,11 @@ Timestamps are filled in after the voiceover (`chapters.json` maps the first bea
 51 The plea · 58 Spy or censorship case · 61 The verdict of the file
 
 ## Status
-Script 63 beats, 2,908 words (about 19-20 min at Kokoro am_michael 0.95). Images: real archive images
-from the Library of Congress and Wikimedia Commons (FBI, US Navy/NARA), see `credits.md` and
-`tools/image_check.py`. Not obtained: the FBI's photograph of a doll letter (not on Commons; fbi.gov
+Script 63 beats, 2,908 words (about 19-20 min at Kokoro am_michael 0.95). Images: 22 real archive
+images, all used (Library of Congress 17, Wikimedia Commons 5: FBI photograph and shop, Saratoga,
+Honolulu, Shaw exploding), `tools/image_check.py --min 12` OK; plus our crops (x_face, x_placard,
+x_sign, x_window, x_sacramento, x_yard, x_shaw_fire). USS Shaw with its temporary bow (Commons) was
+not obtained (429); beat 32 uses the Shaw explosion photograph and Mare Island instead. Not obtained: the FBI's photograph of a doll letter (not on Commons; fbi.gov
 answers 403 from this cloud); the decode and quote cards stand in. Voiceover, music, render and the Short's
 `short1.json` timings are done by the main session.
 

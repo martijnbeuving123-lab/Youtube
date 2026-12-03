@@ -236,17 +236,16 @@
    "visual": "assets/img/grandcentral_po.jpg",
    "motion": "in",
    "caption": "Grand Central Post Office Annex, Lexington Avenue, New York (HABS, Library of Congress)",
-   "visual2": "assets/img/shaw_explodes.jpg",
-   "motion2": "in"
+   "visual2": "assets/cards/return.png",
+   "motion2": "still"
   },
   {
    "id": "32",
-   "visual": "assets/img/shaw.jpg",
+   "visual": "assets/img/shaw_explodes.jpg",
    "motion": "in",
-   "caption": "USS Shaw (DD-373) (U.S. Navy)",
-   "fallback": "assets/img/shaw_explodes.jpg",
-   "visual2": "assets/img/x_shaw_fire.jpg",
-   "motion2": "out"
+   "caption": "USS Shaw explodes at Pearl Harbor, December 7, 1941 (U.S. Navy, National Archives)",
+   "visual2": "assets/img/mareisland.jpg",
+   "motion2": "right"
   },
   {
    "id": "33",

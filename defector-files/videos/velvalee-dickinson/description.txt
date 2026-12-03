@@ -20,7 +20,7 @@ SOURCES
 
 IMAGES (crops, annotations, maps and cards are ours)
 - FBI, public domain (via Wikimedia Commons): Velvalee Dickinson, FBI New York photograph, January 24, 1944; her doll shop at 718 Madison Avenue
-- U.S. Navy / National Archives, public domain (via Wikimedia Commons): USS Saratoga (CV-3), 1942 (80-G-K-460); USS Honolulu (CL-48) off Mare Island, October 26, 1942 (19-N-36362); USS Shaw exploding at Pearl Harbor (80-G-16871); USS Shaw (DD-373) with a temporary bow, 1942
+- U.S. Navy / National Archives, public domain (via Wikimedia Commons): USS Saratoga (CV-3), 1942 (80-G-K-460); USS Honolulu (CL-48) off Mare Island, October 26, 1942 (19-N-36362); USS Shaw exploding at Pearl Harbor, December 7, 1941 (80-G-16871)
 - Library of Congress, Prints & Photographs Division (no known restrictions; https://www.loc.gov/item/ + id): Pearl Harbor and USS Shaw ablaze, 1941 (98506923); a letter opened by the censor, Minneapolis, 1942, FSA/OWI (2017829541); a typist, 1942, FSA/OWI (2017698702); San Francisco, December 8, 1941 (2017821652, 2017821606); Street scene, Springfield, Ohio, 1938, FSA (2017731664); Grand Central Post Office Annex, HABS (ny1617); Mare Island Navy Yard, 1911 (2007664328) and HABS (ca1093); Puget Sound Navy Yard, Bremerton (2007664319, 2007664318, 2016825747); Docks, Buenos Aires (2016821470); California State Capitol, Sacramento, Keystone View Co. (2018645830); antique shop, East 51st Street, New York, 1953, Anthony Angel collection (2020635911); J. Edgar Hoover (96523237); Foley Square courthouses, 1954 (2020636114)
 Maps and text cards: made for this video. Quotations on cards are from the sources above.
 

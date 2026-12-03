@@ -97,20 +97,6 @@
   "artist": "Unknown authorUnknown author",
   "credit": "U.S. Navy photo 19-N-36362"
  },
- "pugetsound": {
-  "title": "Navy Yard, Puget Sound, Wash. (1929)",
-  "page": "https://www.loc.gov/item/2024693724/",
-  "license": "Rights status not evaluated. For general information see: \"Copyright and Other Restrictions...\" https://hdl.loc.gov/loc.pnp/res.195.copr",
-  "artist": "",
-  "credit": "Library of Congress, Prints & Photographs Division"
- },
- "pugetsound2": {
-  "title": "Battle ship in Navy Yard (1929)",
-  "page": "https://www.loc.gov/item/2024693722/",
-  "license": "Rights status not evaluated. For general information see: \"Copyright and Other Restrictions...\" https://hdl.loc.gov/loc.pnp/res.195.copr",
-  "artist": "",
-  "credit": "Library of Congress, Prints & Photographs Division"
- },
  "ba_docks": {
   "title": "Docks, Buenos Aires (1908-01-01)",
   "page": "https://www.loc.gov/item/2016821470/",
@@ -122,13 +108,6 @@
   "title": "John Edgar Hoover, the director of the Federal Bureau of Investigation, United States Department of Justice (1948-01-01)",
   "page": "https://www.loc.gov/item/96523237/",
   "license": "No copyright restriction known for government issued photographs or for images copyrighted more than 75 years ago.",
-  "artist": "",
-  "credit": "Library of Congress, Prints & Photographs Division"
- },
- "stanford": {
-  "title": "Memorial Chapel, Stanford University (1900)",
-  "page": "https://www.loc.gov/item/2024686915/",
-  "license": "Rights status not evaluated. For general information see: \"Copyright and Other Restrictions...\" https://hdl.loc.gov/loc.pnp/res.195.copr",
   "artist": "",
   "credit": "Library of Congress, Prints & Photographs Division"
  },
@@ -145,5 +124,33 @@
   "license": "Public domain",
   "artist": "Unknown navy photographer",
   "credit": "US archives"
+ },
+ "saratoga": {
+  "title": "File:USS Saratoga (CV-3) and a destroyer underway, circa in 1942 (80-G-K-460) (cropped to Saratoga).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Saratoga_(CV-3)_and_a_destroyer_underway,_circa_in_1942_(80-G-K-460)_(cropped_to_Saratoga).jpg",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "U.S. Navy photo 80-G-K-460"
+ },
+ "bremerton_yard": {
+  "title": "Bremerton Navy Yard views (1913-01-01)",
+  "page": "https://www.loc.gov/item/2007664319/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "pacific_sq": {
+  "title": "The Pacific squadron at Puget Sound Navy Yard (1908-01-01)",
+  "page": "https://www.loc.gov/item/2007664318/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "pugetsound_yard": {
+  "title": "General views, Navy Yard, Puget Sound, Wash. (1910-01-01)",
+  "page": "https://www.loc.gov/item/2016825747/",
+  "license": "No known restrictions on publication. For more information, see National Photo Company Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/275_npco.html",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
  }
 }

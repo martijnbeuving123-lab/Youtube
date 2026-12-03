@@ -106,7 +106,7 @@ B = [
  "One went home to Springfield, Ohio, to a doll collector named Mary Elizabeth Wallace. It carried her name, her address, and her signature, forged. It was typed, which her own letters were not. And it mentioned real things: a nephew who had been ill, a lecture she had given."),
 ("Grand Central Post Office Annex, New York (HABS).",
  "The envelope bore a New York postmark from Grand Central station. Mrs. Wallace did not think of spies. She thought it was a tasteless joke, someone mocking her for collecting dolls. She took it to her postmaster, and the postmaster sent it on to the FBI."),
-("USS Shaw with a temporary bow, early 1942 (US Navy).",
+("USS Shaw exploding at Pearl Harbor (US Navy); Mare Island.",
  "Inside, among the doll talk, was a Mister Shaw, who had been sick but was recovering and would soon be back at work. The destroyer Shaw, wrecked at Pearl Harbor, had been fitted with a temporary bow and reached San Francisco in early 1942 for repairs. It went back to the fleet."),
 ("Card: 'THE DATES DO NOT AGREE' (contested).",
  "A note on dates. The accounts of these letters, the FBI's history, the 1944 newspapers and later retellings, do not agree on exactly when each one was written, posted and returned. Where they conflict, this file says 1942 and no more."),

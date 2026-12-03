@@ -168,7 +168,7 @@ One went home to Springfield, Ohio, to a doll collector named Mary Elizabeth Wal
 
 The envelope bore a New York postmark from Grand Central station. Mrs. Wallace did not think of spies. She thought it was a tasteless joke, someone mocking her for collecting dolls. She took it to her postmaster, and the postmaster sent it on to the FBI.
 
-**[32]** [ON SCREEN: USS Shaw with a temporary bow, early 1942 (US Navy).]
+**[32]** [ON SCREEN: USS Shaw exploding at Pearl Harbor (US Navy); Mare Island.]
 
 Inside, among the doll talk, was a Mister Shaw, who had been sick but was recovering and would soon be back at work. The destroyer Shaw, wrecked at Pearl Harbor, had been fitted with a temporary bow and reached San Francisco in early 1942 for repairs. It went back to the fleet.
 
