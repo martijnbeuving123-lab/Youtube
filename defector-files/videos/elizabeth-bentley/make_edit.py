@@ -17,7 +17,7 @@ E = {
 "10": (C+"library.png", "still", None, {"visual2": I+"x_station.jpg", "motion2": "left"}),
 "11": (I+"golos.jpg", "in", "III  ·  Jacob Golos — undated photograph, widely circulated after his death (Wikimedia Commons)", dict(P, fallback=C+"golos.png", visual2=C+"golos.png", motion2="still")),
 "12": (C+"realname.png", "still", None, {"visual2": I+"bentley_portrait.jpg", "motion2": "in"}),
-"13": (I+"justice.jpg", "left", "Department of Justice building, Washington, 1935 (Harris & Ewing, Library of Congress)", {"visual2": C+"fara.png", "motion2": "still"}),
+"13": (I+"justice.jpg", "left", "In front of the Department of Justice Building, Washington, 1935 (Harris & Ewing, Library of Congress)", {"visual2": C+"fara.png", "motion2": "still"}),
 "14": (C+"map_route.png", "in", "IV  ·  The knitting bag", dict(P, visual2=I+"pennstation.jpg", motion2="right")),
 "15": (I+"silvermaster.jpg", "in", "Nathan Gregory Silvermaster, 1948 (Wikimedia Commons)", {"fallback": I+"x_station.jpg", "visual2": I+"x_station.jpg", "motion2": "left"}),
 "16": (C+"films.png", "still", None, {"visual2": I+"wpb_seal.jpg", "motion2": "in"}),

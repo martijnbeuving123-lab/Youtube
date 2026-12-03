@@ -110,5 +110,19 @@
   "license": "Public domain",
   "artist": "Unknown authorUnknown author",
   "credit": "https://archive.org/details/B-001-002-034/page/n91/mode/1up https://www.newspapers.com/image/1010461590 NOTE: This photograph comes from \"Behind Communism,\" an antisemitic tract written by Frank L. Br"
+ },
+ "kremlin": {
+  "title": "The Kremlin, Moscow, Russia (1901-01-01)",
+  "page": "https://www.loc.gov/item/2021642165/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "justice": {
+  "title": "[Group in front of Department of Justice Building, Washington, D.C.] (1935-01-01)",
+  "page": "https://www.loc.gov/item/2016881442/",
+  "license": "No known restrictions on publication. For more information, see Harris & Ewing Photographs - Rights and Restrictions Information https://www.loc.gov/rr/print/res/140_harr.html",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
  }
 }
