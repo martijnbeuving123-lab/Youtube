@@ -67,4 +67,4 @@ Category Education (27) · made for kids No · altered or synthetic content Yes 
 privacy PRIVATE (no schedule). Planned publish: Thursday December 3, 2026, 19:00 Amsterdam
 (the daily check schedules it); Short: Friday December 4, 2026, 12:00 Amsterdam.
 
-Render: RENDER_FACTS
+Render: 20:38 (1238 s), 1920x1080, about -14.8 LUFS (sampled 5:00-7:00); 23 real archive images (Commons/NARA 13, LoC 10). Short: 48.0 s, 1080x1920, frames checked.

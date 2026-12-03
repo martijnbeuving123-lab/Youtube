@@ -1,0 +1,117 @@
+{
+ "video": "defector-files/videos/rosenbergs/out/rosenbergs.mp4",
+ "captions": "defector-files/videos/rosenbergs/out/captions.srt",
+ "start": 397.9,
+ "end": 445.9,
+ "hook": [
+  "WHAT DID SOVIET SPIES",
+  "WRITE ABOUT"
+ ],
+ "hook_red": [
+  "ETHEL ROSENBERG",
+  "IN 1944?"
+ ],
+ "end_card": [
+  "THE JURY",
+  "NEVER",
+  "HEARD IT."
+ ],
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "end_at": 44.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6.0,
+   "src": "defector-files/videos/rosenbergs/assets/img/x_ethel_face.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t0": 6.0,
+   "t1": 12.5,
+   "src": "frame:404",
+   "mode": "card",
+   "box": [
+    10,
+    14,
+    80,
+    72
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t0": 12.5,
+   "t1": 20.6,
+   "src": "defector-files/videos/rosenbergs/assets/img/ethel_arrest.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t0": 20.6,
+   "t1": 34.2,
+   "src": "frame:425",
+   "mode": "card",
+   "box": [
+    10,
+    14,
+    80,
+    72
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t0": 34.2,
+   "t1": 41.0,
+   "src": "frame:437",
+   "mode": "card",
+   "box": [
+    10,
+    35,
+    80,
+    30
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 41.0,
+   "t1": 44.0,
+   "src": "defector-files/videos/rosenbergs/assets/img/ethel_arrest.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "center": [
+    0.5,
+    0.18
+   ]
+  }
+ ],
+ "_note": "Short 1 for the Rosenbergs video: beats 21-23 to 'She had no codename.' (the November 27, 1944 cable). EXPERIMENT (week of 3-9 Dec): Short hook style = QUESTION. 5 scored with hookscore.py (shorts/hooks_short.txt): 46 'What did Soviet spies write about Ethel Rosenberg in 1944?' KEPT; 44 'What did the jury never hear about Ethel Rosenberg?'; the other three lower. On-screen words differ from the narration's ('Information on Liberal's wife')."
+}
