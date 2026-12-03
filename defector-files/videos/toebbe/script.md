@@ -140,7 +140,7 @@ Why did the FBI not simply arrest him in December? The file does not give the bu
 
 But he was not sure Bob was real. So he asked for proof. According to the charging papers, he wanted a signal at the country's embassy in Washington, suggested the Memorial Day weekend of 2021, and asked whether a flag could be flown on the roof. Bob replied: We will set a signal from our main building observable from the street.
 
-**[24]** [ON SCREEN: Embassy Row, Washington (archive), slow pan.]
+**[24]** [ON SCREEN: Card: signal; FBI headquarters, Washington (LoC), slow pan.]
 
 The FBI says it then carried out an operation that placed a signal at a location associated with Country One. The papers do not say how. Some reporting reads it as a sign that the country itself was helping the Americans. That is an inference, not a fact from the file. Toebbe saw the signal and wrote that he was ready.
 
@@ -218,7 +218,7 @@ Agents of the FBI and the Naval Criminal Investigative Service arrested them bot
 
 **[41]** [ON SCREEN: Card: 'NOT THE KGB · NOT A PROFESSIONAL SERVICE'.]
 
-It was a case unlike most in these files. There was no foreign intelligence service, no handler in a park, no ideology anyone could find. There was a married couple from Annapolis, a car, a memory card and a buyer that did not exist.
+It was a case unlike most in these files. There was no foreign intelligence service, no handler in a park, no ideology anyone could find. There was a married couple from Annapolis, a car, a memory card and a buyer that did not exist. There is no foreign archive to open one day, no defector's memoir from the other side. Almost everything known about this case comes from the government that caught them.
 
 ### The house in Annapolis
 

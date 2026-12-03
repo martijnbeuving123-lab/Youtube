@@ -94,7 +94,7 @@ B = [
 # --- the signal
 ("Card: 'A FLAG ON THE ROOF?'.",
  "But he was not sure Bob was real. So he asked for proof. According to the charging papers, he wanted a signal at the country's embassy in Washington, suggested the Memorial Day weekend of 2021, and asked whether a flag could be flown on the roof. Bob replied: We will set a signal from our main building observable from the street."),
-("Embassy Row, Washington (archive), slow pan.",
+("Card: signal; FBI headquarters, Washington (LoC), slow pan.",
  "The FBI says it then carried out an operation that placed a signal at a location associated with Country One. The papers do not say how. Some reporting reads it as a sign that the country itself was helping the Americans. That is an inference, not a fact from the file. Toebbe saw the signal and wrote that he was ready."),
 ("Card: ANALYSIS · 'WHAT A SIGNAL PROVES'.",
  "Look at what the signal actually proved. It proved that someone could put a sign at an embassy. It did not prove who. The test he designed could be passed by any organization with the reach of the people he feared most. Hold on to that, because the same pattern repeats at every step that follows."),
@@ -133,7 +133,7 @@ B = [
 ("Card: 'OCTOBER 9, 2021 · ARRESTED'.",
  "Agents of the FBI and the Naval Criminal Investigative Service arrested them both on the spot. The next day the Justice Department announced the charges: conspiracy to communicate Restricted Data, and communicating it, in violation of the Atomic Energy Act."),
 ("Card: 'NOT THE KGB · NOT A PROFESSIONAL SERVICE'.",
- "It was a case unlike most in these files. There was no foreign intelligence service, no handler in a park, no ideology anyone could find. There was a married couple from Annapolis, a car, a memory card and a buyer that did not exist."),
+ "It was a case unlike most in these files. There was no foreign intelligence service, no handler in a park, no ideology anyone could find. There was a married couple from Annapolis, a car, a memory card and a buyer that did not exist. There is no foreign archive to open one day, no defector's memoir from the other side. Almost everything known about this case comes from the government that caught them."),
 # --- the house in Annapolis
 ("Spa Creek, Annapolis (Highsmith, LoC).",
  "Agents searched the family's house in Annapolis. According to prosecutors, they found a trash bag of shredded documents, eleven thousand three hundred dollars in cash, latex gloves, the children's valid passports, and what prosecutors called a go-bag, with a USB drive inside."),

@@ -1,0 +1,25 @@
+Two pseudonyms, Alice and Bob, writing in encrypted email. Alice was Jonathan Toebbe, a US Navy nuclear engineer with Naval Reactors, selling the design secrets of the reactors in America's Virginia-class attack submarines. Bob was an undercover FBI agent, from his very first reply. With his wife Diana as lookout, Toebbe left memory cards at dead drops in West Virginia, Pennsylvania and Virginia: in a Band-Aid wrapper, a packet of chewing gum and half a peanut butter sandwich. He was paid $100,000 in cryptocurrency by the FBI.
+
+This file argues the case was decided on the day he chose his buyer: the foreign government he wrote to in April 2020 handed his letter to the FBI, and every precaution he took (encryption, Monero, no meetings, a signal at an embassy) guarded against everyone except the buyer, who chose the drop sites and watched every one. It then follows the plea deals the judge threw out in August 2022 and asks why the lookout received a longer sentence than the engineer. Contested or unconfirmed points are said as such: the country (Brazil, as reported by The New York Times; never confirmed), how the embassy signal was arranged, what the 2019-2020 texts meant, and the missing cryptocurrency.
+
+CHAPTERS
+CHAPTERS_HERE
+
+SOURCES
+- US Department of Justice, "Maryland Nuclear Engineer and Spouse Arrested on Espionage-Related Charges" (October 10, 2021): https://www.justice.gov/opa/pr/maryland-nuclear-engineer-and-spouse-arrested-espionage-related-charges
+- United States v. Jonathan Toebbe and Diana Toebbe, criminal complaint and FBI affidavit, N.D. W.Va. (October 2021): https://commons.wikimedia.org/wiki/File:USA_v_Toebbe_and_Toebbe_criminal_complaint.pdf
+- US Department of Justice, "Maryland Nuclear Engineer Pleads Guilty to Espionage-Related Offense" (February 14, 2022): https://www.justice.gov/opa/pr/maryland-nuclear-engineer-pleads-guilty-espionage-related-offense
+- US Department of Justice, "Maryland Nuclear Engineer and Wife Sentenced for Espionage-Related Offenses" (November 9, 2022): https://www.justice.gov/opa/pr/maryland-nuclear-engineer-and-wife-sentenced-espionage-related-offenses
+- US Attorney's Office, Northern District of West Virginia, sentencing release (November 9, 2022): https://www.justice.gov/usao-ndwv/pr/maryland-nuclear-engineer-and-his-wife-sentenced-espionage-related-offenses
+- United States v. Diana Toebbe, No. 22-4689 (4th Cir. October 25, 2023), appeal dismissed: https://law.justia.com/cases/federal/appellate-courts/ca4/22-4689/22-4689-2023-10-25.html
+- Julian E. Barnes and others, "Submarine Spy Couple Tried to Sell Nuclear Secrets to Brazil", The New York Times, March 15, 2022 (not confirmed by either government): https://www.nytimes.com/2022/03/15/us/politics/submarine-spy-brazil.html
+- Reporting on the case by CNN (October 10, 2021; August 16, 2022), CBS News (October 2021; November 9, 2022), the Associated Press (October 20, 2021; December 2021; November 9, 2022), the Baltimore Sun (October 12, 2021), Stars and Stripes, Courthouse News and West Virginia Public Broadcasting, for the signal request, the babysitter and the Band-Aid card, the search of the house, the plea rejection and the sentencing remarks.
+
+IMAGES (crops, annotations, diagrams and maps are ours)
+- Library of Congress, Prints & Photographs Division (no known restrictions; https://www.loc.gov/item/ + id): Annapolis, Maryland, aerial view, harbor, Spa Creek and the US Naval Academy, Carol M. Highsmith (2011631342, 2011634876, 2011634225, 2011633898); Jefferson County, West Virginia: farmstead near Shenandoah Junction, a barn, and the Shenandoah at Harpers Ferry, Highsmith, 2015 (2015631418, 2015631435, 2015631382); downtown Martinsburg, West Virginia, Highsmith, 2015 (2015631438); Pittsburgh, aerial, Highsmith (2011632343); a cornfield in Franklin Township, Pennsylvania, Highsmith (2019691268); the Pentagon, Arlington, Highsmith (2011632609); FBI headquarters, Highsmith (2011632395); Hyman G. Rickover, 1958 (2012645911); President Carter with Admiral Rickover aboard USS Los Angeles, 1977, Bernard Gotfryd (2020730374); aboard USS Skipjack, 1959, U.S. News & World Report collection (2022632575); Shippingport Atomic Power Station, Historic American Engineering Record (pa1658)
+- Wikimedia Commons (US Navy photographs, public domain): Adm. William J. Houston; USS North Dakota (SSN-784) at sea, 2014; USS Vermont (SSN-792) at Groton, 2020; USS Delaware (SSN-791) on sea trials, 2019; a Virginia-class submarine under construction
+Maps, diagrams and text cards: made for this video. Quotations on cards are from the sources above, as reported. No photographs of the defendants are used.
+
+Music: original instrumental score. Narration is AI-generated.
+
+#Espionage #SpyHistory #NavySubmarine
