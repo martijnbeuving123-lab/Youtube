@@ -149,7 +149,9 @@
   {
    "id": "20",
    "visual": "assets/cards/aug7.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/x_hiss_face.jpg",
+   "motion2": "in"
   },
   {
    "id": "21",
@@ -298,7 +300,9 @@
   {
    "id": "40",
    "visual": "assets/cards/woodstock.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/foley_1954.jpg",
+   "motion2": "right"
   },
   {
    "id": "41",
@@ -366,7 +370,9 @@
   {
    "id": "50",
    "visual": "assets/cards/whofound.png",
-   "motion": "still"
+   "motion": "still",
+   "visual2": "assets/img/fbi_chart.jpg",
+   "motion2": "out"
   },
   {
    "id": "51",
