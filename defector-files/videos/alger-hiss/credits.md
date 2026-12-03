@@ -16,6 +16,7 @@
 </p>
 <p>More about <a href="/legal/">Copyright and other Restrictions</a> </p>
 <p>For guidance about compiling full citations consult <a href="https://www.loc.gov/teachers/usingprimarysources/citing.html">Citing Primary Sources</a>.</p>. https://www.loc.gov/item/2017694896/
+- **un_conf**: UnitedNationsconference — Unknown photographer. [1]. Public domain. https://commons.wikimedia.org/wiki/File:UnitedNationsconference.jpg
 - **white_1939**: Treasury expert. Washington, D.C., May 29. A new informal picture of Harry D. White, Director of Monetary Research, United States Treasury (1939-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication. For more information, see Harris & Ewing Photographs - Rights and Restrictions Information https://www.loc.gov/rr/print/res/140_harr.html. https://www.loc.gov/item/2016875715/
 - **yalta_big3**: Crimean Conference--President Franklin D. Roosevelt, Prime Minister Winston Churchill and Marshal Joseph Stalin are shown with others around the conference table at Yalta, Crimea, Russia / Signal Corps, U.S. Army. (1945). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/95501122/
 - **yalta_big3b**: Crimean Conference--Prime Minister Winston Churchill, President Franklin D. Roosevelt, and Marshal Joseph Stalin at the palace in Yalta, where the Big Three met / U.S. Signal Corps photo. (1945). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/96522032/
