@@ -76,6 +76,12 @@ and `publishAt`. The Defector Files: Hermoso `update_youtube_video` with `publis
 change). Read it back: the video must show as private with that publish time. Never schedule a
 video that fails a check; leave it private and say why at the top of the report.
 
+**The Defector Files, since 2026-12-03:** the daily run uploads and schedules every video
+itself via Composio (long 19:00, Short 12:00 next day). Only verify: the video for today is
+private with publishAt today 19:00 (Short: tomorrow 12:00), thumbnail and captions present. A
+Defector video that is private WITHOUT a time but passes every check: schedule it as below.
+The two paragraphs that follow only apply to old manual uploads.
+
 **The Defector Files, manual upload:** if the pipeline says "awaiting manual upload", look for
 a private video with that title uploaded today (Hermoso `list_youtube_videos`). Found: check it
 and schedule it for 19:00 like any other (Hermoso `update_youtube_video` with `publishAt`; this

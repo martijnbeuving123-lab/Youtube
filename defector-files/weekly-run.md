@@ -1,5 +1,8 @@
 # Weekly production run — The Defector Files (owner's decision 2026-12-02)
 
+> **SUPERSEDED on 2026-12-03 (owner's decision):** back to a daily run; Claude uploads and
+> schedules every video via Composio (`daily-run.md` step 8). This file is kept for reference.
+
 The owner does not want to upload every day. Hermoso's free posts are used up (0 of 10 since
 2 Dec). So, **every Wednesday**, Claude produces the whole next week in one run and hands it
 over in one package; the owner uploads it once, and the daily check schedules each video.

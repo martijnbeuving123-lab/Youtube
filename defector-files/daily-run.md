@@ -1,31 +1,34 @@
 # Daily production run — The Defector Files
 
-> **WEEKLY MODE since 2026-12-02 (owner's decision).** This channel is now produced once a week:
-> every Wednesday follow `defector-files/weekly-run.md` (7 videos + 7 Shorts for Thursday–Wednesday,
-> handed over in one package). On the other days do NOT produce or deliver anything: only L1–L2
-> (numbers into `performance-log.csv`, update `learnings.md`), commit, and stop without notifying
-> the owner unless something is wrong. The steps below are the per-video recipe the weekly run uses.
+> **DAILY MODE AGAIN since 2026-12-03 (owner's decision): Claude uploads and schedules every
+> video itself via Composio; the owner does nothing.** Weekly mode (2026-12-02) is over; the
+> videos already made for that week (`defector-files/selection/week-2026-12-02.md`) are the
+> buffer: every day, first upload the next ready video from the buffer for today's slot (step 8),
+> and produce a new one only when the buffer has none for today. Spare time after the upload goes
+> into producing ahead (so there are always 1-2 ready videos).
 
 A scheduled task starts a fresh session every morning. **Deadline: by 15:00 Amsterdam time the
-video is on YouTube as PRIVATE**, uploaded by Claude via Hermoso. The daily check (`channel/daily-check.md`)
-then schedules it to go public at 19:00 if it is fully ready (owner's decision, 2026-11-27).
+video is on YouTube, scheduled for 19:00 today** (and its Short for 12:00 tomorrow), uploaded by
+Claude via Composio (owner's decision 2026-12-03). The daily check (`channel/daily-check.md`) only verifies.
 
 Read `defector-files/README.md` and `defector-files/voice.md` first. Work on branch
 `claude/pensive-cerf-dz4nqf`. Commit and push after every step (`git pull --rebase` before every
 push: the Precinct Archive run pushes to the same branch, in other folders). Never touch files
 outside `defector-files/` except shared tools when a tool bug blocks you.
 
-**Upload via Hermoso only (step 8), always as private. Never vidIQ for this channel. Never make
-a video public, unlisted or scheduled, and change nothing else on the live channel.**
+**Upload and schedule via Composio (step 8). Never vidIQ for this channel. Never publish
+immediately or unlisted, and change nothing else on the live channel.**
 
 ## 0. Check (5 min)
 - `bash tools/setup.sh` (Kokoro, yt-dlp, soundfile).
 - `TZ=Europe/Amsterdam date`. If the previous run left a half-finished video (see
   `defector-files/pipeline.md`), finish that one first.
-- Hermoso check (ToolSearch "Hermoso"): `list_connector_accounts` must show YouTube
-  `@thedefectorfiles`, and `hermoso_credits` → `posting.left` must be at least 1. If the
-  connector is missing, YouTube is not connected, or no posts are left, still make the video,
-  deliver it as in the fallback in step 8, and say so at the top of the report.
+- Composio check (ToolSearch "composio" / "youtube"): the Composio YouTube tools must be there
+  and connected to `@TheDefectorFiles` (channel `UCgxd9z2Sxn6dPkxhZdQvpJg`). If not, still make
+  the video, use the fallback in step 8, and say so at the top of the report.
+- Thumbnail style: look at the thumbnails of the channel's latest 3-5 videos (Hermoso
+  `list_youtube_videos` gives the URLs, free; or the Composio list tool) and note the style;
+  step 7 must match it exactly.
 
 ## 1. Pick the case with the most viral potential (30 min)
 Read `defector-files/playbook.md` (what works, with evidence) and
@@ -92,12 +95,9 @@ Read `defector-files/playbook.md` (what works, with evidence) and
 
 
 ## 6b. Short for tomorrow 12:00 (owner's decision 2026-11-27: a video AND a Short every day)
-On: make the Short every day. Upload it via Hermoso while posts are left (the long video gets
-the post first); when no post is left for it, include the Short in the manual-upload package of
-step 8 (fallback) with its own title/description in `upload.md` ("upload as Private, no
-schedule; the daily check schedules it for tomorrow 12:00").
+On: make the Short every day; Claude uploads and schedules it via Composio (step 8).
 Every day one YouTube Short from today's long video, published the next day at **12:00
-Amsterdam** (the daily check schedules it). Skip it if the long video is not uploaded yet with
+Amsterdam** (scheduled at upload, step 8). Skip it if the long video is not uploaded yet with
 less than 90 minutes to the deadline; the long video always comes first.
 1. **Pick** 30-55 s that stand on their own (`/yt-shorts`): a complete opening thought, a turn,
    an ending line that sets up the full video (e.g. "Under the cellar floor...").
@@ -109,62 +109,53 @@ less than 90 minutes to the deadline; the long video always comes first.
    only, full-frame shots that change every 5-10 s, the house fonts and colours.
 4. **Check** 6 sampled frames (hook readable, captions inside the frame, no AI faces) and the
    length (under 60 s).
-5. **Upload as private** without a publish time, with: title = the hook as a sentence +
-   " #Shorts" (under 100 characters); description = one line of context, "Watch the full case:"
-   + the long video's link, image credits, "Narration is AI-generated."; category Education;
-   made for kids No; AI disclosure Yes where the tool allows it. Record the Short's video id in
-   the pipeline as "Short (private, for tomorrow 12:00)".
-   Upload route: Hermoso while posts are left (long video first); otherwise the owner uploads it
-   by hand (step 8 fallback). If the channel is ever connected in vidIQ, use vidIQ instead (free).
+5. **Upload and schedule** in step 8 (private with `publishAt` tomorrow 12:00 Amsterdam), with:
+   title = the hook as a sentence + " #Shorts" (under 100 characters); description = one line of
+   context, "Watch the full case:" + the long video's link, image credits, "Narration is
+   AI-generated."; category Education; made for kids No; AI disclosure Yes where the tool allows
+   it. Record the Short's video id in the pipeline as "Short (scheduled <day> 12:00)".
 
 ## 7. Package → `metadata.md` and thumbnail
-- 3 titles and 3 thumbnail concepts (`yt-package` title.py), winner used. Thumbnail in the shared house style: follow the thumbnail rules in
-  `channel/daily-run.md` step 7 (`tools/thumbnail.py ... --label "CASE FILE · PLACE, YEAR"`).
+- 3 titles and 3 thumbnail concepts (`yt-package` title.py), winner used. **Thumbnail: exactly the style of the channel's current thumbnails** (owner,
+  2026-12-03): compare with the latest 3-5 thumbnails on the channel (step 0) and only that style;
+  today that is the "case file" style, `channel/daily-run.md` step 7 (`tools/thumbnail.py ... --label "CASE FILE · PLACE, YEAR"`).
+  Put the new thumbnail next to two current ones and look before uploading.
   WWII cases: show a U-boat, a map, a document or a mugshot, never a swastika flag or emblem in
   any layer (the reference image's flag is the one thing not to copy; weekly review 2026-11-29).
 - `yt-seo`: description (with sources and image credits, and "Narration is AI-generated."),
   chapters, tags, pinned comment.
 
-## 8. Upload as private via Hermoso (by 15:00)
-Hermoso refuses files over ~16 MB sent from here, but fetches any size from a public URL. The
-repo is public, so the video is staged for a few minutes on branch `upload-staging`:
+## 8. Upload and schedule via Composio (by 15:00; owner's decision 2026-12-03)
+The owner does nothing by hand. For the long video and then the Short:
 1. Write `defector-files/deliveries/<slug>/upload.md` (title, description with chapters, tags,
-   pinned comment, category Education, AI disclosure Yes, made for kids No, language English)
-   and copy `thumbnail.jpg` and `captions.srt` there. Push (record and backup).
-2. `python3 tools/hermoso_stage.py push defector-files/videos/<slug>/out/<slug>.mp4`
-   (makes an upload copy of at most 95 MB, pushes it, prints the raw URL).
-3. Hermoso `upload_file` with `url` = that raw URL → a Hermoso video URL.
-4. **At once:** `python3 tools/hermoso_stage.py clear` (empties the branch, so the unpublished
-   video is no longer public there). Do this even if step 3 failed.
-5. Thumbnail: Hermoso `upload_file` with `getUploadUrl: true`, then
-   `curl -T defector-files/deliveries/<slug>/thumbnail.jpg -H "Content-Type: image/jpeg" <uploadUrl>`
-   → a Hermoso image URL.
-6. `post_to_youtube` with: `videoUrl` (step 3), `title`, `description`, `tags`,
-   **`privacy: "private"`**, `categoryId: "27"`, `madeForKids: false`, `aiGenerated: true`,
-   `notifySubscribers: false`, `defaultLanguage: "en"`, `defaultAudioLanguage: "en"`,
-   `thumbnailUrl` (step 5). Never pass `publishAt`. Note the video id it returns.
-7. Captions: `manage_youtube_caption` `action: "upload"`, `videoId`, `language: "en"`,
-   `name: "English"`, `text` = the contents of `captions.srt`.
-8. Check: `list_youtube_videos` shows the video with privacy **private**. If it is not private,
-   stop and put that at the top of the report.
-9. Save the YouTube link in `upload.md` and push.
+   pinned comment, category Education, AI disclosure Yes, made for kids No, language English,
+   publish times) and copy `thumbnail.jpg` and `captions.srt` there. Push (record and backup).
+2. Find the Composio YouTube tools (ToolSearch "composio youtube"; e.g. upload video, update
+   video, set thumbnail, upload captions). Read each tool's schema before the first call.
+3. Upload the long video with: title, description, tags, `categoryId` "27", made for kids No,
+   altered/synthetic content Yes where the tool allows it, **privacy `private` with `publishAt`
+   = today 19:00 Europe/Amsterdam** (in UTC: 18:00Z in winter, 17:00Z in summer), no subscriber
+   notification is needed (YouTube notifies at publish). If the tool needs a public URL instead of
+   a local file, stage it with `python3 tools/hermoso_stage.py push <mp4>` and run
+   `python3 tools/hermoso_stage.py clear` right after the fetch.
+4. Set the thumbnail (`thumbnail.jpg`) and upload the captions (`captions.srt`, English).
+5. If the upload tool cannot set `publishAt`, upload as private and set the time at once with the
+   Composio update tool (or Hermoso `update_youtube_video` with `publishAt`, free, no post used).
+6. The Short the same way: title = the hook as a sentence + " #Shorts", its description with the
+   long video's real link, **private with `publishAt` = tomorrow 12:00 Europe/Amsterdam**.
+7. Read both back: private, with the right publish time, thumbnail set, captions present. If
+   anything is wrong and cannot be fixed, put it at the top of the report.
+8. Record the video ids and times in `upload.md` and `pipeline.md` ("scheduled <day> 19:00" /
+   "Short scheduled <day> 12:00"), push.
 
-Fallback — the owner uploads by hand (owner's decision 2026-11-27, for when Hermoso's free posts
-are used up, Hermoso is missing, or an error you cannot fix). Do not skip production:
-1. Write `defector-files/deliveries/<slug>/upload.md`: title, full description, tags, category
-   Education, made for kids No, "altered or synthetic content" Yes, privacy **Private** (no
-   schedule), and the 5 Studio steps (upload MP4 → title/description/tags → thumbnail → captions
-   → save as Private).
-2. Send with SendUserFile (status `proactive`, display `attach`), in one call: the MP4,
-   `thumbnail.jpg`, `captions.srt` and `upload.md`.
-3. Put at the top of the report: "📤 Handmatig uploaden: zet de video vóór 17:30 als PRIVÉ op
-   YouTube; de dagelijkse check plant hem om 19:00 in." Note in the pipeline:
-   "awaiting manual upload (<slug>)".
-When fewer than 3 Hermoso posts are left, warn at the top of the report every day.
+Fallback only if Composio is missing or fails in a way you cannot fix: try Hermoso
+(`post_to_youtube` private + `publishAt`) if it has posts left; otherwise send the files with
+SendUserFile (status `proactive`, display `attach`) and start the report with "📤 Handmatig
+uploaden" (upload as private, the daily check schedules it).
 
 ## 9. Report (Dutch, short)
 Update `defector-files/pipeline.md` (case → Produced, tomorrow's case → Next up). Then report:
-the YouTube link (private), the title and case, that the daily check will schedule it for 19:00, Hermoso posts left (`hermoso_credits` → `posting.left`), how many real archive images were
+the YouTube links and their publish times (19:00 today / Short 12:00 tomorrow), the title and case, how many real archive images were
 used and from which sources (`tools/image_check.py`), anything uncertain,
 tomorrow's case.
 

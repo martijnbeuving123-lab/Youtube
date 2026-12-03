@@ -69,11 +69,11 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
   band) that says what the video is about; made with `tools/thumbnail_poster.py`; reference
   `channel/style/thumbnail-reference-poster.png`; rules in `channel/daily-run.md` step 7. Real archive
   photos only (the reference's AI faces are not copied). All existing Precinct videos were switched on
-  2026-12-02. The Defector Files keeps the "case file" style (`tools/thumbnail.py`) unless the owner
-  says otherwise.
+  2026-12-02. The Defector Files: every run matches the style of the channel's current thumbnails
+  (owner, 2026-12-03; today the "case file" style of `tools/thumbnail.py`).
 - Every day on both channels: one long video AND one Short from it (owner's decision 2026-11-27).
-  The Defector Files uploads via Hermoso while its free posts last, then the owner uploads by hand
-  from the files Claude sends (the daily check still schedules them). Shorts are published the next day at 12:00
+  The Defector Files: Claude uploads and schedules every video itself via Composio (owner,
+  2026-12-03; long 19:00, Short 12:00 next day); the owner does nothing. Shorts are published the next day at 12:00
   Amsterdam (owner's decision 2026-11-27; two-week trial reviewed in the weekly report). Made with
   `tools/short.py` (`channel/daily-run.md` step 6b), scheduled at upload for 12:00 the next day.
 - Budget: no paid services or credits beyond the vidIQ upload; anything that costs money is the
