@@ -120,6 +120,10 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   (JXOBSUm0zYE), scheduled via Composio proxy PUT (publishAt 18:00Z, accepted), thumbnail set, then
   "Deleted video" within ~1 min. Pattern: every scheduled upload this evening vanished; the one
   unscheduled one went public. Cause unknown; stopped uploading and asked the owner.
+- P16c (3 Dec 18:30): third long upload KQdJeU_qp6o with NO schedule and NO thumbnail also vanished
+  during processing (~1.5 min). So the long video itself is rejected/removed when uploaded via
+  Composio; the 48-s Short is not. Suspects: >15-min uploads via an unverified API client, or a
+  rejection YouTube Studio would show. Do not retry the long video via Composio until the cause is known.
 
 ## Audience
 - 0 comments on every video so far (1 Dec). No requests yet.
