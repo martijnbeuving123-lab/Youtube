@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wikimedia": {
+      "command": "npx",
+      "args": ["-y", "wikimedia-image-search-mcp@1.0.2"]
+    }
+  }
+}
