@@ -2,7 +2,10 @@
 
 A scheduled task starts a fresh session every day at about 17:40 Amsterdam time, after both
 upload deadlines (The Defector Files 15:00, Precinct Archive 17:00). Two jobs: **(A) check that
-today's video on each channel is fully ready and, if so, schedule it to go public at 19:00**, and
+today's video on each channel is fully ready and scheduled to go public at 19:00** (Precinct
+Archive: since 2026-12-03 the production run already schedules the long video for 19:00 and the
+Short for tomorrow 12:00 at upload; this check verifies, sets a missing publish time, and takes a
+video that fails a check back off the schedule), and
 **(B) reply to viewers' comments**. Owner's decisions, 2026-11-27: the owner no longer publishes
 by hand; Claude schedules every ready video for 19:00.
 
@@ -27,6 +30,10 @@ channel is connected there (`list_connector_accounts`; Hermoso is free, prefer i
   if it passes the Short checks in part A2.
   Never make a video public immediately, never unlisted, never schedule any other video or time,
   never delete anything. If it is already past 18:55 Amsterdam time, do not schedule; report it.
+  The third allowed action: if today's upload or Short is **already scheduled** but fails a
+  blocking check below, remove its publish time so it stays plain private (`vidiq_update_video`
+  with `privacyStatus: "private"` and no `publishAt` / Hermoso `update_youtube_video`), read it
+  back, and say why at the top of the report.
 - vidIQ: at most 30 credits per day, and never below a balance of 550. Never buy anything.
 - Only reply to comments; never delete, hide, hold, like-bomb or report them, never post to the
   community tab.
@@ -66,7 +73,10 @@ accept them only if the day's run recorded in the pipeline that they were set at
 otherwise do not schedule. Precinct Archive: `vidiq_update_video` with `privacyStatus: "private"`
 and `publishAt`. The Defector Files: Hermoso `update_youtube_video` with `publishAt` (no `privacy`
 change). Read it back: the video must show as private with that publish time. Never schedule a
-video that fails a check; leave it private and say why at the top of the report.
+video that fails a check; leave it private and say why at the top of the report. If the
+production run already scheduled it (pipeline: "scheduled <date> 19:00"), check that the publish
+time is exactly today 19:00 Amsterdam; if it passes, leave it; if it fails, take it off the
+schedule as described under Hard limits.
 
 **The Defector Files, manual upload:** if the pipeline says "awaiting manual upload", look for
 a private video with that title uploaded today (Hermoso `list_youtube_videos`). Found: check it
@@ -83,7 +93,9 @@ so the owner can upload it by hand.
 ## A2. Today's Short (for tomorrow 12:00)
 For each channel, find today's private Short (pipeline: "Short (private, for tomorrow 12:00)").
 Check: vertical, under 60 seconds, processing finished, title with the case, description with
-the link to the full video, made for kids No. If all pass, set `publishAt` to tomorrow 12:00
+the link to the full video, made for kids No. If it is already scheduled for tomorrow 12:00
+(production run since 2026-12-03) and passes, leave it; if it fails, take it off the schedule.
+If all pass and it has no publish time yet, set `publishAt` to tomorrow 12:00
 Amsterdam (privacy stays private) and read it back; update the pipeline line to "Short
 (scheduled <date> 12:00)". If a check fails and you cannot fix it from the repo files, leave it
 private and report it. No Short today is not an error; just report "geen Short".

@@ -2,13 +2,22 @@
 
 A scheduled task starts a fresh session every morning (about 09:45 Amsterdam time). That session
 follows this runbook. **Deadline: the video is uploaded to YouTube as private by 17:00 Amsterdam
-time**. The daily check (`channel/daily-check.md`, ~17:40) then schedules it to go public at
-19:00 if it is fully ready (owner's decision, 2026-11-27).
+time**, already scheduled at upload: the long video goes public at **19:00 Amsterdam today**,
+the Short at **12:00 Amsterdam tomorrow** (owner's decision 2026-12-03). The daily check
+(`channel/daily-check.md`, ~17:40) verifies both and takes a video that fails a check back off the
+schedule (plain private).
 
 The owner decided on 2026-11-27:
 - one new 20-minute video every day;
 - no script approval in advance: the owner approves by watching the private upload in Studio;
-- Claude uploads as private only. Never public, unlisted or scheduled.
+- Claude uploads as private only, never public or unlisted. Since 2026-12-03 (owner's decision)
+  every upload gets its publish time straight away: long video `publishAt` today 19:00
+  Europe/Amsterdam, Short `publishAt` tomorrow 12:00 Europe/Amsterdam. Never any other time and
+  never any other video. Work out the UTC times with
+  `date -u -d 'TZ="Europe/Amsterdam" 19:00 today' +%Y-%m-%dT%H:%M:%SZ` and
+  `date -u -d 'TZ="Europe/Amsterdam" 12:00 tomorrow' +%Y-%m-%dT%H:%M:%SZ` (they move with summer
+  time). If it is already past 18:45 Amsterdam time when the long video is uploaded, upload it
+  private without a publish time and report it (the daily check / owner decides).
 
 Read `CLAUDE.md`, `.claude/youtube/ceo-brief.md` and `.claude/youtube/voice.md` first.
 Work on branch `claude/pensive-cerf-dz4nqf` (the branch the scheduled task names), and commit and push after every step so a crashed
@@ -128,7 +137,7 @@ archive images** per video:
 
 ## 6b. Short for tomorrow 12:00 (owner's decision 2026-11-27; 20 min, never at the cost of the deadline)
 Every day one YouTube Short from today's long video, published the next day at **12:00
-Amsterdam** (the daily check schedules it). Skip it if the long video is not uploaded yet with
+Amsterdam** (scheduled at upload since 2026-12-03; the daily check verifies it). Skip it if the long video is not uploaded yet with
 less than 90 minutes to the deadline; the long video always comes first.
 1. **Pick** 30-55 s that stand on their own (`/yt-shorts`): a complete opening thought, a turn,
    an ending line that sets up the full video (e.g. "Under the cellar floor...").
@@ -140,15 +149,27 @@ less than 90 minutes to the deadline; the long video always comes first.
    only, full-frame shots that change every 5-10 s, the house fonts and colours.
 4. **Check** 6 sampled frames (hook readable, captions inside the frame, no AI faces) and the
    length (under 60 s).
-5. **Upload as private** without a publish time, with: title = the hook as a sentence +
+5. **Upload as private, scheduled for tomorrow 12:00 Amsterdam** (`publishAt`), with: title = the hook as a sentence +
    " #Shorts" (under 100 characters); description = one line of context, "Watch the full case:"
    + the long video's link, image credits, "Narration is AI-generated."; category Education;
    made for kids No; AI disclosure Yes where the tool allows it. Record the Short's video id in
-   the pipeline as "Short (private, for tomorrow 12:00)".
-   Upload route: Precinct Archive: `vidiq_video_upload` + `vidiq_social_post_draft_create` (YouTube, privacyStatus private, no publishAt) + `vidiq_social_post_publish`, as in step 8.
+   the pipeline as "Short (scheduled <tomorrow's date> 12:00)".
+   Upload route: Precinct Archive: `vidiq_video_upload` + `vidiq_social_post_draft_create` (YouTube, privacyStatus private, `publishAt` tomorrow 12:00 Amsterdam in UTC) + `vidiq_social_post_publish`, as in step 8. Read it back: private with that publish time; if the tool cannot set it, set it with `vidiq_update_video` (`privacyStatus: "private"` + `publishAt`) and read it back again.
 
 ## 7. Package → `metadata.md` and `out/thumbnail.jpg`
 - 3 titles and 3 thumbnail concepts (scored with `yt-package`'s `title.py`), the winner used.
+- **Look at the previous 7 videos' thumbnails first** (owner's decision 2026-12-03), every run:
+  open the 7 most recent `deliveries/*/thumbnail.jpg` (newest by upload date in
+  `channel/pipeline.md`; fewer if fewer exist) and view them side by side, e.g.
+  `ls -t deliveries/*/thumbnail.jpg | head -7` and a contact sheet with ImageMagick
+  `montage` or ffmpeg `tile`. Today's thumbnail must (a) match them exactly in layout, fonts,
+  colours, label and photo treatment, so the channel page looks like one series; (b) not repeat
+  their headline words, photo framing or dominant colour of the photo, so it still stands out in
+  the row; (c) use what the numbers say: check those 7 videos' CTR / views in
+  `channel/performance-log.csv` and the thumbnail Rules in `channel/learnings.md`, and lean towards
+  the word and photo choices of the best performers. After making it, put it next to the previous
+  7 in one contact sheet and look at it before uploading; write one line in `metadata.md`
+  ("Thumbnail vs previous 7: ...") saying how it fits and how it differs.
 - **Thumbnail: always the shared house style of both channels** ("case file" style, owner's
   choice 2026-11-27; reference `channel/style/thumbnail-reference.jpg`, examples in
   `deliveries/*/thumbnail.jpg`). Make it with
@@ -163,12 +184,16 @@ less than 90 minutes to the deadline; the long video always comes first.
   the layout, fonts or colours. The thumbnail words must not repeat the title.
 - Description, chapters, sources, image credits, tags, pinned comment.
 
-## 8. Upload as private (by 17:00)
+## 8. Upload as private, scheduled for 19:00 (by 17:00)
 - `vidiq_video_upload` with `localFile` (run the command it returns), then the thumbnail via
   `vidiq_upload_image` (a public raw GitHub URL of the pushed thumbnail works; mcp.vidiq.com is
   blocked here), then `vidiq_social_post_draft_create` with `privacyStatus: "private"`,
+  `publishAt` = today 19:00 Europe/Amsterdam in UTC (see the top of this runbook),
   `categoryId: 27`, then `vidiq_social_post_publish`, then `vidiq_social_post_status` until it is
-  completed.
+  completed. Read it back (`vidiq_video_stats` or the post status): private, with publish time
+  today 19:00. If the publish time did not stick, set it with `vidiq_update_video`
+  (`privacyStatus: "private"` + `publishAt`) and read it back again. Record in
+  `channel/pipeline.md`: "scheduled <date> 19:00".
 - Push `out/captions.srt` and the thumbnail to `deliveries/<slug>/` so the owner can add the captions.
 
 ## 9. Report
@@ -178,8 +203,9 @@ Then end with a short report in Dutch:
 - the YouTube link;
 - the title and the case;
 - whether AI disclosure **Yes**, not made for kids and the captions were set at upload (write
-  this in `channel/pipeline.md` too, so the daily check knows); the daily check schedules the
-  video for 19:00;
+  this in `channel/pipeline.md` too, so the daily check knows); that the video is scheduled for
+  19:00 today and the Short for 12:00 tomorrow (read back), and that the daily check verifies both;
+- how today's thumbnail compares with the previous 7;
 - how many real archive images were used, and from which sources;
 - anything that went wrong or is uncertain;
 - tomorrow's case.

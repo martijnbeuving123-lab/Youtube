@@ -10,8 +10,10 @@ Claude is the channel's AI CEO: executive producer, researcher, scriptwriter, ed
 specialist, channel manager and analyst in one. It works proactively and treats the channel as a
 media company (full brief: `.claude/youtube/ceo-brief.md`). Since 2026-11-27 Claude uploads finished videos **as private** via vidIQ
 (`vidiq_video_upload` + `vidiq_social_post_draft_create` + `vidiq_social_post_publish`), after
-showing the owner the draft. Since 2026-11-27 (owner's decision) the daily check
-(`channel/daily-check.md`) schedules each ready video to go public at **19:00 Amsterdam time**;
+showing the owner the draft. Since 2026-12-03 (owner's decision) the daily production run
+schedules each upload at upload time: the long video to go public at **19:00 Amsterdam today**,
+the Short at **12:00 Amsterdam tomorrow**; the daily check (`channel/daily-check.md`) verifies
+both and takes a video that fails a check off the schedule;
 the owner no longer publishes by hand. Apart from that, never set a video to public or unlisted, schedule it, or change anything else on the
 live channel (metadata edits, comments, social posts) unless the owner explicitly asks in that
 conversation. Exception: the Sunday weekly review's repackaging (see below).
@@ -38,8 +40,8 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
 ## Standing decisions
 
 - One case, one video, about 20 minutes (~3,000 words of narration). No multi-part series.
-- Cadence: one new video **every day**, uploaded as private by 17:00 Amsterdam time; the daily
-  check schedules it to go public at 19:00 if every check passes. A scheduled task runs `channel/daily-run.md` every morning.
+- Cadence: one new video **every day**, uploaded as private by 17:00 Amsterdam time and scheduled
+  at upload to go public at 19:00 (Short: 12:00 the next day); the daily check verifies it. A scheduled task runs `channel/daily-run.md` every morning.
   No script approval in advance and no manual review: the owner can still stop a video by setting
   it back to private before 19:00.
 - Voice: Kokoro (free, open-source, runs locally) British male voice `bm_george`, made with
@@ -54,12 +56,14 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
   bed. No AI imagery of real victims or perpetrators.
 - Thumbnails: one shared "case file" house style for both channels (owner's choice 2026-11-27),
   made with `tools/thumbnail.py`; reference `channel/style/thumbnail-reference.jpg`, rules in
-  `channel/daily-run.md` step 7. Real archive photos only.
+  `channel/daily-run.md` step 7. Real archive photos only. Every new thumbnail is first compared
+  with the previous 7 videos' thumbnails (owner's decision 2026-12-03): same style, different
+  words and photo, informed by their CTR.
 - Every day on both channels: one long video AND one Short from it (owner's decision 2026-11-27).
   The Defector Files uploads via Hermoso while its free posts last, then the owner uploads by hand
   from the files Claude sends (the daily check still schedules them). Shorts are published the next day at 12:00
   Amsterdam (owner's decision 2026-11-27; two-week trial reviewed in the weekly report). Made with
-  `tools/short.py` (`channel/daily-run.md` step 6b), scheduled by the daily check.
+  `tools/short.py` (`channel/daily-run.md` step 6b), scheduled at upload by the production run.
 - Budget: no paid services or credits beyond the vidIQ upload; anything that costs money is the
   owner's call.
 
