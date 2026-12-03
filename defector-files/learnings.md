@@ -107,6 +107,14 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   once (link sent by push); (b) schedule via Hermoso `update_youtube_video` publishAt (free, no
   post used) right after the Composio upload; (c) every rendered mp4 that is not yet on YouTube is
   uploaded as private the same run, never left only in a container.
+- P16 (3 Dec): Composio YOUTUBE_UPLOAD_VIDEO uploads (L_7ihZZZC7U long, yFbiTeN8t_4 Short) both
+  appeared as "Deleted video" in the channel's uploads within ~5 min (Composio's own read tools
+  could not find them; thumbnail set and Hermoso publishAt had succeeded first). Likely YouTube
+  locks/removes uploads from an unverified API client. Fix: until the owner checks Studio /
+  Composio's app status, treat Composio upload as unproven: after each upload read it back with
+  Hermoso `list_youtube_videos` within 5 min, and keep the SendUserFile fallback ready.
+  Staging large files: split into <95 MB parts on `upload-staging`, the Composio workbench
+  downloads and joins them (no re-encode), then clear the branch.
 
 ## Audience
 - 0 comments on every video so far (1 Dec). No requests yet.
