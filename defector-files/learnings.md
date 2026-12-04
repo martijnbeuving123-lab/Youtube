@@ -146,7 +146,7 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   and say so at the top of the report. Owner action needed: check Studio for the removal reason,
   or upgrade Hermoso (paid plan = unlimited posts, which worked every day until 2 Dec).
 - Time 4 Dec: 08:24 start → render done 08:51 (voiceover ~15 min, render ~12 min), Composio
-  upload 08:55 (removed), files sent ~09:10. Lost time: the thumbnail had to be remade because the
+  upload 08:55 (removed), files sent 08:57. Lost time: the thumbnail had to be remade because the
   channel's style had changed (~15 min). Fix: P18b.
 - P18b (4 Dec): the channel's thumbnails were changed (by the owner) to a new style: dark teal,
   big cream italic headline with red brush bars, sepia subject right, document prop with red stamp.
