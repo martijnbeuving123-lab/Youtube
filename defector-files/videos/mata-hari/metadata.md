@@ -14,12 +14,15 @@ she also admitted taking German money, which the video says plainly. Convicted o
 French military court on July 25, 1917; executed October 15, 1917.
 
 ## Thumbnail
-`thumbnail.jpg`: house style. Words "SPY OR / SCAPEGOAT?" (cream / red), label
-"CASE FILE · PARIS, 1917", her 1917 police identification photograph (front view) on the right,
-the Eiffel Tower wireless station (Bain, LoC) faded top-left and our H-21 radio-message card
-bottom-left. Concepts considered: "SPY OR SCAPEGOAT?" (chosen: the angle, no title words),
-"AGENT H-21" (repeats the title's "code name" idea and was flagged as duplicate with a H-21
-title), "NO SECRET FOUND" (too absolute for a contested point). No symbols.
+`thumbnail.jpg` (remade 4 Dec, `make_thumbnail.py`): the channel's CURRENT style as seen on the latest
+4 uploads on 4 Dec (Rosenbergs, Ames, Fuchs, Hanssen): dark teal grunge background, big cream
+bold-italic serif headline over red brush bars on the key words, sepia subject right, a symbol
+top-right and a document prop bottom-right with a red stamp. Unlike those four (which show
+AI-rendered faces), only real archive photos: her 1906 profile portrait (Reutlinger) as the
+subject, the Eiffel Tower (LoC) top-right and her 1917 police photograph on the "AGENT H-21"
+dossier with a GUILTY stamp (she was convicted). Words: "SHE TOOK / GERMAN MONEY. / BUT WAS SHE /
+A SPY?" (no title words; accurate: she admitted taking German money). Compared side by side with
+the current 4 before upload.
 
 ## Experiment
 - **Long title formula = person-centered** ("The Dancer…" / "The Woman Who…" style), as set for
