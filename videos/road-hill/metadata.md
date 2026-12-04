@@ -25,6 +25,18 @@ On the night of 29 June 1860, three-year-old Francis Saville Kent was taken from
 This documentary tells the case from a public-domain report printed in 1860, The Road Murder, which reprints the evidence of the housemaid, the laundress, the surgeon and Whicher himself, with the original plans of the house. We weigh what the nightdress could and could not prove, why the bench and the press turned on a London policeman in a gentleman's house, and how far Constance Kent's 1865 confession can be trusted: a guilty plea is never cross-examined, and her account of the weapon does not match the surgeon's evidence of 1860. Contested points are said as such.
 
 CHAPTERS
+0:00 Bow Street, 1865
+1:44 Road Hill House
+4:11 A closed house
+5:35 The man from Scotland Yard
+7:02 Three nightdresses
+8:45 The arrest
+9:51 The examination
+10:55 What the nightdress proved
+12:35 The case goes cold
+14:02 Brighton, 1865
+16:35 Weighing the confession
+17:40 Afterwards
 
 SOURCES
 - The Road Murder: a complete report and analysis of the various examinations (London, 1860), Wellcome Collection: https://wellcomecollection.org/works/c3sxkkvr
