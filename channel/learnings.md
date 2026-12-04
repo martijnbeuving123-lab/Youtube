@@ -149,6 +149,18 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   Fix: at the start of every run, check `channel/pipeline.md` for a video already uploaded today and stop if so;
   owner: check the task's trigger time (should be morning, not ~17:30).
 
+- P19 (4 Dec): the live thumbnails of all 7 previous long videos are no longer the poster style of
+  `tools/thumbnail_poster.py`: they were replaced (by the owner, 3–4 Dec, as on the Defector Files, its P18b) with a
+  new style — big cream italic headline left with red brush bars, sepia subject right, a prop — and those live
+  thumbnails show **AI-looking faces and props** (e.g. Pearcey, Seddon, Gutteridge, Müller, the Brides trio). The task
+  prompt still says "poster style, real photos only". Today: matched the live layout but built it from real archive
+  material only (`videos/road-hill/make_thumbnail.py`, Defector's Mata Hari template), and flagged it to the owner.
+  Fix: always download the live thumbnails first (step 7 does); if they differ from the runbook style, follow the live
+  layout, never copy AI imagery, and ask the owner which style is the standard.
+- P20 (4 Dec): two image tools writing `credits.json` at the same time (Commons background job + Wellcome) lost
+  each other's entries twice; `image_check.py` then counted 7 of 12. Fix: never run two credit-writing tools in
+  parallel on one video; if you must, download into a scratch video dir and merge `credits.json` afterwards.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
