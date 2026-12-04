@@ -5,7 +5,11 @@ Self-learning log (owner's decision 2026-11-30). Every run reads this first (L1)
 nothing is estimated. **Sample sizes are tiny: treat everything below as provisional.**
 
 ## Rules (proven: ≥3 videos agree)
-- *(none yet — no video has enough data; first judgements possible around 4–6 Dec)*
+- R1 (2026-12-04, from H2): **Shorts get a contradiction hook** ("ordered to find the mole; he was
+  the mole"). Supporting: Hanssen Short 5UZZeXAHHeU (7 views), Fuchs Short z56lNv1VeCs (7), and the
+  question-hook Ames Short n8iUkPdRWaE at 0 views at 44 h (Abel and Duquesne non-contradiction
+  Shorts at 1). Three videos agree; still tiny numbers, so a later Short may re-test it as an
+  experiment. Rosenbergs question Short l579wNJhyIk: 1 view at 14 h (judge 5 Dec).
 - House rules that are owner decisions, not learnings (never experimented with): house thumbnail
   style, voice, ethics and image rules, originality rules, daily cadence, deadlines.
 
@@ -33,7 +37,8 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   impressions.
 
 ## Disproven
-- *(none yet)*
+- 2026-12-04: "a question hook pulls as many Short views as a contradiction hook" (Ames Short 0
+  views at 44 h vs 6 for Hanssen and Fuchs). Provisional, tiny numbers.
 
 ## Experiments
 ### Planned
@@ -52,7 +57,9 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
 | 2026-12-01 | Tbnw2iphMoA Fuchs | Title person-centred "The Physicist Who Gave Stalin the Bomb Design in 1945" (D2 #2) | as above | CTR + views at 48 h (3 Dec) / 7 d (8 Dec) vs number + twist titles | 3 Dec (40 h): 0 views, like every long video since 29 Nov (0–1). **Inconclusive** (H3: no impressions yet); re-judge 8 Dec |
 | 2026-12-01 | z56lNv1VeCs Fuchs Short | (no separate experiment) contradiction hook per H2 | contradiction hooks pull more Short views | views at 48 h vs Hanssen Short (4 at 20 h) | 3 Dec (47 h): 6 views, 1 like vs Hanssen 6 at 44 h. **Supports H2** (2 of 3 needed) |
 | 2026-12-02 | Ames long | First-30-s structure: **cost first** (dead + dollars in sentences 1–2) | cost-first openings hold more viewers through 0:30 | avg % viewed + views at 48 h / 7 d vs the other long videos | pending (upload 2 Dec) |
-| 2026-12-02 | Ames Short | Short hook style: **question** (vs contradiction, H2) | a question hook pulls as many Short views as a contradiction hook | views at 48 h vs Hanssen (6 at 44 h) / Fuchs Shorts | pending |
+| 2026-12-02 | Ames Short | Short hook style: **question** (vs contradiction, H2) | a question hook pulls as many Short views as a contradiction hook | views at 48 h vs Hanssen (6 at 44 h) / Fuchs Shorts | 4 Dec (44 h): **0 views** vs 6 for both contradiction Shorts at the same age. **Disproven for now** → H2 promoted to R1 |
+| 2026-12-03 | c-CcHNVG3Ds Rosenbergs | Title number + twist ("1 Sentence Doomed…") with owner's thumbnail | — | views at 48 h / 7 d | 4 Dec (13 h): 0 views; judge 5 Dec |
+| 2026-12-04 | Mata Hari long | Title person-centred, name first ("Mata Hari: The Dancer Shot Over a Code Name in 1917"; D2 #3) | person-centred + searched name gets first impressions | views at 48 h (6 Dec) / 7 d vs number + twist titles | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (30 Nov, 1 Dec): system Pillow broken. Fix: `python3 -m pip install --ignore-installed pillow
@@ -128,6 +135,18 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   longUploadsStatus = allowed. So neither size, schedule, thumbnail nor length permission is the
   cause; the Short from the same video survives. Suspect the content of the long Rosenbergs file
   (YouTube Studio may show a removal reason). Stopped after 4 removed uploads to protect the channel.
+
+- P17 (4 Dec): likely cause of P16: the owner had uploaded Rosenbergs themselves on 3 Dec (c-CcHNVG3Ds,
+  published 19:00), so every Composio copy of the SAME file was a **duplicate upload, which YouTube
+  rejects** (shows as "Deleted video"); the first Short yFbiTeN8t_4 likewise. Not proven (the
+  rejected ids no longer return a reason). Fix: before any upload, list the channel's uploads
+  (Hermoso `list_youtube_videos`, private included) and never upload a file that is already there;
+  after upload read `status.uploadStatus` / `rejectionReason` back within 5 min.
+- P18b (4 Dec): the channel's thumbnails were changed (by the owner) to a new style: dark teal,
+  big cream italic headline with red brush bars, sepia subject right, document prop with red stamp.
+  The "case file" style of tools/thumbnail.py is no longer the current one. Fix: always compare
+  with the live thumbnails (step 0) and rebuild that style from real archive photos (no AI faces):
+  `videos/mata-hari/make_thumbnail.py` is the template.
 
 ## Audience
 - 0 comments on every video so far (1 Dec). No requests yet.
