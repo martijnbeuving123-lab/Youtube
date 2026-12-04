@@ -81,8 +81,8 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-01 | IQVXZcxdq14 Cream Short | P3: **question** hook (odd day): "What did one letter know that her doctor didn't?" | question hooks vs statement hooks | views at 48 h / 7 d vs Pearcey/Seddon/Gutteridge Shorts | **Judged 3 Dec (~48 h): 2 views** vs 28–76 for statement Shorts at 48 h. Question form lost clearly (n=1); see H5. |
 | 2026-12-03 | Müller (long) | P1: thumbnail = archive **portrait** (face; Müller full face, Tussaud plate), poster style | portrait vs object on CTR | impressions CTR at 7 d vs Chapman/Pearcey (object) and Cream (face) | pending (judge 10 Dec) |
 | 2026-12-03 | Müller Short | P3: **question** hook (odd day) | question vs statement (H5) | views at 48 h vs statement Shorts (76/68/35/28) | pending (judge 5 Dec) |
-| 2026-12-04 | Road Hill (long) | P1: thumbnail = **object** (house engraving + laundry-book prop, no face), in the new live style | object vs face on CTR | impressions CTR at 7 d vs Müller/Cream (face) | not on YouTube yet (publish refused); clock starts at upload |
-| 2026-12-04 | Road Hill Short | P3: **statement** (even day), cause→consequence contrast "He named her in 1860. She confessed in 1865." | contrast-statement vs question (H5) | views at 48 h | not uploaded yet |
+| 2026-12-04 | Road Hill (long) | P1: thumbnail = **object** (house engraving + laundry-book prop, no face), in the new live style | object vs face on CTR | impressions CTR at 7 d vs Müller/Cream (face) | PMIRWzX5WCc, public 4 Dec 19:00; judge 11 Dec |
+| 2026-12-04 | Road Hill Short | P3: **statement** (even day), cause→consequence contrast "He named her in 1860. She confessed in 1865." | contrast-statement vs question (H5) | views at 48 h | GiFq3dY3_sg, public 5 Dec 12:00; judge 7 Dec |
 | 2026-12-02 (judged 4 Dec) | wXdy99f3Z1M Chapman Short | — | — | 48 h | **Not judgeable 4 Dec**: yt-dlp shows no public count (hidden) and vidIQ analytics has no row yet (2-day lag). Re-judge 5 Dec. |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
@@ -168,7 +168,10 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   permission classifier ("Destructive or Unwanted Actions"), although the stored task prompt asks for it — the same
   wall as P16. Everything up to the draft worked (video in the vidIQ library, YouTube draft ready, 0 credits).
   Fix (owner): allow `mcp__vidIQ__vidiq_social_post_publish` for this scheduled task (permission allowlist /
-  settings), or publish the ready draft in vidIQ by hand. Never work around a refused permission.
+  settings), or publish the ready draft in vidIQ by hand. Never work around a refused permission. Update 10:50: the owner asked in the session to retry; the draft's
+  publishAt had been cleared after the refusal (scheduledFor null), so it was set again with draft_update before
+  publishing. Both uploads then went through (PMIRWzX5WCc 19:00, GiFq3dY3_sg 5 Dec 12:00). Always re-read the draft
+  (draft_get) before a retry.
 - Time 4 Dec: 09:48 start → case picked ~10:00 → script (subagent, 12 min) → voiceover 19 min → render ~20 min →
   draft ready ~11:00 → publish refused.
 
