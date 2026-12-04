@@ -47,6 +47,18 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   if it also stays under ~20 views at 48 h, demote question hooks (P3 → statement only).
 - Long videos (3 Dec): all eight at 0–3 public views (median 1). No signal yet; still nothing to compare at 24h/48h/7d.
 
+- H6 (2026-12-04): **Shorts hold attention; long videos lose almost everyone in the first minute.** Evidence
+  (vidIQ channel_analytics by video, 20 Nov–4 Dec window, data lags ~2 days): Shorts average % viewed 67–106%
+  (Lt6eWgP37zY 67% / 28 s, pNbT_5rh3lk 74% / 28 s, mqsBx6G3Aa8 106% / 58 s = rewatches, hLK0oL9dApQ 76% / 38 s);
+  long videos 0.4–1.7% (x_-Mk9eLR3Y 4 s, 45-fUgJWkU8 13 s, zfbMUna7tSM 17 s), one outlier e9Aa2dWmvo4 55.6% / 709 s
+  (n=1 view). n is tiny (1–3 views per long video) and probably includes our own checks: provisional. If it holds,
+  the first 15 s of the long video (not the topic) is the biggest lever after discovery. Engaged views per Short
+  are ~45% of views (34/76, 32/68, 18/35, 14/28).
+- H5 update (2026-12-04): Cream question Short IQVXZcxdq14 still 2 views at ~3 days (0 engaged). Müller question
+  Short l3qCSY-1sWw and Chapman contrast-statement Short wXdy99f3Z1M show no public count yet (yt-dlp: hidden);
+  judge both on 5 Dec.
+- Long videos 4 Dec (yt-dlp): 0–3 public views each (median 1, n=9). Still nothing to compare at 24h/48h/7d.
+
 ## Disproven
 - *(none yet)*
 
