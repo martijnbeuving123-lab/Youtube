@@ -3,49 +3,49 @@
   "title": "File:ConstanceKent.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:ConstanceKent.jpg",
   "license": "Public domain",
-  "artist": "Unknown photographer",
-  "credit": "Wikimedia Commons"
- },
- "house_engraving": {
-  "title": "The Road murder : being a complete report and analysis of the various examinations and opinions of the press on this mysterious tragedy / by a Barrister-at-Law. (1860), p. 56",
-  "page": "https://wellcomecollection.org/works/c3sxkkvr/items?canvas=60",
-  "license": "Public domain",
-  "artist": "Barrister at law, Royal College of Physicians, London",
-  "credit": "Wellcome Collection"
- },
- "plan_ground": {
-  "title": "The Road murder : being a complete report and analysis of the various examinations and opinions of the press on this mysterious tragedy / by a Barrister-at-Law. (1860), p. 58",
-  "page": "https://wellcomecollection.org/works/c3sxkkvr/items?canvas=62",
-  "license": "Public domain",
-  "artist": "Barrister at law, Royal College of Physicians, London",
-  "credit": "Wellcome Collection"
- },
- "plan_upper": {
-  "title": "The Road murder : being a complete report and analysis of the various examinations and opinions of the press on this mysterious tragedy / by a Barrister-at-Law. (1860), p. 59",
-  "page": "https://wellcomecollection.org/works/c3sxkkvr/items?canvas=63",
-  "license": "Public domain",
-  "artist": "Barrister at law, Royal College of Physicians, London",
-  "credit": "Wellcome Collection"
- },
- "gough": {
-  "title": "The Road murder : being a complete report and analysis of the various examinations and opinions of the press on this mysterious tragedy / by a Barrister-at-Law. (1860), p. 33",
-  "page": "https://wellcomecollection.org/works/c3sxkkvr/items?canvas=37",
-  "license": "Public domain",
-  "artist": "Barrister at law, Royal College of Physicians, London",
-  "credit": "Wellcome Collection"
- },
- "titlepage": {
-  "title": "The Road murder : being a complete report and analysis of the various examinations and opinions of the press on this mysterious tragedy / by a Barrister-at-Law. (1860), p. 1",
-  "page": "https://wellcomecollection.org/works/c3sxkkvr/items?canvas=5",
-  "license": "Public domain",
-  "artist": "Barrister at law, Royal College of Physicians, London",
-  "credit": "Wellcome Collection"
+  "artist": "Unknown authorUnknown author",
+  "credit": "Unknown sourceUnknown source"
  },
  "whicher": {
   "title": "File:Jack Whicher CDV.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Jack_Whicher_CDV.jpg",
   "license": "Public domain",
-  "artist": "Unknown photographer (carte de visite)",
-  "credit": "Wikimedia Commons"
+  "artist": "Unknown authorUnknown author",
+  "credit": "Scanned and cropped by me from a copy of w:Kate Summerscale's The Suspicions of Mr Whicher (2009). Original image taken from a w:carte de visite of about 1860"
+ },
+ "millbank": {
+  "title": "Millbank penitentiary, London. Engraving by J. Tingle after T. H. Shepherd. (11 July 1829)",
+  "page": "https://wellcomecollection.org/works/ha5pb2xh/images?id=st32y3qs",
+  "license": "Public domain",
+  "artist": "Thomas Hosmer Shepherd, Tingle, James, active 1830-1860., Hardwick, Philip Charles, 1822-1892",
+  "credit": "Wellcome Collection"
+ },
+ "woking_solitary": {
+  "title": "Woking Convict Invalid Prison: a woman prisoner in solitary confinement. Process print after P. Renouard, 1889. ([1889])",
+  "page": "https://wellcomecollection.org/works/r6pk4pa6/images?id=wbjjkpv2",
+  "license": "Public domain",
+  "artist": "Charles Paul Renouard",
+  "credit": "Wellcome Collection"
+ },
+ "woking_pump": {
+  "title": "Woking Convict Invalid Prison: women prisoners working the fire pump. Process print after Paul Renouard, 1889. (1889)",
+  "page": "https://wellcomecollection.org/works/tc3agjps/images?id=q7zngf8s",
+  "license": "Public domain",
+  "artist": "Charles Paul Renouard",
+  "credit": "Wellcome Collection"
+ },
+ "magistrate_court": {
+  "title": "Tom Delolme, a medical student, gives evidence as a witness in Bow Street magistrates' court, London: the magistrate and his clerk are seated on the left. Etching after G. Cruikshank, 1844. ([1844])",
+  "page": "https://wellcomecollection.org/works/crk5vgzv/images?id=cbvjzam4",
+  "license": "Public domain",
+  "artist": "George Cruikshank",
+  "credit": "Wellcome Collection"
+ },
+ "sydney_hospital": {
+  "title": "Saint Vincent's Hospital, Sydney: exterior. Photograph by C. Bayliss, 188-. ([between 1880 and 1889?])",
+  "page": "https://wellcomecollection.org/works/xwdmaxex/images?id=bhs76gjq",
+  "license": "Public domain",
+  "artist": "Charles Bayliss",
+  "credit": "Wellcome Collection"
  }
 }
