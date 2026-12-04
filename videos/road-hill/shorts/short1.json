@@ -1,0 +1,20 @@
+{
+ "video": "videos/road-hill/out/road-hill.mp4",
+ "captions": "deliveries/road-hill/captions.srt",
+ "start": 22.2,
+ "end": 62.1,
+ "hook": ["HE NAMED HER", "IN 1860."],
+ "hook_red": ["SHE CONFESSED", "IN 1865."],
+ "end_card": ["THE DETECTIVE", "WAS", "RIGHT..."],
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "end_at": 36.5,
+ "shots": [
+  {"t0": 0, "t1": 6.5, "src": "videos/road-hill/assets/img/constance.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.4]},
+  {"t0": 6.5, "t1": 13.5, "src": "videos/road-hill/assets/img/whicher.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.12], "center": [0.5, 0.3], "to": [0.5, 0.4]},
+  {"t0": 13.5, "t1": 20.5, "src": "frame:45", "mode": "card", "box": [10, 6, 80, 86], "zoom": [1.0, 1.06]},
+  {"t0": 20.5, "t1": 27.0, "src": "videos/road-hill/assets/img/house_engraving.jpg", "mode": "wide", "zoom": [1.3, 1.5], "pan": [0.3, 0.6]},
+  {"t0": 27.0, "t1": 32.0, "src": "videos/road-hill/assets/img/titlepage.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.3]},
+  {"t0": 32.0, "t1": 36.5, "src": "videos/road-hill/assets/img/plan_upper.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.08], "center": [0.5, 0.35]}
+ ],
+ "_note": "Short 1 (4 Dec). Hook form: statement with cause→consequence contrast (experiment P3, even day). hookscore.py 42, best of 10 (ADDRESS low by design). Narration: beats 02-03."
+}
