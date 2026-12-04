@@ -47,5 +47,40 @@
   "license": "Public domain",
   "artist": "Charles Bayliss",
   "credit": "Wellcome Collection"
+ },
+ "house_engraving": {
+  "title": "The Road murder : being a complete report and analysis of the various examinations and opinions of the press on this mysterious tragedy / by a Barrister-at-Law. (1860), p. 56",
+  "page": "https://wellcomecollection.org/works/c3sxkkvr/items?canvas=60",
+  "license": "Public domain",
+  "artist": "Barrister at law, Royal College of Physicians, London",
+  "credit": "Wellcome Collection"
+ },
+ "plan_ground": {
+  "title": "The Road murder : being a complete report and analysis of the various examinations and opinions of the press on this mysterious tragedy / by a Barrister-at-Law. (1860), p. 58",
+  "page": "https://wellcomecollection.org/works/c3sxkkvr/items?canvas=62",
+  "license": "Public domain",
+  "artist": "Barrister at law, Royal College of Physicians, London",
+  "credit": "Wellcome Collection"
+ },
+ "plan_upper": {
+  "title": "The Road murder : being a complete report and analysis of the various examinations and opinions of the press on this mysterious tragedy / by a Barrister-at-Law. (1860), p. 59",
+  "page": "https://wellcomecollection.org/works/c3sxkkvr/items?canvas=63",
+  "license": "Public domain",
+  "artist": "Barrister at law, Royal College of Physicians, London",
+  "credit": "Wellcome Collection"
+ },
+ "gough": {
+  "title": "The Road murder : being a complete report and analysis of the various examinations and opinions of the press on this mysterious tragedy / by a Barrister-at-Law. (1860), p. 33",
+  "page": "https://wellcomecollection.org/works/c3sxkkvr/items?canvas=37",
+  "license": "Public domain",
+  "artist": "Barrister at law, Royal College of Physicians, London",
+  "credit": "Wellcome Collection"
+ },
+ "titlepage": {
+  "title": "The Road murder : being a complete report and analysis of the various examinations and opinions of the press on this mysterious tragedy / by a Barrister-at-Law. (1860), p. 1",
+  "page": "https://wellcomecollection.org/works/c3sxkkvr/items?canvas=5",
+  "license": "Public domain",
+  "artist": "Barrister at law, Royal College of Physicians, London",
+  "credit": "Wellcome Collection"
  }
 }
