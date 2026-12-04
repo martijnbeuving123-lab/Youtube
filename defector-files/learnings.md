@@ -136,12 +136,18 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   cause; the Short from the same video survives. Suspect the content of the long Rosenbergs file
   (YouTube Studio may show a removal reason). Stopped after 4 removed uploads to protect the channel.
 
-- P17 (4 Dec): likely cause of P16: the owner had uploaded Rosenbergs themselves on 3 Dec (c-CcHNVG3Ds,
-  published 19:00), so every Composio copy of the SAME file was a **duplicate upload, which YouTube
-  rejects** (shows as "Deleted video"); the first Short yFbiTeN8t_4 likewise. Not proven (the
-  rejected ids no longer return a reason). Fix: before any upload, list the channel's uploads
-  (Hermoso `list_youtube_videos`, private included) and never upload a file that is already there;
-  after upload read `status.uploadStatus` / `rejectionReason` back within 5 min.
+- P17 (4 Dec): the duplicate-upload theory for P16 is **disproven**: Mata Hari had never been on the
+  channel, and its Composio upload JQA_uJvhv-E (YOUTUBE_MULTIPART_UPLOAD_VIDEO, private, 276 MB, 18:53,
+  08:55 Amsterdam) was "Deleted video" within ~1 min, before any schedule call. Also: Composio's
+  shared Google project hit its daily 'Video Uploads' quota (429) at 08:55 and its read quota (403),
+  so Composio cannot even read the status back. Five of five long uploads via Composio removed;
+  Shorts sometimes survive. Fix: **no more long-video uploads via Composio** until the owner sees
+  the removal reason in YouTube Studio (or Composio's support explains); deliver by SendUserFile
+  and say so at the top of the report. Owner action needed: check Studio for the removal reason,
+  or upgrade Hermoso (paid plan = unlimited posts, which worked every day until 2 Dec).
+- Time 4 Dec: 08:24 start → render done 08:51 (voiceover ~15 min, render ~12 min), Composio
+  upload 08:55 (removed), files sent ~09:10. Lost time: the thumbnail had to be remade because the
+  channel's style had changed (~15 min). Fix: P18b.
 - P18b (4 Dec): the channel's thumbnails were changed (by the owner) to a new style: dark teal,
   big cream italic headline with red brush bars, sepia subject right, document prop with red stamp.
   The "case file" style of tools/thumbnail.py is no longer the current one. Fix: always compare
