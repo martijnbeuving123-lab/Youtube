@@ -25,9 +25,9 @@ stamp GUILTY (guilty plea, October 1985 [W]). Real archive photos only, no AI fa
 - Long title formula = **number + twist** ("17 Years" + "His Ex-Wife Turned Him In"). Judged by
   views and impressions click-through at 48 h and 7 d against the person-centred titles (D2),
   once YouTube returns them.
-- Short hook style = **question** hook ("Why did the FBI doubt the ex-wife who reported a Navy
-  spy?"), see `shorts/short1.json` `_note`. Judged by Short views at 48 h against the
-  contradiction-hook Shorts (H2) and the Ames question-hook Short.
+- Short hook: week plan said question hook; **switched 5 Dec to a contradiction hook** (Rule R1:
+  question hooks lost twice, Ames and Rosenbergs). Not an experiment; today's one experiment is
+  the long title formula.
 
 ## Originality gate
 Originality gate: passed — angle: the family is the mechanism of the case, not its color: after
@@ -93,6 +93,6 @@ shortened after the first render (they ran off the frame) and the video re-rende
 are in the description.
 
 ## Short
-`out/short1.mp4` (43.4 s, 1080x1920), beats 41-43. Title: "Why did the FBI doubt the ex-wife who
-reported a Navy spy? #Shorts". Hook (question, experiment): "WHY DID THE FBI / DOUBT THE EX-WIFE"
+`out/short1.mp4` (43.4 s, 1080x1920), beats 41-43. Title: "The Navy never caught him. His ex-wife
+did. #Shorts". Hook (contradiction, R1; 5 Dec): "THE NAVY NEVER / CAUGHT HIM." + red "HIS EX-WIFE / DID." (was "WHY DID THE FBI / DOUBT THE EX-WIFE"
 + red "WHO REPORTED / A NAVY SPY?" (hookscore 39). Description: `short_description.txt`.

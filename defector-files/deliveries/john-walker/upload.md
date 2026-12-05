@@ -17,7 +17,7 @@ Manual fallback (Studio): 1. upload the MP4 → 2. title/description/tags → 3.
 
 # Short (for 2026-12-06 12:00)
 - File: `defector-files/videos/john-walker/out/short1.mp4` (43.4 s, 1080x1920)
-- Title: Why did the FBI doubt the ex-wife who reported a Navy spy? #Shorts
+- Title: The Navy never caught him. His ex-wife did. #Shorts
 - Description: `short_description.txt` (replace the placeholder with the long video's link)
 - Category Education · made for kids No · AI disclosure Yes · Private, no schedule.
 

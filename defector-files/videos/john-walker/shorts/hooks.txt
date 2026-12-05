@@ -4,3 +4,10 @@ Short hooks (question style, experiment week of 3-9 Dec), scored with .claude/sk
 3. What did his daughter tell the FBI about her father? — 38 (The Question)
 4. Would the FBI believe an angry ex-wife who said her husband was a Soviet spy? — 37 (The Question)
 5. Who turned in a Navy spy after seventeen years? His own family. — 35 (unclassified)
+
+5 Dec: switched to a contradiction hook (Rule R1, question hooks lost twice). Scored with hookscore.py:
+1. His wife knew for sixteen years. She told no one until 1984. — 42 (unclassified; does not fit beats 41-43)
+2. The Navy never caught him. His ex-wife did. — 39 (The Impossible Claim) — KEPT
+3. His ex-wife reported him to the FBI. The FBI almost didn't believe her. — 38
+4. She told the FBI her husband was a Soviet spy. They nearly filed it away. — 36
+5. Seventeen years of Navy secrets. One phone call from home ended it. — 35
