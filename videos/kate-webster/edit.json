@@ -1,0 +1,421 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "Park Road, 2010",
+  "06": "Julia Martha Thomas",
+  "10": "Kate Webster",
+  "16": "Sunday, 2 March 1879",
+  "21": "The box in the Thames",
+  "29": "The furniture and the van",
+  "37": "The trial",
+  "42": "A case without a name",
+  "48": "Wandsworth",
+  "50": "The skull",
+  "53": "What the tests proved",
+  "56": "Afterwards"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/mayfield_cottages.jpg",
+   "motion": "in",
+   "caption": "Park Road, Richmond \u00b7 2 Mayfield Cottages, contemporary print",
+   "visual2": "assets/cards/c01_site.png"
+  },
+  {
+   "id": "02",
+   "visual": "assets/cards/c02_object.png",
+   "motion": "in",
+   "visual2": "assets/img/richmond_green.jpg",
+   "caption2": "Richmond \u00b7 period engraving (Walford, Greater London)"
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/thames_richmond.jpg",
+   "motion": "right",
+   "caption": "The Thames at Richmond \u00b7 period engraving",
+   "visual2": "assets/cards/c03_open.png"
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/webster_print.jpg",
+   "motion": "in",
+   "caption": "Kate Webster \u00b7 contemporary print \u00b7 Trial of Kate Webster (1925)",
+   "visual2": "assets/cards/c04_chain.png"
+  },
+  {
+   "id": "05",
+   "visual": "assets/cards/c05_tests.png",
+   "motion": "in",
+   "visual2": "assets/cards/c06_title.png"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/c06b_question.png",
+   "motion": "in",
+   "visual2": "assets/img/mayfield_cottages.jpg",
+   "caption2": "2 Mayfield Cottages, Richmond \u00b7 Trial of Kate Webster (1925)",
+   "pause_before": 1.4
+  },
+  {
+   "id": "07",
+   "visual": "assets/maps/map_thames.png",
+   "motion": "in",
+   "visual2": "assets/img/mayfield_cottages.jpg",
+   "caption2": "2 Mayfield Cottages (left half) \u00b7 contemporary print"
+  },
+  {
+   "id": "08",
+   "visual": "assets/cards/c08_thomas.png",
+   "motion": "in",
+   "visual2": "assets/img/richmond_terrace.jpg",
+   "caption2": "Richmond, from the river \u00b7 period engraving"
+  },
+  {
+   "id": "09",
+   "visual": "assets/cards/c09_temper.png",
+   "motion": "in",
+   "visual2": "assets/img/richmond_green.jpg",
+   "caption2": "Richmond Green \u00b7 period engraving"
+  },
+  {
+   "id": "10",
+   "visual": "assets/maps/map_wexford.png",
+   "motion": "in",
+   "visual2": "assets/cards/c10_record.png"
+  },
+  {
+   "id": "11",
+   "visual": "assets/cards/c11_names.png",
+   "motion": "in",
+   "visual2": "assets/img/female_convicts.jpg",
+   "caption2": "Female convicts, Brixton Prison \u00b7 period image (Mayhew, 1862)"
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/wandsworth_interior.jpg",
+   "motion": "left",
+   "caption": "Surrey House of Correction, Wandsworth \u00b7 engraving, 1862",
+   "visual2": "assets/img/wandsworth_veiled.jpg",
+   "caption2": "Female prisoner, Wandsworth \u00b7 from a photograph, 1862"
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/c13_hired.png",
+   "motion": "in",
+   "visual2": "assets/img/richmond_green.jpg",
+   "caption2": "Richmond \u00b7 period engraving"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/c14_trying.png",
+   "motion": "in",
+   "visual2": "assets/img/webster_print.jpg",
+   "caption2": "Kate Webster \u00b7 contemporary print"
+  },
+  {
+   "id": "15",
+   "visual": "assets/cards/c15_diary.png",
+   "motion": "in",
+   "visual2": "assets/img/mayfield_cottages.jpg",
+   "caption2": "2 Mayfield Cottages"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/c16_days.png",
+   "motion": "in",
+   "visual2": "assets/img/richmond_terrace.jpg",
+   "caption2": "Richmond \u00b7 period engraving"
+  },
+  {
+   "id": "17",
+   "visual": "assets/cards/c17_agitated.png",
+   "motion": "in",
+   "visual2": "assets/img/thames_richmond.jpg",
+   "caption2": "Richmond \u00b7 period engraving"
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/mayfield_cottages.jpg",
+   "motion": "out",
+   "caption": "2 Mayfield Cottages \u00b7 contemporary print",
+   "visual2": "assets/cards/c18_source.png"
+  },
+  {
+   "id": "19",
+   "visual": "assets/cards/c19_days.png",
+   "motion": "still"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/c20_bag.png",
+   "motion": "in",
+   "visual2": "assets/img/webster_print.jpg",
+   "caption2": "Kate Webster \u00b7 contemporary print"
+  },
+  {
+   "id": "21",
+   "visual": "assets/cards/c21_mrsthomas.png",
+   "motion": "in",
+   "visual2": "assets/maps/map_thames.png",
+   "pause_before": 1.4
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/river_boats.jpg",
+   "motion": "right",
+   "caption": "The Thames \u00b7 period engraving (Walford)",
+   "visual2": "assets/maps/map_thames.png"
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/richmond_bridge.jpg",
+   "motion": "right",
+   "caption": "Richmond Bridge \u00b7 period engraving (Walford, Greater London)"
+  },
+  {
+   "id": "24",
+   "visual": "assets/maps/map_thames_box.png",
+   "motion": "in",
+   "visual2": "assets/cards/c24_wheatley.png"
+  },
+  {
+   "id": "25",
+   "visual": "assets/cards/c25_doctor.png",
+   "motion": "in",
+   "visual2": "assets/img/thames_richmond.jpg",
+   "caption2": "The Thames \u00b7 period engraving"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/c26_inquest.png",
+   "motion": "in",
+   "visual2": "assets/cards/c26b_press.png"
+  },
+  {
+   "id": "27",
+   "visual": "assets/cards/c27_why.png",
+   "motion": "in",
+   "visual2": "assets/img/mayfield_cottages.jpg",
+   "caption2": "2 Mayfield Cottages"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/c28_legend.png",
+   "motion": "still"
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/church.jpg",
+   "motion": "in",
+   "caption": "John Church, of the Rising Sun, Hammersmith \u00b7 contemporary print \u00b7 Trial of Kate Webster (1925)",
+   "visual2": "assets/cards/c29_sale.png"
+  },
+  {
+   "id": "30",
+   "visual": "assets/cards/c30_van.png",
+   "motion": "in",
+   "visual2": "assets/img/mayfield_cottages.jpg",
+   "caption2": "2 Mayfield Cottages"
+  },
+  {
+   "id": "31",
+   "visual": "assets/maps/map_route.png",
+   "motion": "in"
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/c32_letter.png",
+   "motion": "in",
+   "visual2": "assets/img/church.jpg",
+   "caption2": "John Church \u00b7 innocent, cleared"
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/c33_search.png",
+   "motion": "in",
+   "visual2": "assets/img/mayfield_cottages.jpg",
+   "caption2": "2 Mayfield Cottages"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/c34_ric.png",
+   "motion": "in",
+   "visual2": "assets/maps/map_route.png"
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/webster_print.jpg",
+   "motion": "in",
+   "caption": "Kate Webster \u00b7 contemporary print",
+   "visual2": "assets/img/female_convicts.jpg",
+   "caption2": "Women prisoners \u00b7 period image (Mayhew, 1862)"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/c36_problem.png",
+   "motion": "in",
+   "visual2": "assets/img/thames_richmond.jpg",
+   "caption2": "The Thames \u00b7 period engraving"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/c37_cleared.png",
+   "motion": "in",
+   "visual2": "assets/img/church.jpg",
+   "caption2": "John Church \u00b7 innocent, cleared",
+   "pause_before": 1.4
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/newgate_gateway.jpg",
+   "motion": "in",
+   "caption": "Newgate, beside the Old Bailey \u00b7 engraving, 1862",
+   "visual2": "assets/img/giffard.jpg",
+   "caption2": "The Solicitor-General, Sir Hardinge Giffard \u00b7 Trial of Kate Webster (1925)"
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/denman.jpg",
+   "motion": "in",
+   "caption": "Mr Justice Denman \u00b7 Trial of Kate Webster (1925)",
+   "visual2": "assets/cards/c39_chain.png"
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/c40_defence.png",
+   "motion": "in",
+   "visual2": "assets/img/webster_print.jpg",
+   "caption2": "Kate Webster \u00b7 contemporary print"
+  },
+  {
+   "id": "41",
+   "visual": "assets/cards/c41_durden.png",
+   "motion": "in",
+   "visual2": "assets/img/poland.jpg",
+   "caption2": "Mr H. B. Poland, for the Crown \u00b7 Trial of Kate Webster (1925)"
+  },
+  {
+   "id": "42",
+   "visual": "assets/cards/c42_proved.png",
+   "motion": "in",
+   "visual2": "assets/img/giffard.jpg",
+   "caption2": "Sir Hardinge Giffard, Solicitor-General"
+  },
+  {
+   "id": "43",
+   "visual": "assets/cards/c43_weak.png",
+   "motion": "in",
+   "visual2": "assets/img/richmond_bridge.jpg",
+   "caption2": "Richmond Bridge \u00b7 period engraving"
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/c44_verdict.png",
+   "motion": "in",
+   "visual2": "assets/img/denman.jpg",
+   "caption2": "Mr Justice Denman"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/c45_lawtimes.png",
+   "motion": "in",
+   "visual2": "assets/img/denman.jpg",
+   "caption2": "Mr Justice Denman"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/c46_matrons.png",
+   "motion": "in",
+   "visual2": "assets/img/prison_matron.jpg",
+   "caption2": "A prison matron \u00b7 period image (Mayhew, 1862)"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/c47_confess.png",
+   "motion": "in",
+   "visual2": "assets/img/wandsworth_veiled.jpg",
+   "caption2": "Wandsworth \u00b7 from a photograph, 1862"
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/wandsworth_interior.jpg",
+   "motion": "in",
+   "caption": "Wandsworth prison \u00b7 engraving, 1862",
+   "visual2": "assets/cards/c48_exec.png"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/c49_graves.png",
+   "motion": "in",
+   "visual2": "assets/img/mayfield_cottages.jpg",
+   "caption2": "2 Mayfield Cottages"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/c50_parkroad.png",
+   "motion": "in",
+   "visual2": "assets/img/richmond_green.jpg",
+   "caption2": "Richmond \u00b7 period engraving",
+   "pause_before": 1.4
+  },
+  {
+   "id": "51",
+   "visual": "assets/cards/c02_object.png",
+   "motion": "in",
+   "visual2": "assets/cards/c01_site.png"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/c52_tests.png",
+   "motion": "in",
+   "visual2": "assets/cards/c52b_nodna.png"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/c53_could.png",
+   "motion": "in",
+   "visual2": "assets/maps/map_thames.png"
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/c54_two.png",
+   "motion": "in",
+   "visual2": "assets/img/mayfield_cottages.jpg",
+   "caption2": "2 Mayfield Cottages"
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/c55_coroner.png",
+   "motion": "in",
+   "visual2": "assets/cards/c55b_police.png"
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/webster_tussaud.jpg",
+   "motion": "in",
+   "caption": "Photograph of Madame Tussaud's wax figure of Kate Webster \u00b7 Trial of Kate Webster (1925)",
+   "visual2": "assets/img/webster_print.jpg",
+   "caption2": "Kate Webster \u00b7 contemporary print"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/c57_close.png",
+   "motion": "in",
+   "visual2": "assets/img/thames_richmond.jpg",
+   "caption2": "The Thames at Richmond"
+  },
+  {
+   "id": "58",
+   "visual": "assets/cards/c58_memory.png",
+   "motion": "in",
+   "visual2": "assets/img/mayfield_cottages.jpg",
+   "caption2": "2 Mayfield Cottages, Richmond"
+  },
+  {
+   "id": "59",
+   "visual": "assets/cards/c59_end.png",
+   "motion": "still"
+  }
+ ]
+}
