@@ -247,7 +247,7 @@ In July two thousand and eleven, the coroner concluded that the skull was Julia 
 
 **56** [ON SCREEN: plate: Kate Webster, Madame Tussaud's wax figure (NBT 1925 frontispiece; captioned 'photograph of the Tussaud's wax figure, not of Webster'). Then period street ballad sheet, 1879 (crop, captioned)]
 
-Webster's fame came quickly. Madame Tussaud's had a wax figure of her on show before she was even tried, and it stayed into the twentieth century. Street ballads were sung about her. The papers fixed on her looks and her Irishness, and the historian Shani D'Cruze has argued that prejudice against the Irish fed much of that hostility.
+Webster's fame came quickly. Madame Tussaud's had a wax figure of her on show before she was even tried, and it stayed into the twentieth century. Street ballads were sung about her. The papers fixed on her looks and her Irishness, and historians have argued that the prejudice Irish migrants met in England fed much of that hostility.
 
 **57** [ON SCREEN: closing card (ours): 1879 CONVICTED · victim unnamed · 2011 NAMED · verdict changed. Then the Barnes railway bridge engraving, slow zoom out]
 
