@@ -191,6 +191,16 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Time 4 Dec: 09:48 start → case picked ~10:00 → script (subagent, 12 min) → voiceover 19 min → render ~20 min →
   draft ready ~11:00 → publish refused.
 
+- P22 (5 Dec): `tools/voiceover.py --only <id>` is a **test run that overwrites `vo.wav` and `audio.json` with only
+  those beats** — re-voicing one fixed beat (56) after the full run wiped the 18-minute voiceover and cost a full re-run.
+  Fix: fix every beat text **before** starting the full voiceover (read beats.json once, right after the script lands);
+  for a late fix, copy `assets/audio/` and `audio.json` aside first, or re-run the whole thing. Proposal for the runbook:
+  step 5 should say so; better, make `--only` write to a scratch file.
+- P23 (5 Dec): Old Bailey API (dhi.ac.uk) answered 503 all morning; the trial was quoted via the NBT volume and the
+  Wikipedia FA instead. The Internet Archive IIIF route (P15) again gave the case's own plates in minutes (NBT *Trial of
+  Kate Webster*), plus Mayhew's *Criminal Prisons of London* (Wandsworth, Newgate) and Walford's *Greater London* vol. 2
+  (Richmond) for places. Locate plates by sorting pages on mean darkness of the centre crop (fast, no OCR needed).
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
