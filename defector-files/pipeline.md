@@ -1,6 +1,6 @@
 # Production board — The Defector Files
 
-Updated 2026-12-04.
+Updated 2026-12-05.
 
 | Stage | Case | Folder | Status | Waiting on |
 |---|---|---|---|---|
@@ -17,7 +17,9 @@ Updated 2026-12-04.
 | Short (private, for tomorrow 12:00) | Aldrich Ames, Short 1 | `defector-files/videos/aldrich-ames/shorts/` | Short (private, for tomorrow 12:00): https://youtube.com/watch?v=n8iUkPdRWaE (40.5 s; **question** hook "Why did a $60,000 CIA officer pay cash for a $540,000 house?"; experiment vs contradiction hooks, judge views at 48 h) | daily check (3 Dec 12:00) |
 | Produced 3 Dec | Julius and Ethel Rosenberg | `defector-files/videos/rosenbergs/` | Uploaded by the owner: https://youtube.com/watch?v=c-CcHNVG3Ds (public 3 Dec 19:00, owner's own thumbnail); Short https://youtube.com/watch?v=l579wNJhyIk (public 3 Dec 18:25). Experiment: number + twist title; question Short hook | daily check |
 | Produced 4 Dec | Mata Hari — publish Fri 4 Dec 19:00 / Short Sat 5 Dec 12:00 | `defector-files/videos/mata-hari/` | Re-rendered 4 Dec 08:51 (18:53, -14.7 LUFS; Short 38.5 s), thumbnail remade in the channel's current style. Composio upload JQA_uJvhv-E 08:55 → "Deleted video" within 1 min (P17). Hermoso 0 posts. **📤 Files sent to the owner 4 Dec 08:57: awaiting manual upload (private, scheduled 19:00 / Short 5 Dec 12:00)**. Experiment: person-centred title (D2 #3) | owner upload before 17:30 |
-| Buffer (owner 2026-12-03: Claude uploads + schedules via Composio) | Upload order from 5 Dec: John Walker → Elizabeth Bentley → Toebbe → Alger Hiss → Velvalee Dickinson; one long video per day at 19:00, its Short next day 12:00 | `defector-files/videos/<slug>/` | All scripted, images, edit.json, thumbnail, metadata, Short spec in git. **MP4s are not in git and the container is wiped between runs: re-run voiceover.py + music.py + render.py + short.py (≈45 min per video, audio.json timings are deterministic) before uploading.** John Walker rendered and Short checked on 3 Dec (18:49 / 43.4 s) | daily run |
+| Produced 5 Dec | John Walker spy ring — publish Sat 5 Dec 19:00 / Short Sun 6 Dec 12:00 | `defector-files/videos/john-walker/` | Re-rendered 5 Dec (18:49, 1080p, -14.9 LUFS; Short 43.4 s, contradiction hook per R1), thumbnail remade in the live style. **Not uploaded by Claude**: Composio long uploads removed 6/6 (P16-P17), Hermoso 0 posts. **📤 Files sent to the owner 5 Dec: awaiting manual upload (private, scheduled 19:00 / Short 6 Dec 12:00)**. Experiment: number + twist title | owner upload |
+| Not on YouTube (checked 5 Dec) | Mata Hari (4 Dec slot missed; files sent 4 Dec) | `defector-files/videos/mata-hari/` | Back in the buffer, first in line for the next working upload route | — |
+| Buffer (owner 2026-12-03: Claude uploads + schedules via Composio) | Upload order from 6 Dec: Mata Hari → Elizabeth Bentley → Toebbe → Alger Hiss → Velvalee Dickinson; one long video per day at 19:00, its Short next day 12:00 | `defector-files/videos/<slug>/` | All scripted, images, edit.json, thumbnail, metadata, Short spec in git. **MP4s are not in git and the container is wiped between runs: re-run voiceover.py + music.py + render.py + short.py (≈45 min per video, audio.json timings are deterministic) before uploading.** John Walker rendered and Short checked on 3 Dec (18:49 / 43.4 s) | daily run |
 | Next up | John Walker spy ring (check images first: Wikipedia image-list route + LoC) or Toebbe (D4) retry Thu 3 Dec with DOJ exhibits; Blunt (D3) still needs 8+ images. **Hermoso posts: 0 left → from 3 Dec manual upload by the owner (step 8 fallback)** | | | — |
 
 ## Case log (everything looked at, so nothing is repeated)
