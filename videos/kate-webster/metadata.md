@@ -23,6 +23,18 @@ In 1879 a jury hanged Kate Webster for murdering her employer, though nobody cou
 Julia Martha Thomas, a former schoolteacher, lived alone at 2 Mayfield Cottages, Park Road, Richmond. On 2 March 1879 her maid, Kate Webster, killed her. For two weeks Webster lived as "Mrs Thomas", wore her silk dress and sold her furniture, until a removal van and a neighbour's question exposed her. A box found at Barnes railway bridge had already been buried without a name, under an open verdict. This documentary follows how the Crown proved a murder by circumstance alone, separates the trial record from the legend the press added later, and weighs what the 2011 tests on the skull could and could not prove before a coroner named Julia Martha Thomas and changed the verdict to unlawful killing.
 
 CHAPTERS
+0:00 Park Road, 2010
+1:29 Julia Martha Thomas
+2:46 Kate Webster
+4:49 Sunday, 2 March 1879
+6:28 The box in the Thames
+9:03 The furniture and the van
+11:30 The trial
+13:14 A case without a name
+15:05 Wandsworth
+15:48 The skull
+16:54 What the tests proved
+17:59 Afterwards
 
 SOURCES
 - Old Bailey Proceedings, trial of Catherine Webster, 30 June 1879 (t18790630-653): https://www.oldbaileyonline.org/record/t18790630-653
