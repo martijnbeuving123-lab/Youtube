@@ -13,12 +13,13 @@ cipher card", "cryptographic key lists") [W][WW]; "his ex-wife turned him in" = 
 report to the FBI's Boston office, November 1984, divorced 1976 [W].
 
 ## Thumbnail
-`thumbnail.jpg`: house style (`tools/thumbnail.py`). Words "A FAMILY / BUSINESS" (cream / red),
-label "CASE FILE · NORFOLK, 1985", Walker's own passport photo from the FBI's photograph of his
-passport and IDs (public domain) on the right, USS Nimitz at Norfolk, 1978 (US Navy) faded
-top-left. Concepts considered: "A FAMILY BUSINESS" (chosen: the angle, no word shared with the
-title), "THE NAVY NEVER NOTICED" (title.py flags the shared word "Navy"), "THE ALARM CAME FROM
-HOME" (five words, too long). No symbols.
+`thumbnail.jpg` (remade 5 Dec by `make_thumbnail.py`, from the Mata Hari template): the channel's
+current live style (dark teal, big cream italic serif headline with red brush bars, sepia subject
+right, document prop with red stamp), compared side by side with the latest live thumbnails.
+Words "HIS SON. / HIS BROTHER. / HIS BEST FRIEND. / ALL SPIES." (no word shared with the title;
+son Michael, brother Arthur, friend Jerry Whitworth [W]). Subject: Walker's 1982 passport photo,
+background KW-7 cipher machine (CC0), prop: his Navy retired ID (FBI photograph, public domain),
+stamp GUILTY (guilty plea, October 1985 [W]). Real archive photos only, no AI faces, no symbols.
 
 ## Experiment (week of 3-9 Dec)
 - Long title formula = **number + twist** ("17 Years" + "His Ex-Wife Turned Him In"). Judged by
