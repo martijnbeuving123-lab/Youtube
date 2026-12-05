@@ -166,6 +166,18 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   with the live thumbnails (step 0) and rebuild that style from real archive photos (no AI faces):
   `videos/mata-hari/make_thumbnail.py` is the template.
 
+- P19 (5 Dec): Mata Hari (files sent 4 Dec) never reached YouTube: the manual fallback does not
+  happen when the owner expects to do nothing. Composio's shared Google project was already over its
+  YouTube read quota at 08:30 Amsterdam (403 quotaExceeded; resets 09:00), so even the removal
+  reason cannot be read via Composio. No Composio long upload tried today (6/6 removed before).
+  Fix: the route is blocked on an owner action (Studio removal reason, or a Hermoso paid plan);
+  every run checks the channel list first, and a missed video goes back to the front of the buffer.
+- P20 (5 Dec): short.py failed because `out/` at repo root does not exist. Fix: write the Short to
+  `defector-files/videos/<slug>/out/short1.mp4` (the path upload.md expects).
+- Time 5 Dec: 08:24 start → voiceover ~15 min, render ~5 min, files sent ~09:00. The thumbnail
+  remake (old "case file" style → live style) cost ~10 min: the remaining buffer thumbnails
+  (Bentley, Toebbe, Hiss, Dickinson) should be remade in the live style before their day.
+
 ## Audience
 - 0 comments on every video so far (1 Dec). No requests yet.
 
