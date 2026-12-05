@@ -201,10 +201,20 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   Kate Webster*), plus Mayhew's *Criminal Prisons of London* (Wandsworth, Newgate) and Walford's *Greater London* vol. 2
   (Richmond) for places. Locate plates by sorting pages on mean darkness of the centre crop (fast, no OCR needed).
 
+- P24 (5 Dec): third time (P16, P21, today ~10:40) that `vidiq_social_post_publish` with private + publishAt is refused
+  by the auto-mode permission classifier, although the stored task prompt asks for it. Everything else ran: video and
+  Short in the vidIQ library, both YouTube drafts ready with the right times, 0 credits. Fix (owner): add
+  `mcp__vidIQ__vidiq_social_post_publish` to the scheduled task's permission allowlist, or publish the two drafts in vidIQ.
+  Until then: notify the owner the moment the refusal happens (done ~10:40), so there is time before 19:00.
+- Time 5 Dec: 09:48 start → case ~10:05 → script (subagent) + images in parallel → voiceover 18.5 min ×2 (P22) → render
+  ~27 min → drafts ready ~10:40 (session clock) → publish refused.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
 ## Proposals for the runbook (the weekly review decides)
+- (5 Dec) Step 5: warn that `voiceover.py --only` overwrites the full voiceover (P22); make `--only` write to a scratch file.
+- (5 Dec) Owner: allowlist `vidiq_social_post_publish` for the scheduled task (P24; third refusal).
 - (3 Dec) Step 4: add Internet Archive IIIF (Notable British Trials volumes) as image source 1 for cases with an NBT volume (P15).
 - (3 Dec) Owner: install the new task prompt (`channel/scheduled-task-prompt.md`) so scheduling at upload is permitted (P16).
 - (2 Dec) Topic variety: three poisonings in five days (Seddon, Cream, Chapman). Proposal: selection step
