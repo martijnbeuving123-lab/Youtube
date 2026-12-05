@@ -59,6 +59,19 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   judge both on 5 Dec.
 - Long videos 4 Dec (yt-dlp): 0–3 public views each (median 1, n=9). Still nothing to compare at 24h/48h/7d.
 
+- H7 (2026-12-05): **Since 1 Dec the new Shorts get almost nothing, whatever the hook form — the drop follows the
+  date, not the hook.** Evidence (yt-dlp + vidIQ channel_analytics by video, 20 Nov–5 Dec, 5 credits): Shorts of 27–30 Nov
+  at 48 h: 76 / 68 / 35 / 28 views (Lt6eWgP37zY, pNbT_5rh3lk, mqsBx6G3Aa8, hLK0oL9dApQ); Shorts of 1–3 Dec: Cream
+  IQVXZcxdq14 (question) 2 views at ~4 days; Chapman wXdy99f3Z1M (contrast **statement**, public since the evening of 2 Dec)
+  and Müller l3qCSY-1sWw (question) have **no analytics row at all** and yt-dlp shows their view count as hidden. The
+  statement Short of 2 Dec did no better than the question Shorts, so H5 ("question loses") is **confounded with the
+  date**. Possible causes (unverified): the Shorts feed stopped testing the channel after the first week; or the 2–3 Dec
+  Shorts went public at upload, same day as the long video. n=7, tiny: provisional. Test: Road Hill GiFq3dY3_sg
+  (statement, the first Short properly scheduled at 12:00 the next day) — judge 7 Dec at 48 h.
+- H5 update (2026-12-05): demoted to "confounded" (see H7). Not disproven, not proven.
+- Long videos 5 Dec (yt-dlp, n=10): 0–3 public views each (median 1). Brides e9Aa2dWmvo4: 2 engaged views, average
+  373 s (29%), the only long video anyone watched for minutes. Still no 24h/48h/7d comparison possible.
+
 ## Disproven
 - *(none yet)*
 
@@ -83,7 +96,10 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-03 | Müller Short | P3: **question** hook (odd day) | question vs statement (H5) | views at 48 h vs statement Shorts (76/68/35/28) | pending (judge 5 Dec) |
 | 2026-12-04 | Road Hill (long) | P1: thumbnail = **object** (house engraving + laundry-book prop, no face), in the new live style | object vs face on CTR | impressions CTR at 7 d vs Müller/Cream (face) | PMIRWzX5WCc, public 4 Dec 19:00; judge 11 Dec |
 | 2026-12-04 | Road Hill Short | P3: **statement** (even day), cause→consequence contrast "He named her in 1860. She confessed in 1865." | contrast-statement vs question (H5) | views at 48 h | GiFq3dY3_sg, public 5 Dec 12:00; judge 7 Dec |
-| 2026-12-02 (judged 4 Dec) | wXdy99f3Z1M Chapman Short | — | — | 48 h | **Not judgeable 4 Dec**: yt-dlp shows no public count (hidden) and vidIQ analytics has no row yet (2-day lag). Re-judge 5 Dec. |
+| 2026-12-03 (judged 5 Dec) | l3qCSY-1sWw Müller Short | — | — | 48 h | **Not judgeable**: yt-dlp count hidden, no vidIQ analytics row (window to 5 Dec). Same as the Chapman statement Short → no difference between forms visible (H7). |
+| 2026-12-05 | Kate Webster (long) | P1: thumbnail = archive **portrait** (face; Webster from a contemporary print) — week tally object 3 (Pearcey, Chapman, Road Hill) / face 2 (Cream, Müller) → face | portrait vs object on CTR | impressions CTR at 7 d | judge 12 Dec |
+| 2026-12-05 | Kate Webster Short | P3: **question** hook (odd day), with a contradiction inside it (as Müller) | question vs statement | views at 48 h vs Road Hill statement Short (same scheduling: next day 12:00) | judge 8 Dec |
+| 2026-12-02 (judged 4 Dec) | wXdy99f3Z1M Chapman Short | — | — | 48 h | **Not judgeable 4 Dec**: yt-dlp shows no public count (hidden) and vidIQ analytics has no row yet (2-day lag). Re-judge 5 Dec. **5 Dec: still no analytics row, count hidden** — a statement Short with ~0 views; see H7. |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
