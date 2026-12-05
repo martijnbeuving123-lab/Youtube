@@ -10,6 +10,9 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   question-hook Ames Short n8iUkPdRWaE at 0 views at 44 h (Abel and Duquesne non-contradiction
   Shorts at 1). Three videos agree; still tiny numbers, so a later Short may re-test it as an
   experiment. Rosenbergs question Short l579wNJhyIk: 1 view at 14 h (judge 5 Dec).
+  Update 2026-12-05: Rosenbergs question Short l579wNJhyIk 1 view at 38 h; Ames question Short
+  n8iUkPdRWaE still 0 at 68 h; contradiction Shorts Fuchs 8 (92 h), Hanssen 7 (116 h). The second
+  question-hook Short also trails → R1 holds (4 videos now agree).
 - House rules that are owner decisions, not learnings (never experimented with): house thumbnail
   style, voice, ethics and image rules, originality rules, daily cadence, deadlines.
 
@@ -35,6 +38,12 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   Analytics (youtube_video_insights) still returns all zeros for RDvjdzvJNSQ (reporting lag), so
   impressions/CTR are not available yet. Packaging cannot be judged before the channel gets
   impressions.
+  Update 2026-12-05: still true for all 7 long videos (0–1 views at 37–188 h, incl. the Rosenbergs
+  video with the owner's own thumbnail, 0 at 37 h). 3+ videos agree on the observation, but it is
+  not a rule we can act on with packaging; the lever is distribution (H4).
+- H4 (2026-12-05): **Missed days hurt more than any packaging variable.** 4 Dec had no long video
+  (Mata Hari: Composio upload removed, manual fallback not done) and only Shorts bring views (H1).
+  Test: compare channel views on days with vs without a new upload once there are both.
 
 ## Disproven
 - 2026-12-04: "a question hook pulls as many Short views as a contradiction hook" (Ames Short 0
@@ -59,7 +68,10 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
 | 2026-12-02 | Ames long | First-30-s structure: **cost first** (dead + dollars in sentences 1–2) | cost-first openings hold more viewers through 0:30 | avg % viewed + views at 48 h / 7 d vs the other long videos | pending (upload 2 Dec) |
 | 2026-12-02 | Ames Short | Short hook style: **question** (vs contradiction, H2) | a question hook pulls as many Short views as a contradiction hook | views at 48 h vs Hanssen (6 at 44 h) / Fuchs Shorts | 4 Dec (44 h): **0 views** vs 6 for both contradiction Shorts at the same age. **Disproven for now** → H2 promoted to R1 |
 | 2026-12-03 | c-CcHNVG3Ds Rosenbergs | Title number + twist ("1 Sentence Doomed…") with owner's thumbnail | — | views at 48 h / 7 d | 4 Dec (13 h): 0 views; judge 5 Dec |
-| 2026-12-04 | Mata Hari long | Title person-centred, name first ("Mata Hari: The Dancer Shot Over a Code Name in 1917"; D2 #3) | person-centred + searched name gets first impressions | views at 48 h (6 Dec) / 7 d vs number + twist titles | pending |
+| 2026-12-03 | l579wNJhyIk Rosenbergs Short | Short hook **question** (2nd test vs R1) | a question hook can match a contradiction hook | views at 48 h vs contradiction Shorts (4–6 at 44–47 h) | 5 Dec (38 h): **1 view** vs 6 for Hanssen/Fuchs at ~45 h. **Disproven again**; R1 holds |
+| 2026-12-04 | Mata Hari long | Title person-centred, name first ("Mata Hari: The Dancer Shot Over a Code Name in 1917"; D2 #3) | person-centred + searched name gets first impressions | views at 48 h (6 Dec) / 7 d vs number + twist titles | **not run**: video never reached YouTube (5 Dec check: not on the channel). Still in the buffer |
+| 2026-12-05 | John Walker long | Title number + twist ("He Sold Navy Codes for 17 Years. His Ex-Wife Turned Him In.", week plan) | number + twist vs person-centred | views at 48 h (7 Dec) / 7 d | pending |
+| 2026-12-05 | John Walker Short | Short hook **question** (week plan; 3rd test vs R1) | — | views at 48 h | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (30 Nov, 1 Dec): system Pillow broken. Fix: `python3 -m pip install --ignore-installed pillow
