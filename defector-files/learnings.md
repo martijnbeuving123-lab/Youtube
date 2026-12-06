@@ -13,6 +13,8 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   Update 2026-12-05: Rosenbergs question Short l579wNJhyIk 1 view at 38 h; Ames question Short
   n8iUkPdRWaE still 0 at 68 h; contradiction Shorts Fuchs 8 (92 h), Hanssen 7 (116 h). The second
   question-hook Short also trails → R1 holds (4 videos now agree).
+  Update 2026-12-06: no change (Fuchs 8 at 116 h, Hanssen 7 at 140 h; question Shorts Rosenbergs 1
+  at 62 h, Ames 0 at 92 h). R1 holds.
 - House rules that are owner decisions, not learnings (never experimented with): house thumbnail
   style, voice, ethics and image rules, originality rules, daily cadence, deadlines.
 
@@ -44,6 +46,8 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
 - H4 (2026-12-05): **Missed days hurt more than any packaging variable.** 4 Dec had no long video
   (Mata Hari: Composio upload removed, manual fallback not done) and only Shorts bring views (H1).
   Test: compare channel views on days with vs without a new upload once there are both.
+  Update 2026-12-06: 3 days in a row (4, 5 Dec and the 4 Dec Short slot) without a new upload;
+  the last new video went out 3 Dec. Mata Hari scheduled 6 Dec 19:00 restarts the daily series.
 
 ## Disproven
 - 2026-12-04: "a question hook pulls as many Short views as a contradiction hook" (Ames Short 0
@@ -70,8 +74,9 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
 | 2026-12-03 | c-CcHNVG3Ds Rosenbergs | Title number + twist ("1 Sentence Doomed…") with owner's thumbnail | — | views at 48 h / 7 d | 4 Dec (13 h): 0 views; judge 5 Dec |
 | 2026-12-03 | l579wNJhyIk Rosenbergs Short | Short hook **question** (2nd test vs R1) | a question hook can match a contradiction hook | views at 48 h vs contradiction Shorts (4–6 at 44–47 h) | 5 Dec (38 h): **1 view** vs 6 for Hanssen/Fuchs at ~45 h. **Disproven again**; R1 holds |
 | 2026-12-04 | Mata Hari long | Title person-centred, name first ("Mata Hari: The Dancer Shot Over a Code Name in 1917"; D2 #3) | person-centred + searched name gets first impressions | views at 48 h (6 Dec) / 7 d vs number + twist titles | **not run**: video never reached YouTube (5 Dec check: not on the channel). Still in the buffer |
-| 2026-12-05 | John Walker long | Title number + twist ("He Sold Navy Codes for 17 Years. His Ex-Wife Turned Him In.", week plan) | number + twist vs person-centred | views at 48 h (7 Dec) / 7 d | pending |
-| 2026-12-05 | John Walker Short | Short hook **question** (week plan; 3rd test vs R1) | — | views at 48 h | pending |
+| 2026-12-05 | John Walker long | Title number + twist ("He Sold Navy Codes for 17 Years. His Ex-Wife Turned Him In.", week plan) | number + twist vs person-centred | views at 48 h / 7 d | **not run on 5 Dec** (never reached YouTube); moves with the video to its new slot (7 Dec) |
+| 2026-12-05 | John Walker Short | (hook is contradiction per R1: "The Navy never caught him. His ex-wife did.") | — | views at 48 h | moves with the video |
+| 2026-12-06 | m4dlRQO4b-4 Mata Hari | Title person-centred, name first (D2 #3; the 4 Dec experiment, finally run) | a searched name in front gets the first impressions | views at 48 h (8 Dec) / 7 d (13 Dec) vs number + twist titles | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (30 Nov, 1 Dec): system Pillow broken. Fix: `python3 -m pip install --ignore-installed pillow
@@ -178,6 +183,22 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
   remake (old "case file" style → live style) cost ~10 min: the remaining buffer thumbnails
   (Bentley, Toebbe, Hiss, Dickinson) should be remade in the live style before their day.
 
+- P21 (6 Dec): **Composio long upload WORKED** (m4dlRQO4b-4, 276 MB, 18:53, processed and still
+  there after scheduling, thumbnail and captions), the first of 7 tries. Differences from the 6
+  removed ones: uploaded at 09:01 Amsterdam, one minute after Composio's shared Google quota reset
+  (08:00Z), as the FIRST upload of the day; the 4 Dec try at 08:55 was just before the reset and
+  hit the quota (429) at once. Working theory (unproven): earlier removals were uploads accepted
+  while the shared project was at/over quota. Fix: wait for 09:00 Amsterdam, upload the long
+  video first, read it back after ~1 min, then schedule with Hermoso update_youtube_video
+  publishAt (free), thumbnail with Composio YOUTUBE_UPDATE_THUMBNAIL (raw GitHub URL of
+  deliveries/<slug>/thumbnail.jpg), captions with Hermoso manage_youtube_caption (url from
+  upload_file getUploadUrl + curl PUT). Staging: 90 MB parts on upload-staging (orphan commit),
+  joined in the Composio workbench, `upload_local_file` → s3key, then clear the branch at once.
+  The AI-disclosure flag is not echoed back by YouTube (unconfirmed on both uploads).
+- Time 6 Dec: 08:24 start → voiceover 18 min, render ~20 min, staging 5 min, waiting for the
+  09:00 quota reset ~7 min, long video scheduled 09:03, Short 09:05. Fix for tomorrow: start the
+  render at once and do the 09:00 upload; nothing to fix in production.
+
 ## Audience
 - 0 comments on every video so far (1 Dec). No requests yet.
 
@@ -187,6 +208,8 @@ nothing is estimated. **Sample sizes are tiny: treat everything below as provisi
 - Step 0: add the Pillow fix (P1) and `basemap` (P11) to `tools/setup.sh`.
 - Step 8: Hermoso's free plan is used up (0/10, 2 Dec). Either the owner upgrades Hermoso, or the
   runbook makes the manual fallback the default route (owner decides).
+- Step 8 (6 Dec, from P21): "upload after 09:00 Amsterdam (Composio quota reset), long video first,
+  read back after 1 min" as the default Composio procedure, if it keeps working for 3 more days.
 
 ## Week scores
 | Week | Videos | Median views 7 d | Median CTR | Median % viewed | Subs gained | Best / worst and why |
