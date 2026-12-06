@@ -67,3 +67,10 @@ privacy PRIVATE (no schedule). Planned publish: Sunday December 6, 2026, 19:00 A
 Monday December 7, 2026, 12:00 Amsterdam.
 
 RENDER_FACTS
+
+## Thumbnail remade 6 Dec (live channel style, P18b)
+`make_thumbnail.py` (template: mata-hari): dark teal, cream italic headline with red brush bars,
+sepia subject right (Bentley 1948 portrait, LoC), J. Edgar Hoover faded top-right, dossier prop
+"WITNESS / FBI / NOV. 1945" with a CONFIDENTIAL stamp (not GUILTY: she was never charged).
+Words: "SHE TOLD / THE FBI / EVERYTHING. / NOBODY COULD / PROVE IT." (does not repeat the title).
+Real archive photos only, no AI faces. Compared next to the Ames and John Walker thumbnails.
