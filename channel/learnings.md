@@ -72,6 +72,12 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Long videos 5 Dec (yt-dlp, n=10): 0–3 public views each (median 1). Brides e9Aa2dWmvo4: 2 engaged views, average
   373 s (29%), the only long video anyone watched for minutes. Still no 24h/48h/7d comparison possible.
 
+- H7 update (2026-12-06): **supported.** Road Hill Short GiFq3dY3_sg — the first Short properly scheduled for the next
+  day 12:00 (public 5 Dec 12:00), contrast-statement hook — has **2 views at ~22 h** (yt-dlp), vs 28–76 for the 27–30 Nov
+  Shorts at 48 h. So going public on upload day was not the cause; the drop since 1 Dec follows the date. Still n=8 and
+  the 48 h mark is 7 Dec: judge then. All other counts unchanged in 24 h (vidIQ by video, 20 Nov–6 Dec, 5 credits:
+  identical to 5 Dec). Long videos (n=10): 0–3 views each, median 1 — still nothing to compare at 24h/48h/7d.
+
 ## Disproven
 - *(none yet)*
 
@@ -100,6 +106,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-05 | Kate Webster (long) | P1: thumbnail = archive **portrait** (face; Webster from a contemporary print) — week tally object 3 (Pearcey, Chapman, Road Hill) / face 2 (Cream, Müller) → face | portrait vs object on CTR | impressions CTR at 7 d | judge 12 Dec |
 | 2026-12-05 | Kate Webster Short | P3: **question** hook (odd day), with a contradiction inside it (as Müller) | question vs statement | views at 48 h vs Road Hill statement Short (same scheduling: next day 12:00) | judge 8 Dec |
 | 2026-12-02 (judged 4 Dec) | wXdy99f3Z1M Chapman Short | — | — | 48 h | **Not judgeable 4 Dec**: yt-dlp shows no public count (hidden) and vidIQ analytics has no row yet (2-day lag). Re-judge 5 Dec. **5 Dec: still no analytics row, count hidden** — a statement Short with ~0 views; see H7. |
+| 2026-12-06 | Kate Webster (long + Short) | (carried over from 5 Dec: P1 thumb **face**; Short P3 **question**) — not uploaded 5 Dec, drafts re-timed to 6 Dec 19:00 / 7 Dec 12:00 | as 5 Dec | long: CTR at 7 d (13 Dec); Short: views at 48 h (9 Dec 12:00) | **blocked again 6 Dec ~10:05**: publish refused by the permission check (P25); owner notified. Judge dates count from the real publish time |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
@@ -209,10 +216,18 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Time 5 Dec: 09:48 start → case ~10:05 → script (subagent) + images in parallel → voiceover 18.5 min ×2 (P22) → render
   ~27 min → drafts ready ~10:40 (session clock) → publish refused.
 
+- P25 (6 Dec): **fourth refusal** of `vidiq_social_post_publish` (P16, P21, P24; today ~10:05, Kate Webster draft
+  6400095a, private + publishAt 18:00Z). The draft's publishAt had been cleared after yesterday's refusal (scheduledFor null,
+  as in P21): re-set with draft_update first. Kate Webster took today's slot (step 0: finish the half-finished video first),
+  so 5 Dec has no video and the backlog is one day. Owner notified at once. Fix (owner): allowlist
+  `mcp__vidIQ__vidiq_social_post_publish` for the scheduled task, or publish drafts in vidIQ. Without that, the daily cadence
+  depends on the owner every day.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
 ## Proposals for the runbook (the weekly review decides)
+- (6 Dec) Owner: the publish allowlist is now the single biggest lever (P25: 4 refusals in 4 working days; 5 Dec lost entirely).
 - (5 Dec) Step 5: warn that `voiceover.py --only` overwrites the full voiceover (P22); make `--only` write to a scratch file.
 - (5 Dec) Owner: allowlist `vidiq_social_post_publish` for the scheduled task (P24; third refusal).
 - (3 Dec) Step 4: add Internet Archive IIIF (Notable British Trials volumes) as image source 1 for cases with an NBT volume (P15).
