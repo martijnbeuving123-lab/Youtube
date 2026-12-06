@@ -1,6 +1,6 @@
 # Upload — John Walker spy ring (long video)
 
-Planned publish: **Saturday December 5, 2026, 19:00 Amsterdam** (Short: **Sunday December 6, 12:00**).
+Planned publish: **Monday December 7, 2026, 19:00 Amsterdam** (Short: **Tuesday December 8, 12:00**). (Originally the 5 Dec slot.)
 **📤 Manual upload (5 Dec):** Composio long uploads were removed 6 of 6 times (learnings P16-P17)
 and Hermoso has 0 posts left, so Claude did not upload. In YouTube Studio: upload the long video as
 **Private, scheduled Sat 5 Dec 19:00** and the Short as **Private, scheduled Sun 6 Dec 12:00**
@@ -24,6 +24,7 @@ Manual fallback (Studio): 1. upload the MP4 → 2. title/description/tags → 3.
 - Description: `short_description.txt` (replace the placeholder with the long video's link)
 - Category Education · made for kids No · AI disclosure Yes · **Private, schedule 6 Dec 12:00 Amsterdam**.
 
-## YouTube links
-- Long video: (not uploaded yet: files sent to the owner 5 Dec, manual upload)
-- Short: (not uploaded yet)
+## YouTube links (uploaded ahead by Claude via Composio, 6 Dec 2026; the 5 Dec slot was missed)
+- Long video: https://youtube.com/watch?v=gifYQgwB-dE — private, **scheduled Mon 7 Dec 19:00 Amsterdam** (publishAt 2026-12-07T18:00:00Z), custom thumbnail set, English captions serving
+- Short: https://youtube.com/watch?v=JO6sUMFc5YE — private, **scheduled Tue 8 Dec 12:00 Amsterdam** (publishAt 2026-12-08T11:00:00Z), description links the long video
+- AI disclosure requested, not echoed back by YouTube (unconfirmed)
