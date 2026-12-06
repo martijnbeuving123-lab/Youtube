@@ -1,6 +1,6 @@
 # Upload — Mata Hari (long video)
 
-Planned publish: **Friday December 4, 2026, 19:00 Amsterdam** (Short: **Saturday December 5, 12:00**).
+Planned publish: **Sunday December 6, 2026, 19:00 Amsterdam** (Short: **Monday December 7, 12:00**). (Originally the 4 Dec slot; never reached YouTube then.)
 **📤 Handmatig uploaden (4 Dec):** the Composio upload (JQA_uJvhv-E, 08:55) was shown as "Deleted video"
 by YouTube within a minute, like the four Composio uploads of 3 Dec; Hermoso has 0 posts left.
 Upload in YouTube Studio: long video **private, scheduled Fri 4 Dec 19:00** (Visibility → Schedule);
@@ -24,6 +24,7 @@ upload captions.srt (English) → 5. altered content Yes, not for kids, Educatio
 - Description: `short_description.txt` (after the long video is up, replace the placeholder with its link)
 - Category Education · made for kids No · altered or synthetic content Yes · Private, scheduled 5 Dec 12:00.
 
-## YouTube links
-- Long video: (awaiting manual upload)
-- Short: (awaiting manual upload)
+## YouTube links (uploaded by Claude via Composio, 6 Dec 2026)
+- Long video: https://youtube.com/watch?v=m4dlRQO4b-4 — private, **scheduled Sun 6 Dec 19:00 Amsterdam** (publishAt 2026-12-06T18:00:00Z), custom thumbnail set, English captions serving; read back 09:04 (processed, alive)
+- Short: https://youtube.com/watch?v=ZgOKpnTEjl4 — private, **scheduled Mon 7 Dec 12:00 Amsterdam** (publishAt 2026-12-07T11:00:00Z), description links the long video
+- AI disclosure: requested via Hermoso update_youtube_video, but YouTube did not echo it back (unconfirmed)

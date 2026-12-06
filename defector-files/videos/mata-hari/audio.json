@@ -73,6 +73,6 @@
  ],
  "music": {
   "file": "music.wav",
-  "source": "tools/music.py key D seed 1204 (generated)"
+  "source": "tools/music.py key D seed 4 (generated)"
  }
 }
