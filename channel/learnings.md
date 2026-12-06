@@ -223,6 +223,10 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   `mcp__vidIQ__vidiq_social_post_publish` for the scheduled task, or publish drafts in vidIQ. Without that, the daily cadence
   depends on the owner every day.
 
+- P26 (6 Dec): publishing worked once the owner asked in the session (same as P21). Two traps: after a refused publish the
+  draft's publishAt is cleared (re-set it), and a `draft_update` of the **text** also clears publishAt — set the time in the
+  last update before publishing, then `draft_get`/check `scheduledFor` is filled. Read back with vidiq_user_videos (5 cr).
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
