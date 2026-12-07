@@ -78,6 +78,13 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   the 48 h mark is 7 Dec: judge then. All other counts unchanged in 24 h (vidIQ by video, 20 Nov–6 Dec, 5 credits:
   identical to 5 Dec). Long videos (n=10): 0–3 views each, median 1 — still nothing to compare at 24h/48h/7d.
 
+- H7 judged (2026-12-07, 48 h): Road Hill Short GiFq3dY3_sg (contrast statement, public 5 Dec 12:00 as scheduled) has
+  **4 views at ~46 h** (yt-dlp), vs 76 / 69 / 35 / 28 for the 27–30 Nov Shorts at 48 h. Every Short since 1 Dec sits at
+  0–4 views whatever its hook form or publish route (Cream 2, Chapman 1, Müller hidden, Road Hill 4). **H7 now has n=4 Shorts
+  after 1 Dec, all ≤4 views: strongest signal on the channel, still not a Rule** (one cause, the date, not yet isolated).
+  vidIQ by video (20 Nov–7 Dec, 5 cr) identical to 6 Dec: the analytics rows lag ≥2 days. Long videos (n=11, incl. Kate
+  Webster KXZNy7BtA9s 1 view at ~15 h): 0–3 views each, median 1; still nothing to compare at 24h/48h/7d.
+
 ## Disproven
 - *(none yet)*
 
@@ -107,6 +114,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-05 | Kate Webster Short | P3: **question** hook (odd day), with a contradiction inside it (as Müller) | question vs statement | views at 48 h vs Road Hill statement Short (same scheduling: next day 12:00) | judge 8 Dec |
 | 2026-12-02 (judged 4 Dec) | wXdy99f3Z1M Chapman Short | — | — | 48 h | **Not judgeable 4 Dec**: yt-dlp shows no public count (hidden) and vidIQ analytics has no row yet (2-day lag). Re-judge 5 Dec. **5 Dec: still no analytics row, count hidden** — a statement Short with ~0 views; see H7. |
 | 2026-12-06 | Kate Webster (long + Short) | (carried over from 5 Dec: P1 thumb **face**; Short P3 **question**) — not uploaded 5 Dec, drafts re-timed to 6 Dec 19:00 / 7 Dec 12:00 | as 5 Dec | long: CTR at 7 d (13 Dec); Short: views at 48 h (9 Dec 12:00) | **blocked again 6 Dec ~10:05**: publish refused by the permission check (P25); owner notified. Judge dates count from the real publish time |
+| 2026-12-04 (judged 7 Dec) | GiFq3dY3_sg Road Hill Short | P3 statement | contrast-statement vs question | 48 h | **4 views at ~46 h** (yt-dlp) vs 28–76 for the Nov Shorts and 2 for the Cream question Short. Form makes no visible difference since 1 Dec (H7). |
+| 2026-12-07 | Alfred Rouse (long) | P1: thumbnail = archive **portrait** (Rouse, Daily Mirror plate) with the burnt car as the object — completes the 7-video set (faces Cream, Müller, Webster, Rouse = 4 / objects Pearcey, Chapman, Road Hill = 3) | portrait vs object on CTR | impressions CTR at 7 d (14 Dec), once vidIQ shows impressions | pending |
+| 2026-12-07 | Alfred Rouse Short | P3: **question** hook (odd day) | question vs statement, under H7 | views at 48 h (10 Dec 12:00) vs Road Hill statement 4 and Webster question | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
@@ -246,4 +256,4 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 ## Week scores
 | Week | Videos | Median views 7 d | Median CTR | Median % viewed | Subs gained | Best / worst and why |
 |---|---|---|---|---|---|---|
-| (first row on Mon 7 Dec) | | | | | | |
+| 30 Nov–6 Dec | 6 long (Pearcey, Cream, Chapman, Müller, Road Hill, Kate Webster) + 5 Shorts uploaded | 1 (public counts 7 Dec: 3, 0, 2, 0, 1, 1; most videos <7 d old) | no data (impressions not exposed by the read tools used) | 0 (no long video watched beyond seconds this week) | 0 | Best: Pearcey MGtmCx-sAgs 3 views (outlier-sourced case, P2). Worst: Cream / Müller 0. Shorts fell from 28–76 views (week before) to 0–4 (H7). n tiny. **Biggest lever for 7–13 Dec: Shorts reach** — the Short is the only thing that ever found viewers (H1); make its first frame and title the day's best work and find what changed on 1 Dec (owner: look in Studio whether the Shorts get any impressions in the Shorts feed). |
