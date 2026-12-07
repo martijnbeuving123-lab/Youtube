@@ -23,6 +23,17 @@ In November 1930 a car burned on a lane outside Northampton with a man inside. I
 Rouse, a commercial traveller from Friern Barnet with a wife at home and other women across the country, told the police he had given a lift to a stranger. The Crown said he had stunned the man, loosened a brass petrol nut by one full turn and set the car alight so that he would be taken for dead. This documentary follows the trial at Northampton, where the fire engineering was argued from both sides, weighs whether the nut or Rouse's own words convicted him, sets his newspaper confession against the Crown's case, and follows the 2014 DNA test that ruled out the one name anyone had offered for the unknown man buried at Hardingstone.
 
 CHAPTERS
+0:00 One brass nut
+1:23 Alfred Rouse
+4:32 The night of 5 November
+6:28 The car on the lane
+8:08 Hammersmith
+9:27 The evidence
+10:08 The trial at Northampton
+15:00 What convicted him?
+15:29 Bedford
+16:34 The man with no name
+18:20 Afterwards
 
 SOURCES
 - Helena Normanton (ed.), Trial of Alfred Arthur Rouse, Notable British Trials (1931): https://archive.org/details/in.ernet.dli.2015.173609
@@ -31,7 +42,8 @@ SOURCES
 - ScienceDaily, 14 January 2014, DNA analysis in the "blazing car murder": https://www.sciencedaily.com/releases/2014/01/140114091840.htm
 
 IMAGES
-CREDITS
+- Trial of Alfred Arthur Rouse, Notable British Trials (ed. Helena Normanton, 1931), Internet Archive, press and studio photographs published 1931, public domain in the UK: Alfred Arthur Rouse (Daily Mirror; aged 20, Evening Standard); Norman Birkett K.C. (Elliott & Fry); Mr Justice Talbot (Vandyk); Douglas L. Finnemore (Whitlock); the burnt car, Exhibits 3 and 4 — https://archive.org/details/in.ernet.dli.2015.173609
+- Herbert A. Evans, Highways and Byways in Northamptonshire and Rutland (Macmillan, 1918), drawings by Frederick L. Griggs (1876–1938), Internet Archive, public domain: Queen's Cross, Hardingstone; St John's Hospital and St Sepulchre's Church, Northampton; the Nene valley; two Northamptonshire roads — https://archive.org/details/highwaysbywaysin00evaniala
 Full image list with links: credits.md in the production files.
 Diagrams of the petrol union and feed, schematic maps, timelines, quote, headline and document cards are ours; headline cards reconstruct the wording and are labelled as such. Period images that are not of the actual places are labelled. No image of the unknown man exists; none is shown.
 Music: original instrumental score.
