@@ -248,12 +248,15 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   public-domain place source (illustrators mostly died before 1956).
 - Time 7 Dec: 09:48 start → case ~10:00 → script subagent (8 min) + images in parallel → voiceover ~20 min → render started ~10:05
   (session clock; the clock in this container runs oddly, file times and `date` disagree).
+- P29 (7 Dec): **publish went through first time** (long a2dbc810 and Short 04d151a2), no refusal, no owner action: the
+  first fully unattended upload+schedule since the rule was made (P16/P21/P24/P25 are resolved for now). Both read back with
+  one vidiq_user_videos call (5 cr). Long uploaded ~10:25, Short ~10:30 Amsterdam.
 
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
 ## Proposals for the runbook (the weekly review decides)
-- (6 Dec) Owner: the publish allowlist is now the single biggest lever (P25: 4 refusals in 4 working days; 5 Dec lost entirely).
+- (7 Dec) Publishing ran unattended today (P29); keep watching. (6 Dec) Owner: the publish allowlist was the single biggest lever (P25: 4 refusals in 4 working days; 5 Dec lost entirely).
 - (5 Dec) Step 5: warn that `voiceover.py --only` overwrites the full voiceover (P22); make `--only` write to a scratch file.
 - (5 Dec) Owner: allowlist `vidiq_social_post_publish` for the scheduled task (P24; third refusal).
 - (3 Dec) Step 4: add Internet Archive IIIF (Notable British Trials volumes) as image source 1 for cases with an NBT volume (P15).
