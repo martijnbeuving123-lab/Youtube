@@ -237,6 +237,18 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   draft's publishAt is cleared (re-set it), and a `draft_update` of the **text** also clears publishAt — set the time in the
   last update before publishing, then `draft_get`/check `scheduledFor` is filled. Read back with vidiq_user_videos (5 cr).
 
+- P27 (7 Dec): the NBT trial text (archive.org `*_djvu.txt`) and the IA full-text search (`ia*.us.archive.org/fulltext`) are
+  blocked by the proxy (403 / data-node redirect); only the IIIF image endpoint works. So no page-referenced trial quotes for a
+  case without an Old Bailey record. Fix: for Assize cases, quote via Wikipedia + secondary accounts and say so in research.md;
+  proposal: ask the owner to allow `*.archive.org` data nodes in the environment's network policy.
+- P28 (7 Dec): the DLI scan of the 1931 NBT volume is bilevel (black/white), so its 7 plates look like photocopies; usable for
+  portraits, poor for the burnt-car exhibits. The "dark-pixel fraction after blur" test found all plates in one pass (7 of 386).
+  Griggs' drawings in *Highways and Byways in Northamptonshire* (1918; IA IIIF, list of illustrations on leaves 16–18; leaf ≈
+  page + 19) gave the place images. Pattern: for any English county case, the Macmillan *Highways and Byways* volume is a quick
+  public-domain place source (illustrators mostly died before 1956).
+- Time 7 Dec: 09:48 start → case ~10:00 → script subagent (8 min) + images in parallel → voiceover ~20 min → render started ~10:05
+  (session clock; the clock in this container runs oddly, file times and `date` disagree).
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
