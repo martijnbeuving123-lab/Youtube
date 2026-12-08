@@ -85,6 +85,17 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   vidIQ by video (20 Nov–7 Dec, 5 cr) identical to 6 Dec: the analytics rows lag ≥2 days. Long videos (n=11, incl. Kate
   Webster KXZNy7BtA9s 1 view at ~15 h): 0–3 views each, median 1; still nothing to compare at 24h/48h/7d.
 
+- H7 update (2026-12-08): **n=5 Shorts after 1 Dec, all ≤4 views.** Kate Webster Short aZ_zumZ_TUY (question, public 7 Dec 12:00 as
+  scheduled) has **1 view at ~22 h** (yt-dlp), Road Hill GiFq3dY3_sg 4 (vidIQ by video 20 Nov–8 Dec, 5 cr: 4 views, 1 engaged, avg 58 s =
+  146% viewed: the one engaged viewer watched it ~1.5×). The Nov Shorts are frozen (Gutteridge 78, Seddon 69, Crippen 35, Pearcey 28).
+  Still no Short since 1 Dec has broken 4 views; hook form, schedule and publish route all varied without effect. Provisional
+  reading: the Shorts feed is not testing the channel's new uploads at all; the lever is outside the hook (owner: Studio → Shorts →
+  "Impressions" for aZ_zumZ_TUY / GiFq3dY3_sg would settle it).
+- Long videos 8 Dec (yt-dlp, n=12): 0–3 views each, median 1. Rouse KupTHYAS-3Y 0 at ~15 h; Webster KXZNy7BtA9s 1 at ~39 h; Road Hill
+  PMIRWzX5WCc 1 view, 28 s watched (2.4%). Nothing to compare at 24h/48h/7d: every long video sits at the median.
+- H8 (2026-12-08): **The vidIQ read tool we use cannot judge P1 (CTR).** `vidiq_channel_analytics` has no impressions or CTR metric
+  (checked its metric list today), so P1 "judged on impressions CTR" can never be judged from here. Proposal below.
+
 ## Disproven
 - *(none yet)*
 
@@ -117,6 +128,10 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-04 (judged 7 Dec) | GiFq3dY3_sg Road Hill Short | P3 statement | contrast-statement vs question | 48 h | **4 views at ~46 h** (yt-dlp) vs 28–76 for the Nov Shorts and 2 for the Cream question Short. Form makes no visible difference since 1 Dec (H7). |
 | 2026-12-07 | Alfred Rouse (long) | P1: thumbnail = archive **portrait** (Rouse, Daily Mirror plate) with the burnt car as the object — completes the 7-video set (faces Cream, Müller, Webster, Rouse = 4 / objects Pearcey, Chapman, Road Hill = 3) | portrait vs object on CTR | impressions CTR at 7 d (14 Dec), once vidIQ shows impressions | pending |
 | 2026-12-07 | Alfred Rouse Short | P3: **question** hook (odd day) | question vs statement, under H7 | views at 48 h (10 Dec 12:00) vs Road Hill statement 4 and Webster question | pending |
+| 2026-11-30 (judged 8 Dec, ~8 d) | MGtmCx-sAgs Pearcey | P2 outlier-sourced case | outlier case pulls more first-week views | views at 7 d vs the week's other long videos | **3 views** vs Cream 0, Chapman 2, Müller 0, Road Hill 1, Webster 1 (week median 1): best of the week, but a 2-view margin on n=6 is noise. Weakly supports P2; not a Rule. |
+| 2026-12-05/06 (interim 8 Dec) | aZ_zumZ_TUY Kate Webster Short | P3 question | question vs statement | 48 h (9 Dec 12:00) | interim: 1 view at ~22 h vs Road Hill statement 2 at ~22 h. Judge 9 Dec. |
+| 2026-12-08 | Marie Lafarge (long) | **title formula** from competitor outliers: "Marie Lafarge: France's Most Famous Poisoning Trial (1840)" vs the house "[Name]: The [specific thing] (year)"; thumbnail style unchanged (two real portraits, "THEY FOUND NOTHING. / HE FOUND ARSENIC.") | the outlier formula ([Name]: [Place]'s Most [judgement]) earns more views than our specific-hook titles | views at 48 h and 7 d vs the long-video median at the same age (1); CTR if the owner reads it in Studio | pending (48 h = 10 Dec 19:00) |
+| 2026-12-08 | Marie Lafarge Short | P3: **statement** (even day), contrast: "Nobody Could Find the Arsenic in Him. Then One Man From Paris Did." (hookscore 43, best of 10) | statement vs question, under H7 | views at 48 h (11 Dec 12:00) | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
@@ -252,10 +267,25 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   first fully unattended upload+schedule since the rule was made (P16/P21/P24/P25 are resolved for now). Both read back with
   one vidiq_user_videos call (5 cr). Long uploaded ~10:25, Short ~10:30 Amsterdam.
 
+- P30 (8 Dec): the voiceover reads beats.json once at start, so a fact fixed during the run (beat 56: "Napoleon the Third" in June 1852
+  → Louis-Napoleon, then President) needed a splice: voice the one beat in a scratch video dir (its own beats.json), replace the segment in
+  vo.wav (RMS-matched) and shift the later starts in audio.json (+1.54 s). Five minutes instead of an 18-minute re-run; safe because
+  `--only` never touched the real vo.wav. Fix: fact-check the last act of the script before starting the voiceover.
+- P31 (8 Dec): Wellcome multi-volume works (Orfila's *Traité de toxicologie* 1843/1852, Briand & Chaudé 1879) report "0 pages" and
+  `--sheet` crashes ("cannot write empty image"); their volumes are separate manifests the tool does not follow. Fix: skip them, or
+  propose a `--volume` option for `wellcome_get.py`. For the Marsh apparatus, our own schematic diagram was used.
+- P32 (8 Dec): for a French case, Wellcome holds the 1840 trial pamphlets themselves (*Procès de Madame Lafarge*, *Relation complète
+  du 2e procès*), with the accused's portraits and the house engraving: search `--books "<surname>"` first.
+- Time 8 Dec: 09:48 start → L1 ~09:55 → case ~10:00 → script subagent (6 min) + images + cards in parallel → voiceover 18.4 min →
+  render started (session clock again unreliable; see P28).
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
 ## Proposals for the runbook (the weekly review decides)
+- (8 Dec) P1 cannot be judged: the vidIQ read tools used here expose no impressions/CTR (H8). Either the owner reads impressions CTR in
+  Studio once a week for the 7 P1 videos (one screenshot is enough), or P1 is judged on views at 7 d instead.
+- (8 Dec) `wellcome_get.py`: follow multi-volume manifests (P31).
 - (7 Dec) Publishing ran unattended today (P29); keep watching. (6 Dec) Owner: the publish allowlist was the single biggest lever (P25: 4 refusals in 4 working days; 5 Dec lost entirely).
 - (5 Dec) Step 5: warn that `voiceover.py --only` overwrites the full voiceover (P22); make `--only` write to a scratch file.
 - (5 Dec) Owner: allowlist `vidiq_social_post_publish` for the scheduled task (P24; third refusal).
