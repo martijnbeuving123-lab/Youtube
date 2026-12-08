@@ -23,6 +23,17 @@ In January 1840 Charles Lafarge died at Le Glandier, a ruined monastery in the C
 This documentary follows the case that made the Marsh test famous: the marriage arranged through a broker, the cake sent to Paris, the white powder in the sickroom, the rat paste that held no arsenic, and the courtroom where one test gave two answers. It weighs what the test could and could not prove, why the verdict came to rest on trusting the expert who ran it, and why Raspail, George Sand and later historians still argue over Marie Lafarge's guilt.
 
 CHAPTERS
+0:00 Negative, then negative again
+1:12 Marie Cappelle
+3:55 The illness at Le Glandier
+6:09 The file opens
+7:58 The trial at Tulle
+9:52 How the Marsh test works
+11:17 The kept cups
+12:55 Weighing the test
+14:56 The verdict
+15:27 Weighing the case
+17:03 Afterwards
 
 SOURCES
 - Procès de Madame Lafarge : empoisonnement (Paris, Pagnerre, 1840), Wellcome Collection: https://wellcomecollection.org/works/yvk3wf9k
@@ -33,7 +44,8 @@ SOURCES
 - The Spectator, 12 and 19 September 1840, reports of the trial at Tulle: https://archive.spectator.co.uk/article/19th-september-1840/9/the-trial-of-madame-laffarge-at-tulle-on-the-charg
 
 IMAGES
-CREDITS
+- Wellcome Collection, public domain: Procès de Madame Lafarge (Paris, 1840), portrait and pages — https://wellcomecollection.org/works/yvk3wf9k ; Relation complète du 2e procès de Mme Lafarge (Tulle, 1840), portrait, Le Glandier engraving and pages — https://wellcomecollection.org/works/fq2qd9eg ; lithographs of Mathieu Orfila (incl. A. Maurin, 1833) and François-Vincent Raspail (and photograph by Mathieu-Deroche, 1862); Paris 1840 and École de Médecine lithographs; lecture at the École de Médecine (G. Doré); wood engraving after J. Leech (Punch).
+- Wellcome Collection, CC BY 4.0: "Interior of chemical laboratory in the 19th century" — https://wellcomecollection.org/works/d2jpyjhd
 Full image list with links: credits.md in the production files.
 The scoreboard of test results, the Marsh-test diagrams, schematic maps, timelines, quote, document and ANALYSIS cards are ours. Period images that do not show the actual people or places are labelled "period image". No image of Charles Lafarge is shown; none was found in the sources used.
 Music: original instrumental score.
