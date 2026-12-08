@@ -21,7 +21,7 @@ Scored with `.claude/skills/yt-script/hookscore.py` (ADDRESS 26 on all, low by d
 - 38 — In 1840 a glass tube the size of a finger decided a murder trial at Tulle, after four rounds of chemists had found nothing at all. (rejected: overstates, not all rounds were negative)
 - 36 — The test that convicted Marie Lafarge was so sensitive that her defenders said it could find arsenic almost anywhere. (rejected as opener; its substance is the analysis, beats 44-46)
 
-Words: see count at the end of the run. Beats: 58.
+Words: 3017 (narration, beats.json). Beats: 58.
 
 ---
 
@@ -55,7 +55,7 @@ Marie Cappelle was born in Paris on the fifteenth of January, eighteen sixteen, 
 
 **07** [ON SCREEN: Period engraving: the Banque de France, Paris (Commons; captioned). Card (ours): 'taken in by an aunt · uncle by marriage: secretary-general, Bank of France']
 
-At eighteen she was taken in by an aunt, whose husband was secretary-general of the Bank of France. She went to the best schools, among girls who would marry into great fortunes. By the accounts of her life, she was never allowed to forget that she was the poor relation.
+At eighteen she was taken in by an aunt, whose husband was secretary-general of the Bank of France. She went to the best schools, among girls who would marry into great fortunes. By the accounts of her life, she was never allowed to forget that she was the poor relation. Her schoolfriends married counts and viscounts. She watched them do it.
 
 **08** [ON SCREEN: Card (ours): 'dowry: 90,000 francs' · 'unmarried at 23' · 'a marriage broker']
 
@@ -67,7 +67,7 @@ The broker had a client. Charles Pouch-Lafarge was twenty-eight, the son of a ju
 
 **10** [ON SCREEN: Map (ours): France, Paris in the north, a line south to the Corrèze; Brive, Tulle, Uzerche and Le Glandier marked]
 
-There was one more thing about Charles Lafarge that matters to this story. The figures were what he claimed, not what he had. The foundry he had built at his father's estate had sunk him deep in debt, and a good marriage was, by every account, his way out.
+There was one more thing about Charles Lafarge that matters to this story. The figures were what he claimed, not what he had. The foundry he had built at his father's estate had sunk him deep in debt, and a good marriage was, by every account, his way out. He came to Paris with letters of recommendation from his parish priest and his local deputy. On paper, he was exactly the husband a careful family might choose.
 
 **11** [ON SCREEN: Period engraving: the Paris Opéra interior, about 1839 (Commons; captioned 'period image'). Card (ours): 'met at the opera · engaged four days later · married 10 August 1839']
 
@@ -79,7 +79,7 @@ Le Glandier was a former Carthusian monastery, ruined since the Revolution. The 
 
 **13** [ON SCREEN: Card (ours): 'December 1839' · two wills, side by side: 'hers: everything to him' · 'his: everything to her' · then a third appears: 'his second will: Le Glandier to his mother']
 
-He refused, but promised to leave her alone until his affairs were mended, and the weeks that followed were calmer. In December, before Charles left for Paris to raise money, they made wills in each other's favour. Without telling her, he then made another, leaving the estate to his mother. Hold on to that.
+He refused, but promised to leave her alone until his affairs were mended, and the weeks that followed were calmer. In December, before Charles left for Paris to raise money, they made wills in each other's favour. Without telling her, he then made another, leaving the estate to his mother. So the will she believed in left her everything, and the will that counted left her nothing. Hold on to that. The prosecution would call her will a motive. Her defenders would point out that it was worthless.
 
 ## ACT 2 — THE ILLNESS
 
@@ -109,7 +109,7 @@ The doctor, by the usual account, put the flakes down to plaster from the ceilin
 
 **20** [ON SCREEN: Timeline card (ours): '12 January · family told' · '13 January · third doctor suspects poison' · '14 January 1840 · Charles Lafarge dies']
 
-On the twelfth of January the family were told. His mother begged him to take nothing more from his wife's hands. A third doctor, called on the thirteenth, suspected poison. Charles Lafarge died on the fourteenth of January, eighteen forty. He was twenty-eight.
+On the twelfth of January the family were told. His mother begged him to take nothing more from his wife's hands. A third doctor, called on the thirteenth, suspected poison. Charles Lafarge died on the fourteenth of January, eighteen forty. He was twenty-eight. He had been married for five months.
 
 **21** [ON SCREEN: Archive portrait: Marie Lafarge in mourning (lithograph, Commons; captioned). Card (ours): 'the will · superseded']
 
@@ -131,7 +131,7 @@ The local doctors had kept Charles Lafarge's stomach and tested it by the older 
 
 **25** [ON SCREEN: Period engraving: the town of Tulle, Corrèze (Commons; captioned). Card (ours): 'Marie Lafarge · arrested · Brive']
 
-Marie Lafarge was arrested and held at Brive. Her defence would be led by Paillet, one of the best-known advocates of Paris, with a young lawyer named Charles Lachaud beside him. Then the newspapers found something else.
+Marie Lafarge was arrested and held at Brive. Her defence would be led by Paillet, one of the best-known advocates of Paris, with a young lawyer named Charles Lachaud beside him. The Paris papers had already sent their correspondents south. Then the newspapers found something else.
 
 **26** [ON SCREEN: Card (ours): 'Marie de Nicolaï, Vicomtesse de Léautaud' · 'diamonds missing'. Period engraving of a diamond necklace (captioned 'period image')]
 
@@ -149,7 +149,7 @@ The trial opened at the assize court of Tulle on the third of September, eightee
 
 **29** [ON SCREEN: Archive portrait: Mathieu Orfila (lithograph, Commons; captioned). Card (ours): 'dean of the Paris Faculty of Medicine · the authority on poisons']
 
-The case would rest on chemistry, and in France chemistry of poisons meant one man: Mathieu Orfila, dean of the medical faculty in Paris, whose books on poisons were the standard texts of the age. By coincidence, Paillet, Marie's own counsel, was also his lawyer.
+The case would rest on chemistry, and in France chemistry of poisons meant one man: Mathieu Orfila, dean of the medical faculty in Paris, whose books on poisons were the standard texts of the age. Born on the island of Minorca in seventeen eighty-seven, he had made the detection of poison his life's work, and had argued from the start that a poison does not stay in the stomach, but passes into the organs of the body. By coincidence, Paillet, Marie's own counsel, was also his lawyer.
 
 **30** [ON SCREEN: Quote card (ours): 'conducted so ignorantly that they meant nothing' · attribution: 'Orfila's opinion on the Brive tests, as reported']
 
@@ -167,7 +167,7 @@ The prosecutor had read Orfila's work, which taught that arsenic passes from the
 
 **33** [ON SCREEN: Diagram (ours), step one: a flask with zinc and acid, the sample poured in, bubbles rising. Labels: 'sample', 'zinc', 'sulphuric acid']
 
-To understand what happened next, it helps to see the machine. In eighteen thirty-six, a chemist at the Royal Arsenal in Woolwich, James Marsh, had built a test after watching an arsenic case collapse, because the evidence of an older method had faded before the jury could see it.
+To understand what happened next, it helps to see the machine. In eighteen thirty-six, a chemist at the Royal Arsenal in Woolwich, James Marsh, had built a test after watching an arsenic case collapse. In eighteen thirty-two he had found arsenic in the coffee of a poisoned old man, but the yellow deposit of the older method had spoiled before the jury could see it, and the accused grandson was acquitted. He later admitted the crime. Marsh wanted a result that would last.
 
 **34** [ON SCREEN: Diagram (ours), step two: gas rising into a narrow glass tube; label 'arsine gas'; a flame under the tube]
 
@@ -189,7 +189,7 @@ The prosecutor had one thing left: the cups Anna Brun had put aside. The defence
 
 **38** [ON SCREEN: Card (ours): 'body: NONE · food: ARSENIC' · a question mark between them]
 
-So the court had a contradiction. Poison in the food, none in the man. The prosecution now asked for the one witness the defence itself had wanted: Orfila. The defence could hardly object. By the accounts, they were confident that he would clear her.
+So the court had a contradiction. Poison in the food, none in the man. The prosecution now asked for the one witness the defence itself had wanted: Orfila. The defence could hardly object. By the accounts, they were confident that he would clear her. Orfila had already said the Brive tests were worthless. Surely, they reasoned, his tests would find nothing either.
 
 **39** [ON SCREEN: Archive portrait: Orfila (a second, different lithograph or engraving, Commons; captioned). Card (ours): 'from Paris to Tulle · September 1840']
 
@@ -223,7 +223,7 @@ The historian of science José Ramón Bertomeu-Sánchez has argued that this was
 
 **46** [ON SCREEN: Archive portrait: François-Vincent Raspail (lithograph, Commons; captioned). Card (ours): 'arrived four hours after the verdict']
 
-The defence sent for the one chemist in France who would challenge him: François-Vincent Raspail, a chemist, a radical, and Orfila's open enemy, who had already crossed him in an earlier case. Later retellings give Raspail a jibe that Orfila could find arsenic anywhere, even in the chair of the court's president. The wording cannot be confirmed. What is certain is that he arrived about four hours too late.
+The defence sent for the one chemist in France who would challenge him: François-Vincent Raspail, a chemist, a radical, and Orfila's open enemy, who had already crossed him in an earlier case. Raspail had been imprisoned for his republican politics, and distrusted the medical establishment Orfila stood for. Where Orfila saw a triumph of method, Raspail saw a test that could make poison out of almost nothing. Later retellings give Raspail a jibe that Orfila could find arsenic anywhere, even in the chair of the court's president. The wording cannot be confirmed. What is certain is that he arrived about four hours too late. The jury had already given its verdict. His evidence was never heard in court, and the argument he meant to make was carried on instead in print, for years.
 
 ## THE VERDICT
 
@@ -251,17 +251,17 @@ Our reading is this. The chemistry did not convict her on its own; it closed a g
 
 **52** [ON SCREEN: Card (ours), two columns: 'the verdict stands' · 'doubters: George Sand · Raspail · later writers'. Archive portrait: George Sand (Commons; captioned)]
 
-Historians and writers still divide over her. The verdict was never overturned. But George Sand wrote to Eugène Delacroix criticising the case, Raspail published pamphlets against Orfila and for her release, and later writers have argued she was convicted on science that was not yet settled. Others find the case against her strong even without Orfila. The file holds both.
+Historians and writers still divide over her. The verdict was never overturned. But George Sand wrote to Eugène Delacroix criticising the case, Raspail published pamphlets against Orfila and for her release, and later writers have argued she was convicted on science that was not yet settled. Others find the case against her strong even without Orfila. The file holds both. In France, the quarrel over her divided families and salons so sharply that it is often compared to the Dreyfus affair half a century later.
 
 ## LEGACY
 
 **53** [ON SCREEN: Card (ours): 'commuted · Louis-Philippe · life imprisonment, without hard labour' · map (ours): Montpellier marked]
 
-King Louis-Philippe commuted her sentence to imprisonment for life without hard labour. She was held at Montpellier, and there she wrote her memoirs, which were published in eighteen forty-one, and read across Europe.
+King Louis-Philippe commuted her sentence to imprisonment for life without hard labour. She was held at Montpellier, and there she wrote her memoirs, which were published in eighteen forty-one, and read across Europe. In them she told her own story of the marriage, the house and the trial, and she did not confess.
 
 **54** [ON SCREEN: Period engraving: a public lecture hall in Paris (Commons; captioned 'period image'). Card (ours): 'the Marsh test · in lecture halls, salons, on the stage']
 
-The test became famous with her. Orfila gave crowded public lectures to defend his work. By the accounts, the Marsh test was performed in fashionable salons, and in plays that restaged the Lafarge case.
+The test became famous with her. Orfila gave crowded public lectures to defend his work. By the accounts, the Marsh test was performed in fashionable salons, and in plays that restaged the Lafarge case. Some historians have suggested that poisoners grew more cautious once a jar of zinc and acid could find what they had hidden. That is a claim that is hard to measure, and the file leaves it there.
 
 **55** [ON SCREEN: Timeline (ours): 1836 Marsh's test → 1840 Tulle → 1841 Academy report on 'normal arsenic' → later: expert evidence disputes in court]
 
