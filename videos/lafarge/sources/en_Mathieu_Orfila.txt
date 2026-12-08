@@ -1,0 +1,78 @@
+{{Short description|Spanish toxicologist and chemist (1787–1853)}}
+{{Infobox scientist
+| name              = Mathieu Orfila
+| image             = Mathieu Joseph Bonaventure Orfila.jpg
+| image_size        = 260px
+| caption           = 
+| birth_date        = 24 April 1787
+| birth_place       = [[Mahón]], [[Menorca]],<br/>[[Kingdom of Spain]]
+| death_date        = 12 March 1853 (aged 65)
+| death_place       = [[Paris]], [[Île-de-France]],<br/>[[Second French Empire|French Empire]]
+| residence         = 
+| citizenship       = [[Spain|Spanish]]
+| field             = [[Toxicology]] and [[chemistry]]
+| workplaces        = 
+| education         = [[University of Valencia]]<br/>[[University of Barcelona]]
+| doctoral_advisor  = 
+| doctoral_students = 
+| known_for         = Founded [[toxicology]]
+| author_abbrev_bot = 
+| author_abbrev_zoo = 
+| awards            = 
+| religion          = 
+| footnotes         = 
+| signature         = 
+}}
+'''Mathieu Joseph Bonaventure Orfila''' ([[Catalan language|Catalan]]: ''Mateu Josep Bonaventura Orfila i Rotger'') (24 April 1787 &ndash; 12 March 1853) was a Spanish born French [[toxicologist]] and [[chemist]], regarded as father of modern [[toxicology]].<ref name="auto">{{Cite web|url=https://www.nlm.nih.gov/exhibition/visibleproofs/galleries/biographies/orfila.html|title=Visible Proofs: Forensic Views of the Body: Galleries: Biographies: Mathieu Joseph Bonaventure Orfila (1787–1853)|website=www.nlm.nih.gov}}</ref>
+
+== Birth ==
+Orfila was born in [[Minorca]] and went on to study medicine in [[Valencia]], [[Barcelona]], and finally [[Paris]].<ref name="auto"/> Orfila was appointed as the royal physician to [[Louis XVIII]] in 1816.<ref name="auto"/> Orfila became a professor of chemistry at the Athénée of Paris in 1817.<ref name="auto"/> In 1819 he received French citizenship, having been born a Spanish subject.<ref name="auto"/> In 1830 he was appointed as the dean of the faculty of medicine, and later removed in 1848 during the revolution.<ref name="auto"/> In 1851 he became the president of the Academy of Medicine.<ref name="auto"/>
+
+== Role in forensic toxicology ==
+If there is reason to believe that a murder or attempted murder may have been committed using poison, a [[forensic]] toxicologist pharmaceutical is often engaged to examine pieces of evidence such as corpses and food items for poison content. In Orfila's time the primary type of poison in use was [[arsenic]], but there were not any reliable ways of testing for its presence. Orfila created new techniques, refined existing techniques and described them in his first treatise, ''Traité des poisons'' (1813), greatly enhancing their accuracy.
+
+Orfila's most notable contribution to the field of toxicology was his concept that poisons, when ingested, will be absorbed into the body and harm us through targeting specific organs, meaning there will be a build up of these toxins in those tissues.<ref name=":02">{{Cite journal |last1=Myers |first1=Richard O. |title=2—Mathieu Joseph Bonaventure Orfila (1787–1853) |journal=Medicine, Science and the Law |date=1961 |volume=1 |issue=2 |pages=179–185 |doi=10.1177/002580246100100209}}</ref> Orfila was able to prove he was capable of recovering arsenic from livers, spleens, hearts and certain muscle tissues.<ref name=":02" /> Orfila was capable of this by a 1836 new toxicological test, the [[Marsh test]]. This test was capable of detecting and quantifying arsenic concentration.<ref name=":1">{{Cite journal |last1=Michaleas |first1=Spyros N. |last2=Veskoukis |first2=Aristidis S. |last3=Samonis |first3=George |last4=Pantos |first4=Constantinos |last5=Androutsos |first5=Georges |last6=Karamanou |first6=Marianna |date=2022 |title=Mathieu Joseph Bonaventure Orfila (1787-1853): The Founder of Modern Toxicology |journal=Maedica |volume=17 |issue=2 |pages=532–537 |doi=10.26574/maedica.2022.17.2.532 |doi-broken-date=9 October 2026 |issn=1841-9038 |pmc=9375880 |pmid=36032611}}</ref> Orfila took the method of the Marsh test and applied it to human tissues and thus to forensic toxicology.<ref name=":1" /> Orfila modified the Marsh test by changing the apparatus to be compatible with higher volumes of liquids. This allowed blood tests to be run since higher volumes were needed to acquire a sufficient amount of arsenic. Orfila utilized this modified test in many criminal cases, including the Lafarge and Mercier trials.<ref name=":1" />
+
+In 1840, [[Marie Lafarge]] was tried for the murder of her husband. Although she had had access to arsenic, and arsenic had been found in the victim's food, none could be found in the corpse. Orfila was asked by the court to investigate. He discovered that the test used, the [[Marsh test]], had been performed incorrectly, and that there ''was'' in fact arsenic in the body; LaFarge was subsequently found guilty.
+
+Orfila began the growth of forensic toxicology by bringing to the public eye.<ref name=":1" /> At the time, the French courts wanted expert reports to have zero presence of uncertainty or doubt. This made certain evidence less accepted in court due to jurors having to accept the experts' word on their tests.<ref name=":0">{{Cite journal |doi=10.1179/0002698014Z.00000000051|title=Classrooms, salons, academies, and courts: Mateu Orfila (1787-1853) and nineteenth-century French toxicology|date=2014|last=Sanchez|first=Jose Ramon Bertomeu |journal=Ambix |volume=61 |issue=2 |pages=162–186 |pmid=24964500 }}</ref> Since the marsh test separated arsenic from tissue and made a black metallic deposit it was clear evidence of its presence. Orfila used this to show jurors the evidence before their very eyes. This made him a great expert witness and made forensic toxicology a strong field of expert evidence.<ref name=":1" />
+
+== Reception of Orfila and his research ==
+Orfila was a vast researcher of posions, writing textbooks about iodine, potassium nitrate and many more toxic substances.<ref name=":02" /> He studied the effects, potential antidotes and detection tests of these toxins through his more novel method of research; experimentation on dogs.<ref name=":02" /><ref name=":1" /> This method of animal testing was common at the time for medical and poison testing, however Orfila's use of dogs was scrutinized by many colleagues.<ref>{{Cite journal |last=Sanchez |first=Jose Ramon Bertomeu |date=2005 |title=Mateu Orfila i Rotger (1787-1853): Science, medicine and crime in the nineteenth century. |url=https://www.raco.cat/index.php/Contributions/article/download/157739/209630 |journal=Contributions to Science |volume=2 |issue=4 |pages=565–577 |via=raco.cat}}</ref>
+==References==
+{{reflist}}
+
+;General
+{{refbegin}}
+*{{cite book
+ |author      = J. R. Bertomeu-Sánchez, A. Nieto-Galan
+ |title       = Chemistry, medicine and crime: Mateu J B Orfila (1787–1853) and his times
+ |publisher   = Science History Publications
+ |year        = 2006
+ |location    = Sagamore Beach, MA
+ |pages       = 311
+ |url         = http://www.shpusa.com/books/chapters/Orfila.pdf
+ |isbn        = 0-88135-275-6
+ |url-status  = dead
+ |archiveurl  = https://web.archive.org/web/20060720170552/http://www.shpusa.com/books/chapters/Orfila.pdf
+ |archivedate = 2006-07-20
+}}
+{{refend}}
+
+== External links ==
+* [https://web.archive.org/web/20050217035249/http://www.crimelibrary.com/criminal_mind/forensics/toxicology/3.html Forensic Toxicology, how it solves cases and the major cases it solved]
+* [https://web.archive.org/web/20050325025757/http://www.bium.univ-paris5.fr/histmed/medica/orfila.htm Bibliothèque Interuniversitaire de Médecine de Paris]: Books, biography and studies on Orfila
+* {{EB1911|wstitle=Orfila, Mathieu Joseph Bonaventure}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Orfila, Matthieu Joseph Bonaventure}}
+<!--Categories-->
+[[Category:1787 births]]
+[[Category:1853 deaths]]
+[[Category:People from Mahón]]
+[[Category:19th-century French chemists]]
+[[Category:19th-century Spanish chemists]]
+[[Category:Knights of the Legion of Honour]]
+[[Category:Burials at Montparnasse Cemetery]]
+[[Category:Spanish emigrants to France]]
