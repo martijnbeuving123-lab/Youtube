@@ -94,4 +94,5 @@ lines_card("c54_salons.png", "AFTER TULLE · THE MARSH TEST", ["in lecture halls
 timeline("c55_time.png", "THE TEST AND THE COURTS", [("1836", "Marsh's test"), ("1840", "Tulle"), ("1841", "'normal arsenic' dismissed"), ("after", "experts disputed in court")], hi=1)
 big("c56_end.png", "1852", [("released in June", INK), ("died 7 November · aged 36", ACCENT)], "Ussat-les-Bains, in the Pyrenees")
 scoreboard("s58.png", [0, 1, 2, 3, 4], foot="two answers · one test · one verdict")
+contested("c18_powder.png", "A white powder", "Anna Brun's account · Marie said: orange-blossom sugar", "as reported")
 print("done")
