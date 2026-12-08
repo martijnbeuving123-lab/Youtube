@@ -130,8 +130,8 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-07 | Alfred Rouse Short | P3: **question** hook (odd day) | question vs statement, under H7 | views at 48 h (10 Dec 12:00) vs Road Hill statement 4 and Webster question | pending |
 | 2026-11-30 (judged 8 Dec, ~8 d) | MGtmCx-sAgs Pearcey | P2 outlier-sourced case | outlier case pulls more first-week views | views at 7 d vs the week's other long videos | **3 views** vs Cream 0, Chapman 2, Müller 0, Road Hill 1, Webster 1 (week median 1): best of the week, but a 2-view margin on n=6 is noise. Weakly supports P2; not a Rule. |
 | 2026-12-05/06 (interim 8 Dec) | aZ_zumZ_TUY Kate Webster Short | P3 question | question vs statement | 48 h (9 Dec 12:00) | interim: 1 view at ~22 h vs Road Hill statement 2 at ~22 h. Judge 9 Dec. |
-| 2026-12-08 | Marie Lafarge (long) | **title formula** from competitor outliers: "Marie Lafarge: France's Most Famous Poisoning Trial (1840)" vs the house "[Name]: The [specific thing] (year)"; thumbnail style unchanged (two real portraits, "THEY FOUND NOTHING. / HE FOUND ARSENIC.") | the outlier formula ([Name]: [Place]'s Most [judgement]) earns more views than our specific-hook titles | views at 48 h and 7 d vs the long-video median at the same age (1); CTR if the owner reads it in Studio | pending (48 h = 10 Dec 19:00) |
-| 2026-12-08 | Marie Lafarge Short | P3: **statement** (even day), contrast: "Nobody Could Find the Arsenic in Him. Then One Man From Paris Did." (hookscore 43, best of 10) | statement vs question, under H7 | views at 48 h (11 Dec 12:00) | pending |
+| 2026-12-08 | 2py0SLqWxNk Marie Lafarge (long) | **title formula** from competitor outliers: "Marie Lafarge: France's Most Famous Poisoning Trial (1840)" vs the house "[Name]: The [specific thing] (year)"; thumbnail style unchanged (two real portraits, "THEY FOUND NOTHING. / HE FOUND ARSENIC.") | the outlier formula ([Name]: [Place]'s Most [judgement]) earns more views than our specific-hook titles | views at 48 h and 7 d vs the long-video median at the same age (1); CTR if the owner reads it in Studio | pending (48 h = 10 Dec 19:00) |
+| 2026-12-08 | 5WqciwD_eRs Marie Lafarge Short | P3: **statement** (even day), contrast: "Nobody Could Find the Arsenic in Him. Then One Man From Paris Did." (hookscore 43, best of 10) | statement vs question, under H7 | views at 48 h (11 Dec 12:00) | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
@@ -278,6 +278,12 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   du 2e procès*), with the accused's portraits and the house engraving: search `--books "<surname>"` first.
 - Time 8 Dec: 09:48 start → L1 ~09:55 → case ~10:00 → script subagent (6 min) + images + cards in parallel → voiceover 18.4 min →
   render started (session clock again unreliable; see P28).
+
+- P33 (8 Dec): publish went through first time again (long 51f850a2 → 2py0SLqWxNk, Short f680f62e → 5WqciwD_eRs), second unattended day
+  in a row (P29). One read-back call (vidiq_user_videos, 5 cr) confirmed both: long scheduledPublishAt 18:00Z, Short 9 Dec 11:00Z. Two
+  small traps today: `out/` did not exist at repo root, so short.py died with a BrokenPipe (mkdir -p out first); a `rm -f $S/*` with a shell
+  variable is blocked by the safety check — write into a fresh folder instead of cleaning one. vidIQ credits today: 10 (analytics 5 +
+  read-back 5).
 
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
