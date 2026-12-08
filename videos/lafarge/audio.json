@@ -1,4 +1,16 @@
 {
+ "voice": "Kokoro bm_george (speed 0.95)",
+ "parts": [
+  {
+   "file": "vo.wav",
+   "beats": "03-22",
+   "starts": [
+    0.0,
+    13.534
+   ],
+   "end": 32.678667
+  }
+ ],
  "music": {
   "file": "music.wav",
   "source": "tools/music.py key E seed 8 (generated)"
