@@ -269,7 +269,7 @@ What began at Tulle has a long life. A test that could find almost nothing, read
 
 **56** [ON SCREEN: Map (ours): Ussat-les-Bains, Ariège, marked. Card (ours): 'released June 1852 · died 7 November 1852']
 
-In June, eighteen fifty-two, ill with tuberculosis, Marie Lafarge was released by order of Napoleon the Third. She went to the spa of Ussat, in the Pyrenees, and died there on the seventh of November that year, aged thirty-six. To the end, she said she was innocent.
+In June, eighteen fifty-two, ill with tuberculosis, Marie Lafarge was released by order of Louis-Napoleon Bonaparte, then President of France. She went to the spa of Ussat, in the Pyrenees, and died there on the seventh of November that year, aged thirty-six. To the end, she said she was innocent.
 
 **57** [ON SCREEN: Archive engraving or photograph: Le Glandier today or in the nineteenth century (Commons; captioned). Slow pull-out]
 

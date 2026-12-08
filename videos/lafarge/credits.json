@@ -89,5 +89,40 @@
   "license": "Public domain",
   "artist": "John Leech",
   "credit": "Wellcome Collection"
+ },
+ "paris1840": {
+  "title": "The funeral cort\u00e8ge of the remains of Napoleon Bonaparte in Paris in 1840. Lithograph by J. Arnout after V.J. Adam.",
+  "page": "https://wellcomecollection.org/works/pq4bmh2k/images?id=cce733f4",
+  "license": "Public domain",
+  "artist": "Victor Adam, Jean-Baptiste Arnout",
+  "credit": "Wellcome Collection"
+ },
+ "ecole_medecine": {
+  "title": "\u00c9cole de M\u00e9decine, Paris. Lithograph.",
+  "page": "https://wellcomecollection.org/works/ak2rsxx2/images?id=khgjxpp4",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "amphitheatre": {
+  "title": "School of Medicine, Paris: interior view showing doctors attending a lecture in the amphitheatre. Coloured lithograph by G. Dor\u00e9.",
+  "page": "https://wellcomecollection.org/works/sbpguhp3/images?id=ftbmafkq",
+  "license": "Public domain",
+  "artist": "Gustave Dor\u00e9",
+  "credit": "Wellcome Collection"
+ },
+ "lab": {
+  "title": "Interior of chemical laboratory in the 19th century",
+  "page": "https://wellcomecollection.org/works/d2jpyjhd/images?id=snvkx5s5",
+  "license": "CC BY 4.0",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "academie": {
+  "title": "The Acad\u00e9mie des Sciences et des Beaux Arts, Paris: showing various methods of study and teaching with a lettered key. Line engraving.",
+  "page": "https://wellcomecollection.org/works/s39587cv/images?id=dudpbsdr",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
  }
 }

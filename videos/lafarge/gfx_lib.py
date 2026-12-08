@@ -18,7 +18,7 @@ os.makedirs(OUT, exist_ok=True)
 P = lambda n: os.path.join(OUT, n)
 MONO, MONO_B, SERIF, SERIF_B, SERIF_I = C.MONO, C.MONO_B, C.SERIF, C.SERIF_B, C.SERIF_I
 CREAM = (226, 214, 184)
-SRC = "Sources: Trial of Alfred Arthur Rouse (Notable British Trials, 1931); Wikipedia; University of Leicester 2014"
+SRC = "Sources: Procès de Madame Lafarge (Paris, 1840); Relation complète du 2e procès (Tulle, 1840); Wikipedia; Bertomeu-Sánchez"
 
 
 TYPE = font(MONO, 44)

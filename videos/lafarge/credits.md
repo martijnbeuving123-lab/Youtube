@@ -1,12 +1,17 @@
 # Image credits
 
+- **academie**: The Académie des Sciences et des Beaux Arts, Paris: showing various methods of study and teaching with a lettered key. Line engraving.. Wellcome Collection. Public domain. https://wellcomecollection.org/works/s39587cv/images?id=dudpbsdr
+- **amphitheatre**: School of Medicine, Paris: interior view showing doctors attending a lecture in the amphitheatre. Coloured lithograph by G. Doré. — Gustave Doré. Wellcome Collection. Public domain. https://wellcomecollection.org/works/sbpguhp3/images?id=ftbmafkq
 - **chemist_arsenic**: An unscrupulous chemist selling a child arsenic and laudanum. Wood engraving after J. Leech. — John Leech. Wellcome Collection. Public domain. https://wellcomecollection.org/works/hcw9dhst/images?id=ehpe5uvn
 - **cour_assises**: Proc de Madame Lafarge : empoisonnement. (1840), p. 12 — Francis A. Countway Library of Medicine. Wellcome Collection. Public domain. https://wellcomecollection.org/works/yvk3wf9k/items?canvas=24
+- **ecole_medecine**: École de Médecine, Paris. Lithograph.. Wellcome Collection. Public domain. https://wellcomecollection.org/works/ak2rsxx2/images?id=khgjxpp4
 - **glandier**: Relation complète du 2e procès de Mme Lafarge. Accusation d'empoisonnement / [P. Detournelle]. (1840), p. image 7 — Detournelle, P., Lafarge, Mme.. Wellcome Collection. Public domain. https://wellcomecollection.org/works/fq2qd9eg/items?canvas=7
+- **lab**: Interior of chemical laboratory in the 19th century. Wellcome Collection. CC BY 4.0. https://wellcomecollection.org/works/d2jpyjhd/images?id=snvkx5s5
 - **marie_portrait**: Relation complète du 2e procès de Mme Lafarge. Accusation d'empoisonnement / [P. Detournelle]. (1840), p. image 6 — Detournelle, P., Lafarge, Mme.. Wellcome Collection. Public domain. https://wellcomecollection.org/works/fq2qd9eg/items?canvas=6
 - **marie_seated**: Proc de Madame Lafarge : empoisonnement. (1840), p. image 14 — Francis A. Countway Library of Medicine. Wellcome Collection. Public domain. https://wellcomecollection.org/works/yvk3wf9k/items?canvas=14
 - **orfila**: Pierre Matthieu Joseph Bonaventure Orfila. Lithograph. (1800-1899). Wellcome Collection. Public domain. https://wellcomecollection.org/works/q8ykcqvd/images?id=hfdhqy54
 - **orfila2**: Pierre Matthieu Joseph Bonaventure Orfila. Lithograph by A. Maurin, 1833. (1833) — Antoine Maurin. Wellcome Collection. Public domain. https://wellcomecollection.org/works/qst9agc8/images?id=c2ubywgy
+- **paris1840**: The funeral cortège of the remains of Napoleon Bonaparte in Paris in 1840. Lithograph by J. Arnout after V.J. Adam. — Victor Adam, Jean-Baptiste Arnout. Wellcome Collection. Public domain. https://wellcomecollection.org/works/pq4bmh2k/images?id=cce733f4
 - **proces_cover**: Proc de Madame Lafarge : empoisonnement. (1840), p. image 9 — Francis A. Countway Library of Medicine. Wellcome Collection. Public domain. https://wellcomecollection.org/works/yvk3wf9k/items?canvas=9
 - **proces_title**: Proc de Madame Lafarge : empoisonnement. (1840), p. image 15 — Francis A. Countway Library of Medicine. Wellcome Collection. Public domain. https://wellcomecollection.org/works/yvk3wf9k/items?canvas=15
 - **raspail**: François Vincent Raspail. Lithograph.. Wellcome Collection. Public domain. https://wellcomecollection.org/works/paatr3ju/images?id=a4beuyxz
