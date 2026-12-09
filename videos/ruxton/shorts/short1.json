@@ -1,0 +1,21 @@
+{
+ "video": "videos/ruxton/out/ruxton.mp4",
+ "captions": "deliveries/ruxton/captions.srt",
+ "start": 39.0,
+ "end": 80.3,
+ "hook": ["TWO WOMEN UNDER", "A BRIDGE. NO NAMES."],
+ "hook_red": ["HOW DO YOU PROVE", "WHO THEY WERE?"],
+ "end_card": ["WHO", "WERE", "THEY?"],
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "end_at": 37.5,
+ "shots": [
+  {"t0": 0, "t1": 9.5, "src": "videos/ruxton/assets/img/bridge.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.12], "center": [0.45, 0.5], "to": [0.5, 0.55]},
+  {"t0": 9.5, "t1": 15.0, "src": "videos/ruxton/assets/img/isabella.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.08], "center": [0.5, 0.35]},
+  {"t0": 15.0, "t1": 20.0, "src": "videos/ruxton/assets/img/mary.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.08], "center": [0.5, 0.35]},
+  {"t0": 20.0, "t1": 24.5, "src": "frame:62", "mode": "card", "box": [5, 8, 90, 85], "zoom": [1.0, 1.06]},
+  {"t0": 24.5, "t1": 28.5, "src": "videos/ruxton/assets/img/blowfly.jpg", "mode": "wide", "zoom": [1.2, 1.35], "pan": [0.3, 0.6]},
+  {"t0": 28.5, "t1": 32.5, "src": "videos/ruxton/assets/img/prints_thumb.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.3]},
+  {"t0": 32.5, "t1": 37.5, "src": "videos/ruxton/assets/img/super_a.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.08], "center": [0.5, 0.4]}
+ ],
+ "_note": "Short 1 (9 Dec). Hook form: question (experiment P3, odd day; H9 identity question like the Rouse Short). hookscore.py 42, best of 8 (all 40-42). Narration: beats 03-04 (the search, 'nobody could ever say who these people had been', what was left, 'Hold on to that')."
+}
