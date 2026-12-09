@@ -153,8 +153,8 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-08 (judged 9 Dec) | 2py0SLqWxNk Lafarge title formula | — | — | 48 h | **Void**: the live title was rewritten by the owner to "They Found No Poison… Until One Scientist Changed Everything." (H10). |
 | 2026-12-07 (judged 9 Dec, ~22 h) | dqu2nCCAfno Rouse Short | P3 question | question vs statement | 48 h (10 Dec) | interim **616 views at ~22 h** — best Short on the channel by 8x. Supports H9. Final at 48 h tomorrow. |
 | 2026-12-05/06 (judged 9 Dec, ~46 h) | aZ_zumZ_TUY Kate Webster Short | P3 question | question vs statement | 48 h | **125 views at ~46 h** vs Road Hill statement 4 at 48 h. Question side wins (n=2 since 7 Dec). |
-| 2026-12-09 | Buck Ruxton (long; draft 96001dc4, not yet published) | cold open = the Short's identity question, spoken in the first line ("Two bodies in a Scottish ravine. No faces, no fingerprints. Who were they?") vs our usual scene-setting cold open | an open identity question in the first 10 s holds viewers longer (H6: long videos lose everyone in the first minute) | average view duration / % viewed at 48 h and 7 d vs the long-video median (vidIQ by video) | pending |
-| 2026-12-09 | Buck Ruxton Short | P3 **question** (odd day), H9 form: identity question with an answer that took a new technique | identity question breaks out (H9) | views at 48 h (11 Dec 12:00) vs Rouse 616 / Webster 125 / Lafarge statement | pending |
+| 2026-12-09 | eXV8a98V9Ks Buck Ruxton (long) | cold open = the Short's identity question, spoken in the first line ("Two bodies in a Scottish ravine. No faces, no fingerprints. Who were they?") vs our usual scene-setting cold open | an open identity question in the first 10 s holds viewers longer (H6: long videos lose everyone in the first minute) | average view duration / % viewed at 48 h and 7 d vs the long-video median (vidIQ by video) | pending |
+| 2026-12-09 | SrIi4hR6_7w Buck Ruxton Short | P3 **question** (odd day), H9 form: identity question with an answer that took a new technique | identity question breaks out (H9) | views at 48 h (11 Dec 12:00) vs Rouse 616 / Webster 125 / Lafarge statement | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
@@ -321,7 +321,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   render was needed today.
 - P38 (9 Dec): **fifth refusal** of `vidiq_social_post_publish` (P16, P21, P24, P25; ~10:58, Ruxton draft 96001dc4, private + publishAt
   18:00Z), after two unattended days that went through (P29, P33). Not retried, not worked around; owner notified at once. Short draft
-  03aa737c made but not published. Remember P21/P26 on retry: re-read the draft (draft_get) and re-set publishAt if it was cleared.
+  03aa737c made but not published. ~11:05 the owner asked in the session to retry: draft_get showed publishAt cleared on **both** drafts
+  (also the Short, which had never been published — the clearing is not caused by the refusal alone). Re-set with draft_update, published,
+  both read back (long eXV8a98V9Ks 18:00Z, Short SrIi4hR6_7w 10 Dec 11:00Z). vidIQ credits today: 10 (analytics 5 + read-back 5).
 - Time 9 Dec: 09:47 start → L1/L2 ~09:55 → case ~10:00 → script subagent (7 min) + images/thumbnail/cards in parallel → voiceover 19.5 min →
   render 15 min → caption fix re-render (session clock: the container clock runs ~1 h behind Amsterdam; use `TZ=Europe/Amsterdam date`).
 
