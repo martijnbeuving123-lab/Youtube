@@ -316,6 +316,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   (bwb_C0-BRJ-522) is a proper greyscale scan — prefer such scans when choosing between cases.
 - P36 (9 Dec): the owner rewrote all live long-video titles and thumbnails in a colourful AI-painted style (H10/P19). Our runbook still forbids
   AI faces, so today's thumbnail stays real-archive poster style and will look different in the row. Raised again in the report.
+- P37 (9 Dec): two NBT plates (the bridge, the tracings) are printed sideways in the book; the first render showed them rotated 90°. Fix: when
+  cropping plates from a contact sheet, check the caption direction (vertical caption = rotated plate) and rotate before use; a third
+  render was needed today.
 - Time 9 Dec: 09:47 start → L1/L2 ~09:55 → case ~10:00 → script subagent (7 min) + images/thumbnail/cards in parallel → voiceover 19.5 min →
   render 15 min → caption fix re-render (session clock: the container clock runs ~1 h behind Amsterdam; use `TZ=Europe/Amsterdam date`).
 
