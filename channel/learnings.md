@@ -308,6 +308,17 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   variable is blocked by the safety check — write into a fresh folder instead of cleaning one. vidIQ credits today: 10 (analytics 5 +
   read-back 5).
 
+- P34 (9 Dec): image captions built from the full NBT citation (~150 characters) ran off the right edge of the frame; caught in the
+  frame QA and cost a second render (~15 min). Fix: keep `caption` under ~100 characters (short source form, e.g. "· Trial of Buck
+  Ruxton, NBT 1937"); the full citation lives in credits.md and the description.
+- P35 (9 Dec): the NBT 1937 Ruxton volume on IA (DLI scan) is bilevel like Rouse's (P28): portraits look like photocopies on a thumbnail.
+  A Gaussian blur (r≈2) before `thumbnail_poster.py` turns the dither back into grey and looks far better. The 1928 Mahon volume
+  (bwb_C0-BRJ-522) is a proper greyscale scan — prefer such scans when choosing between cases.
+- P36 (9 Dec): the owner rewrote all live long-video titles and thumbnails in a colourful AI-painted style (H10/P19). Our runbook still forbids
+  AI faces, so today's thumbnail stays real-archive poster style and will look different in the row. Raised again in the report.
+- Time 9 Dec: 09:47 start → L1/L2 ~09:55 → case ~10:00 → script subagent (7 min) + images/thumbnail/cards in parallel → voiceover 19.5 min →
+  render 15 min → caption fix re-render (session clock: the container clock runs ~1 h behind Amsterdam; use `TZ=Europe/Amsterdam date`).
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
