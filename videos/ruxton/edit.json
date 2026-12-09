@@ -1,0 +1,352 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "Two women, no names",
+  "06": "Dalton Square",
+  "15": "September 1935",
+  "20": "The Edinburgh team",
+  "24": "The newspaper",
+  "27": "The insects and the rain",
+  "32": "Naming Mary",
+  "38": "The photograph and the skull",
+  "42": "Weighing the overlay",
+  "44": "The trial at Manchester",
+  "50": "Verdict and the note",
+  "53": "What the science proved",
+  "56": "The two women"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/c01_open.png",
+   "motion": "still"
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/bridge.jpg",
+   "motion": "in",
+   "caption": "The bridge over Gardenholme Linn, Moffat\u2013Edinburgh road \u00b7 police photograph, 1935 \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive"
+  },
+  {
+   "id": "03",
+   "visual": "assets/cards/m03_moffat.png",
+   "motion": "still"
+  },
+  {
+   "id": "04",
+   "visual": "assets/cards/c04_left.png",
+   "motion": "in"
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/bridge.jpg",
+   "motion": "out",
+   "visual2": "assets/cards/t05_title.png"
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/lune_lancaster.jpg",
+   "motion": "left",
+   "caption": "Lune aqueduct, near Lancaster \u00b7 wood engraving by P. Skelton (period image) \u00b7 Wellcome Collection",
+   "visual2": "assets/img/house.jpg",
+   "caption2": "No. 2 Dalton Square, Lancaster \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive",
+   "pause_before": 1.4
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/ruxton.jpg",
+   "motion": "in",
+   "caption": "Dr Buck Ruxton (Keystone) \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive",
+   "visual2": "assets/cards/c07_born.png"
+  },
+  {
+   "id": "08",
+   "visual": "assets/cards/c08_name.png",
+   "motion": "in"
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/isabella.jpg",
+   "motion": "in",
+   "caption": "Isabella Ruxton \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive",
+   "visual2": "assets/cards/c09_isabella.png"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/c10_mary.png",
+   "motion": "in",
+   "visual2": "assets/img/mary.jpg",
+   "caption2": "Mary Jane Rogerson \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive"
+  },
+  {
+   "id": "11",
+   "visual": "assets/cards/c11_quote.png",
+   "motion": "in"
+  },
+  {
+   "id": "12",
+   "visual": "assets/cards/c12_quarrels.png",
+   "motion": "still"
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/c13_trip.png",
+   "motion": "in"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/c14_blackpool.png",
+   "motion": "in"
+  },
+  {
+   "id": "15",
+   "visual": "assets/cards/c15_night.png",
+   "motion": "still",
+   "pause_before": 1.4
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/c16_sunday.png",
+   "motion": "still"
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/staircase.jpg",
+   "motion": "out",
+   "caption": "View of the staircase, 2 Dalton Square \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive",
+   "visual2": "assets/cards/c17_decor.png"
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/m18_route.png",
+   "motion": "still"
+  },
+  {
+   "id": "19",
+   "visual": "assets/cards/c19_parents.png",
+   "motion": "in"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/c20_moffat.png",
+   "motion": "in",
+   "pause_before": 1.4
+  },
+  {
+   "id": "21",
+   "visual": "assets/cards/c21_team.png",
+   "motion": "still"
+  },
+  {
+   "id": "22",
+   "visual": "assets/cards/c22_bodies.png",
+   "motion": "still"
+  },
+  {
+   "id": "23",
+   "visual": "assets/cards/c23_aim.png",
+   "motion": "in"
+  },
+  {
+   "id": "24",
+   "visual": "assets/cards/c24_graphic.png",
+   "motion": "in"
+  },
+  {
+   "id": "25",
+   "visual": "assets/cards/m25_slip.png",
+   "motion": "still"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/c26_weigh.png",
+   "motion": "in"
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/blowfly.jpg",
+   "motion": "left",
+   "caption": "A blow fly \u00b7 drawing by A. J. E. Terzi (period image, not the Moffat specimens) \u00b7 Wellcome Collection",
+   "visual2": "assets/cards/c27_mearns.png"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/c28_cycle.png",
+   "motion": "still"
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/c29_rain.png",
+   "motion": "in"
+  },
+  {
+   "id": "30",
+   "visual": "assets/cards/c30_window.png",
+   "motion": "still"
+  },
+  {
+   "id": "31",
+   "visual": "assets/cards/c31_first.png",
+   "motion": "in"
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/c32_blouse.png",
+   "motion": "in",
+   "pause_before": 1.4
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/c33_rompers.png",
+   "motion": "in"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/c34_movements.png",
+   "motion": "in"
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/bathroom.jpg",
+   "motion": "in",
+   "caption": "Interior of the bathroom, 2 Dalton Square \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive",
+   "visual2": "assets/cards/c35_house.png"
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/prints_fingers.jpg",
+   "motion": "in",
+   "caption": "Fingerprint exhibit, Body No. 1 \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive",
+   "visual2": "assets/img/prints_thumb.jpg",
+   "caption2": "Thumb impression, Body No. 1, with the enlargement used in evidence \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/c37_charge.png",
+   "motion": "in"
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/super_a.jpg",
+   "motion": "in",
+   "caption": "Photograph (A): Isabella Ruxton, with tiara \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive",
+   "pause_before": 1.4
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/c39_method.png",
+   "motion": "in",
+   "visual2": "assets/img/super_tracings.jpg",
+   "caption2": "Tracings of the portrait with the skulls \u00b7 Glaister & Brash \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive"
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/super_c.jpg",
+   "motion": "still",
+   "caption": "Superimposition (D) of photograph A on skull No. 2 \u00b7 Glaister & Brash \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive",
+   "visual2": "assets/img/super_a.jpg",
+   "caption2": "Photograph (A) \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive"
+  },
+  {
+   "id": "41",
+   "visual": "assets/cards/c41_feet.png",
+   "motion": "in"
+  },
+  {
+   "id": "42",
+   "visual": "assets/cards/c42_two.png",
+   "motion": "still"
+  },
+  {
+   "id": "43",
+   "visual": "assets/cards/c43_strands.png",
+   "motion": "in"
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/c44_trial.png",
+   "motion": "in",
+   "pause_before": 1.4
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/c45_birkett.png",
+   "motion": "in"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/c46_objection.png",
+   "motion": "in"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/c47_witnesses.png",
+   "motion": "still"
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/ruxton.jpg",
+   "motion": "out",
+   "caption": "Dr Buck Ruxton (Keystone) \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive",
+   "visual2": "assets/cards/c48_box.png"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/c49_avenue.png",
+   "motion": "in"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/c50_sentence.png",
+   "motion": "in",
+   "visual2": "assets/cards/c50b_hanged.png"
+  },
+  {
+   "id": "51",
+   "visual": "assets/cards/c51_note.png",
+   "motion": "in"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/c52_note.png",
+   "motion": "in"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/c53_proved.png",
+   "motion": "in",
+   "pause_before": 1.4
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/c54_later.png",
+   "motion": "in"
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/c55_first.png",
+   "motion": "still"
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/isabella.jpg",
+   "motion": "in",
+   "caption": "Isabella Ruxton \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive",
+   "visual2": "assets/img/mary.jpg",
+   "caption2": "Mary Jane Rogerson \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/c57_edinburgh.png",
+   "motion": "in",
+   "visual2": "assets/img/house.jpg",
+   "caption2": "No. 2 Dalton Square, Lancaster \u00b7 plate in Trial of Buck Ruxton (Notable British Trials, 1937) \u00b7 Internet Archive"
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/bridge.jpg",
+   "motion": "out",
+   "visual2": "assets/cards/t58_end.png"
+  }
+ ]
+}
