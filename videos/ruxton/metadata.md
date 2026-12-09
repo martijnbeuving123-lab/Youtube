@@ -26,6 +26,19 @@ On 29 September 1935 a walker looked over a bridge on the Edinburgh road near Mo
 A local "slip" edition of a Sunday newspaper, blowfly larvae, a stream in spate, a patched blouse, one surviving set of fingerprints, casts of feet, and finally a portrait photograph laid over a skull: each clue was weak alone. Together they named Isabella Ruxton and Mary Jane Rogerson, and convicted Dr Buck Ruxton of Lancaster at Manchester Assizes in 1936. We weigh what each piece of science proved, why the famous superimposition was strongest at ruling someone out, and why the real first was the method of putting the pieces together.
 
 CHAPTERS
+0:00 Two women, no names
+1:34 Dalton Square
+4:37 September 1935
+6:30 The Edinburgh team
+7:56 The newspaper
+8:57 The insects and the rain
+10:40 Naming Mary
+12:37 The photograph and the skull
+14:04 Weighing the overlay
+14:45 The trial at Manchester
+16:51 Verdict and the note
+17:55 What the science proved
+19:03 The two women
 
 SOURCES
 - R. H. Blundell and G. Haswell Wilson (eds), Trial of Buck Ruxton, Notable British Trials (Hodge, 1937), Internet Archive: https://archive.org/details/in.ernet.dli.2015.173614
@@ -36,7 +49,20 @@ SOURCES
 - 1936 wire reports, "Murders confessed", The Dominion, 19 May 1936 (Papers Past): https://paperspast.natlib.govt.nz/newspapers/DOM19360519.2.94
 
 IMAGES
-CREDITS
+- Interior of bathroom at 2 Dalton Square — plate in "Trial of Buck Ruxton" (Notable British Trials, ed. R. H. Blundell and G. Haswell Wilson, 1937) (Public domain in the UK (police/press photographs published 1937; anonymous or author dead >70 years)): https://archive.org/details/in.ernet.dli.2015.173614
+- A blow fly (Chrysomya chloropyga). Coloured drawing by A.J.E. Terzi., Wellcome Collection (Public domain): https://wellcomecollection.org/works/xvh55jg7/images?id=ux3drpcf
+- The bridge at Gardenholme Linn, Moffat-Edinburgh road — plate in "Trial of Buck Ruxton" (Notable British Trials, ed. R. H. Blundell and G. Haswell Wilson, 1937) (Public domain in the UK (police/press photographs published 1937; anonymous or author dead >70 years)): https://archive.org/details/in.ernet.dli.2015.173614
+- No. 2 Dalton Square, Lancaster (frontispiece) — plate in "Trial of Buck Ruxton" (Notable British Trials, ed. R. H. Blundell and G. Haswell Wilson, 1937) (Public domain in the UK (police/press photographs published 1937; anonymous or author dead >70 years)): https://archive.org/details/in.ernet.dli.2015.173614
+- Mrs Isabella Ruxton — plate in "Trial of Buck Ruxton" (Notable British Trials, ed. R. H. Blundell and G. Haswell Wilson, 1937) (Public domain in the UK (police/press photographs published 1937; anonymous or author dead >70 years)): https://archive.org/details/in.ernet.dli.2015.173614
+- Lune aqueduct, near Lancaster. Wood engraving by P. Skelton., Wellcome Collection (Public domain): https://wellcomecollection.org/works/bg4pmhkb/images?id=wm8yjgyz
+- Mary Jane Rogerson — plate in "Trial of Buck Ruxton" (Notable British Trials, ed. R. H. Blundell and G. Haswell Wilson, 1937) (Public domain in the UK (police/press photographs published 1937; anonymous or author dead >70 years)): https://archive.org/details/in.ernet.dli.2015.173614
+- Back of fingers of left hand of Body No. 1 (fingerprint exhibit) — plate in "Trial of Buck Ruxton" (Notable British Trials, ed. R. H. Blundell and G. Haswell Wilson, 1937) (Public domain in the UK (police/press photographs published 1937; anonymous or author dead >70 years)): https://archive.org/details/in.ernet.dli.2015.173614
+- Thumb impression of left hand of Body No. 1 (fingerprint exhibit) — plate in "Trial of Buck Ruxton" (Notable British Trials, ed. R. H. Blundell and G. Haswell Wilson, 1937) (Public domain in the UK (police/press photographs published 1937; anonymous or author dead >70 years)): https://archive.org/details/in.ernet.dli.2015.173614
+- Dr Buck Ruxton (Keystone) — plate in "Trial of Buck Ruxton" (Notable British Trials, ed. R. H. Blundell and G. Haswell Wilson, 1937) (Public domain in the UK (police/press photographs published 1937; anonymous or author dead >70 years)): https://archive.org/details/in.ernet.dli.2015.173614
+- View of staircase at 2 Dalton Square — plate in "Trial of Buck Ruxton" (Notable British Trials, ed. R. H. Blundell and G. Haswell Wilson, 1937) (Public domain in the UK (police/press photographs published 1937; anonymous or author dead >70 years)): https://archive.org/details/in.ernet.dli.2015.173614
+- Photographic superimposition (a): photograph of Mrs Isabella Ruxton — plate in "Trial of Buck Ruxton" (Notable British Trials, ed. R. H. Blundell and G. Haswell Wilson, 1937) (Public domain in the UK (police/press photographs published 1937; anonymous or author dead >70 years)): https://archive.org/details/in.ernet.dli.2015.173614
+- Photographic superimposition (d): superimposition of a and b — plate in "Trial of Buck Ruxton" (Notable British Trials, ed. R. H. Blundell and G. Haswell Wilson, 1937) (Public domain in the UK (police/press photographs published 1937; anonymous or author dead >70 years)): https://archive.org/details/in.ernet.dli.2015.173614
+- Photographic superimposition (c): tracings of photograph and skulls — plate in "Trial of Buck Ruxton" (Notable British Trials, ed. R. H. Blundell and G. Haswell Wilson, 1937) (Public domain in the UK (police/press photographs published 1937; anonymous or author dead >70 years)): https://archive.org/details/in.ernet.dli.2015.173614
 Full image list with links: credits.md in the production files.
 Maps, timelines, quote, document and ANALYSIS cards are ours. Period images that do not show the actual people, places or specimens are labelled "period image". No image of the remains is shown.
 Music: original instrumental score.
