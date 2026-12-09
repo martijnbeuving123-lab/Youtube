@@ -96,6 +96,24 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - H8 (2026-12-08): **The vidIQ read tool we use cannot judge P1 (CTR).** `vidiq_channel_analytics` has no impressions or CTR metric
   (checked its metric list today), so P1 "judged on impressions CTR" can never be judged from here. Proposal below.
 
+- **H7 broken (2026-12-09): the Shorts feed is testing the channel again.** yt-dlp 9 Dec ~10:00: Rouse Short dqu2nCCAfno
+  (question "A Man Burned in Another Man's Car. Why Does Nobody Know His Name?", public 8 Dec 12:00) **616 views at ~22 h** — 8x the
+  best Short ever (Gutteridge 78 at 48 h). Kate Webster Short aZ_zumZ_TUY (question "She Was Hanged in 1879. Why Was Her Victim Only
+  Named in 2011?") **125 views at ~46 h** (was 1 at ~22 h: a late lift). Road Hill statement GiFq3dY3_sg still 4 at ~94 h. vidIQ by
+  video (20 Nov–9 Dec, 5 cr) has no row yet for either (2-day lag). So the "date" reading of H7 is wrong or over: two Shorts since 7 Dec
+  broke out. n=2, provisional.
+- H9 (2026-12-09): **Shorts that pose an unsolved-identity / delayed-truth question ("Why does nobody know his name?", "Why was her
+  victim only named in 2011?") break out; plain contrast statements do not.** Evidence: dqu2nCCAfno 616 @22 h, aZ_zumZ_TUY 125 @46 h
+  (both question + a mystery that is still open or took a century) vs statement Shorts since 1 Dec: Road Hill 4, Chapman 1. Earlier
+  question Shorts (Cream 2, Müller hidden) had no open mystery — they asked about a detail. H5 ("questions lose") is **reversed for this
+  kind of question**. Test today (odd day, question): Ruxton Short asks an identity question. Lafarge statement Short (public 9 Dec 12:00)
+  is the control: judge both at 48 h.
+- H10 (2026-12-09): **The live long-video titles have all been rewritten** (owner, between 8 and 9 Dec; not by a run) into one curiosity
+  format: "[He/They did X]… [But/Until/Then Y]." (e.g. 2py0SLqWxNk "They Found No Poison… Until One Scientist Changed Everything.",
+  KupTHYAS-3Y "He Burned a Stranger to Fake His Own Death… But Nobody Knew Who the Victim Was."). Our 8 Dec title experiment (outlier
+  formula) is therefore **void** (the title it tested is no longer live). From today, new long titles follow the owner's live format so
+  the row stays consistent. Long videos 9 Dec (yt-dlp, n=13): 0–6 views each, median 2; Road Hill PMIRWzX5WCc 6 at ~4.6 d is the best.
+
 ## Disproven
 - *(none yet)*
 
@@ -132,6 +150,11 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-05/06 (interim 8 Dec) | aZ_zumZ_TUY Kate Webster Short | P3 question | question vs statement | 48 h (9 Dec 12:00) | interim: 1 view at ~22 h vs Road Hill statement 2 at ~22 h. Judge 9 Dec. |
 | 2026-12-08 | 2py0SLqWxNk Marie Lafarge (long) | **title formula** from competitor outliers: "Marie Lafarge: France's Most Famous Poisoning Trial (1840)" vs the house "[Name]: The [specific thing] (year)"; thumbnail style unchanged (two real portraits, "THEY FOUND NOTHING. / HE FOUND ARSENIC.") | the outlier formula ([Name]: [Place]'s Most [judgement]) earns more views than our specific-hook titles | views at 48 h and 7 d vs the long-video median at the same age (1); CTR if the owner reads it in Studio | pending (48 h = 10 Dec 19:00) |
 | 2026-12-08 | 5WqciwD_eRs Marie Lafarge Short | P3: **statement** (even day), contrast: "Nobody Could Find the Arsenic in Him. Then One Man From Paris Did." (hookscore 43, best of 10) | statement vs question, under H7 | views at 48 h (11 Dec 12:00) | pending |
+| 2026-12-08 (judged 9 Dec) | 2py0SLqWxNk Lafarge title formula | — | — | 48 h | **Void**: the live title was rewritten by the owner to "They Found No Poison… Until One Scientist Changed Everything." (H10). |
+| 2026-12-07 (judged 9 Dec, ~22 h) | dqu2nCCAfno Rouse Short | P3 question | question vs statement | 48 h (10 Dec) | interim **616 views at ~22 h** — best Short on the channel by 8x. Supports H9. Final at 48 h tomorrow. |
+| 2026-12-05/06 (judged 9 Dec, ~46 h) | aZ_zumZ_TUY Kate Webster Short | P3 question | question vs statement | 48 h | **125 views at ~46 h** vs Road Hill statement 4 at 48 h. Question side wins (n=2 since 7 Dec). |
+| 2026-12-09 | Buck Ruxton (long) | cold open = the Short's identity question, spoken in the first line ("Two bodies in a Scottish ravine. No faces, no fingerprints. Who were they?") vs our usual scene-setting cold open | an open identity question in the first 10 s holds viewers longer (H6: long videos lose everyone in the first minute) | average view duration / % viewed at 48 h and 7 d vs the long-video median (vidIQ by video) | pending |
+| 2026-12-09 | Buck Ruxton Short | P3 **question** (odd day), H9 form: identity question with an answer that took a new technique | identity question breaks out (H9) | views at 48 h (11 Dec 12:00) vs Rouse 616 / Webster 125 / Lafarge statement | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
