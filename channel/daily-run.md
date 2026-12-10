@@ -223,6 +223,8 @@ upload went out without a time, schedule it straight away with `vidiq_update_vid
 - Record in `channel/pipeline.md`: "Scheduled <date> 19:00 (set at upload)".
 - Push `out/captions.srt` and the thumbnail to `deliveries/<slug>/` so the owner can add the captions.
 
+**Retry rule (owner's decision 2026-12-10):** if an upload or publish does not go through (a vidIQ error, a failed destination, an interrupted transfer, or a refused `vidiq_social_post_publish`), try again: first `vidiq_social_post_draft_get`, re-set `privacyStatus` private and the `publishAt` if `scheduledFor` was cleared, then publish again with the new revision. Up to 3 attempts, about 5 minutes apart (a transfer: rerun the same upload command, it resumes). Log every attempt in the pipeline. Only after the third failure: notify the owner (PushNotification) with the draft ids, keep the files in `deliveries/<slug>/`, and carry on with the rest of the run.
+
 ## 8b. Check and comment replies (replaces the evening daily check, owner 2026-12-10)
 - Read back today's long video and the three Shorts (step 6b.6 and step 8); fix anything unscheduled straight
   away (`vidiq_update_video`, private + publishAt). Never make anything public immediately.
