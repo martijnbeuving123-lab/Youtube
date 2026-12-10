@@ -1,0 +1,88 @@
+{
+ "video": "videos/dougal/out/dougal.mp4",
+ "captions": "deliveries/dougal/captions.srt",
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "start": 340.4,
+ "end": 377.0,
+ "hook": [
+  "HE CAME BACK ALONE.",
+  "BY BREAKFAST:"
+ ],
+ "hook_red": [
+  "A LETTER FROM HER",
+  "NO POST COULD BRING."
+ ],
+ "end_card": [
+  "WHO",
+  "WROTE",
+  "IT?"
+ ],
+ "end_at": 31.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 7.5,
+   "src": "videos/dougal/assets/img/dougal_portrait.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t0": 7.5,
+   "t1": 15.0,
+   "src": "videos/dougal/assets/img/moat_farm.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.45,
+    0.5
+   ],
+   "to": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "t0": 15.0,
+   "t1": 22.0,
+   "src": "frame:350",
+   "mode": "card",
+   "box": [
+    2,
+    25,
+    96,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 22.0,
+   "t1": 31.0,
+   "src": "frame:368",
+   "mode": "wide",
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "pan": [
+    0.3,
+    0.7
+   ]
+  }
+ ],
+ "_note": "Short 2 (slot 09:00, 11 Dec). Hook form: question/contradiction (impossible letter). hookscore 44, best of 5. Narration beats 18-19."
+}
