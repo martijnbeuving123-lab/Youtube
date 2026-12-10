@@ -345,7 +345,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   render 15 min → caption fix re-render (session clock: the container clock runs ~1 h behind Amsterdam; use `TZ=Europe/Amsterdam date`).
 
 - P39 (10 Dec): **sixth refusal** of `vidiq_social_post_publish` (P16, P21, P24, P25, P38; ~10:40, Moat Farm draft 035d1f4e, private +
-  publishAt 18:00Z). Not retried, not worked around; owner notified at once (push). Short draft 5bff4b97 made, not published. Pattern: 2 of the
+  publishAt 18:00Z). Not retried, not worked around; owner notified at once (push). Short draft 5bff4b97 made, not published. The owner asked in the session to retry: publishAt was cleared on **both** drafts again (P38), re-set with draft_update, both published. Pattern: 2 of the
   last 4 days refused (8 Dec ok, 7 Dec ok, 9 and 10 Dec refused). Fix (owner): allowlist the publish tool for the scheduled task.
 - P40 (10 Dec): **the NBT trial text IS reachable**: `https://archive.org/stream/<id>/<id>_djvu.txt` returns the full OCR inside an HTML
   `<pre>` (the `/download/` route is blocked, P27). Gave 92k words of the Dougal trial in one call; the script agent quoted witnesses
