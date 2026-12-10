@@ -28,6 +28,16 @@ In May 1899 Camille Holland, a careful woman of fifty-six with about six thousan
 This documentary follows the paper trail of Samuel Herbert Dougal: one query from the bank answered with a "sprained hand", a nephew who had not seen his aunt for ten years, a servant's affiliation case and a divorce petition that brought the police to the farm, five weeks of digging in the moat, and a bootmaker who recognised his own work. We weigh why the forgeries ran for more than three years, and why, in 1903, leather proved more than paper.
 
 CHAPTERS
+0:00 A signature that outlived her
+1:33 A careful woman
+4:24 Three weeks
+6:39 The signature
+9:16 Why nobody asked
+11:00 His own paperwork
+13:54 Five weeks in the mud
+15:41 The bootmaker
+18:06 Weighing the case
+19:13 Camille Holland
 
 SOURCES
 - F. Tennyson Jesse (ed.), Trial of Samuel Herbert Dougal, Notable British Trials (Hodge, 1928), Internet Archive: https://archive.org/details/trialofsamuelher0000doug
