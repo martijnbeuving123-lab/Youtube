@@ -1,4 +1,4 @@
-"""Cards, timelines and schematic maps for the Buck Ruxton video (our own graphics).
+"""Cards and schematic maps for the Moat Farm (Dougal) video (our own graphics).
 
     python3 videos/chapman/make_graphics.py
 
@@ -18,7 +18,7 @@ os.makedirs(OUT, exist_ok=True)
 P = lambda n: os.path.join(OUT, n)
 MONO, MONO_B, SERIF, SERIF_B, SERIF_I = C.MONO, C.MONO_B, C.SERIF, C.SERIF_B, C.SERIF_I
 CREAM = (226, 214, 184)
-SRC = "Sources: Trial of Buck Ruxton (Notable British Trials, 1937); Glaister & Brash (1937); Wikipedia"
+SRC = "Source: Trial of Samuel Herbert Dougal (Notable British Trials, 1928)"
 
 
 TYPE = font(MONO, 44)
