@@ -128,6 +128,8 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   n=1. If it holds, the Short's description link / related-video link is not doing its job. Proposal: the owner sets the long video
   as the Short's "Related video" in Studio (the vidIQ upload cannot), and the Short's last line names the long video's title.
 
+- H10 update (2026-12-10): the owner rewrote today's long title within the hour to "She Disappeared in 1899… So Why Did Her Bank Keep Paying Until 1902?" (a question; read back 10 Dec). The time-gap title experiment now runs in that question form.
+
 ## Disproven
 - *(none yet)*
 
