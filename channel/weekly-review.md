@@ -17,7 +17,7 @@ before every push. Read first: `CLAUDE.md`, `.claude/youtube/ceo-brief.md`,
   when the audit is red or orange: the channel description/keywords, and setting weak old videos
   to **private** (never delete). Never public/unlisted, schedule, made-for-kids, AI disclosure,
   category, comments, posts, uploads or deletions.
-- **Thumbnail house style is fixed.** A new thumbnail is made with `tools/thumbnail.py` in the
+- **Thumbnail house style is fixed.** A new thumbnail is made with `tools/thumbnail_poster.py` (Precinct Archive poster style, owner 2026-12-02) in the
   channel's own house style; only the photo and the words change. Never a different layout, font,
   colour scheme or template, not even on one video.
 - No spending: never buy credits, plans or paid services. vidIQ: at most **60 credits** per
@@ -160,7 +160,7 @@ worst first. Never touch a video that is still private (the owner has not review
   characters visible; British spelling for Precinct Archive, American for The Defector Files;
   factual, no claim the video does not deliver, nobody called guilty who was not convicted.
 - **Description and tags:** `/yt-seo`. Keep chapters, sources/credits lines and disclosures.
-- **Thumbnail:** only `tools/thumbnail.py` in the shared "case file" house style of both
+- **Thumbnail:** only `tools/thumbnail_poster.py` in the poster house style (owner 2026-12-02; was the "case file" style of both
   channels (reference `channel/style/thumbnail-reference.jpg`; rules in `channel/daily-run.md`
   step 7). New archive photo and/or new words; real archive images only, no AI images of real
   people, no large hate symbols, words do not repeat the title.
