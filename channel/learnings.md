@@ -114,6 +114,20 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   formula) is therefore **void** (the title it tested is no longer live). From today, new long titles follow the owner's live format so
   the row stays consistent. Long videos 9 Dec (yt-dlp, n=13): 0–6 views each, median 2; Road Hill PMIRWzX5WCc 6 at ~4.6 d is the best.
 
+- **H9 judged (2026-12-10, 48 h) — strongest signal on the channel, still n=2 breakouts.** Rouse question Short dqu2nCCAfno **620 views
+  at ~46 h** (616 at 22 h: all reach came in day 1, then flat — H3 again). Lafarge contrast-statement Short 5WqciwD_eRs **37 at ~22 h**
+  (better than the other statements since 1 Dec: Road Hill 4, Chapman 1 — so the feed is testing every Short now, but statements still
+  get ~1/15 of the identity question). Webster question 126 at ~70 h (+1 in 24 h). Reading: open identity / delayed-truth question
+  620 / 126 vs statements 37 / 4 / 1. n=2 vs n=3; Ruxton (identity question) publishes today 12:00 and is the third test (judge 12 Dec).
+  Today's Short isolates **content vs form**: a delayed-truth hook written as a *statement* (see Log).
+- Long videos 10 Dec (yt-dlp, n=14): 0–6 views each, median 1 (Ruxton 0 at ~15 h, Lafarge 0 at ~39 h, Rouse 0 at ~63 h, Webster 2 at
+  ~87 h, Road Hill 6 at ~5.6 d). vidIQ by video (20 Nov–10 Dec, 5 cr) still has no row for any video published after 6 Dec (lag).
+  Every long video is at the median: still nothing to compare at 24h/48h/7d. The Shorts are not sending viewers to the long videos
+  (620 Short views → Rouse long 0 views).
+- H11 (2026-12-10): **Short views do not convert to long-video views.** Rouse Short 620 views; Rouse long KupTHYAS-3Y 0 views at ~63 h.
+  n=1. If it holds, the Short's description link / related-video link is not doing its job. Proposal: the owner sets the long video
+  as the Short's "Related video" in Studio (the vidIQ upload cannot), and the Short's last line names the long video's title.
+
 ## Disproven
 - *(none yet)*
 
