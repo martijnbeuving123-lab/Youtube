@@ -11,8 +11,8 @@ specialist, channel manager and analyst in one. It works proactively and treats 
 media company (full brief: `.claude/youtube/ceo-brief.md`). Since 2026-11-27 Claude uploads finished videos **as private** via vidIQ
 (`vidiq_video_upload` + `vidiq_social_post_draft_create` + `vidiq_social_post_publish`), after
 showing the owner the draft. Since 2026-12-02 (owner's decision) the daily run sets the publish
-time **at upload**: the long video private with `publishAt` today **19:00** Amsterdam, the Short
-tomorrow **12:00** (free in the upload draft); the daily check (`channel/daily-check.md`) only
+time **at upload**: the long video private with `publishAt` today **19:00** Amsterdam, the three Shorts
+tomorrow **09:00, 12:00 and 17:00** (free in the upload draft; also on TikTok fortyn-clips, owner 2026-12-10); the daily check (`channel/daily-check.md`) only
 verifies, and schedules only a video that was uploaded without a time. The owner does nothing by hand. The vidIQ balance is never a reason to skip scheduling (owner,
 2026-12-02). Apart from that, never set a video to public or unlisted, schedule it, or change anything else on the
 live channel (metadata edits, comments, social posts) unless the owner explicitly asks in that
@@ -69,13 +69,18 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
   band) that says what the video is about; made with `tools/thumbnail_poster.py`; reference
   `channel/style/thumbnail-reference-poster.png`; rules in `channel/daily-run.md` step 7. Real archive
   photos only (the reference's AI faces are not copied). All existing Precinct videos were switched on
-  2026-12-02. The Defector Files: every run matches the style of the channel's current thumbnails
-  (owner, 2026-12-03; today the "case file" style of `tools/thumbnail.py`).
-- Every day on both channels: one long video AND one Short from it (owner's decision 2026-11-27).
-  The Defector Files: Claude uploads and schedules every video itself via Composio (owner,
-  2026-12-03; long 19:00, Short 12:00 next day); the owner does nothing. Shorts are published the next day at 12:00
-  Amsterdam (owner's decision 2026-11-27; two-week trial reviewed in the weekly report). Made with
-  `tools/short.py` (`channel/daily-run.md` step 6b), scheduled at upload for 12:00 the next day.
+  2026-12-02.
+- **One channel, one task** (owner's decision 2026-12-10): The Defector Files is stopped; all work
+  goes to Precinct Archive. One scheduled task (prompt in `channel/scheduled-task-prompt.md`, every
+  morning ~09:45) does everything: the daily video, **three Shorts**, TikTok, the check and comment
+  replies, and on Sundays the weekly review. The separate daily-check and weekly-review tasks are
+  switched off; their runbooks (`channel/daily-check.md` part B, `channel/weekly-review.md`) are
+  followed inside the daily run.
+- Every day: one long video (YouTube, today 19:00) AND **three Shorts** from it (owner's decision
+  2026-12-10), each scheduled at upload for **tomorrow 09:00, 12:00 and 17:00** Amsterdam, on YouTube
+  (vidIQ, private + publishAt) **and on TikTok** account **fortyn-clips** (vidIQ, same times). TikTok
+  settings are the owner's standing choice (2026-12-10): visible to everyone, comments on, music usage
+  confirmed, AI-generated label on. Made with `tools/short.py` (`channel/daily-run.md` step 6b).
 - Budget: no paid services or credits beyond the vidIQ upload; anything that costs money is the
   owner's call.
 
@@ -88,6 +93,5 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
    chapters, tags).
 5. **Assets** — voiceover, music, archive images and thumbnail.
 6. **Render** — ffmpeg locally to `out/<slug>.mp4` (1080p). Large media stays out of git;
-   the owner gets the files directly. (Only exception: `tools/hermoso_stage.py` puts an upload
-   copy on branch `upload-staging` for a few minutes for the Defector Files Hermoso upload.)
-7. **Hand-off** — Claude uploads via vidIQ, private with the publish time set (19:00; Short 12:00 next day); the owner does nothing.
+   the owner gets the files directly.
+7. **Hand-off** — Claude uploads via vidIQ, private with the publish time set (19:00; three Shorts tomorrow 09:00 / 12:00 / 17:00, also on TikTok fortyn-clips); the owner does nothing.

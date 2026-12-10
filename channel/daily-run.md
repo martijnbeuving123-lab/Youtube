@@ -2,9 +2,10 @@
 
 A scheduled task starts a fresh session every morning (about 09:45 Amsterdam time). That session
 follows this runbook. **Deadline: the video is uploaded to YouTube as private by 17:00 Amsterdam
-time**, **scheduled at upload to go public at 19:00 today**; the Short is scheduled at upload for
-**12:00 tomorrow** (owner's decision 2026-12-02; steps 6b and 8). The daily check (~17:40) only
-verifies.
+time**, **scheduled at upload to go public at 19:00 today**; the three Shorts are scheduled at upload for
+**09:00, 12:00 and 17:00 tomorrow**, on YouTube and on TikTok fortyn-clips (owner's decisions 2026-12-02 and
+2026-12-10; steps 6b and 8). This one task also does the check and comment replies (8b) and, on Sundays,
+the weekly review (8c); there are no separate daily-check or weekly-review tasks any more.
 
 The owner decided on 2026-11-27:
 - one new 20-minute video every day;
@@ -134,36 +135,39 @@ archive images** per video:
 - QA: duration, 1080p, loudness about -14 LUFS, look at sampled frames.
 
 
-## 6b. Short for tomorrow 12:00 (owner's decision 2026-11-27; 20 min, never at the cost of the deadline)
-Every day one YouTube Short from today's long video, published the next day at **12:00
-Amsterdam** (the daily check schedules it). Skip it if the long video is not uploaded yet with
-less than 90 minutes to the deadline; the long video always comes first.
-1. **Pick** 30-55 s that stand on their own (`/yt-shorts`): a complete opening thought, a turn,
-   an ending line that sets up the full video (e.g. "Under the cellar floor...").
-2. **Hook:** write 5 on-screen hooks (two lines cream + two lines red, different words from the
-   narration), score them with `.claude/skills/yt-script/hookscore.py`, keep the best. If none is
-   genuinely gripping in the first second, make no Short today (no Short beats a weak one).
-3. **Build** with `python3 tools/short.py videos/<slug>/shorts/short1.json out/short1.mp4`
-   (spec format in the tool; example `videos/crippen/shorts/short1.json`): real archive images
-   only, full-frame shots that change every 5-10 s, the house fonts and colours.
-4. **Check** 6 sampled frames (hook readable, captions inside the frame, no AI faces) and the
-   length (under 60 s).
-5. **Upload scheduled for tomorrow 12:00** (owner's decision 2026-12-02: Claude schedules at upload;
-   the owner does nothing), with: title = the hook as a sentence + " #Shorts" (under 100
-   characters); description = one line of context, "Watch the full case:" + the long video's link,
-   image credits, "Narration is AI-generated."; category Education; made for kids No; AI disclosure
-   Yes where the tool allows it.
-   Upload route: Precinct Archive: `vidiq_video_upload` + `vidiq_social_post_draft_create` (YouTube,
-   `privacyStatus: "private"`, `publishAt` = **tomorrow 12:00 Europe/Amsterdam**:
-   `date -u -d 'TZ="Europe/Amsterdam" 12:00 tomorrow' +%Y-%m-%dT%H:%M:%SZ`) + `vidiq_social_post_publish`,
-   as in step 8. Check `vidiq_social_post_status`: the destination must show that `scheduledFor`.
-   Record the Short's video id in the pipeline as "Short (scheduled <date> 12:00)".
-   **Never let a Short go public on upload day** (on 2 and 3 Dec the Shorts went public within the
-   hour). The publish time must be TOMORROW 12:00, not today. After upload, read it back
-   (`vidiq_user_videos`, videoType short): `privacyStatus` private and `scheduledPublishAt` tomorrow
-   11:00Z (winter) / 10:00Z (summer). If the draft with a publish time is refused, do NOT upload the
-   Short without one: keep the file in `deliveries/<slug>/short1.mp4`, mark it "Short ready, not
-   uploaded" in the pipeline, and the daily check uploads/schedules it.
+## 6b. Three Shorts for tomorrow 09:00, 12:00 and 17:00 — YouTube and TikTok (owner's decision 2026-12-10)
+Every day **three** Shorts from today's long video, each its own self-contained 30-55 s moment, published
+**tomorrow at 09:00, 12:00 and 17:00 Amsterdam**, on YouTube (Precinct Archive) **and** on TikTok (account
+**fortyn-clips**). The long video always comes first: if it is not uploaded with less than 90 minutes to the
+17:00 deadline, make one Short (12:00) and say so; the other two are made the next morning first.
+1. **Pick** three different 30-55 s passages that stand on their own (`/yt-shorts`): e.g. the cold open,
+   the key turn/evidence moment, and the verdict or the twist. No overlap between them.
+2. **Hooks:** for each Short write 5 on-screen hooks (two lines cream + two lines red, different words from
+   the narration), score them with `.claude/skills/yt-script/hookscore.py`, keep the best. Use the three
+   Shorts as the day's Short experiment (P3): give them different hook forms (e.g. an identity/delayed-truth
+   question, a statement, a number), log the form of each, and compare them at 48 h. Drop a Short whose best
+   hook is not gripping (fewer than three is allowed; say so).
+3. **Build** each with `python3 tools/short.py videos/<slug>/shorts/shortN.json out/shortN.mp4`
+   (`mkdir -p out` first): real archive images only, shots that change every 5-10 s, house fonts and colours.
+4. **Check** 6 sampled frames per Short (hook readable, captions inside the frame, no AI faces) and the length
+   (under 60 s). Copy them to `deliveries/<slug>/shortN.mp4`.
+5. **Upload** each once with `vidiq_video_upload` (localFile), then ONE draft per Short with two destinations:
+   - YouTube: title = the hook as a sentence + " #Shorts" (under 100 characters); description = one line of
+     context, "Watch the full case:" + the long video's link, image credits, "Narration is AI-generated.";
+     category 27; `privacyStatus: "private"`; `publishAt` = tomorrow 09:00 / 12:00 / 17:00 Europe/Amsterdam
+     (`date -u -d 'TZ="Europe/Amsterdam" 09:00 tomorrow' +%Y-%m-%dT%H:%M:%SZ`, same for 12:00 and 17:00).
+   - TikTok (fortyn-clips, `platformAccountId` from `vidiq_social_account_list`): caption = the hook + one line
+     of context + "Full documentary on YouTube: Precinct Archive" + 4-5 hashtags; the owner's standing
+     settings (2026-12-10): `privacyLevel: PUBLIC_TO_EVERYONE`, `allowComment: true`,
+     `musicUsageConfirmed: true` (the music is our own), `isAiGenerated: true`; the same `publishAt`.
+   Then `vidiq_social_post_publish`. **Before publishing, `draft_get` and check `scheduledFor` on every
+   destination** (a refusal or a text update can clear it, P21/P38). Never let a Short go out on upload day
+   unscheduled: if the publish with a time is refused, keep the files in `deliveries/<slug>/` and mark them
+   "Shorts ready, not uploaded" in the pipeline.
+6. **Read back:** `vidiq_social_post_status` per post (TikTok "completed" means delivered; note the post URL),
+   and one `vidiq_user_videos` call (videoType short) for the three YouTube ids: `privacyStatus` private and
+   `scheduledPublishAt` tomorrow 08:00Z / 11:00Z / 16:00Z (winter; 07:00Z / 10:00Z / 15:00Z in summer).
+   Record each in the pipeline's Shorts table: slot, hook, hook form, YouTube id, TikTok status.
 
 ## 7. Package → `metadata.md` and `out/thumbnail.jpg`
 - 3 titles and 3 thumbnail concepts (scored with `yt-package`'s `title.py`), the winner used.
@@ -218,6 +222,18 @@ upload went out without a time, schedule it straight away with `vidiq_update_vid
 - Never public or unlisted immediately; never any other time.
 - Record in `channel/pipeline.md`: "Scheduled <date> 19:00 (set at upload)".
 - Push `out/captions.srt` and the thumbnail to `deliveries/<slug>/` so the owner can add the captions.
+
+## 8b. Check and comment replies (replaces the evening daily check, owner 2026-12-10)
+- Read back today's long video and the three Shorts (step 6b.6 and step 8); fix anything unscheduled straight
+  away (`vidiq_update_video`, private + publishAt). Never make anything public immediately.
+- Reply to viewers' comments as `channel/daily-check.md` part B describes (Precinct Archive only, vidIQ, at
+  most 10 replies a day, log in `channel/comments-log.md`).
+
+## 8c. Sundays: the weekly review (replaces the Sunday 15:00 task, owner 2026-12-10)
+On Sundays, **after** today's uploads are scheduled (the 17:00 deadline comes first), follow
+`channel/weekly-review.md` for Precinct Archive only (The Defector Files is stopped): analysis, repackaging
+of underperforming videos (step 3b), runbook improvements, report in `reports/weekly/`, dashboard, and next
+week's experiments in `channel/learnings.md`.
 
 ## 9. Report
 Update `channel/pipeline.md`: mark today's case **Produced** in the case log (with the YouTube

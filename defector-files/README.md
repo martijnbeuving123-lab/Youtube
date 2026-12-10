@@ -47,3 +47,4 @@ American date order: "June 19, 1953").
 
 Voice profile: `defector-files/voice.md`. Daily runbook: `defector-files/daily-run.md`.
 Production board and case log: `defector-files/pipeline.md`.
+- 2026-12-10 (owner): The Defector Files stopped; one task for everything; three Shorts per video (next day 09:00/12:00/17:00) on YouTube + TikTok fortyn-clips.
