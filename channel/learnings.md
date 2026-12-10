@@ -169,6 +169,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-05/06 (judged 9 Dec, ~46 h) | aZ_zumZ_TUY Kate Webster Short | P3 question | question vs statement | 48 h | **125 views at ~46 h** vs Road Hill statement 4 at 48 h. Question side wins (n=2 since 7 Dec). |
 | 2026-12-09 | eXV8a98V9Ks Buck Ruxton (long) | cold open = the Short's identity question, spoken in the first line ("Two bodies in a Scottish ravine. No faces, no fingerprints. Who were they?") vs our usual scene-setting cold open | an open identity question in the first 10 s holds viewers longer (H6: long videos lose everyone in the first minute) | average view duration / % viewed at 48 h and 7 d vs the long-video median (vidIQ by video) | pending |
 | 2026-12-09 | SrIi4hR6_7w Buck Ruxton Short | P3 **question** (odd day), H9 form: identity question with an answer that took a new technique | identity question breaks out (H9) | views at 48 h (11 Dec 12:00) vs Rouse 616 / Webster 125 / Lafarge statement | pending |
+| 2026-12-10 | Dougal / Moat Farm (long) | **time-gap title** "She Vanished in 1899… But Her Bank Kept Paying Until 1902." (title.py 84/100) from the 4.73× outlier "Cold Case Finally Solved After 41 Years", in the owner's live format | an explicit gap between event and truth in the title pulls more views (H9 for long videos) | views at 48 h / 7 d vs the long-video median (1) | pending (not yet published: P39) |
+| 2026-12-10 | Dougal Short | P3 **statement** (even day) carrying the H9 delayed-truth content: "She vanished in 1899. Her cheques kept clearing until 1902." | isolates content vs form: if it lands near the question Shorts (126–620), the content drives H9; if near the statements (1–37), the question form does | views at 48 h | pending (draft not published: P39) |
+| 2026-12-07 (judged 10 Dec, ~46 h) | dqu2nCCAfno Rouse Short | P3 question | question vs statement | 48 h | **620 views** (616 at 22 h): all reach on day 1. Question/identity side wins clearly vs Lafarge statement 37 at 22 h. |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
@@ -340,6 +343,19 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   both read back (long eXV8a98V9Ks 18:00Z, Short SrIi4hR6_7w 10 Dec 11:00Z). vidIQ credits today: 10 (analytics 5 + read-back 5).
 - Time 9 Dec: 09:47 start → L1/L2 ~09:55 → case ~10:00 → script subagent (7 min) + images/thumbnail/cards in parallel → voiceover 19.5 min →
   render 15 min → caption fix re-render (session clock: the container clock runs ~1 h behind Amsterdam; use `TZ=Europe/Amsterdam date`).
+
+- P39 (10 Dec): **sixth refusal** of `vidiq_social_post_publish` (P16, P21, P24, P25, P38; ~10:40, Moat Farm draft 035d1f4e, private +
+  publishAt 18:00Z). Not retried, not worked around; owner notified at once (push). Short draft 5bff4b97 made, not published. Pattern: 2 of the
+  last 4 days refused (8 Dec ok, 7 Dec ok, 9 and 10 Dec refused). Fix (owner): allowlist the publish tool for the scheduled task.
+- P40 (10 Dec): **the NBT trial text IS reachable**: `https://archive.org/stream/<id>/<id>_djvu.txt` returns the full OCR inside an HTML
+  `<pre>` (the `/download/` route is blocked, P27). Gave 92k words of the Dougal trial in one call; the script agent quoted witnesses
+  with line references. Use it for every NBT case. Also: IA has two scans of many NBT volumes; the modern one (`...0000<name>`) is
+  greyscale (far better plates than the bilevel DLI/MBP scans, P28/P35); IIIF `full/full` works there, `full/1800,` is refused (upscale).
+  Plates in a cream-paper scan are found by the std-dev of the blurred centre (not darkness).
+- P41 (10 Dec): the brief's angle ("the forged Heath cheque broke the case") was wrong; the agent corrected it from the trial text
+  (the cheque was the legal hook; the case broke on Dougal's own paperwork). Keep briefing the angle as a hypothesis (P10).
+- Time 10 Dec: 09:47 start → L1 ~09:55 → case ~10:15 (session clock) → script agent 11 min, images/thumbnail/cards in parallel → voiceover
+  ~19 min → render ~20 min → upload + draft ~10:40 (session clock, runs behind) → publish refused.
 
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
