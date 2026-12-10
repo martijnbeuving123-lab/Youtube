@@ -161,7 +161,7 @@ worst first. Never touch a video that is still private (the owner has not review
   factual, no claim the video does not deliver, nobody called guilty who was not convicted.
 - **Description and tags:** `/yt-seo`. Keep chapters, sources/credits lines and disclosures.
 - **Thumbnail:** only `tools/thumbnail_poster.py` in the poster house style (owner 2026-12-02; was the "case file" style of both
-  channels (reference `channel/style/thumbnail-reference.jpg`; rules in `channel/daily-run.md`
+  channels; reference `channel/style/thumbnail-reference-poster.png`; rules in `channel/daily-run.md`
   step 7). New archive photo and/or new words; real archive images only, no AI images of real
   people, no large hate symbols, words do not repeat the title.
   **Restyle:** any public video of either channel whose thumbnail is not yet in this style gets
