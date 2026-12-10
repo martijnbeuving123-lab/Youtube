@@ -1,0 +1,100 @@
+{{Short description|Village in Essex, England}}
+{{Use British English|date=May 2016}}
+{{Use dmy dates|date=July 2026}}
+{{Infobox UK place
+| country = England
+| coordinates = {{coord|51.965|0.145|type:city(2000)_region:GB|display=inline,title}}
+| official_name = Clavering
+| population = 1,345
+| population_ref    = (Parish, 2021)<ref name=2021census>{{cite web |title=2021 Census Parish Profiles |url=https://www.nomisweb.co.uk/sources/census_2021_pp |website=NOMIS |publisher=Office for National Statistics |access-date=31 March 2025}} (To get individual parish data, use the query function on table PP002.)</ref>
+| civil_parish = Clavering
+| shire_district = [[Uttlesford]]
+| shire_county = [[Essex]]
+| region = East of England
+| constituency_westminster = [[North West Essex (UK Parliament constituency)|North West Essex]]
+| post_town = SAFFRON WALDEN
+| postcode_area = CB
+| postcode_district = CB11
+| dial_code = 01799
+| os_grid_reference = TL473318
+| static_image_name = Clavering Essex village sign.JPG
+| static_image_caption = Clavering [[village sign]]
+| website = {{URL|https://www.claveringparishcouncil.gov.uk|Parish Council}}
+}}
+
+'''Clavering''' is a village and [[civil parish]] in the [[Uttlesford]] district, in north-west [[Essex]] in England. It lies {{convert|6|miles|km|0}} south-west of [[Saffron Walden]], its [[post town]], and {{convert|20|miles|km|0}} south of [[Cambridge]]. The name 'Clavering' means 'place where clover grows'.<ref name="claveringonline1">{{cite web |url=http://www.claveringonline.org.uk/Local%20History%20Frame.htm |title=Local History |publisher=Claveringonline.org.uk |accessdate=30 November 2011 |url-status=dead |archiveurl=https://web.archive.org/web/20111127022245/http://www.claveringonline.org.uk/Local%20History%20Frame.htm |archivedate=27 November 2011 |df=dmy-all }}</ref> At the [[2021–2022 United Kingdom censuses|2021 census]] the parish had a population of 1,345.
+
+==Location and local area==
+
+[[Image:Ford keeper cottage Clavering.jpg|thumb|left|[[Ford (river)|Ford]]keeper's cottage in Clavering]]
+Clavering lies 20 miles (32&nbsp;km) south of [[Cambridge]] on the [[River Stort]], close to the border with [[Hertfordshire]]. It is one of over 100 villages in the district of Uttlesford. Local towns are [[Saffron Walden]], which is just over six miles north-east of the village, and [[Bishop's Stortford]], eight miles to the south. The closest railway stations are [[Newport railway station (Essex)|Newport]] and [[Audley End railway station|Audley End]]. Clavering is 10 miles from [[London Stansted Airport|Stansted Airport]].
+
+Today, Clavering is a large [[scattered village]] that encompasses seven 'greens' and three 'ends', namely: Hill Green, Stickling Green, Starling's Green, Roast Green, Sheepcote Green, Birds Green, Deer's Green, Mill End, Ford End and Further Ford End. It retains many old timber-framed and thatched buildings. The oldest remaining parts of [[medieval]] Clavering's village centre are around Church End and Middle Street, close to the church and the river.<ref name="claveringonline1"/>
+
+==Village amenities==
+
+[[File:Clavering Essex Simon's Wood footbridge.JPG|thumb|left|Footbridge leading into Simon's Wood]]
+The village has a large playing field, Jubilee Field, with bowls and tennis facilities and a children's play area. The adjoining Simon's Wood provides access to many countryside walks. The area has several accessible fishing lakes, which attract [[angling|angler]]s. These include '''Clavering Lakes''', a series of five purpose-built lakes created in 1991.<ref>{{cite web|url=http://www.clavering-lakes.co.uk/index.php |title=Home : Clavering Fishing Lakes & Lodge, Essex |publisher=Clavering-lakes.co.uk |date= |accessdate=30 November 2011}}</ref> Clavering has a primary school and large village shop with the post office being on Stortford Road, and there is a long-established garden centre/nursery on Hill Green called FW Whyman.
+
+Village clubs and societies include Clavering Players, an amateur drama company that began life in 1945 as Cheerio's Concert Party.<ref>{{cite web |url=http://www.claveringplayers.com/index.html |title=Welcome Page |publisher=Clavering Players |accessdate=30 November 2011 |url-status=dead |archiveurl=https://web.archive.org/web/20110708163647/http://www.claveringplayers.com/index.html |archivedate=8 July 2011 |df=dmy-all }}</ref> Clavering Cricket Club plays on Hill Green and has done so since the turn of the 20th century. The pavilion was built in 1950 and features seating from [[Lord's]], the home of English cricket.
+
+Chef and TV presenter [[Jamie Oliver]] comes from Clavering, and lived there until he sold his property to [[Daisy Ridley]] in 2019. Jamie's parents Trevor and Sally ran one of the two village pubs, The Cricketers, from the 1970s until 2021.<ref>{{cite web|url=http://www.thecricketers.co.uk |title=The Cricketers, Clavering |publisher=Thecricketers.co.uk |date= |accessdate=30 November 2011}}</ref> The Fox and Hounds<ref>{{cite web|url=http://www.foxandhoundsclavering.co.uk/ |title=The Fox and Hounds |publisher=Foxandhoundsclavering.co.uk |date= |accessdate=30 November 2011}}</ref> is at the other end of the village, opposite the [[River Stort]]. Both pubs attract people from nearby villages such as [[Arkesden]], [[Wicken Bonhunt]] and [[Langley, Essex|Langley Upper Green]], as well as Clavering residents.
+
+==History==
+
+The [[Domesday Book]] recorded there were 17 villagers. 37 smallholders and 12 slaves in the village.<ref>{{Cite web |url=https://opendomesday.org/place/TL4731/clavering/ |title=Clavering |last=Powell-Smith |first=Anna |website=Open Domesday |access-date=30 May 2025}}</ref>
+
+==Places of historic interest==
+
+Notable sites in Clavering include [[Clavering Castle]] and the former Clavering guildhall, now known as The Bury.  The remains of the castle are now just ringworks and earthworks. The castle is believed to date from pre-[[Normans|Norman]] times. The former [[guildhall]] is a medieval [[Listed building|Grade II* listed building]].<ref>{{cite web |url=http://ggpweb.uttlesford.gov.uk:81/custom/shell/launcher.asp?dept=Planning%20Info&scriptname=plan%20apps&cpx=554685000&cpy=238362000&scale=3500 |title=EGGP |website=ggpweb.uttlesford.gov.uk:81 |access-date=13 January 2022 |archive-url=https://web.archive.org/web/20110817053815/http://ggpweb.uttlesford.gov.uk:81/custom/shell/launcher.asp?dept=Planning%20Info&scriptname=plan%20apps&cpx=554685000&cpy=238362000&scale=3500 |archive-date=17 August 2011 |url-status=dead}}</ref> Constructed in the early 14th century, it was restored following a fire in 1991.
+
+The parish Church of St Mary & St Clement is largely 15th-century but contains some evidence of a pre-medieval church that stood on the site. Notable objects include the carved [[Elizabethan era|Elizabethan]] pulpit and stained glass.<ref>{{cite web|url=http://www.recordinguttlesfordhistory.org.uk/clavering/claveringhistory.html |title=Clavering Local History Essex |publisher=Recordinguttlesfordhistory.org.uk |date= |accessdate=30 November 2011}}</ref> There is a memorial in the church to Mary Wales, whose brother [[Charles Green (astronomer)|Charles Green]] and husband [[William Wales (astronomer)|William Wales]] sailed on [[Captain James Cook]]'s first and second voyages.<ref name="claveringonline1"/><ref>{{Cite book |url=https://www.google.co.uk/books/edition/The_History_and_Topography_of_the_County/rofQPnqQ7zQC?hl=en |title=The History and Topography of the County of Essex |last=Wright |first=Thomas |date=1836 |access-date=30 May 2025}}</ref>
+
+Two other church buildings stand in Clavering. There is a brick built [[Primitive Methodism in the United Kingdom|Primitive Methodist]] chapel (now a private home), dating from 1877 to 1878, on Hill Green.<ref name="claveringonline1"/> Clavering Christian Centre, now an [[ecumenical]] church/community centre, is on Stortford Road in a building that originally housed a [[Congregational]] church.<ref name="claveringonline1"/>
+
+==The Moat Farm murder and 'Sally Arsenic'==
+
+Two notorious murder cases are part of the village's history. The '''Moat Farm Murder''' in 1903 attracted scores of sightseers after the body of Camille Cecile Holland was dug up in the grounds of Moat Farm, the place of residence she had acquired whilst presenting herself as the wife of [[Samuel Herbert Dougal]]. Dougal was married to another woman by the name of Sarah (née Sarah Henrietta White) who, once Miss Holland had been disposed of, took up residence at the Moat Farm, pretending, initially at least, to be Dougal's daughter. This pretence nevertheless was soon dropped when she started wearing clothes known to have been the property of Miss Holland.<ref>{{Cite book|title=The Moat Farm mystery: the life and criminal career of Samuel Herbert Dougal|last=W.|first=Oldridge, M.|date=2012|publisher=History Press|isbn=9780752466293|location=Stroud|oclc=795181831}}</ref><ref>{{cite web |url=http://www.hertsandessexobserver.co.uk/News/Uttlesford/New-books-delves-into-Claverings-murderous-past-27092012.htm |title=Retrieved 24 February 2013 |publisher=Hertsandessexobserver.co.uk |accessdate=24 February 2013 |url-status=dead |archiveurl=https://archive.today/20130420214633/http://www.hertsandessexobserver.co.uk/News/Uttlesford/New-books-delves-into-Claverings-murderous-past-27092012.htm |archivedate=20 April 2013 |df=dmy-all }}</ref> Samuel Herbert Dougal was hanged for the crime yet Sarah escaped all scrutiny and disappeared from all records from that time onward.
+
+Some 50 years earlier, [[Sarah Chesham]] (known locally as 'Sally Arsenic') was hanged for the attempted murder of her husband. Previously she had been tried and acquitted for the murder of her two sons and the illegitimate son of a neighbour, and this "bad character" led to the police and coroner disregarding the initial inquest's findings that there was insufficient evidence to bring the case to trial. Unlike the previous three trials, Sarah did not have legal counsel in this final trial and was left to defend herself from the dubious account put forward by an old friend she had fallen out with, the assertions of a well respected expert, who himself had admitted in a letter that the amount of arsenic present in Richard's body was not enough to bring a case to trial,<ref>{{Cite web|url=https://www.pen-and-sword.co.uk/blog/poison-panic-the-case-of-sarah-chesham/|title=Poison Panic: The case of Sarah Chesham|website=Pen & Sword|date=11 April 2019 }}</ref> and a jury influenced by sensationalised media coverage that had persisted since the original three trials. Unsurprisingly, the illiterate wife of a farm labourer was unable to convince the jury of her innocence. However, in 2019 the conviction was deemed unsafe by the BBC TV programme ''[[Murder, Mystery and My Family]]'', during which, the barrister acting for the prosecution advised the judge that Sarah should not have been found guilty.
+
+This case influenced a change in the law on selling arsenic, requiring vendors to make a note of the purchaser's name, address and reason for needing poison.<ref>{{cite web|url=http://www.waymarking.com/waymarks/WMAX33_Ponds_Manor_Clavering_Essex_UK_Sarah_Chesham_Sally_Arsenic |title=Retrieved 24 February 2013 |publisher=Waymarking.com |date= |accessdate=24 February 2013}}</ref><ref>{{cite web|url=http://www.capitalpunishmentuk.org/chesham.html |title=Retrieved 24 February 2013 |publisher=Capitalpunishmentuk.org |date= |accessdate=24 February 2013}}</ref>
+
+==Governance==
+
+An [[Wards and electoral divisions of the United Kingdom|electoral ward]] in the same name exists. This ward had a population of 1,461 at the 2011 Census.<ref>{{cite web|url=http://www.ukcensusdata.com/clavering-e05004265#sthash.wCOo8EW2.dpbs|title=Ward population 2011|accessdate=26 September 2015}}</ref>
+
+Clavering parish is within the local government district of [[Uttlesford]] and the [[North West Essex (UK Parliament constituency)|North West Essex]] Parliamentary constituency.
+
+==Notable people==
+
+*[[Jamie Oliver]], celebrity chef, was born and raised in Clavering<ref>{{Cite web |last=Idris |first=Arike |date=2022-05-28 |title=Beautiful Essex village where Jamie Oliver grew up in a pub |url=https://www.essexlive.news/whats-on/beautiful-essex-village-clavering-jamie-7128208 |access-date=2023-08-16 |website=EssexLive |language=en}}</ref><ref>{{Cite web |last=Turner |first=Benjamin |date=2020-09-27 |title=Inside Jamie Oliver's stunning family home just minutes away from Cambs |url=https://www.cambridge-news.co.uk/whats-on/whats-on-news/finchingfield-home-jamie-oliver-essex-18999127 |access-date=2023-08-16 |website=CambridgeshireLive |language=en}}</ref>
+*[[Sarah Chesham]], alleged poisoner (see above), was born in Clavering<ref name=Chesham>{{Cite web|url=http://www.capitalpunishmentuk.org/chesham.html|title=Sarah Chesham - the last woman to be hanged for attempted murder|website=Capital Punishment UK}}</ref>
+
+==Gallery==
+
+<gallery perrow="5">
+File:Clavering Essex view down "The Bury" from church.JPG|View from The Bury down the church drive towards Middle Street 
+File:Clavering Essex, view from castle mound to church.JPG|St Mary & St Clement Church viewed from the site of [[Clavering Castle]]
+File:Clavering Essex 'Fox & Hounds' pub.JPG|'Fox and Hounds' pub, viewed from High Street, Clavering
+File:Clavering Essex church.JPG|St Mary & St Clement Church
+
+</gallery>
+
+==See also==
+*[[Clavering hundred]]
+*[[The Hundred Parishes]]
+
+==References==
+{{Reflist|2}}
+
+==External links==
+{{Commons category|Clavering, Essex}}
+*[https://www.claveringparishcouncil.gov.uk Clavering Parish Council]
+
+{{Authority control}}
+
+[[Category:Clavering, Essex| ]]
+[[Category:Villages in Essex]]
+[[Category:Civil parishes in Essex]]
+[[Category:Uttlesford]]
