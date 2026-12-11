@@ -373,6 +373,23 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Time 10 Dec: 09:47 start → L1 ~09:55 → case ~10:15 (session clock) → script agent 11 min, images/thumbnail/cards in parallel → voiceover
   ~19 min → render ~20 min → upload + draft ~10:40 (session clock, runs behind) → publish refused.
 
+- P42 (11 Dec): **publish went through first time** for the long video and all three Short drafts (YouTube + TikTok), no refusal (P29/P33 pattern;
+  refusals 9–10 Dec). Long draft 48457ba6 → 4C-AJIOy4mw; Short drafts e43b55d7 / b174e0b7 / 0367c896. A text `draft_update` (hashtag typo on
+  TikTok) kept scheduledFor only because publishAt was re-sent in the same update (P26) — keep doing that.
+- P43 (11 Dec): Wikimedia Commons 429 on every route (API, Special:FilePath, upload.wikimedia.org) all morning; `commons_get.py` background job
+  sat in 600 s back-offs and never delivered. So **no photo of the victim, Percy Thompson** (only on Commons), and no Spilsbury portrait; shown by
+  name cards instead (said so in the description). Fix: when choosing the case, check that the victim's portrait exists outside Commons; propose an
+  IA search of 1920s illustrated crime books (e.g. *Famous Trials* series) as a second source for portraits.
+- P44 (11 Dec): the NBT 1923 volume (IA `trialoffrederick0000bywa`, modern greyscale scan) gave 8 clean portrait plates in ~3 minutes with the
+  std-dev method (P40); the text via archive.org/stream (142k words) fed the script agent, which corrected the brief's angle again (the Crown
+  *conceded* Spilsbury's negative result; P10/P41).
+- P45 (11 Dec): a timeline card used as a Short "card" shot with box [8,8,84,84] cut its outer labels ("3.32 pm" → "2 pm"): misleading. Fix: for
+  full-width timelines use box [0,20,100,60]; always look at the Short's first card frame.
+- P46 (11 Dec): the shared `sleep`-based waits are blocked in this harness; use `until …; do sleep N; done` in a background Bash call, or wait on the
+  render's PID (`while kill -0 <pid>`).
+- Time 11 Dec (session clock, which runs behind): 09:51 start → L1 ~09:58 → case ~10:05 → script agent ~8 min, images/thumbnail/cards in parallel →
+  voiceover 19 min → render ~27 min → long uploaded and scheduled → Shorts built and scheduled right after.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
