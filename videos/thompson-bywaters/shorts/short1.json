@@ -1,0 +1,100 @@
+{
+ "video": "videos/thompson-bywaters/out/thompson-bywaters.mp4",
+ "captions": "deliveries/thompson-bywaters/captions.srt",
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "start": 0.9,
+ "end": 39.4,
+ "hook": [
+  "SHE NEVER HELD",
+  "THE KNIFE."
+ ],
+ "hook_red": [
+  "THE CROWN NEVER",
+  "SAID SHE DID."
+ ],
+ "end_card": [
+  "SO WHY",
+  "WAS SHE",
+  "HANGED?"
+ ],
+ "end_at": 33.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 7,
+   "src": "frame:8",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 7,
+   "t1": 13,
+   "src": "videos/thompson-bywaters/assets/img/edith_sketch.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t0": 13,
+   "t1": 19.7,
+   "src": "videos/thompson-bywaters/assets/img/edith_portrait.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t0": 19.7,
+   "t1": 28,
+   "src": "videos/thompson-bywaters/assets/img/edith_portrait2.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t0": 28,
+   "t1": 38.5,
+   "src": "videos/thompson-bywaters/assets/img/freddy_portrait.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  }
+ ],
+ "_note": "Short 1 (slot 09:00, 12 Dec). Beats 01-02. Hook form: statement (impossible claim / negation), hookscore 42. P3 three-forms day."
+}

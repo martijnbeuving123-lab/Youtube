@@ -1,0 +1,116 @@
+{
+ "video": "videos/thompson-bywaters/out/thompson-bywaters.mp4",
+ "captions": "deliveries/thompson-bywaters/captions.srt",
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "start": 1003.7,
+ "end": 1049.7,
+ "hook": [
+  "THE JURY TOOK",
+  "2 HOURS."
+ ],
+ "hook_red": [
+  "SHE SAID",
+  "4 WORDS."
+ ],
+ "end_card": [
+  "WHERE IS",
+  "SHE",
+  "BURIED NOW?"
+ ],
+ "end_at": 40.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 7,
+   "src": "frame:1010",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 7,
+   "t1": 14,
+   "src": "videos/thompson-bywaters/assets/img/freddy_portrait2.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t0": 14,
+   "t1": 21.7,
+   "src": "videos/thompson-bywaters/assets/img/edith_portrait.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t0": 21.7,
+   "t1": 29,
+   "src": "frame:1031",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 29,
+   "t1": 36,
+   "src": "videos/thompson-bywaters/assets/img/newspaper_seller.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t0": 36,
+   "t1": 46,
+   "src": "videos/thompson-bywaters/assets/img/edith_sketch.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  }
+ ],
+ "_note": "Short 3 (slot 17:00, 12 Dec). Beats 47-48. Hook form: number-led, hookscore 43."
+}
