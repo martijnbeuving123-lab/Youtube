@@ -12,13 +12,13 @@ def xy(lon, lat):
     return 260 + (lon + 0.20) / 0.62 * 1400, 960 - (lat - 51.40) / 0.20 * 820
 
 
-def map_card(name, show, route=None, title="", hi=None, foot="schematic · positions approximate", places=None):
+def map_card(name, show, route=None, title="", hi=None, foot="schematic · positions approximate", places=None, regions=True):
     P_ = dict(PLACES, **(places or {}))
     img, d = canvas()
     if title:
         label(d, title, 70)
-    d.text(xy(0.20, 51.59), "ESSEX", font=font(MONO_B, 40), fill=DIM)
-    d.text(xy(-0.19, 51.45), "LONDON", font=font(MONO_B, 40), fill=DIM)
+    if regions: d.text(xy(0.20, 51.59), "ESSEX", font=font(MONO_B, 40), fill=DIM)
+    if regions: d.text(xy(-0.19, 51.45), "LONDON", font=font(MONO_B, 40), fill=DIM)
     if route:
         d.line([xy(*P_[r]) for r in route], fill=ACCENT, width=8)
     for n in show:

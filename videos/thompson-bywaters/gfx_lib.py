@@ -18,7 +18,7 @@ os.makedirs(OUT, exist_ok=True)
 P = lambda n: os.path.join(OUT, n)
 MONO, MONO_B, SERIF, SERIF_B, SERIF_I = C.MONO, C.MONO_B, C.SERIF, C.SERIF_B, C.SERIF_I
 CREAM = (226, 214, 184)
-SRC = "Source: Trial of Samuel Herbert Dougal (Notable British Trials, 1928)"
+SRC = "Source: Trial of Frederick Bywaters and Edith Thompson (Notable British Trials, 1923)"
 
 
 TYPE = font(MONO, 44)
