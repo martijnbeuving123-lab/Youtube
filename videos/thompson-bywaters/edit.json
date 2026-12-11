@@ -43,7 +43,9 @@
    "id": "04",
    "visual": "assets/cards/c04_score.png",
    "motion": "in",
-   "fallback": "assets/cards/c01_open.png"
+   "fallback": "assets/cards/c01_open.png",
+   "visual2": "assets/img/edith_portrait2.jpg",
+   "caption2": "Edith Thompson \u00b7 Trial of Bywaters and Thompson, NBT 1923"
   },
   {
    "id": "05",
@@ -104,7 +106,9 @@
    "id": "12",
    "visual": "assets/cards/c12_bulb.png",
    "motion": "in",
-   "fallback": "assets/cards/c01_open.png"
+   "fallback": "assets/cards/c01_open.png",
+   "visual2": "assets/img/edith_portrait.jpg",
+   "caption2": "Edith Thompson \u00b7 Trial of Bywaters and Thompson, NBT 1923"
   },
   {
    "id": "13",
@@ -209,7 +213,9 @@
    "id": "26",
    "visual": "assets/cards/c26_night.png",
    "motion": "in",
-   "fallback": "assets/cards/c01_open.png"
+   "fallback": "assets/cards/c01_open.png",
+   "visual2": "assets/img/edith_sketch.jpg",
+   "caption2": "Edith Thompson, sketch by Julius M. Price, 11 Dec 1922 \u00b7 Trial of Bywaters and Thompson, NBT 1923"
   },
   {
    "id": "27",
@@ -261,7 +267,8 @@
    "id": "33",
    "visual": "assets/cards/c33_webster.png",
    "motion": "in",
-   "fallback": "assets/cards/c01_open.png"
+   "fallback": "assets/cards/c01_open.png",
+   "visual2": "assets/cards/c32_score.png"
   },
   {
    "id": "34",
@@ -354,7 +361,9 @@
    "id": "45",
    "visual": "assets/cards/c45_disgust.png",
    "motion": "still",
-   "fallback": "assets/cards/c01_open.png"
+   "fallback": "assets/cards/c01_open.png",
+   "visual2": "assets/img/judge_shearman.jpg",
+   "caption2": "Mr Justice Shearman \u00b7 Trial of Bywaters and Thompson, NBT 1923"
   },
   {
    "id": "46",
