@@ -130,6 +130,17 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 
 - H10 update (2026-12-10): the owner rewrote today's long title within the hour to "She Disappeared in 1899… So Why Did Her Bank Keep Paying Until 1902?" (a question; read back 10 Dec). The time-gap title experiment now runs in that question form.
 
+- **H9 weakened (2026-12-11, 22 h): the third identity-question Short did not break out.** Ruxton SrIi4hR6_7w ("Two Women Under a Bridge. No
+  Names. How Do You Prove Who They Were?", public 10 Dec 12:00) **17 views at ~22 h** (yt-dlp), *below* the Lafarge contrast statement
+  5WqciwD_eRs (37 at 22 h, 39 at 46 h). Identity questions now 620 / 126 / 17; statements since 1 Dec 39 / 4 / 1. n=3 vs 3: the open-identity
+  question is still ahead on the median (126 vs 4) but is no guarantee; the Rouse breakout may owe as much to its first frame and topic (a
+  burning car) as to the hook form. Final Ruxton judgement 12 Dec at 48 h.
+- New (2026-12-11): the Dougal Short 2 ehZ_pJc728I ("He Came Back Alone. By Breakfast He Had Her Letter.", first of the three-slot day, public
+  09:00) had **25 views after ~1 h** — the fastest first hour logged. Judge the three Dougal slots (09:00 / 12:00 / 17:00) at 48 h on 13 Dec.
+- Rouse Short dqu2nCCAfno: vidIQ by video (20 Nov–11 Dec, 5 cr) 617 views, 324 engaged, AVD 28 s (54.9%), **1 subscriber gained** (the
+  channel's first from a Short). Webster aZ_zumZ_TUY 125 / 46 engaged / 24 s (52.8%).
+- Long videos 11 Dec (yt-dlp, n=15): 0–6 views each, median 0. Ruxton (cold-open experiment) has no analytics row yet: not judgeable at 48 h.
+
 ## Disproven
 - *(none yet)*
 
@@ -174,6 +185,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-10 | Dougal / Moat Farm (long) | **time-gap title** "She Vanished in 1899… But Her Bank Kept Paying Until 1902." (title.py 84/100) from the 4.73× outlier "Cold Case Finally Solved After 41 Years", in the owner's live format | an explicit gap between event and truth in the title pulls more views (H9 for long videos) | views at 48 h / 7 d vs the long-video median (1) | pending (QKqCT8zgZfU, public 10 Dec 19:00; 48 h = 12 Dec 19:00) |
 | 2026-12-10 | Dougal Short | P3 **statement** (even day) carrying the H9 delayed-truth content: "She vanished in 1899. Her cheques kept clearing until 1902." | isolates content vs form: if it lands near the question Shorts (126–620), the content drives H9; if near the statements (1–37), the question form does | views at 48 h | pending (_0tC_4Z68Go, public 11 Dec 12:00; judge 13 Dec) |
 | 2026-12-07 (judged 10 Dec, ~46 h) | dqu2nCCAfno Rouse Short | P3 question | question vs statement | 48 h | **620 views** (616 at 22 h): all reach on day 1. Question/identity side wins clearly vs Lafarge statement 37 at 22 h. |
+| 2026-12-11 | Thompson & Bywaters (long) | **title = open verdict/justice question** ("…So Why Was She Hanged?"-type), from the competitor outlier "The Shocking Texas Case That Reached the Supreme Court" (5.44×, a legal controversy) — vs the time-gap title (Dougal) | a question about whether the verdict was just pulls more views than a time-gap title | views at 48 h / 7 d vs the long-video median (0–1) and vs Dougal QKqCT8zgZfU | pending |
+| 2026-12-11 | Thompson & Bywaters Shorts ×3 | P3 three forms in one day: (a) delayed-truth statement, (b) question, (c) number/quote-led | which form wins on the same case and the same day (slots 09:00 / 12:00 / 17:00 confound with time of day) | views at 48 h | pending |
+| 2026-12-09 (judged 11 Dec, ~22 h) | SrIi4hR6_7w Ruxton Short | P3 identity question (H9 test 3) | identity question breaks out | 48 h | interim **17 views at ~22 h** vs Lafarge statement 37 at 22 h: H9 weakened. Final 12 Dec. |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
