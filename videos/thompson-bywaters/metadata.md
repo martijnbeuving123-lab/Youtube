@@ -28,6 +28,19 @@ Just before midnight on 3 October 1922, Percy Thompson was stabbed on Belgrave R
 What convicted Edith Thompson was what she had written. Her letters to Bywaters spoke of putting glass and poison in her husband's food. But when Percy Thompson's body was exhumed, the Home Office pathologist Bernard Spilsbury found no glass and no sign of poisoning, and the Crown accepted it. This documentary follows the case through the trial record: the letters the judge let in, the post-mortem that found nothing, the cry of "Oh, don't" heard on the road, Edith Thompson's decision to give evidence, a summing-up historians still argue over, and her reburial beside her parents in 2018. We weigh, openly, the gap between wanting a husband gone and agreeing to a killing.
 
 CHAPTERS
+0:00 Hanged for a knife she never held
+1:40 Forty-one Kensington Gardens
+3:24 The letters
+4:55 Ten days in October
+6:20 Belgrave Road
+7:38 Two statements
+9:08 The Old Bailey
+10:41 What the body showed
+12:58 The gap
+13:24 The witness box
+15:32 The judge's charge
+16:43 Verdict
+17:46 Brookwood, 1971 · London, 2018
 
 SOURCES
 - Filson Young (ed.), Trial of Frederick Bywaters and Edith Thompson, Notable British Trials (Hodge, 1923), Internet Archive: https://archive.org/details/trialoffrederick0000bywa
