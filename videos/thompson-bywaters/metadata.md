@@ -1,6 +1,6 @@
 # Upload sheet: Thompson & Bywaters — the letters and the body (Ilford, 1922)
 
-Originality gate: see the gate section at the end (checked before render).
+Originality gate: passed (checked 11 Dec before render) — angle: Spilsbury's post-mortem found no glass and no poison, the Crown conceded it, and the appeal court called it 'of comparatively little importance' whether her letters were true, so the case against Edith Thompson became a trial of what she wrote; the video weighs whether those words reach one dark road in Ilford. Rule 2: analysis in beats 14, 26, 34–37, 39, 43, 46 (labelled 'our reading'). Rule 3: opening = 'what the Crown never alleged' + 'Why?', a shape not used in the last ten openings (checked in script.md). Rule 4: 12 archive images (NBT plates, Wellcome, LoC) + maps, timelines, scoreboards, document and quote cards; long single-visual beats split. Rule 5: new sign-off. Rule 6: sources and contested points in narration and description. Rule 8: case not on the channel (case log + public list, 11 Dec).
 Ethics: Percy Thompson treated as the victim, named and remembered in the close (beat 54); the stabbing in one plain sentence, no wound detail; no detail of the executions beyond date and hour; Edith Thompson's guilt presented as a debate, both sides, interpretation labelled ("our reading"); nobody unconvicted accused.
 
 ## Experiment (L3)
