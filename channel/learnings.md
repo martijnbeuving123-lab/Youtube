@@ -410,7 +410,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   classifier ("destructive or unwanted action"), on the long draft 7db43fd8 (private + publishAt 18:00Z). Not retried (the retry rule covers
   vidIQ/transfer failures, not a permission refusal — retrying the same call would be working around it); owner notified at once. Shorts built,
   uploaded and drafted with both destinations and their times (4c599a99 / bf1f7172 / bf65095b) so one "publish" from the owner finishes the day.
-  Pattern: refusals on 9, 10 and 12 Dec; passes on 7, 8, 11 Dec. Fix stays with the owner: allowlist the publish tool for the routine.
+  Pattern: refusals on 9, 10 and 12 Dec; passes on 7, 8, 11 Dec. Fix stays with the owner: allowlist the publish tool for the routine. ~10:52 the owner said 'Probeer opnieuw': publishAt was cleared on **all four** drafts (also the three never-published Short drafts, as P38), re-set with draft_update, all published first time; long ikvGtB_TgvE read back 18:00Z.
 - P48 (12 Dec): `short.py` shares `/tmp/_short_audio.wav` and frame temp files, so three Shorts rendered in parallel crashed one ("image file is
   truncated"). Render Shorts one after another. Also: the end card only shows if the last shot ends at `end_at` (shots are matched first-come);
   set the last shot's t1 = end_at. The Thompson Shorts (11 Dec) had the same bug: their end cards never showed.
