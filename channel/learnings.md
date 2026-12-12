@@ -406,10 +406,27 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Time 11 Dec (session clock, which runs behind): 09:51 start → L1 ~09:58 → case ~10:05 → script agent ~8 min, images/thumbnail/cards in parallel →
   voiceover 19 min → render ~27 min → long uploaded and scheduled → Shorts built and scheduled right after.
 
+- P47 (12 Dec): **seventh refusal** of `vidiq_social_post_publish` (P16, P21, P24, P25, P38, P39), this time by the session's auto-mode
+  classifier ("destructive or unwanted action"), on the long draft 7db43fd8 (private + publishAt 18:00Z). Not retried (the retry rule covers
+  vidIQ/transfer failures, not a permission refusal — retrying the same call would be working around it); owner notified at once. Shorts built,
+  uploaded and drafted with both destinations and their times (4c599a99 / bf1f7172 / bf65095b) so one "publish" from the owner finishes the day.
+  Pattern: refusals on 9, 10 and 12 Dec; passes on 7, 8, 11 Dec. Fix stays with the owner: allowlist the publish tool for the routine.
+- P48 (12 Dec): `short.py` shares `/tmp/_short_audio.wav` and frame temp files, so three Shorts rendered in parallel crashed one ("image file is
+  truncated"). Render Shorts one after another. Also: the end card only shows if the last shot ends at `end_at` (shots are matched first-come);
+  set the last shot's t1 = end_at. The Thompson Shorts (11 Dec) had the same bug: their end cards never showed.
+- P49 (12 Dec): YouTube descriptions are capped at 5,000 characters; the full credits list from finalize_metadata.py made 6,139. Collapse the
+  IMAGES section to one line per source before the draft.
+- P50 (12 Dec): NBT plate crop by dark-pixel threshold included the page gutter on the Katharine Armstrong plate (a white strip on screen at ~6:40).
+  Look at every cropped plate before rendering, not only the contact sheet of whole pages.
+- Time 12 Dec (session clock): 09:51 start → L1 ~10:05 → case ~10:10 → script agent ~17 min, images/thumbnail in parallel → voiceover 19 min →
+  render ~25 min → upload → publish refused → Shorts built and drafted.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
 ## Proposals for the runbook (the weekly review decides)
+- (12 Dec) `short.py`: per-run temp files (P48) and make the end card win over shots after `end_at`; step 6b: render Shorts sequentially.
+- (12 Dec) Step 8: shorten the IMAGES list before the draft (5,000-character cap, P49).
 - (8 Dec) P1 cannot be judged: the vidIQ read tools used here expose no impressions/CTR (H8). Either the owner reads impressions CTR in
   Studio once a week for the 7 P1 videos (one screenshot is enough), or P1 is judged on views at 7 d instead.
 - (8 Dec) `wellcome_get.py`: follow multi-volume manifests (P31).
