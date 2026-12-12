@@ -28,6 +28,15 @@ Oswald Martin, a solicitor in Hay on the Welsh border, was asked to tea about tw
 This documentary follows the case through the 1927 trial volume: the two wills, the poison book, Katharine Armstrong's last weeks, the tea at Mayfield, the sample bottle, the arrest on New Year's Eve, the exhumation in Cusop churchyard, the packet of arsenic in Armstrong's pocket, and Mr Justice Darling's own questions from the bench about twenty little packets "for dandelions". We weigh, openly, what the case against him actually rested on — the man who lived, or the woman who did not — and why the Court of Criminal Appeal said it did not need Martin at all.
 
 CHAPTERS
+0:00 One tea in twenty
+1:40 Hay, on the border
+3:47 Her illness
+6:29 Two solicitors, one sale
+8:52 The sample bottle
+11:23 The arrest and the grave
+13:55 Hereford, April 1922
+17:42 Verdict and appeal
+18:48 Afterwards
 
 SOURCES
 - Filson Young (ed.), Trial of Herbert Rowse Armstrong, Notable British Trials (William Hodge, 1927), Internet Archive: https://archive.org/details/trialofherbertro0000fils
@@ -35,7 +44,22 @@ SOURCES
 - Later views mentioned: Martin Beales, Dead Not Buried (1995; The Hay Poisoner, 1997); BBC One, Murder, Mystery and My Family (2019) — neither was a court; the conviction stands.
 
 IMAGES
-CREDITS
+- Herbert Rowse Armstrong — plate in "Trial of Herbert Rowse Armstrong" (Notable British Trials, ed. Filson Young, 1927) (Public domain in the UK (photographs of c.1900–1922; anonymous or studio, >70 years)): https://archive.org/details/trialofherbertro0000fils
+- Furnace used in processing arsenic. Etching., Wellcome Collection (Public domain): https://wellcomecollection.org/works/zjdtrnmn/images?id=fardc37s
+- Dr. Mackenzie's Arsenical Soap. ([1896?]), Wellcome Collection (Public domain): https://wellcomecollection.org/works/wreqrymf/images?id=jdvkmxk8
+- A chemist gives a demonstration involving arsenic to an audience. Coloured lithograph by H. Daumier, 1841. (1841), Wellcome Collection (Public domain): https://wellcomecollection.org/works/qjurmfkb/images?id=gs96hf8f
+- Villiers Street, Strand: the north-east part, including the shop of William Challice, chemist and druggist; Alsopp's dining and oyster rooms; and a cigar shop. Photograph, 189-. ([between 1890 and 1899?]), Wellcome Collection (Public domain): https://wellcomecollection.org/works/esgqpfru/images?id=sc8pmfr6
+- Sir Henry Curtis Bennett, K.C. — plate in "Trial of Herbert Rowse Armstrong" (Notable British Trials, ed. Filson Young, 1927) (Public domain in the UK (photographs of c.1900–1922; anonymous or studio, >70 years)): https://archive.org/details/trialofherbertro0000fils
+- Dandelion (Taraxacum officinale): root and leaves. Watercolour., Wellcome Collection (Public domain): https://wellcomecollection.org/works/t2nts3ej/images?id=re9eemk3
+- Mr Justice Darling (frontispiece) — plate in "Trial of Herbert Rowse Armstrong" (Notable British Trials, ed. Filson Young, 1927) (Public domain in the UK (photographs of c.1900–1922; anonymous or studio, >70 years)): https://archive.org/details/trialofherbertro0000fils
+- Jones' sovereign remedy : for cows, with milk fever, chills, udder ill, and inflammation of the lungs : for horses, with chills, gripes, colics, and inflammation ... / R.M. Jones. ([between 1890 and 1899?]), Wellcome Collection (Public domain): https://wellcomecollection.org/works/pwru79vs/images?id=n3db5xvr
+- [Cathedral and Wye bridge, Hereford, England] (1890-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2002696797/
+- Mrs H. R. Armstrong — plate in "Trial of Herbert Rowse Armstrong" (Notable British Trials, ed. Filson Young, 1927) (Public domain in the UK (photographs of c.1900–1922; anonymous or studio, >70 years)): https://archive.org/details/trialofherbertro0000fils
+- Separation of arsenic ... : the large gold medal was presented to Mr. James Marsh, of the Royal Arsenal, Woolwich, for his method of separating small quantities of arsenic from substances with which it may have been mixed. ([1836]), p. 3, Wellcome Collection (Public domain): https://wellcomecollection.org/works/c9kcwhqc/items?canvas=3
+- Separation of arsenic ... : the large gold medal was presented to Mr. James Marsh, of the Royal Arsenal, Woolwich, for his method of separating small quantities of arsenic from substances with which it may have been mixed. ([1836]), p. 1, Wellcome Collection (Public domain): https://wellcomecollection.org/works/c9kcwhqc/items?canvas=1
+- Green glass poison bottle, Wellcome Collection (CC BY 4.0): https://wellcomecollection.org/works/nqh7jrjk/images?id=uspmqt23
+- Poison : for the destruction of maggots in sheep and lambs : the contents of this bottle to be mixed with one gallon of whey / from Fowke & Aston. ([between 1890 and 1899?]), Wellcome Collection (Public domain): https://wellcomecollection.org/works/evtbv6zp/images?id=ryxxvy54
+- The Attorney-General, Sir Ernest M. Pollock, Bt., K.C. (photo Elliott & Fry) — plate in "Trial of Herbert Rowse Armstrong" (Notable British Trials, ed. Filson Young, 1927) (Public domain in the UK (photographs of c.1900–1922; anonymous or studio, >70 years)): https://archive.org/details/trialofherbertro0000fils
 Period images are labelled as such on screen; generic period images (a London chemist's shop, a poison bottle and label, arsenic prints) are illustrative, not from the case. Maps, plans, timelines, charts, quote, document and ANALYSIS cards are ours; typed extracts are our transcriptions from the trial record, not facsimiles. No photograph of Oswald Martin could be sourced; he is shown by name card.
 Music: original instrumental score.
 Narration is AI-generated.
