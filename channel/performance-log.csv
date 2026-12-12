@@ -176,3 +176,15 @@ date,video_id,type,title,published_at,age_h,views,impressions,ctr,avg_view_s,pct
 2026-12-11,dqu2nCCAfno,short,A Man Burned in Another Man's Car. Why Does Nobody Know His Name? #Shorts,2026-12-08,70,622,,,28,54.91,3,0,1,rouse,,question,P3 question (odd day)
 2026-12-11,aZ_zumZ_TUY,short,She Was Hanged in 1879. Why Was Her Victim Only Named in 2011? #Shorts,2026-12-07,94,126,,,24,52.81,1,0,0,kate-webster,,question,P3 question (odd day)
 2026-12-11,GiFq3dY3_sg,short,He Named Her in 1860. She Confessed in 1865. #Shorts,2026-12-05,142,4,,,58,146.4,0,0,0,road-hill,,statement,P3 statement (even day)
+2026-12-12,4C-AJIOy4mw,long,He Confessed to the Murder… So Why Was She Hanged Too?,2026-12-11,15,0,,,,,,,,thompson-bywaters,HIS KNIFE. / HER LETTERS.,,verdict-question title
+2026-12-12,QKqCT8zgZfU,long,She Disappeared in 1899… So Why Did Her Bank Keep Paying Until 1902?,2026-12-10,39,0,,,,,,,,dougal,,,time-gap title
+2026-12-12,eXV8a98V9Ks,long,He Hid Who They Were… But One 1935 Photograph Named Them.,2026-12-09,63,0,,,,,,,,ruxton,,identity question cold open,cold-open identity question
+2026-12-12,KXZNy7BtA9s,long,The Murder Was Solved in 1879… But the Final Mystery Took 132 Years.,2026-12-06,135,2,,,687,59.88,0,0,0,kate-webster,,,P1 thumb face
+2026-12-12,PMIRWzX5WCc,long,A Child Was Murdered… And One Nightdress Disappeared.,2026-12-04,183,6,,,20,1.67,0,0,0,road-hill,,,P1 thumb object
+2026-12-12,ZvBBWtRacZw,short,She Never Held the Knife. The Crown Never Said She Did. #Shorts,2026-12-12,1,8,,,,,,,,thompson-bywaters,,statement (negation),P3 3-form day (slot 09:00)
+2026-12-12,ehZ_pJc728I,short,He Came Back Alone. By Breakfast He Had Her Letter. #Shorts,2026-12-11,25,92,,,,,,,,dougal,,question/contradiction,P3 3-form day (slot 09:00)
+2026-12-12,_0tC_4Z68Go,short,She Vanished in 1899. Her Cheques Kept Clearing Until 1902. #Shorts,2026-12-11,22,10,,,,,,,,dougal,,statement (delayed truth),P3 statement H9 content-vs-form (slot 12:00)
+2026-12-12,SrIi4hR6_7w,short,Two Women Under a Bridge. No Names. How Do You Prove Who They Were? #Shorts,2026-12-10,46,25,,,,,,,,ruxton,,question (identity),P3 question H9 test
+2026-12-12,5WqciwD_eRs,short,Nobody Could Find the Arsenic in Him. Then One Man From Paris Did. #Shorts,2026-12-09,70,39,,,74,158.16,0,0,0,lafarge,,statement,P3 statement (even day)
+2026-12-12,dqu2nCCAfno,short,A Man Burned in Another Man's Car. Why Does Nobody Know His Name? #Shorts,2026-12-08,94,622,,,28,54.92,3,0,1,rouse,,question,P3 question (odd day)
+2026-12-12,aZ_zumZ_TUY,short,She Was Hanged in 1879. Why Was Her Victim Only Named in 2011? #Shorts,2026-12-07,118,128,,,24,52.81,1,0,0,kate-webster,,question,P3 question (odd day)
