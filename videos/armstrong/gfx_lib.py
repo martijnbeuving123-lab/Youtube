@@ -1,4 +1,4 @@
-"""Cards and schematic maps for the Moat Farm (Dougal) video (our own graphics).
+"""Card helpers (our own graphics).
 
     python3 videos/chapman/make_graphics.py
 
