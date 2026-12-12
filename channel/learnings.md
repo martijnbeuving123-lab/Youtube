@@ -141,6 +141,18 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   channel's first from a Short). Webster aZ_zumZ_TUY 125 / 46 engaged / 24 s (52.8%).
 - Long videos 11 Dec (yt-dlp, n=15): 0–6 views each, median 0. Ruxton (cold-open experiment) has no analytics row yet: not judgeable at 48 h.
 
+- **12 Dec look-back (yt-dlp + vidIQ by video 20 Nov–12 Dec, 5 cr).** Long videos (n=16): 0–6 views each, median 0; no analytics row yet
+  for any long video after 6 Dec, so no long-video experiment since 8 Dec is judgeable. Shorts: **Dougal 09:00 slot ehZ_pJc728I 92 views at
+  ~25 h** (question/contradiction "He Came Back Alone. By Breakfast He Had Her Letter.") vs **Dougal 12:00 _0tC_4Z68Go 10 at ~22 h**
+  (delayed-truth *statement*). Ruxton identity question SrIi4hR6_7w **25 at ~46 h (final)**. Lafarge statement 5WqciwD_eRs 39, but AVD 74 s
+  = 158% viewed (rewatched: the best retention of any Short). Thompson 09:00 ZvBBWtRacZw 8 at ~1 h.
+- **H9 judged (12 Dec): content alone does not carry it.** The Dougal delayed-truth content written as a statement got 10 at 22 h, near the
+  statements (4–39), while the same day's question Short got 92. Questions now 620 / 126 / 92 / 25 / 17 (median 92) vs statements since
+  1 Dec 39 / 10 / 4 / 1 (median 7). n=5 vs 4, slots and topics differ: still a Hypothesis, but the question form is ahead in every
+  comparison since 7 Dec. Close to a Rule: one more day (the 13 Dec judgement of Dougal 17:00 and Thompson ×3) decides.
+- H12 (12 Dec): **the 09:00 slot may beat 12:00 for Shorts.** Dougal 09:00 92 vs 12:00 10 (same case, same day). Confounded with hook
+  form (question vs statement). Test: today the strongest question hook goes to 09:00 again; compare the three Thompson slots on 13 Dec.
+
 ## Disproven
 - *(none yet)*
 
@@ -188,6 +200,10 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-11 | Thompson & Bywaters (long) | **title = open verdict/justice question** ("…So Why Was She Hanged?"-type), from the competitor outlier "The Shocking Texas Case That Reached the Supreme Court" (5.44×, a legal controversy) — vs the time-gap title (Dougal) | a question about whether the verdict was just pulls more views than a time-gap title | views at 48 h / 7 d vs the long-video median (0–1) and vs Dougal QKqCT8zgZfU | pending |
 | 2026-12-11 | Thompson & Bywaters Shorts ×3 | P3 three forms in one day: (a) delayed-truth statement, (b) question, (c) number/quote-led | which form wins on the same case and the same day (slots 09:00 / 12:00 / 17:00 confound with time of day) | views at 48 h | pending |
 | 2026-12-09 (judged 11 Dec, ~22 h) | SrIi4hR6_7w Ruxton Short | P3 identity question (H9 test 3) | identity question breaks out | 48 h | interim **17 views at ~22 h** vs Lafarge statement 37 at 22 h: H9 weakened. Final 12 Dec. |
+| 2026-12-09 (judged 12 Dec, ~46 h) | SrIi4hR6_7w Ruxton Short | P3 identity question (H9 test 3) | identity question breaks out | 48 h | **25 views** (final). Below Rouse 620 / Webster 126, above the statements' median: H9 holds only as "question beats statement", not "identity question breaks out". |
+| 2026-12-10 (interim 12 Dec, ~22 h) | _0tC_4Z68Go Dougal Short (12:00) | P3 statement carrying delayed-truth content | content vs form | 48 h (13 Dec) | interim **10 views at ~22 h** vs the same day's 09:00 question Short 92 at ~25 h: the form, not the content, seems to carry it. |
+| 2026-12-12 | Armstrong (long) | **title = object-led question** "Why Did One Cup of Tea Reopen a Wife's Grave in 1921?" (title.py 88) vs the person/verdict questions of 10–11 Dec | a concrete everyday object + year in a question title pulls more views | views at 48 h / 7 d vs the long-video median (0) | pending |
+| 2026-12-12 | Armstrong Shorts ×3 | P3 three forms: 09:00 question (dandelion packets), 12:00 number-led statement (1/33 grain), 17:00 tally question (survivor/body/packet) | question vs statement, and the 09:00 slot (H12) | views at 48 h | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
