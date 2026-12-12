@@ -1,0 +1,86 @@
+{
+ "video": "videos/armstrong/out/armstrong.mp4",
+ "captions": "deliveries/armstrong/captions.srt",
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "start": 980.1,
+ "end": 1017.2,
+ "hook": [
+  "20 PACKETS",
+  "OF ARSENIC."
+ ],
+ "hook_red": [
+  "FOR DANDELIONS,",
+  "HE SAID."
+ ],
+ "end_card": [
+  "DID THE",
+  "JURY",
+  "BELIEVE HIM?"
+ ],
+ "end_at": 32.5,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 8.7,
+   "src": "videos/armstrong/assets/img/darling_portrait.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t0": 8.7,
+   "t1": 17.5,
+   "src": "frame:993",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 17.5,
+   "t1": 27.5,
+   "src": "frame:1005",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 27.5,
+   "t1": 32.5,
+   "src": "videos/armstrong/assets/img/armstrong_portrait.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  }
+ ],
+ "_note": "Short 1 (slot 09:00, 13 Dec). Beats 48-49. Hook form: question (as title: 'Why Would Anyone Need 20 Packets of Arsenic for Dandelions?'), hookscore 44."
+}
