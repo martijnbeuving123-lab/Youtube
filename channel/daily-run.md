@@ -14,6 +14,34 @@ The owner decided on 2026-11-27:
   carries the publish time: long video today 19:00, Short tomorrow 12:00; no other times.)
 
 Read `CLAUDE.md`, `.claude/youtube/ceo-brief.md` and `.claude/youtube/voice.md` first.
+
+## PRODUCTION STANDARD v2 — owner's decision 2026-12-13 (overrides older lines below and in older task prompts)
+Why: research 13 Dec (`reports/strategy/2026-12-13-*.md`) — the "AI voice + static archive stills + text cards" format is
+saturated by a dozen clone channels at 4–300 views, and YouTube's inauthentic-content policy (2025–26) targets exactly
+"stock-image slideshows with a voiceover". The owner wants: moving pictures, photos that come alive, gripping stories,
+clickable bright thumbnails, sharp titles and descriptions, monetisable (not too AI). Every video must meet ALL of this:
+1. **Moving picture, always.** Render with `~/kvenv/bin/python tools/render.py` (v2 "live" style is the default):
+   every archive photo becomes a parallax/depth shot (`tools/motion.py`), cards float over a dimmed moving photo,
+   the picture changes every 4–7 s, a synthesised sound-design layer (whooshes, riser + hit at act changes, typewriter
+   on documents) runs under the voice. Never a static photo, never text on dead black for more than a moment.
+2. **Real footage in every video:** at least 3 public-domain film clips (`tools/footage.py`, Library of Congress) as
+   establishing shots at act openings — honestly captioned ("a station, 1897 · illustrative").
+3. **Animated evidence:** at least 4 key documents/records as `tools/anim.py doc` animations (typewriter on, red
+   highlight sweep, hand-drawn red circle on the decisive word), plus `anim.py big` for one-word reveals.
+4. **Images per beat:** use `"shots": [...]` in edit.json — 2–3 visuals per long beat (photo + detail crop + card),
+   at least 25 real archive pictures in all (≥12 different sources-images, re-framed). Fog (`"fog": 0.6`) on exteriors.
+5. **Story first, forensic first as the payoff** (see step 3: cold open recipe, re-hooks).
+6. **Thumbnail v2** (`tools/thumbnail_case.py`, step 7): ONE big real face (45–55 % of the frame), 1–3 huge words,
+   one red word, bright split-tone — no more two small portraits under a six-word headline.
+7. **Title/description v2** (step 7): hook in the first ~45 characters, then the case name; description opens with
+   case, year, place and the hook.
+8. **AI only as atmosphere** (owner 2026-12-13: "mag een onderdeel zijn, niet te AI"): generic period atmosphere clips
+   with no people's faces (fog street, gas lamp, rain, Thames, empty courtroom) from `assets/atmos/` (made with
+   vidIQ `vidiq_generate_video`, 36 credits per 6 s, library built once and reused), ≤10 % of runtime, never a real
+   person, never the real crime scene or event; AI disclosure Yes. Real photos and real footage stay the backbone.
+QA before upload (add to step 6): no shot longer than 8 s without movement; ≥3 footage clips; ≥4 animated documents;
+thumbnail checked at 168×94 px next to the niche outliers sheet (`deliveries/demo/vergelijking-niche.jpg`).
+Time: the v2 render takes ~3.5× real time (≈60–75 min for 20 min on 4 cores) — start it by ~11:30 at the latest.
 Work on branch `claude/pensive-cerf-dz4nqf` (the branch the scheduled task names), and commit and push after every step so a crashed
 session can resume.
 
@@ -72,6 +100,15 @@ Packaging and scripts also use the repo skills: `/yt-script` (hookscore.py), `/y
   report which primary sources were used.
 
 ## 3. Script (45 min) → `script.md` and `beats.json`
+- **v2 story rules (2026-12-13, research):**
+  - **Cold open, done by 40 s:** 0–8 s the most striking concrete moment told as a scene (the bag opened, the body
+    found, the arrest), 8–25 s the stakes and the central question, 25–40 s the promise of the payoff; then
+    "This is Precinct Archive." at ~0:40–0:50. No date-time-place throat-clearing first.
+  - **Lead with the human hook** (killer next door, wrongful conviction, poisoner, got away with it); the forensic
+    "first" is the CLIMAX, not the intro lecture (research: forensic-first framing alone gets <100 views).
+  - **Re-hook every 60–120 s**; every chapter ends on an open question; one protagonist per act with a want.
+  - Write for the eye: name what is on screen ("this bag", "this invoice") so the edit can show it.
+  - 3,000–3,250 words (≈20 min); brief the script agent with that range.
 - **Originality:** follow `channel/originality-rules.md` (own angle, analysis passages, an opening
   unlike the last 10 videos, no boilerplate). Owner's decision 2026-11-27.
 - About 3,000 words, 50-60 beats, each with `[ON SCREEN: ...]`. Structure and voice as in
@@ -126,7 +163,11 @@ archive images** per video:
 - Listen-check: spot-check a few beats for mispronounced names; fix with phonetic spelling in
   `beats.json` (never in `script.md`) and re-run with `--only <ids>` to test.
 
-## 6. Edit and render (40 min)
+## 6. Edit and render (40 min + ~70 min render)
+- **v2 edit (2026-12-13):** per beat `"shots"` (2–3 visuals for beats over 7 s), `"fog"` on exteriors,
+  footage clips at each act opening (`assets/footage/*.mp4`, captioned "illustrative"), `anim.py` documents for the
+  key records (they write `.clicks.json` for the typewriter sound). Render: `~/kvenv/bin/python tools/render.py videos/<slug>`
+  (test first with `--preview 6` and look at sampled frames). Final file ~1.5 GB: upload with `localFile`.
 - **Originality gate first:** check `channel/originality-rules.md` rules 1–6 and record the result
   in `metadata.md`. Fix before rendering; never skip it for the deadline.
 - `edit.json` (beats with visual, motion, caption, pause_before 1.4 at act changes, fallback;
@@ -170,6 +211,19 @@ Every day **three** Shorts from today's long video, each its own self-contained 
    Record each in the pipeline's Shorts table: slot, hook, hook form, YouTube id, TikTok status.
 
 ## 7. Package → `metadata.md` and `out/thumbnail.jpg`
+**v2 (owner's decision 2026-12-13, replaces the poster style below for new videos):**
+- **Thumbnail:** `~/kvenv/bin/python tools/thumbnail_case.py out.jpg --portrait <face> --pcrop 0,0,1,0.62 --scene <place>
+  --text "WORD|*RED WORD*" [--label "SHORT TAG · YEAR"]` — one big real face cut out in front of the real scene, 1–3
+  words (the name, or a 2-word hook that does NOT repeat the title), bright split-tone, one red word. Make 3 variants
+  (different face/scene/words), view them at 168×94 next to `deliveries/demo/vergelijking-niche.jpg`, pick the one
+  that reads instantly. No portrait? one real evidence object or place, big, with a red circle (`--circle`).
+- **Title:** hook in the first ~45 characters, case name after it when it fits (search is a small channel's first
+  traffic source): formulas that win in the niche — "The [Adjective] Case of [Name]", "[Name]: How [small thing]
+  Caught a Killer", "The Murder That [famous link]", "He [did X]… [twist]". Avoid question-ending titles except for
+  famous mysteries (vidIQ 2026: 0.82× baseline). ≤ 60 characters visible.
+- **Description:** line 1–2 = name, year, place and the hook in plain words (what shows above the fold); line 3 =
+  the promise; chapters with keywords; sources; image/footage credits (one line per source); 3 hashtags.
+The older "poster style" rules below remain only as the fallback.
 - 3 titles and 3 thumbnail concepts (scored with `yt-package`'s `title.py`), the winner used.
 - **First look at the previous 7 videos' thumbnails** (owner's decision 2026-12-03, every run, before
   designing): take the 7 most recent long videos from the case log in `channel/pipeline.md`, download

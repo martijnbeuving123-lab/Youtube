@@ -60,11 +60,19 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
   SEO use the repo skills; no other vidIQ tools.
 - Voice profile: `.claude/youtube/voice.md`. The yt-* skills read it from
   `~/.claude/youtube/voice.md`, which the SessionStart hook symlinks to the repo copy.
+- **Production standard v2 (owner's decision 2026-12-13):** every video moves — archive photos become parallax/depth
+  shots (`tools/motion.py`), at least 3 public-domain film clips (`tools/footage.py`), at least 4 animated documents
+  (`tools/anim.py`), cards over moving pictures, a new picture every 4–7 s, synthesised sound design (`tools/sfx.py`);
+  render with `~/kvenv/bin/python tools/render.py`. Story first (cold open done by 40 s, re-hook every 60–120 s, the
+  forensic first as the payoff). Thumbnails v2: one big real face, 1–3 words, bright, one red word
+  (`tools/thumbnail_case.py`). AI may be a small part: generic atmosphere clips without real people (≤10 % of runtime,
+  disclosed); never AI of real victims, perpetrators or the real scene. Details: `channel/daily-run.md` "PRODUCTION
+  STANDARD v2"; research in `reports/strategy/`. The owner approves what this needs (2026-12-13).
 - Visuals: public-domain or CC BY archive images from Wellcome Collection, the Library of
   Congress and Wikimedia Commons (Commons is rate-limited from the cloud; see
   `channel/daily-run.md` step 4). Record the source and licence of each one in `credits.md`, animated with slow pans and zooms, under a low music
   bed. No AI imagery of real victims or perpetrators.
-- Thumbnails (Precinct Archive): the "poster" style (owner's choice 2026-12-02): dark archive scene,
+- Thumbnails (Precinct Archive): **v2 "case portrait" from 2026-12-13** (see above); before that the "poster" style (owner's choice 2026-12-02): dark archive scene,
   real archive portraits on top, two-line tense headline (cream line + black words on a red brush
   band) that says what the video is about; made with `tools/thumbnail_poster.py`; reference
   `channel/style/thumbnail-reference-poster.png`; rules in `channel/daily-run.md` step 7. Real archive

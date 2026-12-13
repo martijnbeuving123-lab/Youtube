@@ -20,7 +20,9 @@ spec.json (times in seconds of the LONG video; image paths relative to the repo 
     {"t0": 40.8, "t1": 47.7, "src": "frame:25", "mode": "wide", "zoom": [1.35, 1.6], "pan": [0.85, 0.15]}
   ]
 }
-src: an archive image, or "frame:<seconds>" for a frame of the long video (maps, cards).
+src: an archive image, or "frame:<seconds>" for a frame of the long video (maps, cards), or
+"clip:<seconds>" (v2, 2026-12-13) for a MOVING piece of the long video from that second, reframed to 9:16
+(optional "x": 0-1 horizontal centre) — prefer clips: parallax portraits, footage and animated documents move.
 mode: "fill" (crop to 9:16, for portraits and photos), "card" (a document/card region `box`
 in percent, shown large on a blurred backdrop), "wide" (a wide image such as a map, panned
 across a blurred backdrop).
@@ -94,7 +96,22 @@ def lerp(a, b, p):
     return a + (b - a) * p
 
 
+def clip_shot(sh, video):
+    """v2 (2026-12-13): a MOVING piece of the long video, reframed to 9:16 (x = horizontal centre 0-1)."""
+    t0 = float(sh["src"].split(":", 1)[1]); d = float(sh["t1"]) - float(sh["t0"]) + 0.2
+    cx = float(sh.get("x", 0.5)); h2, w2 = 1280, 720
+    sw = int(h2 * 16 / 9)
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(t0), "-t", str(d), "-i", video, "-an",
+                          "-vf", f"fps={FPS},scale={sw}:{h2},crop={w2}:{h2}:{int(max(0, min(sw - w2, cx * sw - w2 / 2)))}:0",
+                          "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+    n = len(raw) // (w2 * h2 * 3)
+    frames = [raw[k * w2 * h2 * 3:(k + 1) * w2 * h2 * 3] for k in range(n)]
+    return lambda p: Image.frombytes("RGB", (w2, h2), frames[min(n - 1, int(p * (n - 1)))]).resize((W, H), Image.BICUBIC)
+
+
 def make_shot(sh, video, start):
+    if sh.get("mode") == "clip" or str(sh["src"]).startswith("clip:"):
+        return clip_shot(sh, video)
     im = load_src(sh["src"], video, start)
     if sh.get("sepia"):
         im = sepia(im)

@@ -18,15 +18,26 @@ sys.path.insert(0, HERE)
 from motion import subject_mask  # noqa: E402
 
 W, H = 1280, 720
-CREAM = (238, 228, 205); RED = (200, 30, 30)
+CREAM = (255, 240, 200); RED = (235, 32, 32); YELLOW = (255, 214, 64)
 ANTON = os.path.join(HERE, "fonts", "Anton-Regular.ttf")
 BEBAS = os.path.join(HERE, "fonts", "BebasNeue-Regular.ttf")
 
 
-def tone(img, warm=True, contrast=1.25, lift=18):
+VIVID = True
+
+
+def tone(img, warm=True, contrast=1.25, lift=18, cool=False):
     g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).astype(np.float32)
     g = np.clip((g - 128) * contrast + 128, 0, 255)
     g = lift + g * (255 - lift) / 255
+    if VIVID:
+        # split-tone (no colourisation of anyone's features: one tone ramp for the whole picture)
+        t = (g / 255.0)[..., None]
+        sh = np.array([62, 44, 20] if cool else [40, 46, 70], np.float32)       # BGR shadows: teal-blue / warm brown
+        hi = np.array([150, 205, 255] if not cool else [205, 215, 225], np.float32)  # BGR highlights: amber / cold
+        out = sh * (1 - t) + hi * t
+        out = out * (0.55 + 0.45 * t) + (g[..., None] * 0.25)
+        return np.clip(out * 1.05, 0, 255).astype(np.uint8)
     if warm:
         out = np.stack([g * 0.84, g * 0.94, g * 1.04], -1)
     else:
@@ -46,14 +57,16 @@ def main():
     ap.add_argument("out"); ap.add_argument("--portrait", required=True); ap.add_argument("--scene", required=True)
     ap.add_argument("--text", required=True); ap.add_argument("--label", default="")
     ap.add_argument("--circle", default=""); ap.add_argument("--inset", default="")
-    ap.add_argument("--side", default="right"); ap.add_argument("--scene-focus", default="0.5,0.5")
+    ap.add_argument("--side", default="right"); ap.add_argument("--scene-focus", default="0.5,0.5"); ap.add_argument("--muted", action="store_true")
     ap.add_argument("--face-height", type=float, default=1.05, help="portrait height as a fraction of the frame")
     ap.add_argument("--pcrop", default="", help="crop the portrait first: x0,y0,x1,y1 as fractions (head and shoulders)")
     a = ap.parse_args()
 
+    global VIVID
+    VIVID = not a.muted
     fx, fy = map(float, a.scene_focus.split(","))
     scene = cv2.imread(a.scene)
-    bg = tone(cover(scene, W, H, fx, fy), contrast=1.15, lift=22).astype(np.float32)
+    bg = tone(cover(scene, W, H, fx, fy), contrast=1.15, lift=22, cool=True).astype(np.float32)
     bg = cv2.GaussianBlur(bg, (0, 0), 1.2) * 0.62
     # darken the text side a little more, keep detail
     xs = np.linspace(0, 1, W, dtype=np.float32)
@@ -88,7 +101,7 @@ def main():
     # soft rim glow behind the subject
     glow = Image.new("L", canvas.size, 0); glow.paste(alpha, (px, py))
     glow = glow.filter(ImageFilter.GaussianBlur(22))
-    canvas = Image.composite(Image.new("RGB", canvas.size, (120, 104, 84)), canvas, glow.point(lambda v: int(v * 0.55)))
+    canvas = Image.composite(Image.new("RGB", canvas.size, (255, 170, 80) if VIVID else (120, 104, 84)), canvas, glow.point(lambda v: int(v * (0.45 if VIVID else 0.55))))
     canvas.paste(face, (px, py), alpha)
 
     if a.inset:

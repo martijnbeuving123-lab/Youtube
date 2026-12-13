@@ -8,6 +8,17 @@ edit.json: {"beats": [{"id": "01", "visual": "assets/img/x.jpg" | "assets/cards/
              "pause_before": 1.8, "grade": true}], "music_db": -24}
 audio.json: voiceover parts with per-line start times (from vidIQ), plus music.
 Output: <video_dir>/out/<slug>.mp4, narration.wav, timeline.json, captions.srt
+
+v2 ("live" style, owner's decision 2026-12-13; on by default, edit.json "style": "classic" turns it off):
+- every archive image becomes a moving shot (tools/motion.py: subject parallax for people, depth parallax
+  for places, archive grade, optional fog "fog": 0.6), never a static pan on a small photo;
+- a beat may list "shots": ["assets/img/a.jpg", "assets/cards/b.png", "assets/footage/c.mp4", ...]; long beats
+  are split so the picture changes every ~4-7 s (a single image gets a second, different move);
+- .mp4 visuals (public-domain footage from tools/footage.py, or tools/anim.py animations) are trimmed,
+  graded and used as they are;
+- cards get a focus-pull reveal, a slow push and grain instead of a plain zoom;
+- a synthesised sound-design layer (tools/sfx.py): whooshes on cuts, riser + hit at act changes
+  (pause_before), typewriter clicks on animated documents, rumble under footage; the music ducks under the voice.
 """
 import json, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -142,33 +153,115 @@ def main():
     json.dump([{"id": b["id"], "visual": b["visual"], **({"visual2": b["visual2"]} if b.get("visual2") else {})} for b in beats], open(f"{vdir}/out/used_visuals.json", "w"), indent=1)
 
     # 2. one clip per beat
+    live = edit.get("style", "live") != "classic"
+
+    def shots_of(b, dur):
+        """The visuals of one beat, each with its share of the beat (v2: a new picture every ~4-7 s)."""
+        vs = [v for v in (b.get("shots") or [b["visual"]] + ([b["visual2"]] if b.get("visual2") else [])) if os.path.exists(f"{vdir}/{v}")]
+        if not vs:
+            vs = [b["visual"]]
+        if not live:
+            vs = vs[:2] if dur > 8 else vs[:1]
+        else:
+            if len(vs) == 1 and vs[0].startswith("assets/cards"):
+                return vs
+            k = max(len(vs), int(dur // 6.5) + 1 if dur > 7.5 else 1)
+            k = min(k, max(1, int(dur // 3.2)))
+            vs = [vs[j % len(vs)] for j in range(k)]
+        return vs
+
+    MOVES = ["in", "left", "out", "right"]
+    card_bg, lastimg = {}, None
+    for b in beats:
+        for v in (b.get("shots") or [b["visual"]] + ([b["visual2"]] if b.get("visual2") else [])):
+            if v.startswith("assets/img") and os.path.exists(f"{vdir}/{v}"):
+                lastimg = v
+        card_bg[b["id"]] = b.get("bg", lastimg)
+
     def clip(i):
         b, tl = beats[i], timeline[i]
         dur = tl["vis"] + (X if i < len(beats) - 1 else 0)
-        v2 = b.get("visual2")
-        if v2 and os.path.exists(f"{vdir}/{v2}") and dur > 8:
-            # long beat: split into two shots joined by a dissolve (no single image > ~20 s)
-            d1 = d2 = dur / 2 + X / 2
-            a = one_clip(dict(b), d1, b["id"] + "a")
-            c = {k: v for k, v in b.items() if k != "caption"}
-            if b.get("caption2"):
+        vs = shots_of(b, dur)
+        if len(vs) == 1:
+            return one_clip(b, dur, b["id"])
+        n = len(vs); d = (dur + X * (n - 1)) / n
+        parts = []
+        for j, v in enumerate(vs):
+            c = {k: val for k, val in b.items() if k not in ("caption",)}
+            c["visual"] = v
+            if j == 0 and b.get("caption"):
+                c["caption"] = b["caption"]
+            if j == 1 and b.get("caption2"):
                 c["caption"] = b["caption2"]
-            c["visual"], c["motion"] = v2, b.get("motion2", "out" if b.get("motion", "in") == "in" else "in")
-            z = one_clip(c, d2, b["id"] + "b")
-            out = f"{work}/clip_{b['id']}.mp4"
-            sh(["ffmpeg", "-y", "-i", a, "-i", z, "-filter_complex",
-                f"[0:v][1:v]xfade=transition=fade:duration={X}:offset={d1 - X:.3f}[v]", "-map", "[v]",
-                "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
-            return out
-        return one_clip(b, dur, b["id"])
+            c["motion"] = b.get("motion", "in") if j == 0 else MOVES[(MOVES.index(b.get("motion", "in")) + j) % 4]
+            c["_seed"] = j
+            c["_focus"] = (0.5, 0.4) if j % 2 == 0 else (0.5, 0.25)
+            parts.append(one_clip(c, d, f"{b['id']}{chr(97 + j)}"))
+        out = f"{work}/clip_{b['id']}.mp4"
+        ins, fc, last, off = [], [], "0:v", 0.0
+        for c in parts:
+            ins += ["-i", c]
+        for j in range(1, n):
+            off += d - X
+            tr = "fade" if vs[j] != vs[j - 1] else "fadeblack"
+            fc.append(f"[{last}][{j}:v]xfade=transition={tr}:duration={X}:offset={off:.3f}[y{j}]"); last = f"y{j}"
+        sh(["ffmpeg", "-y", *ins, "-filter_complex", ";".join(fc), "-map", f"[{last}]",
+            "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
+        return out
 
     def one_clip(b, dur, tag):
-        img = f"{work}/img_{tag}.jpg"
-        prep_image(f"{vdir}/{b['visual']}", img, b.get("grade", not b["visual"].startswith("assets/cards")))
         out = f"{work}/clip_{tag}.mp4"
+        src = f"{vdir}/{b['visual']}"
+        is_card = b["visual"].startswith("assets/cards")
         vf = motion_filter(b.get("motion", "in"), dur)
-        cmd = ["ffmpeg", "-y", "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", img]
-        if b.get("caption"):
+        if live and src.endswith(".mp4"):
+            # footage or a pre-rendered animation: trim (slowed a little if short), grade footage, loop if needed
+            fd = float(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src]))
+            ss = float(b.get("clip_start", 0))
+            foot = "/footage/" in src
+            slow = "setpts=1.25*PTS," if foot else ""
+            g = (f"{slow}fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                 + ("format=gray,format=rgb24,colorchannelmixer=.95:0:0:0:0:.88:0:0:0:0:.76,noise=alls=12:allf=t,vignette=PI/4.5,"
+                    if foot else "") + "format=yuv420p")
+            img = src
+            cmd = ["ffmpeg", "-y", "-stream_loop", "-1" if fd - ss < dur else "0", "-ss", f"{ss:.2f}", "-i", src]
+            vf = g
+        elif live and not is_card:
+            img = f"{work}/mot_{tag}.mp4"
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import motion as MO
+            MO.render(src, img, dur, b.get("mode", "auto"), b.get("motion", "in"), tuple(b.get("focus", b.get("_focus", (0.5, 0.4)))),
+                      float(b.get("fog", 0)), seed=b.get("_seed", 0) + int(re.sub(r"\D", "", b["id"]) or 0),
+                      side="right" if (b.get("_seed", 0) + int(re.sub(r"\D", "", b["id"]) or 0)) % 2 else "left")
+            cmd = ["ffmpeg", "-y", "-i", img]
+            vf = "format=yuv420p"
+        else:
+            img = f"{work}/img_{tag}.jpg"
+            prep_image(src, img, b.get("grade", not is_card))
+            cmd = ["ffmpeg", "-y", "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", img]
+            if live and is_card:
+                bgimg = card_bg.get(re.sub(r"[a-z]$", "", tag))
+                if bgimg and not b.get("no_bg"):
+                    # the card floats over a dimmed, slowly moving archive picture (never text on dead black)
+                    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+                    import motion as MO
+                    mv = f"{work}/cardbg_{tag}.mp4"
+                    MO.render(f"{vdir}/{bgimg}", mv, dur, "flat", MOVES[len(tag) % 4], (0.5, 0.4), 0.5, W=960, H=540, seed=len(tag))
+                    cmd = ["ffmpeg", "-y", "-i", mv, "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", img]
+                    cardv = vf.replace(",format=yuv420p", "")
+                    vf = None
+                    fcb = (f"[0:v]scale={W}:{H},gblur=sigma=6,colorlevels=romax=0.42:gomax=0.38:bomax=0.34,format=gbrp[b0];"
+                           f"[1:v]{cardv},fade=t=in:st=0:d=0.4,format=gbrp[c0];"
+                           f"[b0][c0]blend=all_mode=lighten,noise=alls=6:allf=t,format=yuv420p")
+                else:
+                    vf = (vf.replace(",format=yuv420p", "") + f",fade=t=in:st=0:d=0.4,noise=alls=7:allf=t,format=yuv420p")
+        if vf is None:
+            if b.get("caption"):
+                cap = f"{work}/cap_{tag}.png"; caption_png(b["caption"], cap)
+                cmd += ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", cap]
+                fcb = fcb.replace(",format=yuv420p", "[bc];[2:v]format=rgba,fade=t=in:st=0.6:d=0.6:alpha=1[cp];[bc][cp]overlay=0:0,format=yuv420p")
+            cmd += ["-filter_complex", fcb + "[v]", "-map", "[v]"]
+        elif b.get("caption"):
             cap = f"{work}/cap_{tag}.png"
             caption_png(b["caption"], cap)
             cmd += ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", cap]
@@ -182,7 +275,7 @@ def main():
         sh(cmd)
         return out
 
-    with ThreadPoolExecutor(max_workers=2) as ex:
+    with ThreadPoolExecutor(max_workers=3 if live else 2) as ex:
         clips = list(ex.map(clip, range(len(beats))))
 
     # 3. cross-dissolve chain
@@ -201,17 +294,47 @@ def main():
     else:
         os.replace(clips[0], video)
 
-    # 4. mix narration + looped music bed, fade in/out, normalise for YouTube
+    # 4. mix narration + looped music bed (+ v2 sound design), fade in/out, normalise for YouTube
     music = f"{vdir}/assets/audio/{audio['music']['file']}"
     mdb = edit.get("music_db", -24)
     out = f"{vdir}/out/{slug}{'_preview' if preview else ''}.mp4"
-    af = (f"[1:a]aloop=loop=-1:size=2e9,atrim=0:{total:.3f},volume={mdb}dB,"
-          f"afade=t=in:d=3,afade=t=out:st={total-4:.3f}:d=4[m];"
-          f"[2:a]aformat=channel_layouts=stereo[n];"
-          f"[n][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
-    sh(["ffmpeg", "-y", "-i", video, "-i", music, "-i", narration, "-filter_complex", af,
-        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-        "-ar", str(SR), "-movflags", "+faststart", "-shortest", out])
+    if live:
+        ev, prev_kind = [], None
+        for i, (b, tl) in enumerate(zip(beats, timeline)):
+            v = b.get("shots", [b["visual"]])[0]
+            kind = "foot" if v.endswith(".mp4") else "card" if v.startswith("assets/cards") else "img"
+            st = tl.get("vstart", tl["start"]) if i == 0 else tl["start"] - float(b.get("pause_before", 0))
+            if float(b.get("pause_before", 0)) >= 1.0 and i > 0:
+                ev += [{"t": max(0, st - 1.8), "kind": "riser", "dur": 1.8, "gain": 0.55}, {"t": st, "kind": "hit", "gain": 0.8}]
+            elif i > 0 and kind != prev_kind:
+                ev.append({"t": max(0, st - 0.35), "kind": "whoosh", "gain": 0.7})
+            if "/footage/" in v:
+                ev.append({"t": st, "kind": "rumble", "dur": tl["vis"], "gain": 0.8})
+            cj = f"{vdir}/{v}.clicks.json"
+            if os.path.exists(cj):
+                ev += [{"t": st + c, "kind": "click", "gain": 0.45} for c in json.load(open(cj))]
+            prev_kind = kind
+        json.dump(ev, open(f"{work}/sfx_events.json", "w"))
+        sfx = f"{work}/sfx.wav"
+        py = os.path.expanduser("~/kvenv/bin/python") if os.path.exists(os.path.expanduser("~/kvenv/bin/python")) else sys.executable
+        sh([py, os.path.join(os.path.dirname(os.path.abspath(__file__)), "sfx.py"), sfx, "--len", f"{total + 2:.2f}", "--events", f"{work}/sfx_events.json"])
+        af = (f"[1:a]aloop=loop=-1:size=2e9,atrim=0:{total:.3f},aformat=channel_layouts=stereo,volume={mdb + 3}dB,"
+              f"afade=t=in:d=3,afade=t=out:st={total-4:.3f}:d=4[m];"
+              f"[2:a]aformat=channel_layouts=stereo,asplit=2[n][sc];"
+              f"[m][sc]sidechaincompress=threshold=0.03:ratio=5:attack=30:release=600[md];"
+              f"[3:a]aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume={edit.get('sfx_db', -6)}dB[fx];"
+              f"[n][md][fx]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        sh(["ffmpeg", "-y", "-i", video, "-i", music, "-i", narration, "-i", sfx, "-filter_complex", af,
+            "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+            "-ar", str(SR), "-movflags", "+faststart", "-shortest", out])
+    else:
+        af = (f"[1:a]aloop=loop=-1:size=2e9,atrim=0:{total:.3f},volume={mdb}dB,"
+              f"afade=t=in:d=3,afade=t=out:st={total-4:.3f}:d=4[m];"
+              f"[2:a]aformat=channel_layouts=stereo[n];"
+              f"[n][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        sh(["ffmpeg", "-y", "-i", video, "-i", music, "-i", narration, "-filter_complex", af,
+            "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+            "-ar", str(SR), "-movflags", "+faststart", "-shortest", out])
 
     # 5. captions (sentence-level, timed by character share within each beat)
     def ts(s):

@@ -111,6 +111,10 @@ class Grade:
             self.fogtex = cv2.GaussianBlur(f, (0, 0), 60)
             self.fogtex = (self.fogtex - self.fogtex.min()) / (self.fogtex.max() - self.fogtex.min())
         self.W, self.H, self.n = W, H, n
+        self.grains = []
+        for _ in range(8):  # a small pool of grain frames, cycled (much faster than one per frame)
+            g = self.rng.standard_normal((H // 2, W // 2)).astype(np.float32)
+            self.grains.append(cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR)[..., None] * 7)
 
     def __call__(self, fr, i):
         f = fr.astype(np.float32)
@@ -119,9 +123,7 @@ class Grade:
             fg = self.fogtex[0:self.H, ox:ox + self.W][..., None]
             f = f + (fg * 255 - f * 0.2) * 0.22 * self.fog
         f *= 1 + 0.025 * np.sin(i * 1.9) + 0.012 * self.rng.standard_normal()
-        g = self.rng.standard_normal((self.H // 2, self.W // 2)).astype(np.float32)
-        g = cv2.resize(g, (self.W, self.H), interpolation=cv2.INTER_LINEAR)[..., None]
-        f = f * self.vig + g * 7
+        f = f * self.vig + self.grains[(i * 3 + int(self.rng.integers(0, 8))) % 8]
         if self.rng.random() < 0.06:  # a passing dust fleck
             x, y = self.rng.integers(0, self.W), self.rng.integers(0, self.H)
             cv2.circle(f, (int(x), int(y)), int(self.rng.integers(1, 3)), (215, 210, 200), -1)
@@ -161,7 +163,7 @@ def render(src, out, dur=6.0, mode="auto", move="in", focus=(0.5, 0.4), fog=0.0,
         xx, yy = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
 
     p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
-                          "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+                          "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
                           "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     for i in range(n):
         t = ease(i / max(1, n - 1))
