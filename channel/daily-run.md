@@ -168,6 +168,15 @@ archive images** per video:
   footage clips at each act opening (`assets/footage/*.mp4`, captioned "illustrative"), `anim.py` documents for the
   key records (they write `.clicks.json` for the typewriter sound). Render: `~/kvenv/bin/python tools/render.py videos/<slug>`
   (test first with `--preview 6` and look at sampled frames). Final file ~1.5 GB: upload with `localFile`.
+  edit.json v2 beat example:
+  `{"id": "07", "visual": "assets/img/kaye.jpg", "caption": "Emily Kaye · Trial of Patrick Mahon, 1928", "fog": 0,
+    "shots": ["assets/footage/station.mp4", {"anim": {"kind": "doc", "head": "EXHIBIT 22 · GLADSTONE BAG",
+    "lines": ["women's clothing, torn, blood-stained", "racquet case marked E.B.K."], "hi": "blood-stained",
+    "circle": "E.B.K.", "foot": "our typed transcription · <source>"}}, "assets/img/kaye.jpg"],
+    "captions": {"assets/footage/station.mp4": "a station, 1897 · illustrative · Library of Congress"}}`
+  Captions attach to the shot of their own picture; animations are rendered to the shot's exact length;
+  `{"anim": {"kind": "big", "text": "E. B. K."}}` for a one-line reveal; `"mode": "portrait"|"depth"` forces the
+  motion type; `"no_bg": true` keeps a card on plain dark.
 - **Originality gate first:** check `channel/originality-rules.md` rules 1–6 and record the result
   in `metadata.md`. Fix before rendering; never skip it for the deadline.
 - `edit.json` (beats with visual, motion, caption, pause_before 1.4 at act changes, fallback;
