@@ -153,6 +153,20 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - H12 (12 Dec): **the 09:00 slot may beat 12:00 for Shorts.** Dougal 09:00 92 vs 12:00 10 (same case, same day). Confounded with hook
   form (question vs statement). Test: today the strongest question hook goes to 09:00 again; compare the three Thompson slots on 13 Dec.
 
+- **13 Dec look-back (yt-dlp flat list + vidIQ by video 20 Nov–13 Dec 5 cr + vidiq_user_videos shorts 5 cr).** yt-dlp per-video `-J` now fails
+  (403 via www.google.com, proxy), so Short counts came from `vidiq_user_videos` (it carries viewCount). Long videos (n=17): 0–6 views, median 0;
+  still no analytics row for any long video after 6 Dec, so no long-video experiment since 8 Dec is judgeable.
+- **H12 strengthened (13 Dec): the 09:00 slot wins, whatever the hook form.** Dougal at 48 h (final): 09:00 question ehZ_pJc728I **91**, 12:00
+  statement _0tC_4Z68Go 9, 17:00 object question f6YVNz5sjgc 8. Thompson at 17–25 h: 09:00 **statement** ZvBBWtRacZw **31**, 12:00 **question**
+  hoNHiCo66WM 9, 17:00 number SFGoaEDp41Y 4. On 12 Dec the statement sat at 09:00 and beat the question at 12:00 — the reverse of 11 Dec's
+  form result. So slot explains both days; form explains only one. Two days, n=6: strong but not yet a Rule (3 days needed). Caveat: the
+  09:00 Short is also the first of the day — "first Short of the day" and "09:00" cannot be told apart yet.
+- **H9/H5 revised (13 Dec):** "question beats statement" is **confounded with slot** since 10 Dec (questions sat at 09:00 on 11 Dec). Earlier
+  breakouts (Rouse 622, Webster 130) were single 12:00 Shorts on their day. Keep it as a Hypothesis, not a Rule.
+- Owner action seen 13 Dec: the three Armstrong Shorts were retitled on YouTube into the "…" format before publishing (e.g. HqzZdfAN-_g "He Said
+  the Arsenic Was for Dandelions… The Jury Wasn't Convinced."; gahbuNpDOG0, 0CiUah11d7w likewise). From today the Short YouTube titles follow
+  that format (hook + "…" + turn), like the long titles (H10).
+
 ## Disproven
 - *(none yet)*
 
@@ -204,6 +218,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-10 (interim 12 Dec, ~22 h) | _0tC_4Z68Go Dougal Short (12:00) | P3 statement carrying delayed-truth content | content vs form | 48 h (13 Dec) | interim **10 views at ~22 h** vs the same day's 09:00 question Short 92 at ~25 h: the form, not the content, seems to carry it. |
 | 2026-12-12 | Armstrong (long) | **title = object-led question** "Why Did One Cup of Tea Reopen a Wife's Grave in 1921?" (title.py 88) vs the person/verdict questions of 10–11 Dec | a concrete everyday object + year in a question title pulls more views | views at 48 h / 7 d vs the long-video median (0) | pending |
 | 2026-12-12 | Armstrong Shorts ×3 | P3 three forms: 09:00 question (dandelion packets), 12:00 number-led statement (1/33 grain), 17:00 tally question (survivor/body/packet) | question vs statement, and the 09:00 slot (H12) | views at 48 h | pending |
+| 2026-12-10 (judged 13 Dec, 48 h) | Dougal Shorts ×3 | P3 forms by slot | content vs form; slot | 48 h | **09:00 question 91 / 12:00 statement 9 / 17:00 object question 8.** Slot or form; see 11–12 Dec. |
+| 2026-12-11 (interim 13 Dec, 17–25 h) | Thompson Shorts ×3 | P3 three forms | which form wins | 48 h (14 Dec) | interim **09:00 statement 31 / 12:00 question 9 / 17:00 number 4**: the 09:00 slot won with a statement — slot > form (H12). |
+| 2026-12-13 | Mahon Shorts ×3 | **slot vs form, crossed**: the day's highest-scoring hook goes to **12:00**, not 09:00; forms differ across the three | if 09:00 still wins with a weaker hook, the slot (or "first of the day") is the lever, not the hook | views at 48 h (16 Dec) | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
