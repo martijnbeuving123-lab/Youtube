@@ -1,0 +1,198 @@
+#!/usr/bin/env python3
+"""Make archive stills move: 2.5D parallax shots with an archive film grade (CPU only, no AI imagery).
+
+    ~/kvenv/bin/python tools/motion.py <image> <out.mp4> --dur 6 [--mode auto|portrait|depth|flat]
+        [--move in|out|left|right|up] [--focus x,y] [--fog 0.0-1.0] [--w 1920 --h 1080]
+
+How it works (the picture itself is never redrawn or generated):
+- portrait: the person is cut out (U2Net, tools/models/u2net.onnx), the background behind them is
+  filled from its surroundings (OpenCV inpaint) and the two layers move at different speeds, so the
+  person floats a few per cent in front of the room. The face is never warped.
+- depth: a depth map (MiDaS small, tools/models/midas_small.onnx) shifts near pixels more than far
+  ones as the camera drifts: buildings, streets, rooms gain depth.
+- flat: a plain slow move (documents, maps).
+Every mode adds the house archive grade: temporal grain, gentle flicker, gate weave, vignette, and
+optional drifting fog. Models come from GitHub releases (isl-org/MiDaS v2_1, danielgatis/rembg).
+"""
+import argparse, os, subprocess, sys
+import numpy as np, cv2
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+M = os.path.join(HERE, "models")
+_S = {}
+
+
+def sess(name):
+    import onnxruntime as ort
+    if name not in _S:
+        _S[name] = ort.InferenceSession(os.path.join(M, name), providers=["CPUExecutionProvider"])
+    return _S[name]
+
+
+def norm_in(img, size):
+    x = cv2.resize(img, (size, size), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+    x = (x - [0.485, 0.456, 0.406]) / [0.229, 0.224, 0.225]
+    return x.transpose(2, 0, 1)[None].astype(np.float32)
+
+
+def depth_map(img):
+    s = sess("midas_small.onnx")
+    d = s.run(None, {s.get_inputs()[0].name: norm_in(img, 256)})[0][0]
+    d = cv2.resize(d, (img.shape[1], img.shape[0]), interpolation=cv2.INTER_CUBIC)
+    d = (d - d.min()) / max(1e-6, d.max() - d.min())
+    return cv2.GaussianBlur(d, (0, 0), 3)
+
+
+def subject_mask(img):
+    s = sess("u2net.onnx")
+    m = s.run(None, {s.get_inputs()[0].name: norm_in(img, 320)})[0][0, 0]
+    m = (m - m.min()) / max(1e-6, m.max() - m.min())
+    m = cv2.resize(m, (img.shape[1], img.shape[0]), interpolation=cv2.INTER_CUBIC)
+    return np.clip((m - 0.35) / 0.3, 0, 1)
+
+
+def stage(img, W, H, side):
+    """A tall portrait on a 16:9 stage: the photo at full height, feathered into a dark blurred copy of itself."""
+    h, w = img.shape[:2]
+    S = 1600 / h
+    p = cv2.resize(img, None, fx=S, fy=S, interpolation=cv2.INTER_LANCZOS4)
+    ph, pw = p.shape[:2]; CW = int(ph * W / H)
+    bg = cv2.resize(img, (CW, ph), interpolation=cv2.INTER_AREA)
+    bg = (cv2.GaussianBlur(bg, (0, 0), 60) * 0.28).astype(np.uint8)
+    x0 = {"left": int(CW * 0.12), "right": CW - pw - int(CW * 0.12)}.get(side, (CW - pw) // 2)
+    feather = np.ones((ph, pw), np.float32)
+    k = int(pw * 0.12)
+    ramp = np.linspace(0, 1, k, dtype=np.float32)
+    feather[:, :k] *= ramp; feather[:, -k:] *= ramp[::-1]
+    feather[-k:, :] *= ramp[::-1][:, None]
+    out = bg.astype(np.float32)
+    out[:, x0:x0 + pw] = out[:, x0:x0 + pw] * (1 - feather[..., None]) + p * feather[..., None]
+    return out.astype(np.uint8)
+
+
+def fill_frame(img, W, H, focus, side="center"):
+    """Crop the image to the frame's aspect around the focus point; never smaller than the frame.
+    Tall portraits are staged on a 16:9 background instead of being cropped to the face."""
+    h, w = img.shape[:2]
+    if w / h < 1.0:
+        return stage(img, W, H, side)
+    ar = W / H
+    if w / h > ar:
+        cw, ch = int(h * ar), h
+    else:
+        cw, ch = w, int(w / ar)
+    fx, fy = focus
+    x0 = int(np.clip(fx * w - cw / 2, 0, w - cw)); y0 = int(np.clip(fy * h - ch / 2, 0, h - ch))
+    return img[y0:y0 + ch, x0:x0 + cw]
+
+
+def ease(t):
+    return t * t * (3 - 2 * t)
+
+
+def warp(img, scale, dx, dy, W, H):
+    """Scale about the centre and shift (in output pixels); returns W x H."""
+    h, w = img.shape[:2]
+    s = scale * max(W / w, H / h)
+    Mx = np.float32([[s, 0, W / 2 - s * w / 2 + dx], [0, s, H / 2 - s * h / 2 + dy]])
+    return cv2.warpAffine(img, Mx, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
+
+class Grade:
+    def __init__(self, W, H, n, fog, seed):
+        self.rng = np.random.default_rng(seed)
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
+        self.vig = np.clip(1.08 - 0.42 * r ** 2.2, 0.35, 1)[..., None]
+        self.fog = fog
+        if fog > 0:
+            f = self.rng.random((H // 40 + 4, W // 40 + 8)).astype(np.float32)
+            f = cv2.resize(f, (f.shape[1] * 40, f.shape[0] * 40), interpolation=cv2.INTER_CUBIC)
+            self.fogtex = cv2.GaussianBlur(f, (0, 0), 60)
+            self.fogtex = (self.fogtex - self.fogtex.min()) / (self.fogtex.max() - self.fogtex.min())
+        self.W, self.H, self.n = W, H, n
+
+    def __call__(self, fr, i):
+        f = fr.astype(np.float32)
+        if self.fog > 0:
+            ox = int(i * 1.2) % (self.fogtex.shape[1] - self.W)
+            fg = self.fogtex[0:self.H, ox:ox + self.W][..., None]
+            f = f + (fg * 255 - f * 0.2) * 0.22 * self.fog
+        f *= 1 + 0.025 * np.sin(i * 1.9) + 0.012 * self.rng.standard_normal()
+        g = self.rng.standard_normal((self.H // 2, self.W // 2)).astype(np.float32)
+        g = cv2.resize(g, (self.W, self.H), interpolation=cv2.INTER_LINEAR)[..., None]
+        f = f * self.vig + g * 7
+        if self.rng.random() < 0.06:  # a passing dust fleck
+            x, y = self.rng.integers(0, self.W), self.rng.integers(0, self.H)
+            cv2.circle(f, (int(x), int(y)), int(self.rng.integers(1, 3)), (215, 210, 200), -1)
+        return np.clip(f, 0, 255).astype(np.uint8)
+
+
+def render(src, out, dur=6.0, mode="auto", move="in", focus=(0.5, 0.4), fog=0.0, W=1920, H=1080, fps=25, sepia=True, seed=1, side="right"):
+    img = cv2.imread(src)
+    if img is None:
+        sys.exit(f"cannot read {src}")
+    if sepia:
+        g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).astype(np.float32)
+        img = np.clip(np.stack([g * 0.86, g * 0.95, g * 1.05], -1), 0, 255).astype(np.uint8)  # BGR: warm
+    img = fill_frame(img, W, H, focus, side)
+    if max(img.shape[:2]) < 1600:  # upscale small plates before moving them (plain resampling, no AI)
+        k = 1600 / max(img.shape[:2])
+        img = cv2.resize(img, None, fx=k, fy=k, interpolation=cv2.INTER_LANCZOS4)
+    if mode == "auto":
+        m = subject_mask(img)
+        mode = "portrait" if 0.08 < m.mean() < 0.6 else "depth"
+    n = int(dur * fps)
+    grade = Grade(W, H, n, fog, seed)
+    sx = {"left": 1, "right": -1}.get(move, 0); sy = -1 if move == "up" else 0
+    z0, z1 = (1.0, 1.08) if move != "out" else (1.08, 1.0)
+
+    if mode == "portrait":
+        m = subject_mask(img)
+        hole = (cv2.dilate((m > 0.1).astype(np.uint8), np.ones((25, 25), np.uint8)) * 255)
+        small = cv2.resize(img, None, fx=0.25, fy=0.25); hs = cv2.resize(hole, (small.shape[1], small.shape[0]))
+        bg = cv2.inpaint(small, hs, 9, cv2.INPAINT_TELEA)
+        bg = cv2.GaussianBlur(cv2.resize(bg, (img.shape[1], img.shape[0]), interpolation=cv2.INTER_CUBIC), (0, 0), 6)
+        bg = np.where(hole[..., None] > 0, bg, img)
+        a = cv2.GaussianBlur(m, (0, 0), 2)[..., None]
+    elif mode == "depth":
+        d = depth_map(img)
+        h, w = d.shape
+        xx, yy = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
+
+    p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
+                          "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+                          "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    for i in range(n):
+        t = ease(i / max(1, n - 1))
+        wx = 1.5 * np.sin(i * 0.37) ; wy = 1.0 * np.cos(i * 0.29)  # gate weave
+        if mode == "portrait":
+            z = z0 + (z1 - z0) * t
+            b = warp(bg, z, sx * 30 * t + wx, sy * 20 * t + wy, W, H)
+            fz = z * (1 + 0.035 * t if move != "out" else 1 + 0.035 * (1 - t))
+            f = warp(img, fz, sx * 55 * t + wx, sy * 35 * t + wy, W, H)
+            al = warp(a, fz, sx * 55 * t + wx, sy * 35 * t + wy, W, H)[..., None]
+            fr = (f * al + b * (1 - al)).astype(np.uint8)
+        elif mode == "depth":
+            amp = 0.035 * w
+            shx = (d - 0.5) * amp * (t - 0.5) * (sx if sx else 1)
+            shy = (d - 0.5) * amp * 0.3 * (t - 0.5) * (sy if sy else 0)
+            r = cv2.remap(img, xx - shx, yy - shy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+            fr = warp(r, z0 + (z1 - z0) * t, wx, wy, W, H)
+        else:
+            fr = warp(img, z0 + (z1 - z0) * t, sx * 40 * t + wx, sy * 30 * t + wy, W, H)
+        p.stdin.write(grade(fr, i).tobytes())
+    p.stdin.close(); p.wait()
+    return mode
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("src"); ap.add_argument("out")
+    ap.add_argument("--dur", type=float, default=6); ap.add_argument("--mode", default="auto")
+    ap.add_argument("--move", default="in"); ap.add_argument("--focus", default="0.5,0.4")
+    ap.add_argument("--fog", type=float, default=0.0); ap.add_argument("--w", type=int, default=1920); ap.add_argument("--h", type=int, default=1080)
+    ap.add_argument("--no-sepia", action="store_true"); ap.add_argument("--side", default="right")
+    a = ap.parse_args()
+    fx, fy = map(float, a.focus.split(","))
+    print(render(a.src, a.out, a.dur, a.mode, a.move, (fx, fy), a.fog, a.w, a.h, sepia=not a.no_sepia, side=a.side))
