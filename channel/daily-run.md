@@ -39,6 +39,13 @@ clickable bright thumbnails, sharp titles and descriptions, monetisable (not too
    with no people's faces (fog street, gas lamp, rain, Thames, empty courtroom) from `assets/atmos/` (made with
    vidIQ `vidiq_generate_video`, 36 credits per 6 s, library built once and reused), ≤10 % of runtime, never a real
    person, never the real crime scene or event; AI disclosure Yes. Real photos and real footage stay the backbone.
+**Atmosphere library (owner approved 2026-12-13, "Ja"):** on the first run on or after 16 Dec (credits renew), make ~15 clips
+of 6 s with `vidiq_generate_video` (16:9, 36 credits each, ≈540 credits): gas-lit fog street at night, rain on cobbles, Thames
+in fog with barges, empty Victorian courtroom, prison corridor, empty railway platform in steam, gas lamp close-up, empty
+police office with a desk lamp, a country lane at dusk, a seaside promenade in fog, a churchyard at dusk, an empty
+London alley, a pocket watch ticking on a desk (no faces, no real people, black-and-white archival look). Save them to
+`channel/atmos/<name>.mp4` (committed; ~4 MB each) and list them in `channel/atmos/README.md` with prompt, date and
+"AI-generated atmosphere". Use them in edit.json like footage (caption "atmosphere · AI-generated"), ≤10 % of runtime.
 QA before upload (add to step 6): no shot longer than 8 s without movement; ≥3 footage clips; ≥4 animated documents;
 thumbnail checked at 168×94 px next to the niche outliers sheet (`deliveries/demo/vergelijking-niche.jpg`).
 Time: the v2 render takes ~3.5× real time (≈60–75 min for 20 min on 4 cores) — start it by ~11:30 at the latest.
