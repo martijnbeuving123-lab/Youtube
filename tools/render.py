@@ -157,24 +157,32 @@ def main():
 
     def shots_of(b, dur):
         """The visuals of one beat, each with its share of the beat (v2: a new picture every ~4-7 s)."""
-        vs = [v for v in (b.get("shots") or [b["visual"]] + ([b["visual2"]] if b.get("visual2") else [])) if os.path.exists(f"{vdir}/{v}")]
+        vs = [v for v in (b.get("shots") or [b["visual"]] + ([b["visual2"]] if b.get("visual2") else []))
+              if isinstance(v, dict) or os.path.exists(f"{vdir}/{v}")]
         if not vs:
             vs = [b["visual"]]
         if not live:
             vs = vs[:2] if dur > 8 else vs[:1]
         else:
-            if len(vs) == 1 and vs[0].startswith("assets/cards"):
+            if len(vs) == 1 and (isinstance(vs[0], dict) or vs[0].startswith("assets/cards")):
                 return vs
             k = max(len(vs), int(dur // 6.5) + 1 if dur > 7.5 else 1)
             k = min(k, max(1, int(dur // 3.2)))
-            vs = [vs[j % len(vs)] for j in range(k)]
+            pics = [v for v in vs if isinstance(v, str) and v.startswith("assets/img")]
+            extra = [pics[j % len(pics)] for j in range(k - len(vs))] if pics else []
+            out = []
+            for v in vs:  # a re-framed photo goes right after its first use (a cut-in), animations never repeat
+                out.append(v)
+                while extra and extra[0] == v:
+                    out.append(extra.pop(0))
+            vs = out + extra
         return vs
 
     MOVES = ["in", "left", "out", "right"]
     card_bg, lastimg = {}, None
     for b in beats:
         for v in (b.get("shots") or [b["visual"]] + ([b["visual2"]] if b.get("visual2") else [])):
-            if v.startswith("assets/img") and os.path.exists(f"{vdir}/{v}"):
+            if isinstance(v, str) and v.startswith("assets/img") and os.path.exists(f"{vdir}/{v}"):
                 lastimg = v
         card_bg[b["id"]] = b.get("bg", lastimg)
 
@@ -183,16 +191,20 @@ def main():
         dur = tl["vis"] + (X if i < len(beats) - 1 else 0)
         vs = shots_of(b, dur)
         if len(vs) == 1:
-            return one_clip(b, dur, b["id"])
+            c = dict(b); c["visual"] = vs[0]
+            return one_clip(c, dur, b["id"])
         n = len(vs); d = (dur + X * (n - 1)) / n
         parts = []
         for j, v in enumerate(vs):
             c = {k: val for k, val in b.items() if k not in ("caption",)}
             c["visual"] = v
-            if j == 0 and b.get("caption"):
+            if b.get("caption") and v == b.get("visual") and v not in [x for x in vs[:j]]:
                 c["caption"] = b["caption"]
-            if j == 1 and b.get("caption2"):
+            elif b.get("caption2") and v == b.get("visual2") and v not in [x for x in vs[:j]]:
                 c["caption"] = b["caption2"]
+            elif isinstance(v, str) and v in b.get("captions", {}) and v not in [x for x in vs[:j]]:
+                c["caption"] = b["captions"][v]
+            c["_offset"] = j * (d - X)
             c["motion"] = b.get("motion", "in") if j == 0 else MOVES[(MOVES.index(b.get("motion", "in")) + j) % 4]
             c["_seed"] = j
             c["_focus"] = (0.5, 0.4) if j % 2 == 0 else (0.5, 0.25)
@@ -209,8 +221,25 @@ def main():
             "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
         return out
 
+    anim_clicks = {}
+
     def one_clip(b, dur, tag):
         out = f"{work}/clip_{tag}.mp4"
+        if isinstance(b["visual"], dict):
+            # an animated document / reveal rendered to exactly this shot's length (tools/anim.py)
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import anim as AN
+            spec = dict(b["visual"].get("anim", b["visual"])); kind = spec.pop("kind", "doc")
+            av = f"{work}/anim_{tag}.mp4"
+            if kind == "doc":
+                AN.doc(av, dur, spec.get("head", ""), spec.get("lines", []), spec.get("hi", ""), spec.get("circle", ""), spec.get("foot", ""))
+            elif kind == "big":
+                AN.big(av, dur, spec.get("text", ""), spec.get("sub", ""))
+            else:
+                AN.title(av, dur, spec.get("text", ""), spec.get("sub", ""))
+            if os.path.exists(av + ".clicks.json"):
+                anim_clicks.setdefault(re.sub(r"[a-z]$", "", tag), []).extend(t + b.get("_offset", 0) for t in json.load(open(av + ".clicks.json")))
+            b = dict(b); b["visual"] = os.path.relpath(av, vdir)
         src = f"{vdir}/{b['visual']}"
         is_card = b["visual"].startswith("assets/cards")
         vf = motion_filter(b.get("motion", "in"), dur)
@@ -221,7 +250,7 @@ def main():
             foot = "/footage/" in src
             slow = "setpts=1.25*PTS," if foot else ""
             g = (f"{slow}fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
-                 + ("format=gray,format=rgb24,colorchannelmixer=.95:0:0:0:0:.88:0:0:0:0:.76,noise=alls=12:allf=t,vignette=PI/4.5,"
+                 + ("format=gray,format=rgb24,colorchannelmixer=.95:0:0:0:0:.88:0:0:0:0:.76,eq=brightness=0.05:contrast=1.08,noise=alls=12:allf=t,vignette=PI/5,"
                     if foot else "") + "format=yuv420p")
             img = src
             cmd = ["ffmpeg", "-y", "-stream_loop", "-1" if fd - ss < dur else "0", "-ss", f"{ss:.2f}", "-i", src]
@@ -302,6 +331,7 @@ def main():
         ev, prev_kind = [], None
         for i, (b, tl) in enumerate(zip(beats, timeline)):
             v = b.get("shots", [b["visual"]])[0]
+            v = v if isinstance(v, str) else "assets/cards/anim"
             kind = "foot" if v.endswith(".mp4") else "card" if v.startswith("assets/cards") else "img"
             st = tl.get("vstart", tl["start"]) if i == 0 else tl["start"] - float(b.get("pause_before", 0))
             if float(b.get("pause_before", 0)) >= 1.0 and i > 0:
@@ -313,6 +343,7 @@ def main():
             cj = f"{vdir}/{v}.clicks.json"
             if os.path.exists(cj):
                 ev += [{"t": st + c, "kind": "click", "gain": 0.45} for c in json.load(open(cj))]
+            ev += [{"t": st + c, "kind": "click", "gain": 0.45} for c in anim_clicks.get(b["id"], [])]
             prev_kind = kind
         json.dump(ev, open(f"{work}/sfx_events.json", "w"))
         sfx = f"{work}/sfx.wav"

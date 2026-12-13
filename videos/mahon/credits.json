@@ -96,5 +96,13 @@
   "license": "Public domain (Griggs died 1938; published 1904)",
   "artist": "Frederick L. Griggs",
   "credit": "Internet Archive"
+ },
+ "train_platform": {
+  "title": "Overland Express arriving at Helena, Mont (1897), film, 18-30 s",
+  "page": "https://www.loc.gov/item/00694263/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
  }
 }
