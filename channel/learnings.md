@@ -178,6 +178,12 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P3 — Short hook form: odd days a question, even days a flat statement of the twist. Judge on
   views per Short at 7 days. 30 Nov (even) = statement (Pearcey).
 
+- **E1 (weekly review 2026-12-13) — Short slot vs hook.** 13–15 Dec: the highest-scoring Short hook at 12:00, the weakest at 09:00. If 09:00
+  still wins at 48 h, the slot (or "first Short of the day") is the lever (H12 → Rule). Judge 16 Dec.
+- **E2 (2026-12-13) — case name first.** 3 of the next 7 long titles start with the case name people search for; search is the only long-video
+  source that watches (vidIQ traffic 20 Nov–10 Dec: YT_SEARCH 34 views, 75 s avg, 13.6%; all other long sources ≤30 s). Compare search views at 7 d.
+- **E3 (2026-12-13) — Short → long.** Each Short's `end_label` names the long video ("FULL CASE: …"); compare long-video views in the 48 h after (H11).
+
 ### Log
 | Date | Video | Variable changed | Hypothesis | Judged by | Result |
 |---|---|---|---|---|---|
@@ -442,6 +448,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
 ## Proposals for the runbook (the weekly review decides)
+- (13 Dec) Add experiments E1–E3 (above) to `channel/daily-run.md` "Experiments"; the weekly review's runbook edit was refused by the session's permission check, so they live here.
 - (12 Dec) `short.py`: per-run temp files (P48) and make the end card win over shots after `end_at`; step 6b: render Shorts sequentially.
 - (12 Dec) Step 8: shorten the IMAGES list before the draft (5,000-character cap, P49).
 - (8 Dec) P1 cannot be judged: the vidIQ read tools used here expose no impressions/CTR (H8). Either the owner reads impressions CTR in
