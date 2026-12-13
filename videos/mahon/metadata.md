@@ -29,6 +29,14 @@ In May 1924 Scotland Yard opened a locked Gladstone bag from the cloakroom at Wa
 This documentary follows the case through the 1928 trial volume: Emily Kaye's savings and her friends' evidence, the bungalow let to "Waller", her last letter from Eastbourne, the telegram Mahon sent hours before her death, his statement of 2 May, the coal cauldron and the door, Sir Bernard Spilsbury's evidence — what he ruled out and what he could not — and the shop's duplicate invoice dated the 12th of April. We weigh, openly, what decided the verdict, and say where the famous stories (the wife and the cloakroom ticket, the "murder bag", the thunderstorm in court) come from later accounts rather than the trial record.
 
 CHAPTERS
+0:00 No body, no name
+1:42 Pat and Emily
+4:04 The Officer's House
+6:49 His account
+8:25 The bag at Waterloo
+10:45 Lewes, July 1924
+13:45 In the witness box
+16:10 Verdict and after
 
 SOURCES
 - The Trial of Patrick Herbert Mahon, Famous Trials series (ed. George Dilnot, introduction by Edgar Wallace; Geoffrey Bles, 1928), Internet Archive: https://archive.org/details/bwb_C0-BRJ-522
