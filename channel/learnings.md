@@ -167,6 +167,14 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   the Arsenic Was for Dandelions… The Jury Wasn't Convinced."; gahbuNpDOG0, 0CiUah11d7w likewise). From today the Short YouTube titles follow
   that format (hook + "…" + turn), like the long titles (H10).
 
+- **Strategy reset (13 Dec, owner + research `reports/strategy/2026-12-13-*.md`).** Our format (AI voice + static stills + text
+  cards, ~20 min per British case) is the same as a dozen new clone channels at 4–300 views; YouTube's inauthentic-content
+  policy targets "stock-image slideshows with voiceover". Production standard v2 adopted (moving pictures, footage, animated
+  documents, sound design, story-first scripts, thumbnail v2). Judge v2 on: average view duration and % viewed at 48 h / 7 d vs
+  the v1 median (4–20 s), and CTR where readable. Demand matters more than the forensic first: proven-demand cases next
+  (Haigh, Cummins, Mary Ann Cotton, Christie/Evans, Brighton trunk murders, Peasenhall, Gorse Hall, Wallace/Qualtrough, Thames
+  Torso, Maybrick); Stratton-type "first" framing alone gets <100 views anywhere.
+
 ## Disproven
 - *(none yet)*
 
