@@ -444,6 +444,18 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Time 12 Dec (session clock): 09:51 start → L1 ~10:05 → case ~10:10 → script agent ~17 min, images/thumbnail in parallel → voiceover 19 min →
   render ~25 min → upload → publish refused → Shorts built and drafted.
 
+- P51 (13 Dec): **everything published first time** (long 972b6ad5 → 8jAQzC0CIyM, Shorts 68a59dbe / 1a204da3 / cb68dc34), no refusal. But the weekly
+  review's edit of `channel/daily-run.md` (experiments) was refused by the auto-mode classifier; the experiments went to learnings.md instead
+  (Planned). Also refused: nothing else. Fix: the weekly review should write experiments into learnings.md "Planned" and propose runbook edits.
+- P52 (13 Dec): yt-dlp per-video `-J` fails (403 via www.google.com); the flat list gives long-video counts only, Shorts show None. `vidiq_user_videos`
+  (5 cr, videoType short) returns viewCount for every Short: use it for the Short look-back.
+- P53 (13 Dec): the source volume was the Dilnot *Famous Trials* series, not Notable British Trials (agent caught it): check the title page
+  before writing credits. The agent's first draft was 3,819 words (~24 min); ask for 3,100–3,250 in the brief.
+- P54 (13 Dec): short.py card shots with box [8,8,84,84] cut timelines and three-box cards (P45 again, on two Shorts); rebuilt with
+  [0,20,100,60]. Rule: any frame from a timeline/tags card gets the full-width box.
+- Time 13 Dec (session clock, behind): 09:51 start → L1 ~10:05 → script agent ~10 min (+cut) with images/thumbnail in parallel → voiceover
+  18.6 min → render ~19 min → long uploaded and scheduled → Shorts built, uploaded, scheduled → weekly review.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
