@@ -16,12 +16,12 @@ Title options (`title.py --thumb "THE LETTER"`):
 
 ## Thumbnail
 v2 case portrait, `tools/thumbnail_case.py`, real archive only:
-`thumbnail_case.py thumbnail.jpg --portrait florence_portrait.jpg --pcrop 0.2,0.03,0.8,0.36 --face-height 1.15 --scene letter_p1.jpg --text "THE *LETTER*" --label "LIVERPOOL · 1889"`
+`thumbnail_case.py thumbnail.jpg --portrait florence_portrait.jpg --pcrop 0.22,0.03,0.78,0.33 --face-height 1.3 --scene letter_p1b.jpg (darkened ×0.45) --text "THE *LETTER*" --label "LIVERPOOL · 1889"`
 Concepts:
 1. **Her face in front of her own letter to Brierley (the facsimile), "THE LETTER"** ← used (thumb type: face + document)
 2. Same face over the Woking prison print, "GUILTY?" — rejected: the woman in the print is not her; reads as if it were.
 3. Same face over page 2 of the letter, "FLYPAPER" — rejected: one long red word, weaker at 168 px.
-Thumbnail vs previous 7: the 7 live thumbnails (8jAQzC0CIyM, ikvGtB_TgvE, 4C-AJIOy4mw, QKqCT8zgZfU, eXV8a98V9Ks, 2py0SLqWxNk, KupTHYAS-3Y) are now all AI-painted scenes with AI faces and the title as text (owner's change). Ours follows the v2 rule instead (one real face, 1–2 words, red accent): it fits the row's red-and-cream palette and the "face + object" pattern of Armstrong/Dougal, differs in being a real photograph on a pale handwritten page (stands out against the dark painted row), and does not repeat the title. No CTR readable to lean on (H8).
+Thumbnail vs previous 7: the 7 live thumbnails (8jAQzC0CIyM, ikvGtB_TgvE, 4C-AJIOy4mw, QKqCT8zgZfU, eXV8a98V9Ks, 2py0SLqWxNk, KupTHYAS-3Y) are now all AI-painted scenes with AI faces and the title as text (owner's change). Ours follows the v2 rule instead (one real face, 1–2 words, red accent): it fits the row's red-and-cream palette and the "face + object" pattern of Armstrong/Dougal, differs in being a real photograph over her own darkened handwriting (not a painted scene), and does not repeat the title. No CTR readable to lean on (H8).
 
 ## Description
 
@@ -55,3 +55,5 @@ florence maybrick, maybrick case, james maybrick, maybrick poisoning, aigburth 1
 
 ## Pinned comment
 The Home Secretary said she gave him arsenic "with intent to murder" — and in the same decision admitted a reasonable doubt that arsenic killed him. Was that a fair way out, or a verdict nobody would stand behind?
+
+Thumbnail check at 168×94 next to deliveries/demo/vergelijking-niche.jpg: first version (pale page, face 1.15) read weak; re-made darker with a bigger face (1.3), "THE LETTER" readable at feed size. A "GUILTY?" variant over St George's Hall was rejected because it repeats the title word.
