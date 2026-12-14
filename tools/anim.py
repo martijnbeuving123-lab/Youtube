@@ -65,6 +65,8 @@ def doc(out, dur, head, lines, hi="", circle="", foot=""):
     pw, ph = 1500, 860
     pap = paper(pw, ph)
     fh, fb, ff = ImageFont.truetype(MONO_B, 44), ImageFont.truetype(MONO, 50), ImageFont.truetype(SERIF_I, 30)
+    import textwrap  # 14 Dec: lines over ~44 mono characters ran off the card (7 of 83 cards in Maybrick); wrap them
+    lines = [w for l in lines for w in (textwrap.wrap(l, 44) or [""])]
     full = [(head, fh, 70)] + [(l, fb, 0) for l in lines]
     total = sum(len(t) for t, _, _ in full)
     t_type = min(dur * 0.55, 0.045 * total + 0.5)
