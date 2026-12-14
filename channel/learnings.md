@@ -477,10 +477,28 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Time 13 Dec (session clock, behind): 09:51 start → L1 ~10:05 → script agent ~10 min (+cut) with images/thumbnail in parallel → voiceover
   18.6 min → render ~19 min → long uploaded and scheduled → Shorts built, uploaded, scheduled → weekly review.
 
+- P55 (14 Dec): **Library of Congress search was down (503) all morning**, but item pages (`/item/<id>/?fo=json`) and tile.loc.gov
+  worked intermittently. A background loop caught one good search window; three clips came by retrying `footage.py` with known ids
+  (00694292, 00694295, 00694263). Fix: keep a list of proven film ids in `channel/footage-ids.md` (proposal) so a search outage
+  never blocks the ≥3-footage rule.
+- P56 (14 Dec): **Internet Archive IIIF works from here** (`iiif.archive.org/iiif/<id>/manifest.json`, images at
+  `.../full/1600,/0/default.jpg`) even though archive.org downloads do not. A 100-px contact sheet of all pages (xargs -P 24) finds
+  the plates in a minute. It gave 13 of today's 20 images (NBT 1912 incl. the Brierley-letter facsimile; Florence's own 1904 memoir
+  with St George's Hall, Aylesbury, the judge, counsel, her mother). Plates printed sideways came out upside down after a +90°
+  rotate: check every rotated plate (P37 again). Wikimedia Commons answered one search, then timed out (429) on the download.
+- P57 (14 Dec): v2 render speed on 4 cores ≈ 1.5 min per beat (preview: 4 beats ≈ 5 min) → ~85 min for 56 beats. Tall images (letter
+  pages, full-length portraits) render as a narrow strip on dark: cut tall pages into 16:9 detail crops before the edit.
+- P58 (14 Dec): the live thumbnails of the last 7 long videos are now AI-painted scenes with AI faces and the title as text (not made
+  by a run). This conflicts with the image rules in CLAUDE.md / the v2 standard (real archive only); runs keep making real-archive
+  thumbnails and flag it to the owner rather than copying the style.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
 ## Proposals for the runbook (the weekly review decides)
+- (14 Dec) Add `channel/footage-ids.md` with proven LoC film ids per theme (ships, trains, streets, crowds) so a LoC search outage does not block the ≥3-footage rule (P55).
+- (14 Dec) Step 4: add Internet Archive IIIF (`iiif.archive.org`) as a first image source for any case with an NBT volume or a period book (P56; replaces the 3 Dec proposal P15).
+- (14 Dec) Step 6b: with R1 (09:00 wins), put the Short with the clearest link to the long video at 09:00 once E1 ends (15 Dec).
 - (13 Dec) Add experiments E1–E3 (above) to `channel/daily-run.md` "Experiments"; the weekly review's runbook edit was refused by the session's permission check, so they live here.
 - (12 Dec) `short.py`: per-run temp files (P48) and make the end card win over shots after `end_at`; step 6b: render Shorts sequentially.
 - (12 Dec) Step 8: shorten the IMAGES list before the draft (5,000-character cap, P49).
