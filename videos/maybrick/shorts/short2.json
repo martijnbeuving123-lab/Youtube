@@ -1,0 +1,96 @@
+{
+ "video": "videos/maybrick/out/maybrick.mp4",
+ "captions": "deliveries/maybrick/captions.srt",
+ "end_label": "FULL CASE: FLORENCE MAYBRICK",
+ "start": 1012.8,
+ "end": 1058.8,
+ "hook": [
+  "WHY 15 YEARS",
+  "IN PRISON"
+ ],
+ "hook_red": [
+  "FOR A CHARGE",
+  "NOBODY TRIED?"
+ ],
+ "end_card": [
+  "WHAT REALLY",
+  "KILLED",
+  "HIM?"
+ ],
+ "end_at": 42.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6,
+   "src": "clip:1023",
+   "x": 0.6
+  },
+  {
+   "t0": 6,
+   "t1": 13,
+   "src": "frame:1018.5",
+   "mode": "card",
+   "box": [
+    0,
+    0,
+    100,
+    100
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 13,
+   "t1": 23,
+   "src": "clip:1026",
+   "x": 0.3
+  },
+  {
+   "t0": 23,
+   "t1": 28,
+   "src": "frame:1040.5",
+   "mode": "card",
+   "box": [
+    20,
+    25,
+    60,
+    45
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 28,
+   "t1": 35,
+   "src": "frame:1047.5",
+   "mode": "card",
+   "box": [
+    0,
+    0,
+    100,
+    100
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 35,
+   "t1": 38.5,
+   "src": "clip:1050",
+   "x": 0.6
+  },
+  {
+   "t0": 38.5,
+   "t1": 42,
+   "src": "clip:1054.5",
+   "x": 0.27
+  }
+ ],
+ "_note": "Short 2 (slot 12:00, 15 Dec). Beats 50-51 (the reprieve). Hook form: why-question, hookscore 48 \u2014 the day's best, at 12:00 for E1."
+}

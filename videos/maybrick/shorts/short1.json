@@ -1,0 +1,90 @@
+{
+ "video": "videos/maybrick/out/maybrick.mp4",
+ "captions": "deliveries/maybrick/captions.srt",
+ "end_label": "FULL CASE: FLORENCE MAYBRICK",
+ "start": 0.9,
+ "end": 45.4,
+ "hook": [
+  "A LETTER FELL",
+  "IN THE DIRT."
+ ],
+ "hook_red": [
+  "IT PUT HER",
+  "IN THE DOCK."
+ ],
+ "end_card": [
+  "WHAT DID",
+  "THE LETTER",
+  "SAY?"
+ ],
+ "end_at": 40.5,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6,
+   "src": "clip:1.2",
+   "x": 0.5
+  },
+  {
+   "t0": 6,
+   "t1": 11,
+   "src": "frame:9.5",
+   "mode": "card",
+   "box": [
+    8,
+    20,
+    84,
+    45
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 11,
+   "t1": 17,
+   "src": "frame:16.3",
+   "mode": "card",
+   "box": [
+    0,
+    0,
+    100,
+    100
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 17,
+   "t1": 28,
+   "src": "clip:18.5",
+   "x": 0.5
+  },
+  {
+   "t0": 28,
+   "t1": 36,
+   "src": "frame:37.0",
+   "mode": "card",
+   "box": [
+    0,
+    0,
+    100,
+    100
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 36,
+   "t1": 40.5,
+   "src": "clip:4.5",
+   "x": 0.5
+  }
+ ],
+ "_note": "Short 1 (slot 09:00, 15 Dec). Beats 01-03 (cold open). Hook form: statement (cause\u2192consequence), hookscore 41 \u2014 the day's weakest, at 09:00 for E1."
+}
