@@ -1,0 +1,1675 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "The letter in the dirt",
+  "04": "The cotton broker and the girl from Mobile",
+  "11": "Flypapers in a basin",
+  "18": "The letter at the garden gate",
+  "26": "The bottle of meat juice",
+  "33": "How much arsenic?",
+  "41": "Two days of summing up",
+  "48": "A murder the state would not say happened"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/letter_p1.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    "assets/img/letter_p1.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "THE LETTER",
+      "sub": "Aigburth, near Liverpool \u00b7 May 1889"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/letter_p1.jpg": "Her letter to Alfred Brierley, page 1 \u00b7 facsimile, NBT (1912)"
+   }
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/letter_p2.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALICE YAPP \u00b7 NURSE \u00b7 CROSS-EXAMINED",
+      "lines": [
+       "Q. Why did you open that letter?",
+       "A. I opened the letter to put it in a clean envelope.",
+       "Q. Why not put it in a clean envelope without opening it?",
+       "(No reply.)"
+      ],
+      "hi": "clean envelope",
+      "circle": "(No reply.)",
+      "foot": "NBT pp. 94\u201395 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/letter_p2.jpg"
+   ],
+   "captions": {
+    "assets/img/letter_p2.jpg": "Her letter to Alfred Brierley, page 2 \u00b7 facsimile, NBT (1912)"
+   }
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HOME OFFICE \u00b7 22 AUGUST 1889",
+      "lines": [
+       "administered arsenic \u00b7 with intent to murder",
+       "caused his death?  \u2014 reasonable doubt"
+      ],
+      "hi": "with intent to murder",
+      "circle": "reasonable doubt",
+      "foot": "the Home Secretary's decision, NBT introduction \u00b7 our summary"
+     }
+    },
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "Aigburth \u00b7 1889"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "THE COTTON BROKER",
+      "sub": "and the girl from Mobile"
+     }
+    },
+    "assets/img/florence_portrait.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "24 YEARS",
+      "sub": "between them"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BATTLECREASE HOUSE \u00b7 SPRING 1889",
+      "lines": [
+       "James \u00b7 Florence \u00b7 two children",
+       "nurse: Alice Yapp \u00b7 cook \u00b7 housemaid \u00b7 waitress"
+      ],
+      "hi": "",
+      "circle": "Alice Yapp",
+      "foot": "our household chart \u00b7 NBT introduction"
+     }
+    }
+   ],
+   "captions": {},
+   "fog": 0.5
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HIS OWN MEDICINE CHEST",
+      "lines": [
+       "strychnine",
+       "arsenic",
+       "patent medicines",
+       "\"\u2026you will go on till they carry you off.\""
+      ],
+      "hi": "arsenic",
+      "circle": "",
+      "foot": "NBT introduction, pp. 1\u20132, 15"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FLORENCE TO MICHAEL MAYBRICK \u00b7 MARCH 1889",
+      "lines": [
+       "a white powder\u2026",
+       "which might account for the pains in his head"
+      ],
+      "hi": "white powder",
+      "circle": "",
+      "foot": "as summarised, NBT introduction p. 4"
+     }
+    },
+    "assets/img/florence_portrait.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "THE MARRIAGE",
+      "sub": "was failing"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/letter_p1.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FLATMAN'S HOTEL \u00b7 LONDON \u00b7 21 MARCH 1889",
+      "lines": [
+       "rooms booked for",
+       "\"Mr. and Mrs. Thomas Maybrick\"",
+       "22\u201324 March"
+      ],
+      "hi": "",
+      "circle": "Thomas",
+      "foot": "NBT introduction"
+     }
+    },
+    "assets/img/letter_p1.jpg",
+    "assets/img/florence_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/letter_p1.jpg": "Her letter to Alfred Brierley, page 1 \u00b7 facsimile, NBT (1912)",
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AFTER THE GRAND NATIONAL \u00b7 AS HEARD BY ALICE YAPP",
+      "lines": [
+       "\"Florie, I never thought you could come to this.\"",
+       "\"If you once cross this threshold",
+       "you shall never enter these doors again.\""
+      ],
+      "hi": "threshold",
+      "circle": "",
+      "foot": "NBT p. 89"
+     }
+    }
+   ],
+   "captions": {},
+   "fog": 0.5
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/arsenic_demo.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "APRIL 1889",
+      "lines": [
+       "reconciled",
+       "the family doctor called",
+       "debts paid"
+      ],
+      "hi": "",
+      "circle": "reconciled",
+      "foot": "NBT introduction"
+     }
+    },
+    "assets/img/arsenic_demo.jpg"
+   ],
+   "captions": {
+    "assets/img/arsenic_demo.jpg": "a chemist demonstrates arsenic \u00b7 period lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/arsenic_demo.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "FLYPAPERS",
+      "sub": "in a basin"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WOKES \u00b7 CHEMIST \u00b7 c. 24 APRIL",
+      "lines": [
+       "a dozen fly-papers",
+       "\"the flies were beginning to get",
+       "troublesome in the kitchen\""
+      ],
+      "hi": "a dozen fly-papers",
+      "circle": "kitchen",
+      "foot": "NBT \u00b7 evidence of the chemist"
+     }
+    },
+    "assets/img/arsenic_demo.jpg"
+   ],
+   "captions": {
+    "assets/img/arsenic_demo.jpg": "a chemist demonstrates arsenic \u00b7 period lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/arsenic_demo.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HANSON \u00b7 CHEMIST \u00b7 CRESSINGTON \u00b7 29 APRIL",
+      "lines": [
+       "two dozen fly-papers",
+       "one shilling",
+       "from one to two and a half grains",
+       "of arsenic in each"
+      ],
+      "hi": "two dozen fly-papers",
+      "circle": "one shilling",
+      "foot": "NBT \u00b7 evidence of Christopher Hanson"
+     }
+    },
+    "assets/img/arsenic_demo.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "24 FLYPAPERS",
+      "sub": ""
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/arsenic_demo.jpg": "a chemist demonstrates arsenic \u00b7 period lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE WASHSTAND \u00b7 FROM THE NURSE'S EVIDENCE",
+      "lines": [
+       "a towel over a basin",
+       "a plate lifted",
+       "fly-papers soaking in liquid"
+      ],
+      "hi": "fly-papers soaking",
+      "circle": "",
+      "foot": "NBT \u00b7 evidence of Alice Yapp \u00b7 reconstruction in words"
+     }
+    },
+    "assets/img/florence_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/mcconnell.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LIVERPOOL \u00b7 1884",
+      "lines": [
+       "Flanagan and Higgins",
+       "arsenic from \"infallible fly-papers\"",
+       "prosecuted: W. R. M'Connell",
+       "defended: William Pickford"
+      ],
+      "hi": "fly-papers",
+      "circle": "",
+      "foot": "NBT introduction"
+     }
+    },
+    "assets/img/mcconnell.jpg",
+    "assets/img/pickford.jpg"
+   ],
+   "captions": {
+    "assets/img/mcconnell.jpg": "W. R. M'Connell, for the Crown \u00b7 NBT (1912)",
+    "assets/img/pickford.jpg": "William Pickford, for the defence \u00b7 NBT (1912)"
+   }
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MRS MAYBRICK'S STATEMENT \u00b7 5 AUGUST 1889",
+      "lines": [
+       "a slight eruption on the face\u2026",
+       "a solution of arsenic could be",
+       "obtained from fly-papers"
+      ],
+      "hi": "eruption on the face",
+      "circle": "",
+      "foot": "as summarised, NBT introduction p. 15"
+     }
+    },
+    "assets/img/florence_portrait.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "30 APRIL",
+      "sub": "a fancy dress ball"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/treatise_title.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what the prescription can prove"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR BAY \u00b7 NEW YORK \u00b7 FACE WASH",
+      "lines": [
+       "contains arsenic",
+       "made up in Paris, 17 July 1878",
+       "patient: \u2014"
+      ],
+      "hi": "contains arsenic",
+      "circle": "patient: \u2014",
+      "foot": "NBT introduction"
+     }
+    },
+    "assets/img/treatise_title.jpg"
+   ],
+   "captions": {
+    "assets/img/treatise_title.jpg": "A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "27 APRIL 1889",
+      "lines": [
+       "sick in the morning \u00b7 blames strychnine",
+       "Wirral races \u00b7 a wet day",
+       "dinner \u00b7 his hand shaking"
+      ],
+      "hi": "blames strychnine",
+      "circle": "",
+      "foot": "NBT introduction"
+     }
+    }
+   ],
+   "captions": {},
+   "fog": 0.5
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SICKROOM",
+      "lines": [
+       "28 Apr \u00b7 Dr Humphreys \u00b7 \"chronic dyspeptic\"",
+       "1\u20133 May \u00b7 at the office \u00b7 lunch in a jug",
+       "3 May \u00b7 Turkish bath \u00b7 pain in the legs",
+       "traces of arsenic later found in the jug"
+      ],
+      "hi": "lunch in a jug",
+      "circle": "the jug",
+      "foot": "NBT introduction p. 8"
+     }
+    }
+   ],
+   "captions": {},
+   "pause_before": 1.4
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/arsenic_demo.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FOWLER'S SOLUTION \u00b7 3 DOSES",
+      "lines": [
+       "about 1/250 of a grain of arsenic",
+       "7 May \u00b7 a second doctor, William Carter",
+       "\"at Mrs. Maybrick's suggestion\""
+      ],
+      "hi": "Mrs. Maybrick's suggestion",
+      "circle": "1/250",
+      "foot": "NBT introduction p. 5"
+     }
+    },
+    "assets/img/arsenic_demo.jpg"
+   ],
+   "captions": {
+    "assets/img/arsenic_demo.jpg": "a chemist demonstrates arsenic \u00b7 period lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/von_roques.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TELEGRAM \u00b7 8 MAY 1889",
+      "lines": [
+       "MRS BRIGGS TO MICHAEL MAYBRICK",
+       "COME AT ONCE",
+       "STRANGE THINGS GOING ON HERE"
+      ],
+      "hi": "STRANGE THINGS",
+      "circle": "",
+      "foot": "NBT introduction p. 5"
+     }
+    },
+    "assets/img/von_roques.jpg"
+   ],
+   "captions": {
+    "assets/img/von_roques.jpg": "Baroness von Roques, her mother \u00b7 My Fifteen Lost Years (1904)"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/letter_p1.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "THE LETTER",
+      "sub": "at the garden gate"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "8 MAY \u00b7 ABOUT 3 P.M.",
+      "lines": [
+       "\"to send by the 3.45 post\"",
+       "A. Brierley, Esq."
+      ],
+      "hi": "",
+      "circle": "A. Brierley",
+      "foot": "NBT p. 90"
+     }
+    },
+    "assets/img/letter_p1.jpg"
+   ],
+   "captions": {
+    "assets/img/letter_p1.jpg": "Her letter to Alfred Brierley, page 1 \u00b7 facsimile, NBT (1912)"
+   }
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/letter_p1.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    "assets/img/letter_p1.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FLORENCE TO ALFRED BRIERLEY \u00b7 8 MAY 1889",
+      "lines": [
+       "\"\u2026he is sick unto death\u2026\"",
+       "\"\u2026Dearest\u2026\"",
+       "\"\u2026your own darling Florie\""
+      ],
+      "hi": "sick unto death",
+      "circle": "darling",
+      "foot": "NBT facsimile facing p. 93 \u00b7 our typed excerpt"
+     }
+    },
+    "assets/img/letter_p2.jpg"
+   ],
+   "captions": {
+    "assets/img/letter_p1.jpg": "Her letter to Alfred Brierley, page 1 \u00b7 facsimile, NBT (1912)",
+    "assets/img/letter_p2.jpg": "Her letter to Alfred Brierley, page 2 \u00b7 facsimile, NBT (1912)"
+   }
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "8\u20139 MAY 1889",
+      "lines": [
+       "5.30 p.m. \u00b7 the letter goes to Edwin",
+       "evening \u00b7 Michael arrives",
+       "9 May \u00b7 Michael tells the doctors"
+      ],
+      "hi": "tells the doctors",
+      "circle": "",
+      "foot": "NBT introduction p. 7"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "\"MORE OR LESS ASSUMED\"",
+      "sub": "her guilt, says the editor"
+     }
+    },
+    "assets/img/florence_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/russell.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "the witness and the envelope"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALICE YAPP \u00b7 CROSS-EXAMINED BY SIR CHARLES RUSSELL",
+      "lines": [
+       "Q. Why did you open that letter?",
+       "A. To put it in a clean envelope.",
+       "Q. Was it a wet day?",
+       "A. No."
+      ],
+      "hi": "clean envelope",
+      "circle": "No.",
+      "foot": "NBT pp. 94\u201395"
+     }
+    },
+    "assets/img/russell.jpg",
+    "assets/img/letter_p2.jpg"
+   ],
+   "captions": {
+    "assets/img/russell.jpg": "Sir Charles Russell QC, for the defence \u00b7 My Fifteen Lost Years (1904)",
+    "assets/img/letter_p2.jpg": "Her letter to Alfred Brierley, page 2 \u00b7 facsimile, NBT (1912)"
+   }
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/florence_1904.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MY FIFTEEN LOST YEARS \u00b7 1904",
+      "lines": [
+       "\"sick unto death\"",
+       "\u2014 an American colloquialism,",
+       "especially of the South"
+      ],
+      "hi": "American colloquialism",
+      "circle": "",
+      "foot": "quoted NBT introduction p. 16"
+     }
+    },
+    "assets/img/florence_1904.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "MOTIVE",
+      "sub": ""
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/florence_1904.jpg": "Florence Maybrick, c.1904 \u00b7 My Fifteen Lost Years (1904)"
+   }
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/stevenson.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "THE BOTTLE",
+      "sub": "of meat juice"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "9 MAY 1889",
+      "lines": [
+       "\"Do you know I am blamed for this?\"",
+       "\"For what?\"",
+       "\"For Mr. Maybrick's illness.\""
+      ],
+      "hi": "blamed",
+      "circle": "",
+      "foot": "NBT p. 91"
+     }
+    },
+    "assets/img/stevenson.jpg"
+   ],
+   "captions": {
+    "assets/img/stevenson.jpg": "Dr Thomas Stevenson, Home Office analyst \u00b7 lithograph, 1899 \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NURSE ELLEN ANN GORE",
+      "lines": [
+       "professional nurse",
+       "on duty 11 p.m., 9 May",
+       "a bottle of Valentine's meat juice"
+      ],
+      "hi": "",
+      "circle": "meat juice",
+      "foot": "NBT pp. 160\u2013161"
+     }
+    }
+   ],
+   "captions": {},
+   "fog": 0.5
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "12.20 A.M. \u00b7 ABOUT TWO MINUTES",
+      "lines": [
+       "she took the bottle",
+       "into the dressing-room",
+       "and came back"
+      ],
+      "hi": "dressing-room",
+      "circle": "",
+      "foot": "from Nurse Gore's evidence, NBT p. 161"
+     }
+    },
+    "assets/img/florence_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NURSE GORE",
+      "lines": [
+       "\"She had her hand by her side,",
+       "and while speaking to me she raised it",
+       "and put the bottle on the table.\""
+      ],
+      "hi": "put the bottle on the table",
+      "circle": "",
+      "foot": "NBT p. 161"
+     }
+    }
+   ],
+   "captions": {},
+   "fog": 0.5
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/stevenson.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    "assets/img/stevenson.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "EDWARD DAVIES \u00b7 ANALYST",
+      "lines": [
+       "meat-juice bottle: arsenic",
+       "about half a grain",
+       "in solution, not in powder",
+       "second bottle: free from arsenic"
+      ],
+      "hi": "half a grain",
+      "circle": "solution",
+      "foot": "NBT \u00b7 evidence of Edward Davies"
+     }
+    },
+    "assets/img/arsenic_demo.jpg"
+   ],
+   "captions": {
+    "assets/img/stevenson.jpg": "Dr Thomas Stevenson, Home Office analyst \u00b7 lithograph, 1899 \u00b7 Wellcome Collection",
+    "assets/img/arsenic_demo.jpg": "a chemist demonstrates arsenic \u00b7 period lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "STATEMENT OF THE ACCUSED",
+      "lines": [
+       "not on oath \u00b7 no cross-examination",
+       "\"about as much as would lie on",
+       "a threepenny bit; I put it all in.\""
+      ],
+      "hi": "a threepenny bit",
+      "circle": "",
+      "foot": "affidavit, NBT introduction p. 20"
+     }
+    },
+    "assets/img/florence_portrait.jpg",
+    "assets/img/st_georges_hall.jpg"
+   ],
+   "captions": {
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection",
+    "assets/img/st_georges_hall.jpg": "St George's Hall, Liverpool, where she was tried \u00b7 My Fifteen Lost Years (1904)"
+   }
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/addison.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "two readings of one bottle"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ONE BOTTLE \u00b7 TWO READINGS",
+      "lines": [
+       "Crown: why not tell the doctors?",
+       "Defence: never given to him",
+       "\"It was never administered to him.\""
+      ],
+      "hi": "never administered",
+      "circle": "",
+      "foot": "Crown's closing speech, NBT p. 267"
+     }
+    },
+    "assets/img/addison.jpg",
+    "assets/img/russell.jpg"
+   ],
+   "captions": {
+    "assets/img/addison.jpg": "John Addison QC MP, for the Crown \u00b7 NBT (1912)",
+    "assets/img/russell.jpg": "Sir Charles Russell QC, for the defence \u00b7 My Fifteen Lost Years (1904)"
+   }
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AS HEARD BY NURSE WILSON \u00b7 10 MAY",
+      "lines": [
+       "\"Oh, Bunny, Bunny, how could you do it?",
+       "I did not think it of you.\"",
+       "what he meant: not recorded"
+      ],
+      "hi": "not recorded",
+      "circle": "",
+      "foot": "NBT p. 171"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "11 MAY 1889",
+      "sub": "8.30 p.m."
+     }
+    }
+   ],
+   "captions": {},
+   "pause_before": 1.4
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "HOW MUCH ARSENIC?",
+      "sub": "the search of the house"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FOUND IN THE HOUSE",
+      "lines": [
+       "packet: \"Arsenic \u2014 Poison for cats\"",
+       "a chocolate box \u00b7 bottles",
+       "hatboxes \u00b7 three bottles \u00b7 a glass \u00b7 a rag"
+      ],
+      "hi": "Poison for cats",
+      "circle": "",
+      "foot": "NBT \u00b7 police and analysts' evidence"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ENOUGH FOR 50",
+      "sub": "at two grains a fatal dose"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "VALENTINE BLAKE \u00b7 AFFIDAVIT, 1894",
+      "lines": [
+       "\"about 150 grains\" supplied to James",
+       "\"I take it when I can get it.\"",
+       "never tested in court"
+      ],
+      "hi": "never tested in court",
+      "circle": "",
+      "foot": "NBT introduction p. 25"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "HIS ARSENIC",
+      "sub": "or hers?"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/stevenson.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "POST-MORTEM \u00b7 ANALYSIS",
+      "lines": [
+       "liver \u00b7 arsenic",
+       "kidneys \u00b7 trace \u00b7 intestines \u00b7 trace",
+       "stomach \u00b7 none \u00b7 heart \u00b7 none",
+       "total: about 1/10 of a grain"
+      ],
+      "hi": "about 1/10 of a grain",
+      "circle": "none",
+      "foot": "inquest, NBT introduction p. 9"
+     }
+    },
+    "assets/img/stevenson.jpg"
+   ],
+   "captions": {
+    "assets/img/stevenson.jpg": "Dr Thomas Stevenson, Home Office analyst \u00b7 lithograph, 1899 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/stevenson.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    "assets/img/stevenson.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR THOMAS STEVENSON \u00b7 HOME OFFICE ANALYST",
+      "lines": [
+       "\u00b7049 of a grain\u2026 from eight ounces",
+       "\u00b729 \u2026 for the whole liver",
+       "\"I have no doubt that this man",
+       "died from the effects of arsenic.\""
+      ],
+      "hi": "for the whole liver",
+      "circle": "no doubt",
+      "foot": "NBT \u00b7 evidence of Dr Stevenson"
+     }
+    },
+    "assets/img/arsenic_demo.jpg"
+   ],
+   "captions": {
+    "assets/img/stevenson.jpg": "Dr Thomas Stevenson, Home Office analyst \u00b7 lithograph, 1899 \u00b7 Wellcome Collection",
+    "assets/img/arsenic_demo.jpg": "a chemist demonstrates arsenic \u00b7 period lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/russell.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR CHARLES TIDY \u00b7 FOR THE DEFENCE",
+      "lines": [
+       "\"\u2026I should have said it was",
+       "undoubtedly not arsenical poisoning.\""
+      ],
+      "hi": "undoubtedly not",
+      "circle": "",
+      "foot": "NBT p. 211"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "1 GRAIN",
+      "sub": "\"a good big pin's head\" \u00b7 Dr Paul, NBT p. 223"
+     }
+    },
+    "assets/img/russell.jpg"
+   ],
+   "captions": {
+    "assets/img/russell.jpg": "Sir Charles Russell QC, for the defence \u00b7 My Fifteen Lost Years (1904)"
+   }
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/stevenson.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what the numbers could mean"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TAYLOR'S MEDICAL JURISPRUDENCE \u00b7 ED. STEVENSON, 1883",
+      "lines": [
+       "\"the finding of a small quantity does not prove",
+       "that the dose actually taken was small\""
+      ],
+      "hi": "does not prove",
+      "circle": "",
+      "foot": "quoted at the trial, NBT"
+     }
+    },
+    "assets/img/stevenson.jpg",
+    "assets/img/arsenic_demo.jpg"
+   ],
+   "captions": {
+    "assets/img/stevenson.jpg": "Dr Thomas Stevenson, Home Office analyst \u00b7 lithograph, 1899 \u00b7 Wellcome Collection",
+    "assets/img/arsenic_demo.jpg": "a chemist demonstrates arsenic \u00b7 period lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/russell.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    "assets/img/russell.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SIR CHARLES RUSSELL \u00b7 TO THE JURY",
+      "lines": [
+       "\"no safe resting-place\u2026\"",
+       "both sides: gastro-enteritis",
+       "cause: disputed"
+      ],
+      "hi": "cause: disputed",
+      "circle": "",
+      "foot": "NBT introduction p. 14"
+     }
+    },
+    "assets/img/st_georges_hall.jpg"
+   ],
+   "captions": {
+    "assets/img/russell.jpg": "Sir Charles Russell QC, for the defence \u00b7 My Fifteen Lost Years (1904)",
+    "assets/img/st_georges_hall.jpg": "St George's Hall, Liverpool, where she was tried \u00b7 My Fifteen Lost Years (1904)"
+   }
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/justice_stephen.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "TWO DAYS",
+      "sub": "of summing up"
+     }
+    },
+    "assets/img/justice_stephen.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHARGE TO THE GRAND JURY \u00b7 26 JULY 1889",
+      "lines": [
+       "\"\u2026a very strong motive why she should",
+       "wish to get rid of her husband.\""
+      ],
+      "hi": "a very strong motive",
+      "circle": "",
+      "foot": "NBT introduction p. 10"
+     }
+    },
+    "assets/img/stephen_oval.jpg"
+   ],
+   "captions": {
+    "assets/img/justice_stephen.jpg": "Mr Justice Stephen \u00b7 NBT (1912)",
+    "assets/img/stephen_oval.jpg": "Mr Justice Fitzjames Stephen \u00b7 My Fifteen Lost Years (1904)"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/stephen_oval.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE EDITOR'S JUDGEMENT \u00b7 NOT A FACT FROM THE FILE",
+      "lines": [
+       "1885 \u00b7 a slight stroke",
+       "1891 \u00b7 retires from the bench",
+       "\"scrupulous anxiety to be fair\""
+      ],
+      "hi": "the editor's judgement",
+      "circle": "",
+      "foot": "NBT introduction p. 11"
+     }
+    },
+    "assets/img/stephen_oval.jpg",
+    "assets/img/justice_stephen.jpg"
+   ],
+   "captions": {
+    "assets/img/stephen_oval.jpg": "Mr Justice Fitzjames Stephen \u00b7 My Fifteen Lost Years (1904)",
+    "assets/img/justice_stephen.jpg": "Mr Justice Stephen \u00b7 NBT (1912)"
+   }
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/st_georges_hall.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    "assets/img/st_georges_hall.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SUMMING-UP \u00b7 DAY ONE \u00b7 6 AUGUST 1889",
+      "lines": [
+       "\"It is a necessary step \u2014",
+       "it is essential to this charge \u2014",
+       "that the man died of poison\u2026\""
+      ],
+      "hi": "essential",
+      "circle": "poison",
+      "foot": "NBT p. 299"
+     }
+    },
+    "assets/img/justice_stephen.jpg"
+   ],
+   "captions": {
+    "assets/img/st_georges_hall.jpg": "St George's Hall, Liverpool, where she was tried \u00b7 My Fifteen Lost Years (1904)",
+    "assets/img/justice_stephen.jpg": "Mr Justice Stephen \u00b7 NBT (1912)"
+   }
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/stephen_oval.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SUMMING-UP \u00b7 DAY TWO \u00b7 7 AUGUST 1889",
+      "lines": [
+       "\"\u2026one horrible and lamentable result",
+       "of a connection of that sort\u2026\""
+      ],
+      "hi": "horrible and lamentable",
+      "circle": "",
+      "foot": "NBT p. 322"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DAY TWO \u00b7 LATER",
+      "lines": [
+       "\"\u2026supposing you find a man dying of arsenic,",
+       "and it is proved that a person",
+       "put arsenic in his plate\u2026\""
+      ],
+      "hi": "supposing",
+      "circle": "",
+      "foot": "NBT p. 346"
+     }
+    },
+    "assets/img/stephen_oval.jpg"
+   ],
+   "captions": {
+    "assets/img/stephen_oval.jpg": "Mr Justice Fitzjames Stephen \u00b7 My Fifteen Lost Years (1904)"
+   }
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/justice_stephen.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "this is interpretation"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DAY ONE \u2192 DAY TWO",
+      "lines": [
+       "day one: did he die of arsenic?",
+       "day two: \"supposing you find a man",
+       "dying of arsenic\u2026\""
+      ],
+      "hi": "did he die of arsenic?",
+      "circle": "supposing",
+      "foot": "our comparison \u00b7 NBT pp. 299, 346"
+     }
+    },
+    "assets/img/justice_stephen.jpg",
+    "assets/img/st_georges_hall.jpg"
+   ],
+   "captions": {
+    "assets/img/justice_stephen.jpg": "Mr Justice Stephen \u00b7 NBT (1912)",
+    "assets/img/st_georges_hall.jpg": "St George's Hall, Liverpool, where she was tried \u00b7 My Fifteen Lost Years (1904)"
+   }
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/st_georges_hall.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE JURY \u00b7 7 AUGUST 1889",
+      "lines": [
+       "out 3.18 p.m.",
+       "back 3.56 p.m.",
+       "GUILTY"
+      ],
+      "hi": "GUILTY",
+      "circle": "3.56",
+      "foot": "NBT p. 347 \u00b7 the introduction says 'nearly three-quarters of an hour'"
+     }
+    },
+    "assets/img/st_georges_hall.jpg"
+   ],
+   "captions": {
+    "assets/img/st_georges_hall.jpg": "St George's Hall, Liverpool, where she was tried \u00b7 My Fifteen Lost Years (1904)"
+   }
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FLORENCE MAYBRICK \u00b7 7 AUGUST 1889",
+      "lines": [
+       "\"Although I have been found guilty,",
+       "with the exception of my intimacy with Mr. Brierley,",
+       "I am not guilty of this crime.\""
+      ],
+      "hi": "I am not guilty of this crime",
+      "circle": "",
+      "foot": "NBT p. 347"
+     }
+    },
+    "assets/img/florence_portrait.jpg",
+    "assets/img/st_georges_hall.jpg"
+   ],
+   "captions": {
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection",
+    "assets/img/st_georges_hall.jpg": "St George's Hall, Liverpool, where she was tried \u00b7 My Fifteen Lost Years (1904)"
+   }
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/von_roques.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "A MURDER",
+      "sub": "the state would not say happened"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE TIMES \u00b7 AUGUST 1889",
+      "lines": [
+       "\"\u2026the public are not thoroughly",
+       "convinced of the prisoner's guilt\u2026\"",
+       "petitions: \"nearly half a million\""
+      ],
+      "hi": "not thoroughly convinced",
+      "circle": "",
+      "foot": "quoted NBT introduction p. 19"
+     }
+    },
+    "assets/img/von_roques.jpg"
+   ],
+   "captions": {
+    "assets/img/von_roques.jpg": "Baroness von Roques, her mother \u00b7 My Fifteen Lost Years (1904)"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/stephen_oval.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE HOME OFFICE \u00b7 AUGUST 1889",
+      "lines": [
+       "conferences: Home Secretary Henry Matthews",
+       "and Mr Justice Stephen",
+       "16 August \u00b7 Lord Chancellor present \u00b7 four hours"
+      ],
+      "hi": "four hours",
+      "circle": "",
+      "foot": "NBT introduction"
+     }
+    },
+    "assets/img/stephen_oval.jpg",
+    "assets/img/woking_solitary.jpg"
+   ],
+   "captions": {
+    "assets/img/stephen_oval.jpg": "Mr Justice Fitzjames Stephen \u00b7 My Fifteen Lost Years (1904)",
+    "assets/img/woking_solitary.jpg": "Woking Convict Invalid Prison, women's wing \u00b7 period print \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/woking_women.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE HOME SECRETARY'S DECISION \u00b7 22 AUGUST 1889",
+      "lines": [
+       "the evidence leads clearly to the conclusion",
+       "that she administered and attempted to administer arsenic",
+       "\u2026with intent to murder\u2026",
+       "there is ground for reasonable doubt whether",
+       "the arsenic was in fact the cause of death"
+      ],
+      "hi": "reasonable doubt",
+      "circle": "attempted",
+      "foot": "NBT introduction p. 22 \u00b7 our typed excerpt"
+     }
+    },
+    "assets/img/woking_women.jpg"
+   ],
+   "captions": {
+    "assets/img/woking_women.jpg": "Woking Convict Invalid Prison \u00b7 period print \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/woking_solitary.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "reading the reprieve"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TRIED FOR \u00b7 SENTENCED FOR",
+      "lines": [
+       "jury: murder",
+       "Home Office: attempt, with intent",
+       "\"an offence for which she was never tried\""
+      ],
+      "hi": "never tried",
+      "circle": "attempt",
+      "foot": "NBT introduction"
+     }
+    },
+    "assets/img/woking_solitary.jpg",
+    "assets/img/florence_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/woking_solitary.jpg": "Woking Convict Invalid Prison, women's wing \u00b7 period print \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/woking_pump.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "COUNSEL'S OPINION \u00b7 1892",
+      "lines": [
+       "\"\u2026no possibility of procuring a re-hearing",
+       "in the case of felony\u2026\""
+      ],
+      "hi": "no possibility",
+      "circle": "",
+      "foot": "NBT introduction p. 24"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "NO COURT OF APPEAL",
+      "sub": "in 1889 there was none"
+     }
+    },
+    "assets/img/woking_pump.jpg"
+   ],
+   "captions": {
+    "assets/img/woking_pump.jpg": "women prisoners at Woking \u00b7 period print \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/russell.jpg",
+   "motion": "left",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    "assets/img/russell.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LORD RUSSELL TO THE HOME SECRETARY",
+      "lines": [
+       "\"\u2026there was in fact no murder\u2026\""
+      ],
+      "hi": "no murder",
+      "circle": "",
+      "foot": "NBT introduction p. 27"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "STEPHEN \u00b7 A GENERAL VIEW OF THE CRIMINAL LAW, 1890",
+      "lines": [
+       "\"\u2026the only case in which there could be",
+       "any doubt about the facts.\""
+      ],
+      "hi": "any doubt about the facts",
+      "circle": "",
+      "foot": "quoted NBT introduction p. 19"
+     }
+    },
+    "assets/img/stephen_oval.jpg"
+   ],
+   "captions": {
+    "assets/img/russell.jpg": "Sir Charles Russell QC, for the defence \u00b7 My Fifteen Lost Years (1904)",
+    "assets/img/stephen_oval.jpg": "Mr Justice Fitzjames Stephen \u00b7 My Fifteen Lost Years (1904)"
+   }
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/aylesbury.jpg",
+   "motion": "out",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    "assets/img/aylesbury.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FIFTEEN YEARS",
+      "lines": [
+       "1889 \u00b7 Woking",
+       "1896 \u00b7 Aylesbury",
+       "25 January 1904 \u00b7 released",
+       "1907 \u00b7 Criminal Appeal Act \u00b7 1908 the court sits"
+      ],
+      "hi": "released",
+      "circle": "1907",
+      "foot": "NBT introduction \u00b7 the Beck case, not hers, finally moved Parliament"
+     }
+    },
+    "assets/img/akers_douglas.jpg",
+    "assets/img/florence_1904.jpg"
+   ],
+   "captions": {
+    "assets/img/aylesbury.jpg": "Aylesbury Prison \u00b7 My Fifteen Lost Years (1904)",
+    "assets/img/akers_douglas.jpg": "A. Akers-Douglas, Home Secretary in 1904 \u00b7 My Fifteen Lost Years (1904)",
+    "assets/img/florence_1904.jpg": "Florence Maybrick, c.1904 \u00b7 My Fifteen Lost Years (1904)"
+   }
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/letter_p2.jpg",
+   "motion": "right",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what the file shows"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT THE FILE SHOWS",
+      "lines": [
+       "a death the experts could not agree was poisoning",
+       "a bottle never drunk",
+       "a verdict the state would not stand behind"
+      ],
+      "hi": "could not agree",
+      "circle": "",
+      "foot": "our summary of the trial volume"
+     }
+    },
+    "assets/img/letter_p2.jpg",
+    "assets/img/st_georges_hall.jpg"
+   ],
+   "captions": {
+    "assets/img/letter_p2.jpg": "Her letter to Alfred Brierley, page 2 \u00b7 facsimile, NBT (1912)",
+    "assets/img/st_georges_hall.jpg": "St George's Hall, Liverpool, where she was tried \u00b7 My Fifteen Lost Years (1904)"
+   }
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/florence_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/img/florence_portrait.jpg",
+   "shots": [
+    "assets/img/florence_portrait.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "CASE CLOSED",
+      "sub": "Aigburth \u00b7 1889"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection"
+   }
+  }
+ ]
+}
