@@ -205,3 +205,18 @@ date,video_id,type,title,published_at,age_h,views,impressions,ctr,avg_view_s,pct
 2026-12-13,5WqciwD_eRs,short,Nobody Could Find the Arsenic in Him. Then One Man From Paris Did. #Shorts,2026-12-09,94,39,,,68,145.29,0,0,0,lafarge,,statement,P3 statement
 2026-12-13,dqu2nCCAfno,short,A Man Burned in Another Man's Car. Why Does Nobody Know His Name? #Shorts,2026-12-08,118,622,,,28,55.07,3,0,1,rouse,,question,P3 question
 2026-12-13,aZ_zumZ_TUY,short,She Was Hanged in 1879. Why Was Her Victim Only Named in 2011? #Shorts,2026-12-07,142,130,,,24,52.81,1,0,0,kate-webster,,question,P3 question
+2026-12-14,8jAQzC0CIyM,long,A Mysterious Bag at Waterloo… The Body Inside Had No Name.,2026-12-13,14,0,,,,,,,,mahon,THEY KNEW NOTHING. / THEN HE TALKED.,,police-ignorance title
+2026-12-14,ikvGtB_TgvE,long,One Cup of Tea Exposed a Killer… And Reopened His Wife's Grave.,2026-12-12,38,1,,,,,,,,armstrong,HIS WIFE DIED. / HIS RIVAL DIDN'T.,,object-led question title
+2026-12-14,4C-AJIOy4mw,long,He Confessed to the Murder… So Why Was She Hanged Too?,2026-12-11,62,0,,,,,,,,thompson-bywaters,HIS KNIFE. / HER LETTERS.,,verdict-question title
+2026-12-14,QKqCT8zgZfU,long,She Disappeared in 1899… So Why Did Her Bank Keep Paying Until 1902?,2026-12-10,86,0,,,,,,,,dougal,,,time-gap title
+2026-12-14,KXZNy7BtA9s,long,The Murder Was Solved in 1879… But the Final Mystery Took 132 Years.,2026-12-06,182,3,,,687,59.88,0,0,0,kate-webster,,,P1 face
+2026-12-14,PMIRWzX5WCc,long,A Child Was Murdered… And One Nightdress Disappeared.,2026-12-04,230,6,,,20,1.67,0,0,0,road-hill,,,P1 object
+2026-12-14,A9Rq9ZmNsIo,short,2 Tiny Spots of Blood. 1 Bent Leg… And No Axe Mark on the Door. #Shorts,2026-12-14,1,227,,,,,1,0,,mahon,,number-led statement,E1 weakest hook at 09:00
+2026-12-14,HqzZdfAN-_g,short,He Said the Arsenic Was for Dandelions… The Jury Wasn't Convinced.,2026-12-13,25,27,,,,,0,0,,armstrong,,question (owner retitled),P3 slot 09:00
+2026-12-14,gahbuNpDOG0,short,Just 1/33 of a Grain of Arsenic… Was That Enough to Expose Him?,2026-12-13,22,18,,,,,0,0,,armstrong,,number-led,P3 slot 12:00
+2026-12-14,0CiUah11d7w,short,He Survived the Poison… Then the Killer Invited Him Back.,2026-12-13,17,18,,,,,1,0,,armstrong,,tally question,P3 slot 17:00
+2026-12-14,ZvBBWtRacZw,short,She Never Held the Knife. The Crown Never Said She Did. #Shorts,2026-12-12,49,31,,,,,1,0,,thompson-bywaters,,statement (negation),P3 slot 09:00
+2026-12-14,hoNHiCo66WM,short,Why Didn't a Clean Post-Mortem Save Edith Thompson in 1922? #Shorts,2026-12-12,46,9,,,,,0,0,,thompson-bywaters,,question,P3 slot 12:00
+2026-12-14,SFGoaEDp41Y,short,The Jury Took 2 Hours. She Said 4 Words. #Shorts,2026-12-12,41,7,,,,,0,0,,thompson-bywaters,,number-led,P3 slot 17:00
+2026-12-14,ehZ_pJc728I,short,He Came Back Alone. By Breakfast He Had Her Letter. #Shorts,2026-12-11,73,91,,,25,70.02,0,0,0,dougal,,question/contradiction,P3 slot 09:00
+2026-12-14,dqu2nCCAfno,short,A Man Burned in Another Man's Car. Why Does Nobody Know His Name? #Shorts,2026-12-08,142,622,,,28,55.07,3,0,1,rouse,,question,P3 question

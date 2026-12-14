@@ -6,6 +6,9 @@ within the credit limit, vidIQ read tools. Nothing is estimated. **Sample sizes 
 everything below as provisional.** Sister channel: `defector-files/learnings.md`.
 
 ## Rules (proven: ≥3 videos agree)
+- **R1 (14 Dec): the first Short of the day (09:00 Amsterdam) gets the most views, regardless of hook form or hookscore.** Evidence: 09:00 beat
+  12:00 and 17:00 on 11, 12, 13 and (at 1 h) 14 Dec: 91/9/8, 31/9/7, 27/18/18, Mahon 227 at ~1 h with the day's weakest hook. n=4 days. Consequence:
+  put the Short we most want seen (best moment, link to the long video) at 09:00. Not yet separated: clock time vs "first of the day".
 - *(none yet — the first long videos are 1–4 days old with 0–3 views; first fair judgements
   around 4–8 Dec)*
 - House rules that are owner decisions, not learnings (never experimented with): house thumbnail
@@ -174,6 +177,14 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   the v1 median (4–20 s), and CTR where readable. Demand matters more than the forensic first: proven-demand cases next
   (Haigh, Cummins, Mary Ann Cotton, Christie/Evans, Brighton trunk murders, Peasenhall, Gorse Hall, Wallace/Qualtrough, Thames
   Torso, Maybrick); Stratton-type "first" framing alone gets <100 views anywhere.
+
+- **14 Dec look-back (yt-dlp flat list + vidIQ by video 20 Nov–14 Dec 5 cr + vidiq_user_videos shorts 5 cr).** Long videos (n=18): 0–6 views,
+  median 0 (Mahon 8jAQzC0CIyM 0 at ~14 h, Armstrong ikvGtB_TgvE 1 at ~38 h, Thompson 0 at ~62 h, Dougal 0 at ~86 h); still no analytics row for any
+  long video after 6 Dec. Nothing long is judgeable yet.
+- **H12 → Rule candidate, 4 days of 4 (14 Dec): the 09:00 Short wins every day, whatever the hook.** 09:00 vs 12:00 vs 17:00 —
+  Dougal (48 h) 91 / 9 / 8; Thompson (~46 h) 31 / 9 / 7; Armstrong (~25 h) 27 / 18 / 18; Mahon 09:00 A9Rq9ZmNsIo **227 views at ~1 h** (the day's
+  *weakest* hook by hookscore, 43, put at 09:00 on purpose by E1). The E1 cross (best hook at 12:00) went against the hook and for the slot.
+  Promoted to Rules (3+ days agree), with the caveat that "09:00" and "first Short of the day" are still the same thing.
 
 ## Disproven
 - *(none yet)*
