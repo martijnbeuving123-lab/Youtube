@@ -488,6 +488,13 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   rotate: check every rotated plate (P37 again). Wikimedia Commons answered one search, then timed out (429) on the download.
 - P57 (14 Dec): v2 render speed on 4 cores ≈ 1.5 min per beat (preview: 4 beats ≈ 5 min) → ~85 min for 56 beats. Tall images (letter
   pages, full-length portraits) render as a narrow strip on dark: cut tall pages into 16:9 detail crops before the edit.
+- P59 (14 Dec): **all four uploads published first time, no refusal.** Again (P38) a text update on one Short draft and, this time, plain
+  draft_create on the other two left the YouTube destination's `scheduledFor` empty while TikTok kept its time; draft_get caught all three,
+  re-set with draft_update (private + publishAt), then published. Keep the draft_get check before every publish. Doc-card lines over ~44
+  characters ran off the card in 7 of 83 cards (found in QA after the long upload had started); anim.py now wraps them. Long video kept
+  as is (re-render + second upload would have left a private duplicate).
+- Time 14 Dec (Amsterdam): 09:51 start → L1 ~10:00 → script agent (8 min) with images/thumbnail in parallel → voiceover 19 min → preview →
+  full v2 render 10:12–11:35 (83 min) → long upload/schedule ~11:45 → Shorts built, fixed, uploaded and scheduled ~12:15.
 - P58 (14 Dec): the live thumbnails of the last 7 long videos are now AI-painted scenes with AI faces and the title as text (not made
   by a run). This conflicts with the image rules in CLAUDE.md / the v2 standard (real archive only); runs keep making real-archive
   thumbnails and flag it to the owner rather than copying the style.
