@@ -30,7 +30,14 @@ Florence Maybrick, Liverpool, 1889: an American wife, an older cotton broker who
 This documentary follows the case through the 1912 trial volume (Notable British Trials): the flypapers and the face-wash, the letter to Alfred Brierley, the bottle of meat juice, how much arsenic the analysts actually found, the experts who disagreed, Mr Justice Stephen's two-day summing-up, and a reprieve that left her serving fifteen years for an attempt no jury had tried — in a country with no court of criminal appeal.
 
 CHAPTERS
-(filled by finalize_metadata.py)
+0:00 The letter in the dirt
+0:47 The cotton broker and the girl from Mobile
+3:12 Flypapers in a basin
+5:39 The letter at the garden gate
+8:25 The bottle of meat juice
+10:47 How much arsenic?
+13:42 Two days of summing up
+16:13 A murder the state would not say happened
 
 SOURCES
 - Trial of Mrs. Maybrick, ed. H. B. Irving (Notable British Trials; William Hodge, 1912), Internet Archive: https://archive.org/details/trialofmrsmaybri0000hbir
@@ -43,8 +50,9 @@ IMAGES
 - Internet Archive, public domain: plates in Trial of Mrs. Maybrick (1912) — facsimile of the letter to Mr Brierley (two pages), Mr Justice Stephen, John Addison QC, W. R. M'Connell, William Pickford: https://archive.org/details/trialofmrsmaybri0000hbir
 - Internet Archive, public domain: plates in My Fifteen Lost Years (1904) — Florence Maybrick c.1904, Sir Charles Russell, St George's Hall Liverpool, Justice Fitzjames Stephen, Baroness von Roques, Aylesbury Prison, A. Akers-Douglas: https://archive.org/details/mrsmaybricksowns00mayb
 - Wellcome Collection, public domain: Mrs Maybrick, frontispiece of The Maybrick Case (1891); Sir Thomas Stevenson (lithograph, 1899); Woking Convict Invalid Prison (three prints, illustrative); a chemist's arsenic demonstration (illustrative): https://wellcomecollection.org
+- Library of Congress, no known restrictions: films (1897, illustrative) — S.S. "Coptic" in the harbor https://www.loc.gov/item/00694292/ ; S.S. "Queen" loading https://www.loc.gov/item/00694295/ ; Overland Express arriving at Helena https://www.loc.gov/item/00694263/
 Full image list with links: credits.md in the production files.
-Prison prints and the chemist print are illustrative, not of the case. Timelines, document, quote and ANALYSIS cards are ours; quotations are typed from the trial volume.
+Prison prints, the chemist print and the film clips are illustrative, not of the case. Timelines, document, quote and ANALYSIS cards are ours; quotations are typed from the trial volume.
 Music: original instrumental score.
 Narration is AI-generated.
 
