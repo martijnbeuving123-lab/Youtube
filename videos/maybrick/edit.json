@@ -13,11 +13,11 @@
  "beats": [
   {
    "id": "01",
-   "visual": "assets/img/letter_p1.jpg",
+   "visual": "assets/img/letter_p1a.jpg",
    "motion": "left",
    "fallback": "assets/img/florence_portrait.jpg",
    "shots": [
-    "assets/img/letter_p1.jpg",
+    "assets/img/letter_p1a.jpg",
     {
      "anim": {
       "kind": "big",
@@ -27,12 +27,12 @@
     }
    ],
    "captions": {
-    "assets/img/letter_p1.jpg": "Her letter to Alfred Brierley, page 1 \u00b7 facsimile, NBT (1912)"
+    "assets/img/letter_p1a.jpg": "Her letter to Alfred Brierley, page 1 \u00b7 facsimile, NBT (1912)"
    }
   },
   {
    "id": "02",
-   "visual": "assets/img/letter_p2.jpg",
+   "visual": "assets/img/letter_p2a.jpg",
    "motion": "out",
    "fallback": "assets/img/florence_portrait.jpg",
    "shots": [
@@ -51,10 +51,10 @@
       "foot": "NBT pp. 94\u201395 \u00b7 our typed transcription"
      }
     },
-    "assets/img/letter_p2.jpg"
+    "assets/img/letter_p2a.jpg"
    ],
    "captions": {
-    "assets/img/letter_p2.jpg": "Her letter to Alfred Brierley, page 2 \u00b7 facsimile, NBT (1912)"
+    "assets/img/letter_p2a.jpg": "Her letter to Alfred Brierley, page 2 \u00b7 facsimile, NBT (1912)"
    }
   },
   {
@@ -99,6 +99,7 @@
       "sub": "and the girl from Mobile"
      }
     },
+    "assets/footage/ship_harbor.mp4",
     "assets/img/florence_portrait.jpg",
     {
      "anim": {
@@ -109,7 +110,8 @@
     }
    ],
    "captions": {
-    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection"
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection",
+    "assets/footage/ship_harbor.mp4": "a transatlantic steamer, 1897 \u00b7 illustrative \u00b7 Library of Congress"
    },
    "pause_before": 1.4
   },
@@ -156,9 +158,12 @@
       "circle": "",
       "foot": "NBT introduction, pp. 1\u20132, 15"
      }
-    }
+    },
+    "assets/footage/ship_loading.mp4"
    ],
-   "captions": {}
+   "captions": {
+    "assets/footage/ship_loading.mp4": "a steamer loading cargo, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   }
   },
   {
    "id": "07",
@@ -194,7 +199,7 @@
   },
   {
    "id": "08",
-   "visual": "assets/img/letter_p1.jpg",
+   "visual": "assets/img/letter_p1b.jpg",
    "motion": "in",
    "fallback": "assets/img/florence_portrait.jpg",
    "shots": [
@@ -212,12 +217,14 @@
       "foot": "NBT introduction"
      }
     },
-    "assets/img/letter_p1.jpg",
+    "assets/footage/train.mp4",
+    "assets/img/letter_p1b.jpg",
     "assets/img/florence_portrait.jpg"
    ],
    "captions": {
-    "assets/img/letter_p1.jpg": "Her letter to Alfred Brierley, page 1 \u00b7 facsimile, NBT (1912)",
-    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection"
+    "assets/img/letter_p1b.jpg": "Her letter to Alfred Brierley, page 1 \u00b7 facsimile, NBT (1912)",
+    "assets/img/florence_portrait.jpg": "Florence Maybrick \u00b7 from A. W. MacDougall, The Maybrick Case (1891) \u00b7 Wellcome Collection",
+    "assets/footage/train.mp4": "an express train arriving, 1897 \u00b7 illustrative \u00b7 Library of Congress"
    }
   },
   {
@@ -563,7 +570,7 @@
   },
   {
    "id": "21",
-   "visual": "assets/img/letter_p1.jpg",
+   "visual": "assets/img/letter_p1c.jpg",
    "motion": "left",
    "fallback": "assets/img/florence_portrait.jpg",
    "shots": [
@@ -587,19 +594,19 @@
       "foot": "NBT p. 90"
      }
     },
-    "assets/img/letter_p1.jpg"
+    "assets/img/letter_p1c.jpg"
    ],
    "captions": {
-    "assets/img/letter_p1.jpg": "Her letter to Alfred Brierley, page 1 \u00b7 facsimile, NBT (1912)"
+    "assets/img/letter_p1c.jpg": "Her letter to Alfred Brierley, page 1 \u00b7 facsimile, NBT (1912)"
    }
   },
   {
    "id": "22",
-   "visual": "assets/img/letter_p1.jpg",
+   "visual": "assets/img/letter_p1a.jpg",
    "motion": "out",
    "fallback": "assets/img/florence_portrait.jpg",
    "shots": [
-    "assets/img/letter_p1.jpg",
+    "assets/img/letter_p1a.jpg",
     {
      "anim": {
       "kind": "doc",
@@ -614,11 +621,11 @@
       "foot": "NBT facsimile facing p. 93 \u00b7 our typed excerpt"
      }
     },
-    "assets/img/letter_p2.jpg"
+    "assets/img/letter_p2b.jpg"
    ],
    "captions": {
-    "assets/img/letter_p1.jpg": "Her letter to Alfred Brierley, page 1 \u00b7 facsimile, NBT (1912)",
-    "assets/img/letter_p2.jpg": "Her letter to Alfred Brierley, page 2 \u00b7 facsimile, NBT (1912)"
+    "assets/img/letter_p1a.jpg": "Her letter to Alfred Brierley, page 1 \u00b7 facsimile, NBT (1912)",
+    "assets/img/letter_p2b.jpg": "Her letter to Alfred Brierley, page 2 \u00b7 facsimile, NBT (1912)"
    }
   },
   {
@@ -683,11 +690,11 @@
      }
     },
     "assets/img/russell.jpg",
-    "assets/img/letter_p2.jpg"
+    "assets/img/letter_p2c.jpg"
    ],
    "captions": {
     "assets/img/russell.jpg": "Sir Charles Russell QC, for the defence \u00b7 My Fifteen Lost Years (1904)",
-    "assets/img/letter_p2.jpg": "Her letter to Alfred Brierley, page 2 \u00b7 facsimile, NBT (1912)"
+    "assets/img/letter_p2c.jpg": "Her letter to Alfred Brierley, page 2 \u00b7 facsimile, NBT (1912)"
    }
   },
   {
@@ -1619,7 +1626,7 @@
   },
   {
    "id": "55",
-   "visual": "assets/img/letter_p2.jpg",
+   "visual": "assets/img/letter_p2a.jpg",
    "motion": "right",
    "fallback": "assets/img/florence_portrait.jpg",
    "shots": [
@@ -1644,11 +1651,11 @@
       "foot": "our summary of the trial volume"
      }
     },
-    "assets/img/letter_p2.jpg",
+    "assets/img/letter_p2a.jpg",
     "assets/img/st_georges_hall.jpg"
    ],
    "captions": {
-    "assets/img/letter_p2.jpg": "Her letter to Alfred Brierley, page 2 \u00b7 facsimile, NBT (1912)",
+    "assets/img/letter_p2a.jpg": "Her letter to Alfred Brierley, page 2 \u00b7 facsimile, NBT (1912)",
     "assets/img/st_georges_hall.jpg": "St George's Hall, Liverpool, where she was tried \u00b7 My Fifteen Lost Years (1904)"
    }
   },

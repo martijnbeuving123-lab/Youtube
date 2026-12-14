@@ -138,5 +138,71 @@
   "license": "Public domain (published 1904)",
   "artist": "",
   "credit": "Internet Archive"
+ },
+ "ship_harbor": {
+  "title": "S.S. \"Coptic\" in the harbor (1897), film, 1-13 s",
+  "page": "https://www.loc.gov/item/00694292/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "train": {
+  "title": "Overland Express arriving at Helena, Mont (1897), film, 14-28 s",
+  "page": "https://www.loc.gov/item/00694263/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "ship_loading": {
+  "title": "S.S. \"Queen\" loading (1897), film, 1-12 s",
+  "page": "https://www.loc.gov/item/00694295/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "letter_p1a": {
+  "title": "Facsimile of the letter from Mrs Maybrick to Mr Brierley, page 1 \u2014 \"Trial of Mrs. Maybrick\", ed. H. B. Irving (Notable British Trials, 1912) (detail a)",
+  "page": "https://archive.org/details/trialofmrsmaybri0000hbir",
+  "license": "Public domain (photographs and facsimile of 1889; book 1912)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "letter_p1b": {
+  "title": "Facsimile of the letter from Mrs Maybrick to Mr Brierley, page 1 \u2014 \"Trial of Mrs. Maybrick\", ed. H. B. Irving (Notable British Trials, 1912) (detail b)",
+  "page": "https://archive.org/details/trialofmrsmaybri0000hbir",
+  "license": "Public domain (photographs and facsimile of 1889; book 1912)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "letter_p1c": {
+  "title": "Facsimile of the letter from Mrs Maybrick to Mr Brierley, page 1 \u2014 \"Trial of Mrs. Maybrick\", ed. H. B. Irving (Notable British Trials, 1912) (detail c)",
+  "page": "https://archive.org/details/trialofmrsmaybri0000hbir",
+  "license": "Public domain (photographs and facsimile of 1889; book 1912)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "letter_p2a": {
+  "title": "Facsimile of the letter from Mrs Maybrick to Mr Brierley, page 2 \u2014 \"Trial of Mrs. Maybrick\", ed. H. B. Irving (Notable British Trials, 1912) (detail a)",
+  "page": "https://archive.org/details/trialofmrsmaybri0000hbir",
+  "license": "Public domain (photographs and facsimile of 1889; book 1912)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "letter_p2b": {
+  "title": "Facsimile of the letter from Mrs Maybrick to Mr Brierley, page 2 \u2014 \"Trial of Mrs. Maybrick\", ed. H. B. Irving (Notable British Trials, 1912) (detail b)",
+  "page": "https://archive.org/details/trialofmrsmaybri0000hbir",
+  "license": "Public domain (photographs and facsimile of 1889; book 1912)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "letter_p2c": {
+  "title": "Facsimile of the letter from Mrs Maybrick to Mr Brierley, page 2 \u2014 \"Trial of Mrs. Maybrick\", ed. H. B. Irving (Notable British Trials, 1912) (detail c)",
+  "page": "https://archive.org/details/trialofmrsmaybri0000hbir",
+  "license": "Public domain (photographs and facsimile of 1889; book 1912)",
+  "artist": "",
+  "credit": "Internet Archive"
  }
 }

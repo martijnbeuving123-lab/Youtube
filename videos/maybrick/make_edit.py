@@ -92,9 +92,18 @@ CH = {"01": "The letter in the dirt", "04": "The cotton broker and the girl from
       "18": "The letter at the garden gate", "26": "The bottle of meat juice", "33": "How much arsenic?",
       "41": "Two days of summing up", "48": "A murder the state would not say happened"}
 FOG = {"05", "09", "17", "20", "27", "29"}
+import itertools
+_cyc = {"letter_p1": itertools.cycle(["letter_p1a", "letter_p1b", "letter_p1c"]), "letter_p2": itertools.cycle(["letter_p2a", "letter_p2b", "letter_p2c"])}
+for k in S:
+    S[k] = [I(next(_cyc[os.path.basename(v)[:-4]])) if isinstance(v, str) and os.path.basename(v)[:-4] in _cyc else v for v in S[k]]
+for n in list(CAP):
+    if n in ("letter_p1", "letter_p2"):
+        for k in "abc": CAP[n + k] = CAP[n]
 vdir = os.path.dirname(os.path.abspath(__file__))
 footage = sorted(f for f in os.listdir(f"{vdir}/assets/footage") if f.endswith(".mp4")) if os.path.isdir(f"{vdir}/assets/footage") else []
-FOOT_AT = ["04", "11", "26", "41", "48"]
+FOOT_MAP = {"04": ("ship_harbor.mp4", "a transatlantic steamer, 1897 · illustrative · Library of Congress"),
+            "06": ("ship_loading.mp4", "a steamer loading cargo, 1897 · illustrative · Library of Congress"),
+            "08": ("train.mp4", "an express train arriving, 1897 · illustrative · Library of Congress")}
 fcap = json.load(open(f"{vdir}/assets/footage/captions.json")) if os.path.exists(f"{vdir}/assets/footage/captions.json") else {}
 beats = []
 for b in json.load(open(f"{vdir}/beats.json")):
@@ -102,9 +111,9 @@ for b in json.load(open(f"{vdir}/beats.json")):
     have = lambda v: isinstance(v, dict) or os.path.exists(f"{vdir}/{v}")
     shots = [v for v in shots if have(v)] or [I("florence_portrait")]
     caps = {v: CAP[os.path.basename(v)[:-4]] for v in shots if isinstance(v, str) and os.path.basename(v)[:-4] in CAP}
-    if i in FOOT_AT and footage:
-        f = F + footage[FOOT_AT.index(i) % len(footage)]
-        shots.insert(1, f); caps[f] = fcap.get(os.path.basename(f), "period film · illustrative · Library of Congress")
+    if i in FOOT_MAP and FOOT_MAP[i][0] in footage:
+        f = F + FOOT_MAP[i][0]
+        shots.insert(1, f); caps[f] = FOOT_MAP[i][1]
     first_img = next((v for v in shots if isinstance(v, str) and v.startswith("assets/img")), I("florence_portrait"))
     e = {"id": i, "visual": first_img, "motion": ["in", "left", "out", "right"][int(i) % 4], "fallback": I("florence_portrait"),
          "shots": shots, "captions": caps}
