@@ -25,7 +25,7 @@ Thumbnail vs previous 7: the 7 live thumbnails (xwIwk5mDpEo, 8jAQzC0CIyM, ikvGtB
 
 ## Description
 
-Burke and Hare, Edinburgh, 1828: two Irish labourers, a lodging house in the West Port, and a surgeons' school that paid up to ten pounds a body, no questions asked. By William Burke's own confession, sixteen people died. The Crown could prove one.
+Burke and Hare, Edinburgh, 1828: two Irish labourers, a lodging house in the West Port, and an anatomy school that paid up to ten pounds for a body. By William Burke's own confession, sixteen people died. The Crown could prove one.
 
 This documentary follows the case through the 1921 trial volume (Notable British Trials): Ann Gray lifting the straw on the 1st of November, Professor Robert Christison's careful evidence — "a probability… nothing more" — the Lord Advocate's bargain with William Hare, the Christmas Eve trial, the verdicts on Burke and Helen McDougal, the attempt by Daft Jamie's mother to put Hare on trial, and how a killing that left no mark gave the language a new word and Britain the Anatomy Act.
 
