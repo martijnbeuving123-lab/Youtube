@@ -1,0 +1,88 @@
+{
+ "video": "videos/burke-hare/out/burke-hare.mp4",
+ "captions": "deliveries/burke-hare/captions.srt",
+ "end_label": "FULL CASE: BURKE AND HARE",
+ "start": 0.9,
+ "end": 45.4,
+ "hook": [
+  "\u00a310 A WEEK",
+  "TO STAY SILENT."
+ ],
+ "hook_red": [
+  "SHE WENT TO",
+  "THE POLICE."
+ ],
+ "end_card": [
+  "WHY DID",
+  "ONE MAN",
+  "HANG?"
+ ],
+ "end_at": 40.5,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 7,
+   "src": "clip:3.5",
+   "x": 0.5
+  },
+  {
+   "t0": 7,
+   "t1": 14,
+   "src": "clip:10.5",
+   "x": 0.45
+  },
+  {
+   "t0": 14,
+   "t1": 22.5,
+   "src": "clip:16",
+   "x": 0.42
+  },
+  {
+   "t0": 22.5,
+   "t1": 28.5,
+   "src": "frame:26",
+   "mode": "card",
+   "box": [
+    25,
+    25,
+    50,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t0": 28.5,
+   "t1": 33,
+   "src": "videos/burke-hare/assets/img/burke_portrait.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t0": 33,
+   "t1": 38,
+   "src": "clip:34.5",
+   "x": 0.45
+  },
+  {
+   "t0": 38,
+   "t1": 40.5,
+   "src": "clip:41",
+   "x": 0.7
+  }
+ ],
+ "_note": "Short 1 (slot 09:00, 16 Dec). Beats 01-03 (cold open). Hook form: statement (bribe\u2192refusal), hookscore 41 \u2014 the day's weakest, at 09:00 for E1 day 3."
+}

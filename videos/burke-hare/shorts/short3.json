@@ -1,0 +1,104 @@
+{
+ "video": "videos/burke-hare/out/burke-hare.mp4",
+ "captions": "deliveries/burke-hare/captions.srt",
+ "end_label": "FULL CASE: BURKE AND HARE",
+ "start": 1013.3,
+ "end": 1058.4,
+ "hook": [
+  "16 DEAD.",
+  "ONE MAN HANGED."
+ ],
+ "hook_red": [
+  "HIS PARTNER",
+  "WALKED FREE."
+ ],
+ "end_card": [
+  "WHY WAS",
+  "HARE NEVER",
+  "TRIED?"
+ ],
+ "end_at": 40.5,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 8,
+   "src": "clip:1015",
+   "x": 0.5
+  },
+  {
+   "t0": 8,
+   "t1": 15,
+   "src": "videos/burke-hare/assets/img/daft_jamie.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t0": 15,
+   "t1": 22,
+   "src": "frame:1036.0",
+   "mode": "card",
+   "box": [
+    0,
+    20,
+    100,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 22,
+   "t1": 29,
+   "src": "frame:1042.5",
+   "mode": "card",
+   "box": [
+    0,
+    20,
+    100,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 29,
+   "t1": 35,
+   "src": "videos/burke-hare/assets/img/hare_portrait.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t0": 35,
+   "t1": 40.5,
+   "src": "clip:1052",
+   "x": 0.5
+  }
+ ],
+ "_note": "Short 3 (slot 17:00, 16 Dec). Beats 50-51 (the private prosecution fails; Hare released). Hook form: number-led statement, hookscore 44."
+}

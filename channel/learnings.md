@@ -513,6 +513,22 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   by a run). This conflicts with the image rules in CLAUDE.md / the v2 standard (real archive only); runs keep making real-archive
   thumbnails and flag it to the owner rather than copying the style.
 
+- P60 (15 Dec): **images decided the case.** Commons answered 429 on every call and the LoC search timed out early, so every post-1925 case in
+  the demand queue (Haigh, Cummins, Christie) had no reachable public-domain photograph; Burke & Hare won because the NBT 1921 volume
+  (`burkehare00burk`) and Wellcome had 19 real images in 20 minutes. Fix: probe images for the top 3 demand cases before scoring (already in
+  the runbook) and prefetch the next case's volume the evening before.
+- P61 (15 Dec): **IIIF v3 on iiif.archive.org refuses `full/full`** ("Invalid size"); use `full/max/0/default.jpg` (P40's `full/full` was the
+  v2 path). Plates printed sideways: rotate −90 and look.
+- P62 (15 Dec): **two Library of Congress "photographs" were the backs of stereograph cards** (one blank, one printed text: "Edinburgh from
+  the Castle" 2025715281, "Canongate Tolbooth" 2024722376), and image_check.py passed them. They reached the rendered long video (5 beats) and
+  were only caught while planning the Shorts from frames; the upload was stopped and the video re-rendered (~40 min lost). Fix: put EVERY
+  downloaded image on one contact sheet and look at it before writing edit.json; LoC stereographs (1850s–1900s) often have only the card
+  back online. Proposal: image_check.py flags images whose std-dev is near zero (blank) or that are mostly text.
+- P63 (15 Dec): LoC film clips start with 8–20 s of LoC/Edison title cards; cutting at "@2-14" gave three clips of logos. Fix: always make the
+  `footage.py --sheet` (or an ffmpeg tile) first and cut after the title cards.
+- Time 15 Dec (Amsterdam): 09:51 start → case chosen ~10:15 (images first) → script agent 9 min with images/thumbnail/L1 in parallel →
+  voiceover 19 min → preview → full render 37 min (10:21–10:58) → QA found card-backs → re-render 11:10–~11:50.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
