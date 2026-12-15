@@ -183,5 +183,40 @@
   "artist": "",
   "credit": "Library of Congress",
   "kind": "footage"
+ },
+ "burke_portrait": {
+  "title": "Portraits of William Burke (1792-1829) and Helen McDougal (b. c. 1795), on trial in Edinburgh in 1828 for the West Port murders. Coloured etching, c. 1829.",
+  "page": "https://wellcomecollection.org/works/abh7rnua/images?id=yb9udmkk",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "mcdougal_portrait": {
+  "title": "Portraits of William Burke (1792-1829) and Helen McDougal (b. c. 1795), on trial in Edinburgh in 1828 for the West Port murders. Coloured etching, c. 1829.",
+  "page": "https://wellcomecollection.org/works/abh7rnua/images?id=yb9udmkk",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "hare_portrait": {
+  "title": "Burke and Hare, ed. William Roughead (Notable British Trials, 1921), plate: Hare and his wife (contemporary drawings)",
+  "page": "https://archive.org/details/burkehare00burk",
+  "license": "Public domain",
+  "artist": "Notable British Trials (William Hodge, 1921)",
+  "credit": "Internet Archive"
+ },
+ "mrs_hare_portrait": {
+  "title": "Burke and Hare, ed. William Roughead (Notable British Trials, 1921), plate: Hare and his wife (contemporary drawings)",
+  "page": "https://archive.org/details/burkehare00burk",
+  "license": "Public domain",
+  "artist": "Notable British Trials (William Hodge, 1921)",
+  "credit": "Internet Archive"
+ },
+ "burke_execution_crowd": {
+  "title": "Execution of the William Burke",
+  "page": "https://wellcomecollection.org/works/r7uqqmnr/images?id=zvaypcaf",
+  "license": "CC BY 4.0",
+  "artist": "",
+  "credit": "Wellcome Collection"
  }
 }

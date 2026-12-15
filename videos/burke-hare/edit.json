@@ -1,0 +1,1771 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "The straw at the foot of the bed",
+  "04": "The price of a body",
+  "10": "Sixteen, by confession",
+  "19": "Halloween in the West Port",
+  "27": "A body that would not speak",
+  "33": "The bargain",
+  "38": "Christmas Eve in the High Court",
+  "48": "The one who walked free",
+  "55": "A word and a law"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/burkes_house_a.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "\u00a310 A WEEK",
+      "sub": "offered on a stair \u00b7 West Port, Edinburgh \u00b7 1 November 1828"
+     }
+    },
+    "assets/img/burkes_house_a.jpg",
+    "assets/img/tanners_close_a.jpg"
+   ],
+   "captions": {
+    "assets/img/burkes_house_a.jpg": "Burke's house from the back court \u00b7 Burke and Hare, Notable British Trials (1921)",
+    "assets/img/tanners_close_a.jpg": "Hare's house in Tanner's Close \u00b7 Burke and Hare, Notable British Trials (1921)"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/burkes_room.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/burkes_room.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "16",
+      "sub": "by Burke's confession"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "1",
+      "sub": "proved in court"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/burkes_room.jpg": "Burke's room \u00b7 contemporary sketch \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/christison_litho_a.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/christison_litho_a.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ROBERT CHRISTISON \u00b7 CROSS-EXAMINED",
+      "lines": [
+       "\"Nothing more.",
+       "I have stated that distinctly.\""
+      ],
+      "hi": "Nothing more",
+      "circle": "",
+      "foot": "NBT p.196"
+     }
+    },
+    "assets/img/hare_portrait.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "Edinburgh \u00b7 1828"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/christison_litho_a.jpg": "Robert Christison \u00b7 lithograph \u00b7 Wellcome Collection",
+    "assets/img/hare_portrait.jpg": "William Hare \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/castle_grassmarket.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "THE PRICE OF A BODY",
+      "sub": "Edinburgh \u00b7 1820s"
+     }
+    },
+    "assets/footage/horse_cart.mp4",
+    "assets/img/castle_grassmarket.jpg",
+    "assets/img/grassmarket.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "EDINBURGH'S OLD TOWN \u00b7 1828",
+      "lines": [
+       "Grassmarket \u00b7 West Port \u00b7 Tanner's Close",
+       "Surgeons' Square \u00b7 High Street \u00b7 Lawnmarket"
+      ],
+      "hi": "",
+      "circle": "Tanner's Close",
+      "foot": "our place list"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/castle_grassmarket.jpg": "Edinburgh Castle from the Grassmarket, c.1890 \u00b7 Library of Congress",
+    "assets/img/grassmarket.jpg": "The Grassmarket, Edinburgh \u00b7 etching \u00b7 Wellcome Collection",
+    "assets/footage/horse_cart.mp4": "a horse and cart, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/surgeons_hall.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/surgeons_hall.jpg",
+    "assets/img/knox_lecturing_a.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR ROBERT KNOX",
+      "lines": [
+       "b. 1791 \u00b7 former army surgeon",
+       "anatomy lecturer \u00b7 10 Surgeons' Square",
+       "a class of \"upwards of 400\""
+      ],
+      "hi": "upwards of 400",
+      "circle": "",
+      "foot": "NBT p.278"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/surgeons_hall.jpg": "Surgeons' Hall, Edinburgh \u00b7 engraving \u00b7 Wellcome Collection (CC BY 4.0)",
+    "assets/img/knox_lecturing_a.jpg": "Dr Robert Knox \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/burke_portrait.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/burke_portrait.jpg",
+    "assets/footage/canal_labour.mp4",
+    "assets/img/hare_portrait.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE WEST PORT \u00b7 1827",
+      "lines": [
+       "William Burke \u00b7 b. 1792 \u00b7 Co. Tyrone \u00b7 labourer, cobbler",
+       "William Hare \u00b7 labourer \u00b7 lodging-house keeper",
+       "Helen McDougal \u00b7 lived with Burke",
+       "Margaret Hare (Laird)"
+      ],
+      "hi": "",
+      "circle": "lodging-house",
+      "foot": "our cast list \u00b7 NBT introduction"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/burke_portrait.jpg": "William Burke, sketched in the dock, 1828 \u00b7 Wellcome Collection",
+    "assets/img/hare_portrait.jpg": "William Hare \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)",
+    "assets/footage/canal_labour.mp4": "labourers cutting a canal, 1902 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/tanners_close.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/tanners_close.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HARE'S LODGING HOUSE",
+      "lines": [
+       "eight beds",
+       "3d a night",
+       "two or three to a bed"
+      ],
+      "hi": "3d a night",
+      "circle": "",
+      "foot": "NBT p.13"
+     }
+    },
+    "assets/img/tanners_close_a.jpg"
+   ],
+   "captions": {
+    "assets/img/tanners_close.jpg": "Hare's house in Tanner's Close \u00b7 Burke and Hare, Notable British Trials (1921)",
+    "assets/img/tanners_close_a.jpg": "Hare's house in Tanner's Close \u00b7 Burke and Hare, Notable British Trials (1921)"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/surgeons_square.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/surgeons_square.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "\u00a37 10s",
+      "sub": "for one body"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AT SURGEONS' SQUARE",
+      "lines": [
+       "\"\u2026they would be glad to see them again",
+       "when they had another to dispose of.\""
+      ],
+      "hi": "another to dispose of",
+      "circle": "",
+      "foot": "NBT p.15"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/surgeons_square.jpg": "Surgeons' Square in 1829 \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/burkes_house_b.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "\u00a37 10s",
+      "sub": "against 3d a night"
+     }
+    },
+    "assets/img/burkes_house_b.jpg",
+    "assets/img/tanners_close_a.jpg"
+   ],
+   "captions": {
+    "assets/img/burkes_house_b.jpg": "'A. Burke's window \u00b7 B. back entrance' \u00b7 Burke and Hare, Notable British Trials (1921)",
+    "assets/img/tanners_close_a.jpg": "Hare's house in Tanner's Close \u00b7 Burke and Hare, Notable British Trials (1921)"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/burke_portrait.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "SIXTEEN, BY CONFESSION",
+      "sub": "1828"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO CONFESSIONS",
+      "lines": [
+       "official \u00b7 to the Sheriff \u00b7 3 January 1829",
+       "Courant \u00b7 21 January 1829 \u00b7 signed by Burke"
+      ],
+      "hi": "",
+      "circle": "signed by Burke",
+      "foot": "NBT pp.63, 261\u2013271"
+     }
+    },
+    "assets/img/burke_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/burke_portrait.jpg": "William Burke, sketched in the dock, 1828 \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/burkes_room.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BURKE \u00b7 COURANT CONFESSION",
+      "lines": [
+       "\"Hare and the declarant got above him",
+       "and held him down, and by holding his mouth",
+       "suffocated him\u2026\""
+      ],
+      "hi": "holding his mouth",
+      "circle": "",
+      "foot": "NBT p.15"
+     }
+    },
+    "assets/img/burkes_room.jpg",
+    "assets/img/hare_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/burkes_room.jpg": "Burke's room \u00b7 contemporary sketch \u00b7 Burke and Hare, Notable British Trials (1921)",
+    "assets/img/hare_portrait.jpg": "William Hare \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/edinburgh_from_castle.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/edinburgh_from_castle.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ABIGAIL SIMPSON",
+      "lines": [
+       "from Gilmerton",
+       "11 February 1828",
+       "weekly allowance: eighteenpence"
+      ],
+      "hi": "",
+      "circle": "eighteenpence",
+      "foot": "NBT p.17"
+     }
+    },
+    "assets/img/tanners_close_a.jpg"
+   ],
+   "captions": {
+    "assets/img/edinburgh_from_castle.jpg": "Edinburgh's Old Town from the Castle, c.1900 \u00b7 Library of Congress",
+    "assets/img/tanners_close_a.jpg": "Hare's house in Tanner's Close \u00b7 Burke and Hare, Notable British Trials (1921)"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/knox_bill_a.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "\u00a310 \u00b7 \u00a38",
+      "sub": "winter \u00b7 summer"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BY BURKE'S ACCOUNT \u00b7 PER BODY",
+      "lines": [
+       "Hare  \u00a36",
+       "Burke  \u00a34",
+       "Mrs Hare  \u00a31 a head"
+      ],
+      "hi": "\u00a31 a head",
+      "circle": "",
+      "foot": "NBT pp.18, 36"
+     }
+    },
+    "assets/img/knox_bill_a.jpg"
+   ],
+   "captions": {
+    "assets/img/knox_bill_a.jpg": "Bill of Dr Knox's lectures, 1828 \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/canongate_tolbooth.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/canongate_tolbooth.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "9 APRIL 1828",
+      "lines": [
+       "Mary Paterson \u00b7 about 18 \u00b7 lodged in Leith Street",
+       "Janet Brown \u00b7 her friend"
+      ],
+      "hi": "",
+      "circle": "9 APRIL",
+      "foot": "NBT introduction"
+     }
+    },
+    "assets/img/grassmarket_1901.jpg"
+   ],
+   "captions": {
+    "assets/img/canongate_tolbooth.jpg": "the Canongate Tolbooth, 1861 \u00b7 Library of Congress",
+    "assets/img/grassmarket_1901.jpg": "The Grassmarket, c.1901 \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/canongate_tolbooth.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BURKE \u00b7 OFFICIAL CONFESSION",
+      "lines": [
+       "\"\u2026he had purchased it from an old woman",
+       "at the back of the Canongate.\""
+      ],
+      "hi": "old woman",
+      "circle": "",
+      "foot": "NBT p.28"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SPRING AND SUMMER OF 1828",
+      "lines": [
+       "Effie \u00b7 a cinder gatherer",
+       "a woman taken from two policemen",
+       "an old woman from Glasgow \u00b7 her grandson, about 12"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "Burke's confessions, NBT"
+     }
+    },
+    "assets/img/canongate_tolbooth.jpg"
+   ],
+   "captions": {
+    "assets/img/canongate_tolbooth.jpg": "the Canongate Tolbooth, 1861 \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/daft_jamie_a.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/daft_jamie_a.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JAMES WILSON \u00b7 'DAFT JAMIE'",
+      "lines": [
+       "b. 27 November 1809 \u00b7 aged 18",
+       "a brass snuffbox",
+       "a spoon"
+      ],
+      "hi": "",
+      "circle": "snuffbox",
+      "foot": "NBT introduction"
+     }
+    },
+    "assets/img/daft_jamie.jpg"
+   ],
+   "captions": {
+    "assets/img/daft_jamie_a.jpg": "James Wilson, 'Daft Jamie' \u00b7 contemporary print \u00b7 Burke and Hare, Notable British Trials (1921)",
+    "assets/img/daft_jamie.jpg": "James Wilson, 'Daft Jamie' \u00b7 contemporary print \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/daft_jamie_a.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "two versions of one death"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ONE DEATH \u00b7 TWO VERSIONS",
+      "lines": [
+       "newspaper account said to come from Hare: Burke leads",
+       "Burke's confession: the Hares lead",
+       "both: Jamie fought"
+      ],
+      "hi": "both: Jamie fought",
+      "circle": "",
+      "foot": "Weekly Chronicle, 31 Dec 1828 \u00b7 NBT"
+     }
+    },
+    "assets/img/daft_jamie_a.jpg"
+   ],
+   "captions": {
+    "assets/img/daft_jamie_a.jpg": "James Wilson, 'Daft Jamie' \u00b7 contemporary print \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/burke_portrait.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "where the number comes from"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "16 \u00b7 12 FEBRUARY \u2013 1 NOVEMBER 1828",
+      "lines": [
+       "source: Burke, Courant confession",
+       "Hare's statement to the Sheriff, 1 December 1828:",
+       "missing from the archives"
+      ],
+      "hi": "missing from the archives",
+      "circle": "16",
+      "foot": "NBT pp.16, 23"
+     }
+    },
+    "assets/img/burke_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/burke_portrait.jpg": "William Burke, sketched in the dock, 1828 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/burkes_house.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "HALLOWEEN IN THE WEST PORT",
+      "sub": "31 October 1828"
+     }
+    },
+    "assets/img/burkes_house.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE WEST PORT",
+      "lines": [
+       "Burke's room (basement)",
+       "Tanner's Close (Hare)",
+       "Rymer's shop",
+       "David Paterson \u00b7 26 West Port"
+      ],
+      "hi": "",
+      "circle": "Burke's room",
+      "foot": "our place list \u00b7 NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/burkes_house.jpg": "Back view of Burke's house, West Port \u00b7 Burke and Hare, Notable British Trials (1921)"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/burkes_house_a.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE INDICTMENT",
+      "lines": [
+       "\"\u2026Madgy or Margery, or Mary M'Gonegal",
+       "or Duffie, or Campbell, or Docherty\u2026\""
+      ],
+      "hi": "",
+      "circle": "Docherty",
+      "foot": "NBT p.98"
+     }
+    },
+    "assets/img/burkes_house_a.jpg"
+   ],
+   "captions": {
+    "assets/img/burkes_house_a.jpg": "Burke's house from the back court \u00b7 Burke and Hare, Notable British Trials (1921)"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/burkes_room.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LODGERS",
+      "lines": [
+       "James Gray \u00b7 former soldier",
+       "Ann Gray \u00b7 their child",
+       "one week in Burke's room"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "NBT"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ANN GRAY \u00b7 EXAMINED",
+      "lines": [
+       "\"she was singing, and Mrs. Burke",
+       "and Mrs. Hare were dancing.\""
+      ],
+      "hi": "singing",
+      "circle": "",
+      "foot": "NBT p.155"
+     }
+    },
+    "assets/img/burkes_room.jpg"
+   ],
+   "captions": {
+    "assets/img/burkes_room.jpg": "Burke's room \u00b7 contemporary sketch \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/burkes_house_b.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "31 OCTOBER \u00b7 NIGHT",
+      "lines": [
+       "9 pm \u00b7 singing",
+       "11\u201312 pm \u00b7 a cry of \"Murder!\" \u00b7 Hugh Alston, neighbour",
+       "midnight \u00b7 Burke fetches David Paterson, Knox's doorkeeper"
+      ],
+      "hi": "\"Murder!\"",
+      "circle": "",
+      "foot": "NBT"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DAVID PATERSON",
+      "lines": [
+       "\"he had procured something",
+       "for the Doctor\""
+      ],
+      "hi": "something",
+      "circle": "",
+      "foot": "NBT p.50"
+     }
+    },
+    "assets/img/burkes_house_b.jpg"
+   ],
+   "captions": {
+    "assets/img/burkes_house_b.jpg": "'A. Burke's window \u00b7 B. back entrance' \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/burkes_room.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/burkes_room.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BURKE'S ROOM \u00b7 1 NOVEMBER",
+      "lines": [
+       "the bed",
+       "straw in the corner, between bed-end and wall",
+       "whisky thrown on the ceiling and floor"
+      ],
+      "hi": "",
+      "circle": "straw",
+      "foot": "from the evidence \u00b7 reconstruction in words"
+     }
+    },
+    "assets/img/burkes_house_a.jpg"
+   ],
+   "captions": {
+    "assets/img/burkes_room.jpg": "Burke's room \u00b7 contemporary sketch \u00b7 Burke and Hare, Notable British Trials (1921)",
+    "assets/img/burkes_house_a.jpg": "Burke's house from the back court \u00b7 Burke and Hare, Notable British Trials (1921)"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/burkes_room.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ANN GRAY \u00b7 EXAMINED",
+      "lines": [
+       "\"\u2026the first thing I got, on lifting up the straw,",
+       "was the woman's right arm.\""
+      ],
+      "hi": "right arm",
+      "circle": "",
+      "foot": "NBT p.157"
+     }
+    },
+    "assets/img/burkes_room.jpg"
+   ],
+   "captions": {
+    "assets/img/burkes_room.jpg": "Burke's room \u00b7 contemporary sketch \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/mcdougal_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ANN GRAY",
+      "lines": [
+       "\"God forbid that I would be worth money",
+       "with dead people.\""
+      ],
+      "hi": "God forbid",
+      "circle": "",
+      "foot": "NBT p.157"
+     }
+    },
+    "assets/img/mcdougal_portrait.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "NOT PROVEN",
+      "sub": "Helen McDougal \u00b7 verdict"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/mcdougal_portrait.jpg": "Helen McDougal, sketched in the dock, 1828 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/surgeons_square.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO TIMES",
+      "lines": [
+       "Burke: she left \"at 7 in the morning\"",
+       "McDougal: \"at 7 at night\""
+      ],
+      "hi": "",
+      "circle": "7 at night",
+      "foot": "their declarations \u00b7 NBT"
+     }
+    },
+    "assets/footage/horse_cart.mp4",
+    "assets/img/surgeons_square.jpg"
+   ],
+   "captions": {
+    "assets/img/surgeons_square.jpg": "Surgeons' Square in 1829 \u00b7 Burke and Hare, Notable British Trials (1921)",
+    "assets/footage/horse_cart.mp4": "a horse and cart, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/christison_photo_a.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "A BODY THAT WOULD NOT SPEAK",
+      "sub": "2 November 1828"
+     }
+    },
+    "assets/img/christison_photo_a.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ROBERT CHRISTISON",
+      "lines": [
+       "b. 1797 \u00b7 aged 31",
+       "Professor of Medical Jurisprudence, Edinburgh",
+       "with William Newbigging, surgeon \u00b7 2\u20133 November"
+      ],
+      "hi": "Medical Jurisprudence",
+      "circle": "",
+      "foot": "NBT p.193"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/christison_photo_a.jpg": "Sir Robert Christison in later life \u00b7 photograph \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/christison_litho_a.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHRISTISON \u00b7 EVIDENCE",
+      "lines": [
+       "contusions: both legs \u00b7 left loin \u00b7 left shoulder blade",
+       "inside of the upper lip \u00b7 two upon the head",
+       "dark lividity of the lips",
+       "ruffling of the scarf-skin under the chin",
+       "no appearance of natural disease"
+      ],
+      "hi": "no appearance of natural disease",
+      "circle": "under the chin",
+      "foot": "NBT pp.193\u2013194"
+     }
+    },
+    "assets/img/christison_litho_a.jpg"
+   ],
+   "captions": {
+    "assets/img/christison_litho_a.jpg": "Robert Christison \u00b7 lithograph \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/anatomy_theatre_a.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHRISTISON'S EXPERIMENTS \u00b7 1828",
+      "lines": [
+       "bruise in life: swelling, small clots",
+       "blow soon after death: livid mark, no swelling"
+      ],
+      "hi": "no swelling",
+      "circle": "",
+      "foot": "Edinburgh Medical Journal, April 1829 \u00b7 NBT p.44"
+     }
+    },
+    "assets/img/anatomy_theatre_a.jpg",
+    "assets/img/christison_photo_a.jpg"
+   ],
+   "captions": {
+    "assets/img/anatomy_theatre_a.jpg": "an anatomy theatre \u00b7 watercolour, 1762 \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/christison_photo_a.jpg": "Sir Robert Christison in later life \u00b7 photograph \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/christison_litho.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/christison_litho.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHRISTISON \u00b7 LIFE (1885)",
+      "lines": [
+       "\"\u2026the method of the murderers",
+       "left no external local marks.\""
+      ],
+      "hi": "no external local marks",
+      "circle": "",
+      "foot": "quoted NBT p.44"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/christison_litho.jpg": "Robert Christison \u00b7 lithograph \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/christison_litho_a.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALEXANDER BLACK \u00b7 POLICE SURGEON",
+      "lines": [
+       "\"From what I saw of the body,",
+       "I declined to hazard an opinion.\""
+      ],
+      "hi": "declined",
+      "circle": "",
+      "foot": "NBT p.192"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "INFERENCE",
+      "sub": "not a fact from the file"
+     }
+    },
+    "assets/img/christison_litho_a.jpg"
+   ],
+   "captions": {
+    "assets/img/christison_litho_a.jpg": "Robert Christison \u00b7 lithograph \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/burke_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BURKE \u00b7 DECLARATION \u00b7 3 NOVEMBER",
+      "lines": [
+       "a stranger left a box",
+       "\"a dead body under the straw\""
+      ],
+      "hi": "",
+      "circle": "a stranger",
+      "foot": "NBT pp.41\u201342"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BURKE \u00b7 DECLARATION \u00b7 10 NOVEMBER",
+      "lines": [
+       "she crawled into the straw drunk",
+       "and died"
+      ],
+      "hi": "drunk",
+      "circle": "",
+      "foot": "NBT pp.41\u201342"
+     }
+    },
+    "assets/img/burke_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/burke_portrait.jpg": "William Burke, sketched in the dock, 1828 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/edinburgh_from_castle.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "THE BARGAIN",
+      "sub": "November 1828"
+     }
+    },
+    "assets/img/edinburgh_from_castle.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SIR WILLIAM RAE \u00b7 LORD ADVOCATE",
+      "lines": [
+       "the proof was defective",
+       "both as to the fact of the murder",
+       "and as to who was the actual perpetrator"
+      ],
+      "hi": "defective",
+      "circle": "",
+      "foot": "Rae's Answers, as summarised, NBT p.45"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/edinburgh_from_castle.jpg": "Edinburgh's Old Town from the Castle, c.1900 \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/hare_and_wife.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FOUR PRISONERS",
+      "lines": [
+       "Burke \u00b7 \"the principal party\"",
+       "McDougal \u00b7 refused",
+       "Hare \u00b7 offered immunity",
+       "Margaret Hare \u00b7 with him"
+      ],
+      "hi": "",
+      "circle": "Hare \u00b7 offered immunity",
+      "foot": "NBT"
+     }
+    },
+    "assets/img/hare_and_wife.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "1 DECEMBER 1828",
+      "sub": "Hare's statement to the Sheriff"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/hare_and_wife.jpg": "Hare and his wife \u00b7 contemporary drawings \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/hare_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "RAE'S ANSWERS",
+      "lines": [
+       "\"This assurance had no reference",
+       "to one case more than another\u2026",
+       "this assurance was thus",
+       "of an unqualified description\u2026\""
+      ],
+      "hi": "",
+      "circle": "unqualified",
+      "foot": "NBT p.70"
+     }
+    },
+    "assets/img/hare_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/hare_portrait.jpg": "William Hare \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/burke_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "why Docherty?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE INDICTMENT \u00b7 THREE CHARGES",
+      "lines": [
+       "1 \u00b7 Mary Paterson",
+       "2 \u00b7 James Wilson",
+       "3 \u00b7 Margery Docherty \u00b7 tried"
+      ],
+      "hi": "3 \u00b7 Margery Docherty \u00b7 tried",
+      "circle": "",
+      "foot": "NBT"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE WITNESS LIST",
+      "lines": [
+       "55 listed \u00b7 18 called",
+       "Dr Knox \u00b7 Jones \u00b7 Fergusson \u00b7 Miller",
+       "cited, not examined"
+      ],
+      "hi": "",
+      "circle": "not examined",
+      "foot": "NBT p.46"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/hare_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ON THE SCALES",
+      "lines": [
+       "the body: \"merely suspicious\"",
+       "against",
+       "the word of a man who was in the room"
+      ],
+      "hi": "merely suspicious",
+      "circle": "",
+      "foot": "our summary"
+     }
+    },
+    "assets/img/hare_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/hare_portrait.jpg": "William Hare \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/burke_mcdougal_trial.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "CHRISTMAS EVE IN THE HIGH COURT",
+      "sub": "24 December 1828"
+     }
+    },
+    "assets/img/burke_mcdougal_trial.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HIGH COURT OF JUSTICIARY",
+      "lines": [
+       "Wednesday 24 December 1828 \u00b7 10 a.m.",
+       "300 extra police"
+      ],
+      "hi": "300 extra police",
+      "circle": "",
+      "foot": "NBT p.47"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/burke_mcdougal_trial.jpg": "Burke and McDougal on trial, December 1828 \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/hare_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE COURT",
+      "lines": [
+       "Lord Justice-Clerk (Boyle), presiding",
+       "for Burke: Sir James Moncreiff, Dean of Faculty",
+       "for McDougal: Henry Cockburn"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "NBT"
+     }
+    },
+    "assets/img/hare_portrait.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LORD MEADOWBANK TO HARE",
+      "lines": [
+       "\"\u2026you can never afterwards",
+       "be questioned in a Court of justice\u2026\""
+      ],
+      "hi": "never afterwards",
+      "circle": "",
+      "foot": "NBT p.166"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/hare_portrait.jpg": "William Hare \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/burkes_room.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HARE'S ACCOUNT \u00b7 GIVEN UNDER IMMUNITY",
+      "lines": [
+       "a stool \u00b7 the chair",
+       "the women went out to the passage"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "NBT"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HARE \u00b7 EVIDENCE",
+      "lines": [
+       "\"a shot he had got",
+       "for the doctors\""
+      ],
+      "hi": "a shot",
+      "circle": "",
+      "foot": "NBT p.51"
+     }
+    },
+    "assets/img/burkes_room.jpg"
+   ],
+   "captions": {
+    "assets/img/burkes_room.jpg": "Burke's room \u00b7 contemporary sketch \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/mrs_hare_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HENRY COCKBURN \u00b7 CROSS-EXAMINING HARE",
+      "lines": [
+       "Q. Was this the first murder",
+       "that you had been concerned in?",
+       "(witness declined to answer)"
+      ],
+      "hi": "",
+      "circle": "(witness declined to answer)",
+      "foot": "NBT"
+     }
+    },
+    "assets/img/mrs_hare_portrait.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MARGARET HARE",
+      "lines": [
+       "\"I have seen such tricks before.\""
+      ],
+      "hi": "such tricks",
+      "circle": "",
+      "foot": "as reported, NBT p.53"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/mrs_hare_portrait.jpg": "Margaret Hare and her child \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/christison_litho_a.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/christison_litho_a.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHRISTISON \u00b7 EVIDENCE",
+      "lines": [
+       "\"\u2026death by violence is very probable.",
+       "I do not think that the medical circumstances",
+       "could justify a more certain opinion.\""
+      ],
+      "hi": "",
+      "circle": "very probable",
+      "foot": "NBT p.195"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/christison_litho_a.jpg": "Robert Christison \u00b7 lithograph \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/christison_photo_a.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "COCKBURN \u00b7 CROSS-EXAMINATION",
+      "lines": [
+       "Q. \u2026would they justify more than a probability?",
+       "A. Nothing more.",
+       "I have stated that distinctly."
+      ],
+      "hi": "Nothing more.",
+      "circle": "",
+      "foot": "NBT p.196"
+     }
+    },
+    "assets/img/christison_photo_a.jpg"
+   ],
+   "captions": {
+    "assets/img/christison_photo_a.jpg": "Sir Robert Christison in later life \u00b7 photograph \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/hare_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what the science could carry"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE GAP",
+      "lines": [
+       "the body alone \u2192 suspicion",
+       "body + circumstances \u2192 probability",
+       "a capital verdict needs \u2192 Hare"
+      ],
+      "hi": "",
+      "circle": "Hare",
+      "foot": "our analysis"
+     }
+    },
+    "assets/img/hare_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/hare_portrait.jpg": "William Hare \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/burke_mcdougal_bar.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SIR JAMES MONCREIFF \u00b7 DEAN OF FACULTY",
+      "lines": [
+       "speech began at 3 a.m.",
+       "\"If a man's life and liberty were to hang",
+       "upon the breath of such witnesses,",
+       "who would be safe?\""
+      ],
+      "hi": "who would be safe?",
+      "circle": "",
+      "foot": "as summarised, NBT p.56"
+     }
+    },
+    "assets/img/burke_mcdougal_bar.jpg"
+   ],
+   "captions": {
+    "assets/img/burke_mcdougal_bar.jpg": "Burke and M'Dougal at the bar \u00b7 contemporary sketch \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/burke_mcdougal_trial.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LORD JUSTICE-CLERK \u00b7 CHARGE",
+      "lines": [
+       "\"The public faith has been pledged to these persons,",
+       "wicked and criminal as they may be\u2026",
+       "and it must at all hazards be kept sacred.\""
+      ],
+      "hi": "pledged",
+      "circle": "",
+      "foot": "as quoted, NBT p.58"
+     }
+    },
+    "assets/img/burke_mcdougal_trial.jpg"
+   ],
+   "captions": {
+    "assets/img/burke_mcdougal_trial.jpg": "Burke and McDougal on trial, December 1828 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/verdict_page_a.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE VERDICT \u00b7 25 DECEMBER 1828",
+      "lines": [
+       "jury out 50 minutes",
+       "William Burke \u2014 GUILTY",
+       "Helen McDougal \u2014 NOT PROVEN"
+      ],
+      "hi": "GUILTY",
+      "circle": "NOT PROVEN",
+      "foot": "NBT p.58 \u00b7 not proven: a Scottish acquittal"
+     }
+    },
+    "assets/img/verdict_page_a.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SENTENCE",
+      "lines": [
+       "to be hanged \u00b7 28 January 1829",
+       "body to be publicly dissected"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "NBT p.58"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/verdict_page_a.jpg": "the verdict, as printed in Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/burke_execution.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "THE ONE WHO WALKED FREE",
+      "sub": "1829"
+     }
+    },
+    "assets/footage/crowd.mp4",
+    "assets/img/burke_execution.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "20,000\u201325,000",
+      "sub": "the crowd \u00b7 28 January 1829 \u00b7 NBT p.64"
+     }
+    },
+    "assets/img/burke_dissection_a.jpg"
+   ],
+   "captions": {
+    "assets/img/burke_execution.jpg": "the execution of Burke, Lawnmarket, 28 January 1829 \u00b7 print \u00b7 Wellcome Collection (CC BY 4.0)",
+    "assets/img/burke_dissection_a.jpg": "silhouettes of Burke and the anatomists, 1829 \u00b7 Wellcome Collection",
+    "assets/footage/crowd.mp4": "a street crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/burke_execution_nbt.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "two confessions"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO CONFESSIONS",
+      "lines": [
+       "first victim: a lodger (Burke) \u00b7 Joseph the miller (Hare)",
+       "who did what: Hare (Burke) \u00b7 Burke (Hare)",
+       "\"\u2026agree wonderfully.\" \u2014 Sir Walter Scott"
+      ],
+      "hi": "agree wonderfully",
+      "circle": "",
+      "foot": "NBT"
+     }
+    },
+    "assets/img/burke_execution_nbt.jpg"
+   ],
+   "captions": {
+    "assets/img/burke_execution_nbt.jpg": "Execution of Burke \u00b7 contemporary print \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/daft_jamie_a.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/daft_jamie_a.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MRS AND MISS WILSON v. WILLIAM HARE",
+      "lines": [
+       "private prosecution \u00b7 High Court \u00b7 2 February 1829",
+       "4\u20132: Hare cannot be tried"
+      ],
+      "hi": "",
+      "circle": "cannot be tried",
+      "foot": "NBT p.73"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/daft_jamie_a.jpg": "James Wilson, 'Daft Jamie' \u00b7 contemporary print \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/hare_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "5 FEBRUARY 1829",
+      "lines": [
+       "released \u00b7 travelling as \"Mr Black\"",
+       "Edinburgh \u2192 Noblehouse \u2192 Dumfries",
+       "\u2192 Annan road \u2192 Carlisle \u2192 \u2026"
+      ],
+      "hi": "\"Mr Black\"",
+      "circle": "",
+      "foot": "NBT pp.74\u201376"
+     }
+    },
+    "assets/img/hare_portrait.jpg",
+    "assets/img/edinburgh_from_castle.jpg"
+   ],
+   "captions": {
+    "assets/img/hare_portrait.jpg": "William Hare \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)",
+    "assets/img/edinburgh_from_castle.jpg": "Edinburgh's Old Town from the Castle, c.1900 \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/mcdougal_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/mcdougal_portrait.jpg",
+    "assets/img/mrs_hare_portrait.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AFTERWARDS",
+      "lines": [
+       "Helen McDougal \u00b7 not proven \u00b7 mobbed in Edinburgh and Newcastle",
+       "Margaret Hare \u00b7 never charged \u00b7 sailed for Belfast, 12 Feb 1829"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "NBT pp.60\u201362"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/mcdougal_portrait.jpg": "Helen McDougal, sketched in the dock, 1828 \u00b7 Wellcome Collection",
+    "assets/img/mrs_hare_portrait.jpg": "Margaret Hare and her child \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/knox_lecturing_a.jpg",
+   "motion": "left",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    "assets/img/knox_lecturing_a.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "COMMITTEE REPORT \u00b7 MARCH 1829",
+      "lines": [
+       "\u2026no evidence that Dr. Knox or his assistants",
+       "knew that murder was committed\u2026",
+       "\u2026in a very incautious manner"
+      ],
+      "hi": "no evidence",
+      "circle": "incautious",
+      "foot": "NBT pp.277\u2013279"
+     }
+    },
+    "assets/img/knox_bill_b.jpg"
+   ],
+   "captions": {
+    "assets/img/knox_lecturing_a.jpg": "Dr Robert Knox \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)",
+    "assets/img/knox_bill_b.jpg": "Bill of Dr Knox's lectures, 1828 \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/knox_lecturing.jpg",
+   "motion": "out",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "contested"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR KNOX \u00b7 CONTESTED",
+      "lines": [
+       "questions: bodies fresh, no marks",
+       "Paterson's pamphlet (1829): Jamie recognised",
+       "Committee: no evidence he knew",
+       "Burke: \"docter Knox never incoureged him\""
+      ],
+      "hi": "no evidence he knew",
+      "circle": "",
+      "foot": "NBT p.270"
+     }
+    },
+    "assets/img/knox_lecturing.jpg"
+   ],
+   "captions": {
+    "assets/img/knox_lecturing.jpg": "Dr Robert Knox lecturing \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)"
+   }
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/christison_photo_a.jpg",
+   "motion": "right",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BURKE, v.",
+      "lines": [
+       "to kill secretly by suffocation,",
+       "to sell the body for dissection",
+       "later: to hush up quietly"
+      ],
+      "hi": "",
+      "circle": "suffocation",
+      "foot": "dictionary sense, paraphrased"
+     }
+    },
+    "assets/img/christison_photo_a.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "EDINBURGH MEDICAL JOURNAL \u00b7 APRIL 1829",
+      "lines": [
+       "vol. xxxi, pp. 236\u2013250",
+       "Christison on bruises after death"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our reference card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/christison_photo_a.jpg": "Sir Robert Christison in later life \u00b7 photograph \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/anatomy_theatre_a.jpg",
+   "motion": "in",
+   "fallback": "assets/img/burke_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ANATOMY ACT 1832",
+      "lines": [
+       "2 & 3 Will. 4 c. 75",
+       "royal assent 1 August 1832",
+       "bodies from lawful custody"
+      ],
+      "hi": "lawful custody",
+      "circle": "",
+      "foot": "our typed summary"
+     }
+    },
+    "assets/img/anatomy_theatre_a.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "CASE CLOSED",
+      "sub": "Edinburgh \u00b7 1828"
+     }
+    },
+    "assets/img/castle_grassmarket.jpg"
+   ],
+   "captions": {
+    "assets/img/anatomy_theatre_a.jpg": "an anatomy theatre \u00b7 watercolour, 1762 \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/castle_grassmarket.jpg": "Edinburgh Castle from the Grassmarket, c.1890 \u00b7 Library of Congress"
+   }
+  }
+ ]
+}
