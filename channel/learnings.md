@@ -186,6 +186,20 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   *weakest* hook by hookscore, 43, put at 09:00 on purpose by E1). The E1 cross (best hook at 12:00) went against the hook and for the slot.
   Promoted to Rules (3+ days agree), with the caveat that "09:00" and "first Short of the day" are still the same thing.
 
+- **15 Dec look-back (yt-dlp flat list + vidiq_user_videos shorts 5 cr + vidIQ by video 20 Nov–15 Dec 5 cr).** Long videos (n=19): 0–6 views,
+  median 0 (Maybrick xwIwk5mDpEo 0 at ~15 h, Mahon 0 at ~39 h, Armstrong 1 at ~63 h); still no analytics row for any video published after
+  11 Dec (lag ≥3 days). Nothing long is judgeable.
+- **R1 holds, day 5 of 5 (15 Dec).** Mahon at ~17–25 h: 09:00 A9Rq9ZmNsIo **577** / 12:00 tOUfJm8u57A **164** / 17:00 wbJMt7Z-sMc 31.
+  Armstrong at ~48 h (final): 09:00 29 / 12:00 22 / 17:00 26 (the narrowest gap so far). Maybrick 09:00 ckFwOMiacWg 9 at ~1 h.
+- **E1 (day 2 of 3, Mahon) read early: the slot beat the hook again.** Weakest hook (hookscore 43, number-led) at 09:00 → 577; best hook
+  (quote + irony) at 12:00 → 164. Final E1 judgement 16 Dec with Maybrick at 48 h.
+- H13 (15 Dec): **a strong 09:00 Short lifts the same day's later Shorts.** Mahon 12:00 got 164 — the best 12:00 Short since Rouse (622) —
+  on the day the 09:00 Short broke out (577); on weak 09:00 days the 12:00 Shorts sit at 9–22. n=1 day: provisional. If it holds, the 09:00
+  Short is the day's lever and the other two ride on it.
+- E2 (case name first) **void again**: the Maybrick title went live as "A Wife, a Dead Husband, and a Murder Trial That Divided Britain"
+  (owner's rewrite, no case name). Two of two E2 titles replaced (H10). Today's title keeps the case name inside the owner's "…" format so
+  a rewrite is less likely to remove it.
+
 ## Disproven
 - *(none yet)*
 
