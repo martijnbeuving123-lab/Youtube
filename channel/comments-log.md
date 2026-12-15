@@ -1,3 +1,4 @@
 - 2026-12-12 (daily run): channel-wide comment check (vidIQ, 5 cr): 0 comments on any video or Short; nothing to reply to.
 - 2026-12-13 (daily run): channel-wide comment check (vidIQ, 5 cr): 0 comments on any video or Short; nothing to reply to.
 - 2026-12-14 (daily run): channel-wide comment check (vidIQ, 5 cr): 0 comments on any video or Short; nothing to reply to.
+- 2026-12-15 (daily run): channel-wide check from vidIQ channel_analytics by video (20 Nov–15 Dec, comments metric) and vidiq_user_videos (Shorts commentCount): 0 comments on any video or Short; nothing to reply to (no extra credits spent).
