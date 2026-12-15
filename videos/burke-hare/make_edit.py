@@ -109,8 +109,8 @@ CH = {"01": "The straw at the foot of the bed", "04": "The price of a body", "10
 FOG = {"01", "04", "07", "09", "12", "14", "19", "20", "23", "51"}
 vdir = os.path.dirname(os.path.abspath(__file__))
 FOOT_MAP = {"04": ("horse_cart.mp4", "a horse and cart, 1897 · illustrative · Library of Congress"),
-            "06": ("canal_labour.mp4", "labourers cutting a canal, 1902 · illustrative · Library of Congress"),
-            "48": ("crowd.mp4", "a street crowd, 1901 · illustrative · Library of Congress")}
+            "06": ("canal_labour.mp4", "labourers at work on the ice, 1902 · illustrative · Library of Congress"),
+            "48": ("crowd.mp4", "a crowd lines a wet street, 1901 · illustrative · Library of Congress")}
 FCAP = {F + "horse_cart.mp4": "a horse and cart, 1897 · illustrative · Library of Congress"}
 footage = os.listdir(f"{vdir}/assets/footage") if os.path.isdir(f"{vdir}/assets/footage") else []
 beats = []
