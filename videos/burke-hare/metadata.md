@@ -30,6 +30,15 @@ Burke and Hare, Edinburgh, 1828: two Irish labourers, a lodging house in the Wes
 This documentary follows the case through the 1921 trial volume (Notable British Trials): Ann Gray lifting the straw on the 1st of November, Professor Robert Christison's careful evidence — "a probability… nothing more" — the Lord Advocate's bargain with William Hare, the Christmas Eve trial, the verdicts on Burke and Helen McDougal, the attempt by Daft Jamie's mother to put Hare on trial, and how a killing that left no mark gave the language a new word and Britain the Anatomy Act.
 
 CHAPTERS
+0:00 The straw at the foot of the bed
+0:47 The price of a body
+2:42 Sixteen, by confession
+5:57 Halloween in the West Port
+8:39 A body that would not speak
+10:45 The bargain
+12:28 Christmas Eve in the High Court
+16:03 The one who walked free
+18:50 A word and a law
 
 SOURCES
 - Burke and Hare, ed. William Roughead (Notable British Trials; William Hodge, 1921), Internet Archive: https://archive.org/details/burkehare00burk
@@ -57,4 +66,22 @@ burke and hare, burke and hare murders, west port murders, william burke, willia
 The Crown could prove one killing out of sixteen — and only by promising Hare he would never be tried. Was buying one killer's evidence to hang the other the right call in 1828?
 
 ## Full credit list (from credits.json, not uploaded)
-CREDITS
+- Execution of the William Burke, Wellcome Collection (CC BY 4.0): https://wellcomecollection.org/works/r7uqqmnr/images?id=zvaypcaf
+- Burke and Hare, ed. William Roughead (Notable British Trials, 1921), plate: Execution of Burke (contemporary print) (Public domain): https://archive.org/details/burkehare00burk
+- Burke and Hare, ed. William Roughead (Notable British Trials, 1921), plate: Burke and M'Dougal at the bar (contemporary sketch) (Public domain): https://archive.org/details/burkehare00burk
+- Portraits of William Burke (1792-1829) and Helen McDougal (b. c. 1795), on trial in Edinburgh in 1828 for the West Port murders. Coloured etching, c. 1829., Wellcome Collection (Public domain): https://wellcomecollection.org/works/abh7rnua/images?id=yb9udmkk
+- Portraits of William Burke (1792-1829) and Helen McDougal (b. c. 1795), on trial in Edinburgh in 1828 for the West Port murders. Coloured etching, c. 1829., Wellcome Collection (Public domain): https://wellcomecollection.org/works/abh7rnua/images?id=yb9udmkk
+- Burke and Hare, ed. William Roughead (Notable British Trials, 1921), plate: Back view of Burke's house (Public domain): https://archive.org/details/burkehare00burk
+- Burke and Hare, ed. William Roughead (Notable British Trials, 1921), plate: Burke's room (contemporary sketch) (Public domain): https://archive.org/details/burkehare00burk
+- Canongate Tolbooth, Edinburgh (1861), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2024722376/
+- Edinburgh Castle, from Grassmarket (1890-01-01), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2017660379/
+- Sir Robert Christison. Lithograph by Fr. Schenck after W. Stewart., Wellcome Collection (Public domain): https://wellcomecollection.org/works/cmddqeb2/images?id=m6mndz6e
+- Edinburgh from the Castle (1900), Library of Congress, Prints & Photographs Division (No known restrictions on publication.): https://www.loc.gov/item/2025715281/
+- Burke and Hare, ed. William Roughead (Notable British Trials, 1921), plate: Hare and his wife (contemporary drawings) (Public domain): https://archive.org/details/burkehare00burk
+- Burke and Hare, ed. William Roughead (Notable British Trials, 1921), plate: Hare and his wife (contemporary drawings) (Public domain): https://archive.org/details/burkehare00burk
+- Burke and Hare, ed. William Roughead (Notable British Trials, 1921), plate: Dr Knox lecturing (contemporary drawing) (Public domain): https://archive.org/details/burkehare00burk
+- Portraits of William Burke (1792-1829) and Helen McDougal (b. c. 1795), on trial in Edinburgh in 1828 for the West Port murders. Coloured etching, c. 1829., Wellcome Collection (Public domain): https://wellcomecollection.org/works/abh7rnua/images?id=yb9udmkk
+- Burke and Hare, ed. William Roughead (Notable British Trials, 1921), plate: Hare and his wife (contemporary drawings) (Public domain): https://archive.org/details/burkehare00burk
+- Perspective view of Surgeon's Hall, Edinburgh., Wellcome Collection (CC BY 4.0): https://wellcomecollection.org/works/p9fvakqf/images?id=su8r9ck9
+- Burke and Hare, ed. William Roughead (Notable British Trials, 1921), plate: Surgeons' Square in 1829 (Public domain): https://archive.org/details/burkehare00burk
+- Burke and Hare, ed. William Roughead (Notable British Trials, 1921), plate: Hare's house in Tanner's Close (Public domain): https://archive.org/details/burkehare00burk
