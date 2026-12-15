@@ -220,6 +220,8 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 ### Log
 | Date | Video | Variable changed | Hypothesis | Judged by | Result |
 |---|---|---|---|---|---|
+| 2026-12-15 | f8tnjP-Z7bM Burke & Hare | E2 case name first ("Burke and Hare: …" inside the "…" format) | the searched name in the title brings search views | search views and total views at 7 d vs the long-video median (0) | pending (judge 22 Dec; void if the title is rewritten) |
+| 2026-12-15 | XEtPSdtxIrs / X29Npvv0AUk / Qnn1bNKjecc Burke & Hare Shorts | E1 day 3: best hook (52, question) at 12:00, weakest (41, statement) at 09:00; E3 end card names the long video | slot beats hook | views at 48 h per slot | pending (judge 18 Dec) |
 | 2026-11-30 | MGtmCx-sAgs Pearcey | outlier-sourced case (P2); thumb type object (P1) | a case that beat a competitor's median pulls more first-week views | views at 7 d vs the week's other long videos | 0 views at ~15 h (not public until 19:00 30 Nov); judge 7 Dec |
 | 2026-11-30 | hLK0oL9dApQ Pearcey Short | P3 statement hook | statement vs question | views at 48 h / 7 d | **Judged 2 Dec (48 h): 28 views**, vs the other statement Shorts 76 / 68 / 35 at the same age. Lowest so far; statement form alone is no guarantee. Question side: Cream IQVXZcxdq14 2 views at <24 h — compare 3 Dec. |
 | 2026-12-01 | QRmej7muRTo Cream | P1: thumbnail photo = archive **portrait** (face) | portrait vs evidence object on CTR | impressions CTR at 7 d vs Pearcey (object) and the week's others | pending |
@@ -528,6 +530,12 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   `footage.py --sheet` (or an ffmpeg tile) first and cut after the title cards.
 - Time 15 Dec (Amsterdam): 09:51 start → case chosen ~10:15 (images first) → script agent 9 min with images/thumbnail/L1 in parallel →
   voiceover 19 min → preview → full render 37 min (10:21–10:58) → QA found card-backs → re-render 11:10–~11:50.
+
+- P64 (15 Dec): **draft_get shows the YouTube destination's `scheduledFor` as null even after a draft_update that returned it set**
+  (all three Shorts; the update response showed the time, the next draft_get did not). Published anyway (privacy private, so nothing could go
+  out unscheduled) and `vidiq_user_videos` read back the correct scheduledPublishAt on all four uploads (18:00Z; 08:00Z / 11:00Z / 16:00Z).
+  So the empty field in draft_get is a display gap, not a lost time; the read-back after publishing is the check that counts.
+- vidIQ credits 15 Dec: 15 (L1 user_videos 5 + analytics 5; read-back 5). Balance 168 → 153 add-on; renewable bucket resets 16 Dec 08:35Z.
 
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
