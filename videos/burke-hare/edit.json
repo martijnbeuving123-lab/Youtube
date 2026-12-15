@@ -337,11 +337,11 @@
   },
   {
    "id": "12",
-   "visual": "assets/img/edinburgh_from_castle.jpg",
+   "visual": "assets/img/castle_grassmarket.jpg",
    "motion": "in",
    "fallback": "assets/img/burke_portrait.jpg",
    "shots": [
-    "assets/img/edinburgh_from_castle.jpg",
+    "assets/img/castle_grassmarket.jpg",
     {
      "anim": {
       "kind": "doc",
@@ -359,7 +359,7 @@
     "assets/img/tanners_close_a.jpg"
    ],
    "captions": {
-    "assets/img/edinburgh_from_castle.jpg": "Edinburgh's Old Town from the Castle, c.1900 \u00b7 Library of Congress",
+    "assets/img/castle_grassmarket.jpg": "Edinburgh Castle from the Grassmarket, c.1890 \u00b7 Library of Congress",
     "assets/img/tanners_close_a.jpg": "Hare's house in Tanner's Close \u00b7 Burke and Hare, Notable British Trials (1921)"
    },
    "fog": 0.5
@@ -399,11 +399,11 @@
   },
   {
    "id": "14",
-   "visual": "assets/img/canongate_tolbooth.jpg",
+   "visual": "assets/img/grassmarket_1901.jpg",
    "motion": "out",
    "fallback": "assets/img/burke_portrait.jpg",
    "shots": [
-    "assets/img/canongate_tolbooth.jpg",
+    "assets/img/grassmarket_1901.jpg",
     {
      "anim": {
       "kind": "doc",
@@ -417,17 +417,17 @@
       "foot": "NBT introduction"
      }
     },
-    "assets/img/grassmarket_1901.jpg"
+    "assets/img/surgeons_square.jpg"
    ],
    "captions": {
-    "assets/img/canongate_tolbooth.jpg": "the Canongate Tolbooth, 1861 \u00b7 Library of Congress",
-    "assets/img/grassmarket_1901.jpg": "The Grassmarket, c.1901 \u00b7 Library of Congress"
+    "assets/img/grassmarket_1901.jpg": "the Grassmarket and the Castle, c.1901 \u00b7 stereograph \u00b7 Library of Congress",
+    "assets/img/surgeons_square.jpg": "Surgeons' Square in 1829 \u00b7 Burke and Hare, Notable British Trials (1921)"
    },
    "fog": 0.5
   },
   {
    "id": "15",
-   "visual": "assets/img/canongate_tolbooth.jpg",
+   "visual": "assets/img/burkes_house_b.jpg",
    "motion": "right",
    "fallback": "assets/img/burke_portrait.jpg",
    "shots": [
@@ -458,10 +458,10 @@
       "foot": "Burke's confessions, NBT"
      }
     },
-    "assets/img/canongate_tolbooth.jpg"
+    "assets/img/burkes_house_b.jpg"
    ],
    "captions": {
-    "assets/img/canongate_tolbooth.jpg": "the Canongate Tolbooth, 1861 \u00b7 Library of Congress"
+    "assets/img/burkes_house_b.jpg": "'A. Burke's window \u00b7 B. back entrance' \u00b7 Burke and Hare, Notable British Trials (1921)"
    }
   },
   {
@@ -997,7 +997,7 @@
   },
   {
    "id": "33",
-   "visual": "assets/img/edinburgh_from_castle.jpg",
+   "visual": "assets/img/grassmarket.jpg",
    "motion": "left",
    "fallback": "assets/img/burke_portrait.jpg",
    "shots": [
@@ -1008,7 +1008,7 @@
       "sub": "November 1828"
      }
     },
-    "assets/img/edinburgh_from_castle.jpg",
+    "assets/img/grassmarket.jpg",
     {
      "anim": {
       "kind": "doc",
@@ -1025,7 +1025,7 @@
     }
    ],
    "captions": {
-    "assets/img/edinburgh_from_castle.jpg": "Edinburgh's Old Town from the Castle, c.1900 \u00b7 Library of Congress"
+    "assets/img/grassmarket.jpg": "The Grassmarket, Edinburgh \u00b7 etching \u00b7 Wellcome Collection"
    },
    "pause_before": 1.4
   },
@@ -1595,11 +1595,11 @@
      }
     },
     "assets/img/hare_portrait.jpg",
-    "assets/img/edinburgh_from_castle.jpg"
+    "assets/img/castle_grassmarket.jpg"
    ],
    "captions": {
     "assets/img/hare_portrait.jpg": "William Hare \u00b7 contemporary drawing \u00b7 Burke and Hare, Notable British Trials (1921)",
-    "assets/img/edinburgh_from_castle.jpg": "Edinburgh's Old Town from the Castle, c.1900 \u00b7 Library of Congress"
+    "assets/img/castle_grassmarket.jpg": "Edinburgh Castle from the Grassmarket, c.1890 \u00b7 Library of Congress"
    },
    "fog": 0.5
   },
