@@ -131,5 +131,33 @@
   "license": "Public domain",
   "artist": "Notable British Trials (William Hodge, 1921)",
   "credit": "Internet Archive"
+ },
+ "canongate_tolbooth": {
+  "title": "Canongate Tolbooth, Edinburgh (1861)",
+  "page": "https://www.loc.gov/item/2024722376/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "castle_grassmarket": {
+  "title": "Edinburgh Castle, from Grassmarket (1890-01-01)",
+  "page": "https://www.loc.gov/item/2017660379/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "grassmarket_1901": {
+  "title": "[Edinburgh Castle and the Grassmarket, Edinburgh, Scotland] (1901-01-01)",
+  "page": "https://www.loc.gov/item/2021642588/",
+  "license": "No known restriction on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "edinburgh_from_castle": {
+  "title": "Edinburgh from the Castle (1900)",
+  "page": "https://www.loc.gov/item/2025715281/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
  }
 }

@@ -220,3 +220,13 @@ date,video_id,type,title,published_at,age_h,views,impressions,ctr,avg_view_s,pct
 2026-12-14,SFGoaEDp41Y,short,The Jury Took 2 Hours. She Said 4 Words. #Shorts,2026-12-12,41,7,,,,,0,0,,thompson-bywaters,,number-led,P3 slot 17:00
 2026-12-14,ehZ_pJc728I,short,He Came Back Alone. By Breakfast He Had Her Letter. #Shorts,2026-12-11,73,91,,,25,70.02,0,0,0,dougal,,question/contradiction,P3 slot 09:00
 2026-12-14,dqu2nCCAfno,short,A Man Burned in Another Man's Car. Why Does Nobody Know His Name? #Shorts,2026-12-08,142,622,,,28,55.07,3,0,1,rouse,,question,P3 question
+2026-12-15,ckFwOMiacWg,short,"A Letter Fell in the Dirt in 1889… It Put Her in the Dock. #Shorts",2026-12-15,1,9,,,,,0,0,,maybrick,,delayed-consequence statement,E1 slot 09:00
+2026-12-15,wbJMt7Z-sMc,short,"He Bought the Knife on the 12th… So Why Tell Police the 17th? #Shorts",2026-12-14,17,31,,,,,0,0,,mahon,,question (date contradiction),E1 slot 17:00
+2026-12-15,tOUfJm8u57A,short,"""I Suppose You Know Everything.""… In 1924, the Police Knew Nothing. #Shorts",2026-12-14,22,164,,,,,1,0,,mahon,,quote + irony,E1 slot 12:00 (best hook)
+2026-12-15,A9Rq9ZmNsIo,short,"2 Tiny Spots of Blood. 1 Bent Leg… And No Axe Mark on the Door. #Shorts",2026-12-14,25,577,,,,,1,0,,mahon,,number-led,E1 slot 09:00 (weakest hook)
+2026-12-15,0CiUah11d7w,short,"He Survived the Poison… Then the Killer Invited Him Back.",2026-12-13,41,26,,,,,1,0,,armstrong,,,E1 slot 17:00
+2026-12-15,gahbuNpDOG0,short,"Just 1/33 of a Grain of Arsenic… Was That Enough to Expose Him?",2026-12-13,46,22,,,,,0,0,,armstrong,,,E1 slot 12:00
+2026-12-15,HqzZdfAN-_g,short,"He Said the Arsenic Was for Dandelions… The Jury Wasn't Convinced.",2026-12-13,49,29,,,,,0,0,,armstrong,,,E1 slot 09:00
+2026-12-15,xwIwk5mDpEo,long,"A Wife, a Dead Husband, and a Murder Trial That Divided Britain",2026-12-14,15,0,,,,,,,,maybrick,THE LETTER,,E2 case name first (title rewritten by owner: void)
+2026-12-15,8jAQzC0CIyM,long,"A Mysterious Bag at Waterloo… The Body Inside Had No Name.",2026-12-13,39,0,,,,,,,,mahon,,,
+2026-12-15,ikvGtB_TgvE,long,"One Cup of Tea Exposed a Killer… And Reopened His Wife's Grave.",2026-12-12,63,1,,,,,,,,armstrong,,,
