@@ -1,0 +1,16 @@
+fog_street job_ac1bc2db-62c1-4e97-a461-7618848df4d0
+rain_cobbles job_401f3e96-62e1-46ce-9add-2367b89b482b
+thames_fog job_ab42d368-7fbf-41bd-b5de-c4cf3fdc4568
+courtroom job_7658059c-4d2e-41ac-8020-3dad3ca6eed9
+prison_corridor job_4a76eb9d-79d5-4d6e-862e-4653838070fd
+railway_platform job_0f27c616-8497-4959-87da-c7b4b4366e56
+gas_lamp job_b6a1c5dc-9253-4366-b5fe-a3b9b434475c
+police_office job_ede495d9-33a1-4263-b8e7-47bc0ea29b24
+country_lane job_e8034102-f132-48b2-9742-d7e78281c1a3
+promenade_fog job_8f0dc417-59ef-4d02-945a-14ed69a2f2fa
+churchyard job_02bdd4bd-0d1f-40ca-9f8b-738f4409a3e1
+london_alley job_7908fad1-be93-49f4-834d-8b5bc1dfcdf5
+pocket_watch job_5817ba6a-dad9-4c75-8357-2044b1d1b053
+inn_corridor job_a9b49483-c7f5-4e60-8d49-a2a83d1c5254
+candle_room job_bb8597b9-2f85-4688-a007-e36c8f004e93
+(re-poll with vidiq_job_poll for a fresh signed videoUrl)
