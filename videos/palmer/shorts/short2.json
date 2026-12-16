@@ -20,34 +20,77 @@
  "end_at": 34.5,
  "shots": [
   {
-   "t0": 0.0,
-   "t1": 6.9,
-   "src": "clip:545.1",
+   "t0": 0,
+   "t1": 4.5,
+   "src": "frame:546",
+   "mode": "card",
+   "box": [
+    12,
+    25,
+    76,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 4.5,
+   "t1": 10,
+   "src": "videos/palmer/assets/img/palmer_dock.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.45,
+    0.45
+   ],
+   "to": [
+    0.45,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 10,
+   "t1": 19.5,
+   "src": "frame:561",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 19.5,
+   "t1": 26,
+   "src": "clip:565",
    "x": 0.5
   },
   {
-   "t0": 6.9,
-   "t1": 13.8,
-   "src": "clip:552.0",
-   "x": 0.45
-  },
-  {
-   "t0": 13.8,
-   "t1": 20.7,
-   "src": "clip:558.9",
-   "x": 0.5
-  },
-  {
-   "t0": 20.7,
-   "t1": 27.6,
-   "src": "clip:565.8",
-   "x": 0.5
-  },
-  {
-   "t0": 27.6,
+   "t0": 26,
    "t1": 34.5,
-   "src": "clip:572.7",
-   "x": 0.45
+   "src": "frame:574",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
   }
  ],
  "_note": "Short 2 (slot 12:00, 17 Dec). Beats 28-29. Hook form: money-number question, hookscore 44 (the verbatim-quote hook 'They won't hang us yet' scored 34 and was dropped)."
