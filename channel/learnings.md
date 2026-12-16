@@ -554,6 +554,19 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   So the empty field in draft_get is a display gap, not a lost time; the read-back after publishing is the check that counts.
 - vidIQ credits 15 Dec: 15 (L1 user_videos 5 + analytics 5; read-back 5). Balance 168 → 153 add-on; renewable bucket resets 16 Dec 08:35Z.
 
+- P65 (16 Dec): **the atmosphere library was generated but cannot be downloaded here.** 15 clips × 36 credits (540) via `vidiq_generate_video` all
+  completed in ~3 min, but their host `videogen.vidiq.com` (and `mcp.vidiq.com` for image PUT uploads) is refused by this cloud environment's network
+  policy (proxy 403). The job ids are in `channel/atmos/jobs-2026-12-16.txt` (re-poll for fresh URLs). Fix: owner adds `videogen.vidiq.com` to the
+  environment's allowed hosts, or downloads them by hand. Lesson: test the download host with ONE clip before ordering a batch.
+- P66 (16 Dec): thumbnail_case.py's `--pcrop` is relative to the image file; after the tall portrait pages were cropped to 16:9 for the render (P57),
+  re-running the thumbnail with the new file cut the face out without shoulders (a floating head). Keep thumbnail variants made from the uncropped
+  originals (`thumbs/a.jpg`), or crop for the render into new files (`*_wide.jpg`) instead of overwriting.
+- P67 (16 Dec): Wellcome's 1856 *Illustrated Life and Career of William Palmer* (rgwp36j9) gave ~30 plates in one contact sheet; captions under the
+  plates are unreadable at sheet size, so unidentified portraits were captioned generically (never named by guess). The Wellcome title-page
+  engravings of trial pamphlets (x2tvwzrs, cnffj55h, ex4s6vh9) were the only reliable portraits of Palmer.
+- Time 16 Dec (Amsterdam): 09:51 start → L1 ~10:00 → case ~10:05 → script agent 8 min with images in parallel → voiceover ~20 min → preview →
+  full render 10:17–~11:15.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
