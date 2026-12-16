@@ -1,0 +1,1625 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "The push",
+  "04": "The doctor across the street",
+  "09": "Seven days at the Talbot Arms",
+  "15": "Monday",
+  "25": "The jar",
+  "31": "Nothing found",
+  "36": "The Old Bailey",
+  "47": "Verdict",
+  "51": "A poison never found"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/il91_c.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "A PUSH",
+      "sub": "the post-mortem \u00b7 Talbot Arms, Rugeley \u00b7 26 November 1855"
+     }
+    },
+    "assets/img/il91_c.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR JOHN HARLAND \u00b7 EVIDENCE",
+      "lines": [
+       "\"a push was given by Palmer\"",
+       "\"Palmer was over them at the same time",
+       "and was smiling\""
+      ],
+      "hi": "smiling",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/il91_c.jpg": "a night street in Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/palmer_cover.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/img/palmer_cover.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "0",
+      "sub": "strychnine found in Cook's body by the Crown's analyst"
+     }
+    },
+    "assets/img/taylor_1868.jpg"
+   ],
+   "captions": {
+    "assets/img/palmer_cover.jpg": "William Palmer \u00b7 engraving on a trial report, 1856 \u00b7 Wellcome Collection",
+    "assets/img/taylor_1868.jpg": "Dr Alfred Swaine Taylor \u00b7 photograph by Ernest Edwards, 1868 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/il66_c.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/img/il66_c.jpg",
+    "assets/footage/horse_cart.mp4",
+    "assets/img/verbatim_title.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "Rugeley \u00b7 1855"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/il66_c.jpg": "a man reads a note \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/verbatim_title.jpg": "The Queen v. Palmer \u00b7 verbatim report, 1856 \u00b7 Wellcome Collection",
+    "assets/footage/horse_cart.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/rugeley_town.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "THE DOCTOR ACROSS THE STREET",
+      "sub": "Rugeley \u00b7 1855"
+     }
+    },
+    "assets/img/rugeley_town.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MARKET STREET, RUGELEY",
+      "lines": [
+       "the Talbot Arms",
+       "across the road: William Palmer's house"
+      ],
+      "hi": "",
+      "circle": "across the road",
+      "foot": "our place card"
+     }
+    },
+    "assets/img/il103_c.jpg"
+   ],
+   "captions": {
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/il103_c.jpg": "the drawing room of Palmer's house, Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/palmer_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/img/palmer_portrait.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WILLIAM PALMER",
+      "lines": [
+       "b. 6 August 1824, Rugeley",
+       "qualified as a doctor, 1846",
+       "horse owner \u00b7 gambler",
+       "aged 31 at his trial"
+      ],
+      "hi": "gambler",
+      "circle": "",
+      "foot": "our name card \u00b7 trial record"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/palmer_portrait.jpg": "William Palmer \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/il54_c.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/footage/racecourse.mp4",
+    "assets/img/il54_c.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN PARSONS COOK",
+      "lines": [
+       "a racing man",
+       "owner of the mare Polestar",
+       "friend of Palmer"
+      ],
+      "hi": "",
+      "circle": "Polestar",
+      "foot": "our name card \u00b7 trial record"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/il54_c.jpg": "a racehorse and jockey \u00b7 illustrative \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/footage/racecourse.mp4": "a racecourse, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/il87_c.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/img/il87_c.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ISHMAEL FISHER \u00b7 EVIDENCE",
+      "lines": [
+       "\"It burns my throat dreadfully\"",
+       "\"There is nothing in it\""
+      ],
+      "hi": "burns my throat",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/il87_c.jpg": "two men at an inn fireside \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/palmer_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ISHMAEL FISHER \u00b7 EVIDENCE",
+      "lines": [
+       "very sick",
+       "\"he thought that d\u2014d Palmer had dosed him\"",
+       "between 700 l. and 800 l."
+      ],
+      "hi": "dosed him",
+      "circle": "700 l.",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "\u00a3700\u2013\u00a3800",
+      "sub": "Cook's winnings, as Fisher recalled"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/rugeley_town.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/img/rugeley_town.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LAST WEEK",
+      "lines": [
+       "Thu 15 Nov \u00b7 Cook takes a room at the Talbot Arms"
+      ],
+      "hi": "",
+      "circle": "Talbot Arms",
+      "foot": "our timeline"
+     }
+    },
+    "assets/img/palmer_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/palmer_portrait.jpg": "William Palmer \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/il31_c.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/img/il31_c.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A BILL OF EXCHANGE",
+      "lines": [
+       "drawn by William Palmer",
+       "accepted \"Sarah Palmer\""
+      ],
+      "hi": "",
+      "circle": "\"Sarah Palmer\"",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PALMER'S BANK ACCOUNT",
+      "lines": [
+       "19 Nov 1855 \u00b7 balance \u00a39 6s"
+      ],
+      "hi": "\u00a39 6s",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/il119_c.jpg"
+   ],
+   "captions": {
+    "assets/img/il31_c.jpg": "a man at his papers \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/il119_c.jpg": "William Palmer's Private Diary for 1855 \u00b7 printed from the Crown's copy \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/palmer_dock.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BANK CLERK STRAWBRIDGE \u00b7 EVIDENCE",
+      "lines": [
+       "\"None of these acceptances,",
+       "purporting to be the signature of Sarah Palmer,",
+       "are in her handwriting\""
+      ],
+      "hi": "None of these acceptances",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/palmer_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/palmer_dock.jpg": "William Palmer in the dock \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/il103_c.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SUSPICIONS \u00b7 NEVER TRIED",
+      "lines": [
+       "Ann (Annie) Palmer, his wife \u00b7 d. 29 Sept 1854, aged 27 \u00b7 insured",
+       "Walter Palmer, his brother \u00b7 d. 16 Aug 1855 \u00b7 insured",
+       "infant children \u00b7 died 1851\u20131854"
+      ],
+      "hi": "",
+      "circle": "NEVER TRIED",
+      "foot": "never put to a jury"
+     }
+    },
+    "assets/img/il103_c.jpg"
+   ],
+   "captions": {
+    "assets/img/il103_c.jpg": "the drawing room of Palmer's house, Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/rugeley_town.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRI 16 \u00b7 SAT 17 \u00b7 SUN 18 NOVEMBER",
+      "lines": [
+       "coffee \u00b7 broth from across the road",
+       "\"You must go and fetch the broth,",
+       "he must have it\" \u00b7 Elizabeth Mills"
+      ],
+      "hi": "he must have it",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/rugeley_town.jpg"
+   ],
+   "captions": {
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/il91_c.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ELIZABETH MILLS \u00b7 CHAMBERMAID",
+      "lines": [
+       "\"I suppose I drank about two table spoonfuls\u2026",
+       "I was sick violently all the afternoon\""
+      ],
+      "hi": "sick violently",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/il91_c.jpg"
+   ],
+   "captions": {
+    "assets/img/il91_c.jpg": "a night street in Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/il67_c.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "A MONDAY IN LONDON",
+      "sub": "19 November 1855"
+     }
+    },
+    "assets/footage/train.mp4",
+    "assets/img/il67_c.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GEORGE HERRING \u00b7 EVIDENCE",
+      "lines": [
+       "\"Pay Padwick 350 l.",
+       "and Pratt 450 l.\""
+      ],
+      "hi": "",
+      "circle": "Pratt 450 l.",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/il67_c.jpg": "a betting room \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/footage/train.mp4": "a train arrives, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/il91_c.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/img/il91_c.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHARLES NEWTON \u00b7 EVIDENCE",
+      "lines": [
+       "assistant to Mr Salt, surgeon, Rugeley",
+       "Monday 19 November \u00b7 about 9 pm",
+       "3 grains \u00b7 strychnia"
+      ],
+      "hi": "",
+      "circle": "3 grains \u00b7 strychnia",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/palmer_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/il91_c.jpg": "a night street in Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/palmer_portrait.jpg": "William Palmer \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/rugeley_town.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ELIZABETH MILLS \u00b7 EVIDENCE",
+      "lines": [
+       "\"I cannot lie down,",
+       "I shall suffocate if I lie down;",
+       "oh! fetch Mr. Palmer\""
+      ],
+      "hi": "fetch Mr. Palmer",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/rugeley_town.jpg"
+   ],
+   "captions": {
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/il66_c.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ELIZABETH MILLS \u00b7 EVIDENCE",
+      "lines": [
+       "stiff",
+       "jumping or jerking",
+       "the balls of both his eyes very much projected",
+       "snapped\u2026 at the spoon"
+      ],
+      "hi": "jumping or jerking",
+      "circle": "snapped",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/il66_c.jpg"
+   ],
+   "captions": {
+    "assets/img/il66_c.jpg": "a man reads a note \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/palmer_dock.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ELIZABETH MILLS \u00b7 EVIDENCE",
+      "lines": [
+       "\"Oh, doctor, I shall die!\"",
+       "\"Oh, my lad, you won't\""
+      ],
+      "hi": "I shall die",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/palmer_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/palmer_dock.jpg": "William Palmer in the dock \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/rugeley_town.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/img/rugeley_town.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOSEPH ROBERTS \u00b7 EVIDENCE",
+      "lines": [
+       "apprentice, Mr Hawkins, druggist, Rugeley",
+       "Tuesday 20 November \u00b7 11\u201312 o'clock"
+      ],
+      "hi": "",
+      "circle": "Tuesday 20 November",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/palmer_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/palmer_portrait.jpg": "William Palmer \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/palmer_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOSEPH ROBERTS \u00b7 SOLD TO PALMER",
+      "lines": [
+       "6 grains strychnia",
+       "2 drachms Battley's solution of opium"
+      ],
+      "hi": "6 grains strychnia",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "3 + 6 = 9",
+      "sub": "grains of strychnia \u00b7 Monday and Tuesday"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/palmer_dock.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "weighing the witnesses"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NEWTON AND ROBERTS",
+      "lines": [
+       "against Palmer: two separate sales",
+       "for the defence: Newton said nothing",
+       "of the 3 grains at the inquest"
+      ],
+      "hi": "two separate sales",
+      "circle": "said nothing",
+      "foot": "our summary"
+     }
+    },
+    "assets/img/palmer_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/palmer_dock.jpg": "William Palmer in the dock \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/rugeley_town.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WILLIAM HENRY JONES",
+      "lines": [
+       "surgeon, Lutterworth",
+       "Cook's friend",
+       "arrived Tue 20 November"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card \u00b7 trial record"
+     }
+    },
+    "assets/img/rugeley_town.jpg"
+   ],
+   "captions": {
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/palmer_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WILLIAM HENRY JONES \u00b7 EVIDENCE",
+      "lines": [
+       "\"Raise me up,",
+       "or I shall be suffocated\""
+      ],
+      "hi": "Raise me up",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "21 NOVEMBER 1855",
+      "sub": "John Parsons Cook dies at the Talbot Arms"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/palmer_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "A STEPFATHER ASKS",
+      "sub": "23 November 1855"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WILLIAM VERNON STEVENS",
+      "lines": [
+       "Cook's stepfather",
+       "arrives Fri 23 November",
+       "cause of death given: apoplexy"
+      ],
+      "hi": "",
+      "circle": "apoplexy",
+      "foot": "our name card \u00b7 trial record"
+     }
+    },
+    "assets/img/palmer_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/palmer_portrait.jpg": "William Palmer \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/rugeley_town.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE POST-MORTEM \u00b7 MONDAY 26 NOVEMBER",
+      "lines": [
+       "Devonshire \u00b7 opening the body",
+       "Newton \u00b7 assisting",
+       "Palmer \u00b7 Bamford \u00b7 Harland"
+      ],
+      "hi": "",
+      "circle": "Palmer",
+      "foot": "from Dr Harland's evidence"
+     }
+    },
+    "assets/img/rugeley_town.jpg"
+   ],
+   "captions": {
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/palmer_cover.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR JOHN HARLAND \u00b7 EVIDENCE",
+      "lines": [
+       "\"a push was given by Palmer\"",
+       "\"Do not do that\"",
+       "\"Palmer was over them at the same time",
+       "and was smiling\""
+      ],
+      "hi": "a push was given",
+      "circle": "smiling",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/palmer_cover.jpg"
+   ],
+   "captions": {
+    "assets/img/palmer_cover.jpg": "William Palmer \u00b7 engraving on a trial report, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/palmer_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "THE JAR",
+      "sub": "tied over with two bladders \u00b7 sealed"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR HARLAND \u00b7 EVIDENCE",
+      "lines": [
+       "\"They will not hang us yet\"",
+       "\"It is here; I thought it would be more",
+       "convenient for you to take away\""
+      ],
+      "hi": "They will not hang us yet",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/rugeley_town.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/footage/horse_cart.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JAMES MYATT \u00b7 POSTBOY \u00b7 EVIDENCE",
+      "lines": [
+       "\"Do you think you could upset them?\"",
+       "a 10 l. note for me"
+      ],
+      "hi": "upset them",
+      "circle": "10 l.",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/rugeley_town.jpg"
+   ],
+   "captions": {
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/footage/horse_cart.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/palmer_dock.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what the bribe meant"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SERJEANT SHEE \u00b7 CROSS-EXAMINATION",
+      "lines": [
+       "\"10 l. to upset him\"",
+       "the jars \u2014 or Stevens?"
+      ],
+      "hi": "",
+      "circle": "or Stevens?",
+      "foot": "our summary of the cross-examination"
+     }
+    },
+    "assets/img/palmer_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/palmer_dock.jpg": "William Palmer in the dock \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/taylor_1868.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "GUY'S HOSPITAL",
+      "sub": "December 1855"
+     }
+    },
+    "assets/img/taylor_1868.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR ALFRED SWAINE TAYLOR",
+      "lines": [
+       "lecturer in medical jurisprudence, Guy's Hospital",
+       "author of the standard treatise on poisons",
+       "with Dr George Owen Rees"
+      ],
+      "hi": "treatise on poisons",
+      "circle": "",
+      "foot": "our name card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/taylor_1868.jpg": "Dr Alfred Swaine Taylor \u00b7 photograph by Ernest Edwards, 1868 \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/il66_c.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SAMUEL CHESHIRE \u00b7 POSTMASTER, RUGELEY",
+      "lines": [
+       "\"I told Palmer that there were",
+       "no traces of strychnia found\""
+      ],
+      "hi": "no traces of strychnia",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/il66_c.jpg"
+   ],
+   "captions": {
+    "assets/img/il66_c.jpg": "a man reads a note \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/palmer_portrait.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PALMER TO THE CORONER",
+      "lines": [
+       "\"My dear Sir\u2026 whatever Professor Taylor may say\u2026",
+       "no traces of either strychnia, prussic acid, or opium\u2026",
+       "I hope the verdict\u2026 natural causes\""
+      ],
+      "hi": "no traces",
+      "circle": "natural causes",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/palmer_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/palmer_portrait.jpg": "William Palmer \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/stafford_gaol.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "INQUEST, RUGELEY \u00b7 15 DECEMBER 1855",
+      "lines": [
+       "verdict: wilful murder",
+       "William Palmer"
+      ],
+      "hi": "wilful murder",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/stafford_gaol.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ANN PALMER \u00b7 EXHUMED",
+      "lines": [
+       "antimony reported in the organs",
+       "never tried"
+      ],
+      "hi": "",
+      "circle": "never tried",
+      "foot": "our card \u00b7 Taylor's report as given at the time"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/stafford_gaol.jpg": "the gateway of Stafford Gaol \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/palmer_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "contested"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CENTRAL CRIMINAL COURT ACT 1856",
+      "lines": [
+       "\"Palmer's Act\"",
+       "trial moved from Stafford to London"
+      ],
+      "hi": "Palmer's Act",
+      "circle": "",
+      "foot": "our typed summary"
+     }
+    },
+    "assets/footage/train.mp4"
+   ],
+   "captions": {
+    "assets/footage/train.mp4": "a train arrives, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/trial_title.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "THE OLD BAILEY",
+      "sub": "14 May 1856"
+     }
+    },
+    "assets/img/trial_title.jpg",
+    "assets/img/il70_c.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE COURT",
+      "lines": [
+       "Lord Campbell, Lord Chief Justice",
+       "Mr Justice Cresswell \u00b7 Mr Baron Alderson",
+       "for the Crown: Sir Alexander Cockburn",
+       "for Palmer: Mr Serjeant Shee"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "verbatim report title page, 1856"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/trial_title.jpg": "Trial of William Palmer \u00b7 Central Criminal Court, 14 May 1856 \u00b7 Wellcome Collection",
+    "assets/img/il70_c.jpg": "the crowded court \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/palmer_dock.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CROWN'S CHAIN",
+      "lines": [
+       "debts and the bills",
+       "Cook's money",
+       "9 grains bought",
+       "the symptoms",
+       "the jar \u00b7 the postboy \u00b7 the letter"
+      ],
+      "hi": "",
+      "circle": "the symptoms",
+      "foot": "our diagram of the Crown's case"
+     }
+    },
+    "assets/img/palmer_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/palmer_dock.jpg": "William Palmer in the dock \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/taylor_photo.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR TAYLOR \u00b7 HIS RABBITS",
+      "lines": [
+       "\"the fore legs are stretched out\u2026",
+       "the head is drawn back\u2026",
+       "the jaws are spasmodically closed\""
+      ],
+      "hi": "jaws are spasmodically closed",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ELIZABETH MILLS \u00b7 COOK",
+      "lines": [
+       "stiff",
+       "snapped\u2026 at the spoon"
+      ],
+      "hi": "",
+      "circle": "snapped",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/taylor_photo.jpg"
+   ],
+   "captions": {
+    "assets/img/taylor_photo.jpg": "Dr Alfred Swaine Taylor \u00b7 photograph \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/taylor_1868.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR TAYLOR \u00b7 EVIDENCE \u00b7 THE JAR",
+      "lines": [
+       "\"the most unfavourable condition",
+       "that could possibly be\"",
+       "\"all the contents were gone\"",
+       "\"shaken about in every possible way\""
+      ],
+      "hi": "most unfavourable",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/taylor_1868.jpg"
+   ],
+   "captions": {
+    "assets/img/taylor_1868.jpg": "Dr Alfred Swaine Taylor \u00b7 photograph by Ernest Edwards, 1868 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/palmer_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "2 OF 4",
+      "sub": "rabbits killed with strychnine \u00b7 none found"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR TAYLOR \u00b7 FOUR RABBITS",
+      "lines": [
+       "1 \u00b7 found by colour tests",
+       "2 \u00b7 bitter taste only",
+       "3 \u00b7 nothing",
+       "4 \u00b7 nothing"
+      ],
+      "hi": "",
+      "circle": "nothing",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/taylor_photo.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TAYLOR AND REES",
+      "lines": [
+       "\"I believe that the pills on the Monday night",
+       "and the Tuesday night contained strychnia\"",
+       "Rees: enough strychnia to destroy life\u2026",
+       "without my being able to discover it after death"
+      ],
+      "hi": "contained strychnia",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18560514-490 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/taylor_photo.jpg"
+   ],
+   "captions": {
+    "assets/img/taylor_photo.jpg": "Dr Alfred Swaine Taylor \u00b7 photograph \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/palmer_dock.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "THE DEFENCE",
+      "sub": "Mr Serjeant Shee"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MR SERJEANT SHEE \u00b7 FOR PALMER",
+      "lines": [
+       "\"I commenced his defence with an",
+       "entire conviction of his innocence\""
+      ],
+      "hi": "entire conviction",
+      "circle": "",
+      "foot": "1856 trial report (Ward & Lock) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/palmer_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/palmer_dock.jpg": "William Palmer in the dock \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/il70_c.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FOR THE DEFENCE",
+      "lines": [
+       "William Herapath, Bristol",
+       "Dr Nunneley \u00b7 Dr Letheby",
+       "if it was there, it would be found"
+      ],
+      "hi": "",
+      "circle": "it would be found",
+      "foot": "their evidence, as summarised by the Crown and the judge"
+     }
+    },
+    "assets/img/il70_c.jpg"
+   ],
+   "captions": {
+    "assets/img/il70_c.jpg": "the crowded court \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/palmer_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SIR ALEXANDER COCKBURN \u00b7 REPLY",
+      "lines": [
+       "\"Why should he be desirous of knowing",
+       "whether strychnine, above all things,",
+       "had been found in the stomach?\""
+      ],
+      "hi": "above all things",
+      "circle": "",
+      "foot": "1856 trial report (Ward & Lock) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/palmer_portrait.jpg"
+   ],
+   "captions": {
+    "assets/img/palmer_portrait.jpg": "William Palmer \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/verbatim_title.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LORD CAMPBELL \u00b7 SUMMING UP",
+      "lines": [
+       "\"the only evidence we have in this case",
+       "that there is no strychnine",
+       "is that it was not discovered\""
+      ],
+      "hi": "it was not discovered",
+      "circle": "",
+      "foot": "1856 trial report (Ward & Lock) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/verbatim_title.jpg"
+   ],
+   "captions": {
+    "assets/img/verbatim_title.jpg": "The Queen v. Palmer \u00b7 verbatim report, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/palmer_dock.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what historians dispute"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ON THE SCALES",
+      "lines": [
+       "no strychnine found \u00b7 Newton's late evidence",
+       "against",
+       "symptoms \u00b7 9 grains \u00b7 debts \u00b7 the jar \u00b7 the letter"
+      ],
+      "hi": "",
+      "circle": "against",
+      "foot": "our summary"
+     }
+    },
+    "assets/img/palmer_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/palmer_dock.jpg": "William Palmer in the dock \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/palmer_portrait.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "GUILTY",
+      "sub": "Tuesday 27 May 1856 \u00b7 aged 31"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LORD CAMPBELL \u00b7 THE SENTENCE",
+      "lines": [
+       "\"Whether this be the first and only offence",
+       "of this sort which you have committed",
+       "is certainly known only to God\""
+      ],
+      "hi": "known only to God",
+      "circle": "",
+      "foot": "1856 trial report (Ward & Lock) \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {},
+   "pause_before": 1.4
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/stafford_gaol.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "STAFFORD",
+      "sub": "14 June 1856"
+     }
+    },
+    "assets/img/stafford_gaol.jpg",
+    "assets/footage/crowd.mp4",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ABOUT 30,000",
+      "sub": "contemporary estimates of the crowd"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/stafford_gaol.jpg": "the gateway of Stafford Gaol \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/footage/crowd.mp4": "a crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/stafford_gaol.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "REPORTED \u00b7 NOT IN THE TRIAL RECORD",
+      "lines": [
+       "\"The Lord Chief Justice summed up",
+       "for poisoning by strychnine.\""
+      ],
+      "hi": "for poisoning by strychnine",
+      "circle": "",
+      "foot": "reported at the time; attributed"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "LEGEND",
+      "sub": "\"Are you sure it's safe?\" \u00b7 no reliable source"
+     }
+    },
+    "assets/img/stafford_gaol.jpg"
+   ],
+   "captions": {
+    "assets/img/stafford_gaol.jpg": "the gateway of Stafford Gaol \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/il103_c.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NEVER TRIED",
+      "lines": [
+       "Annie Palmer \u00b7 Walter Palmer",
+       "infant children \u00b7 others"
+      ],
+      "hi": "",
+      "circle": "NEVER TRIED",
+      "foot": "suspicions and inquest findings, never tested by a trial jury"
+     }
+    },
+    "assets/img/il103_c.jpg"
+   ],
+   "captions": {
+    "assets/img/il103_c.jpg": "the drawing room of Palmer's house, Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/verbatim_title.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "A POISON NEVER FOUND",
+      "sub": "what the case left behind"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO ROUTES TO A VERDICT",
+      "lines": [
+       "A \u00b7 poison found in the body \u2192 guilty",
+       "B \u00b7 symptoms + means + motive + conduct \u2192 guilty"
+      ],
+      "hi": "B \u00b7 symptoms",
+      "circle": "",
+      "foot": "our diagram \u00b7 Regina v. Palmer, 1856"
+     }
+    },
+    "assets/img/verbatim_title.jpg"
+   ],
+   "captions": {
+    "assets/img/verbatim_title.jpg": "The Queen v. Palmer \u00b7 verbatim report, 1856 \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/taylor_photo.jpg",
+   "motion": "in",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/img/taylor_photo.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JEAN SERVAIS STAS \u00b7 BELGIUM \u00b7 1851",
+      "lines": [
+       "a method to draw plant poisons",
+       "out of the body"
+      ],
+      "hi": "plant poisons",
+      "circle": "",
+      "foot": "our reference card"
+     }
+    },
+    "assets/img/taylor_1868.jpg"
+   ],
+   "captions": {
+    "assets/img/taylor_photo.jpg": "Dr Alfred Swaine Taylor \u00b7 photograph \u00b7 Wellcome Collection",
+    "assets/img/taylor_1868.jpg": "Dr Alfred Swaine Taylor \u00b7 photograph by Ernest Edwards, 1868 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/il119_c.jpg",
+   "motion": "left",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "STAFFORDSHIRE SENTINEL \u00b7 20 MAY 1946",
+      "lines": [
+       "a prescription for opium in Palmer's hand",
+       "on the back: a chemist's bill",
+       "for strychnine and opium"
+      ],
+      "hi": "",
+      "circle": "strychnine",
+      "foot": "reported 1946, not trial evidence \u26a0"
+     }
+    },
+    "assets/img/il119_c.jpg"
+   ],
+   "captions": {
+    "assets/img/il119_c.jpg": "William Palmer's Private Diary for 1855 \u00b7 printed from the Crown's copy \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/palmer_cover.jpg",
+   "motion": "out",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/img/palmer_cover.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHARLES DICKENS \u00b7 HOUSEHOLD WORDS, 1856",
+      "lines": [
+       "\"the greatest villain that ever stood",
+       "in the Old Bailey\""
+      ],
+      "hi": "greatest villain",
+      "circle": "",
+      "foot": "our typed quotation"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/palmer_cover.jpg": "William Palmer \u00b7 engraving on a trial report, 1856 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/rugeley_town.jpg",
+   "motion": "right",
+   "fallback": "assets/img/palmer_portrait.jpg",
+   "shots": [
+    "assets/img/rugeley_town.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN PARSONS COOK",
+      "lines": [
+       "died 21 November 1855",
+       "Elizabeth Mills \u00b7 Lavinia Barnes",
+       "William Henry Jones \u00b7 James Myatt",
+       "who told the court what they saw"
+      ],
+      "hi": "who told the court",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "CASE CLOSED",
+      "sub": "Rugeley \u00b7 1855"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  }
+ ]
+}
