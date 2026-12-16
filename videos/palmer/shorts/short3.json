@@ -1,0 +1,60 @@
+{
+ "video": "videos/palmer/out/palmer.mp4",
+ "captions": "deliveries/palmer/captions.srt",
+ "end_label": "FULL CASE: WILLIAM PALMER",
+ "start": 808.0,
+ "end": 852.6,
+ "hook": [
+  "2 OF 4",
+  "LEFT NO TRACE."
+ ],
+ "hook_red": [
+  "SO WHAT DID",
+  "THE BODY PROVE?"
+ ],
+ "end_card": [
+  "GUILTY.",
+  "27 MAY",
+  "1856."
+ ],
+ "end_at": 40.0,
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 6.7,
+   "src": "clip:811.3",
+   "x": 0.5
+  },
+  {
+   "t0": 6.7,
+   "t1": 13.3,
+   "src": "clip:818.0",
+   "x": 0.45
+  },
+  {
+   "t0": 13.3,
+   "t1": 20.0,
+   "src": "clip:824.6",
+   "x": 0.5
+  },
+  {
+   "t0": 20.0,
+   "t1": 26.7,
+   "src": "clip:831.3",
+   "x": 0.45
+  },
+  {
+   "t0": 26.7,
+   "t1": 33.3,
+   "src": "clip:838.0",
+   "x": 0.5
+  },
+  {
+   "t0": 33.3,
+   "t1": 40.0,
+   "src": "clip:844.6",
+   "x": 0.5
+  }
+ ],
+ "_note": "Short 3 (slot 17:00, 17 Dec). Beats 40-41. Hook form: number/tally (E4), hookscore 46."
+}

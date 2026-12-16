@@ -1,0 +1,54 @@
+{
+ "video": "videos/palmer/out/palmer.mp4",
+ "captions": "deliveries/palmer/captions.srt",
+ "end_label": "FULL CASE: WILLIAM PALMER",
+ "start": 541.6,
+ "end": 580.0,
+ "hook": [
+  "£10 TO TIP OVER",
+  "ONE JAR."
+ ],
+ "hook_red": [
+  "WHAT WAS HE",
+  "AFRAID OF?"
+ ],
+ "end_card": [
+  "WHAT",
+  "WAS IN",
+  "THE JAR?"
+ ],
+ "end_at": 34.5,
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 6.9,
+   "src": "clip:545.1",
+   "x": 0.5
+  },
+  {
+   "t0": 6.9,
+   "t1": 13.8,
+   "src": "clip:552.0",
+   "x": 0.45
+  },
+  {
+   "t0": 13.8,
+   "t1": 20.7,
+   "src": "clip:558.9",
+   "x": 0.5
+  },
+  {
+   "t0": 20.7,
+   "t1": 27.6,
+   "src": "clip:565.8",
+   "x": 0.5
+  },
+  {
+   "t0": 27.6,
+   "t1": 34.5,
+   "src": "clip:572.7",
+   "x": 0.45
+  }
+ ],
+ "_note": "Short 2 (slot 12:00, 17 Dec). Beats 28-29. Hook form: money-number question, hookscore 44 (the verbatim-quote hook 'They won't hang us yet' scored 34 and was dropped)."
+}

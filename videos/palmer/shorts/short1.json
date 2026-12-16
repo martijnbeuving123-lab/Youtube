@@ -1,0 +1,66 @@
+{
+ "video": "videos/palmer/out/palmer.mp4",
+ "captions": "deliveries/palmer/captions.srt",
+ "end_label": "FULL CASE: WILLIAM PALMER",
+ "start": 0.9,
+ "end": 46.6,
+ "hook": [
+  "WHY DID",
+  "HE HANG"
+ ],
+ "hook_red": [
+  "FOR A POISON",
+  "NEVER FOUND?"
+ ],
+ "end_card": [
+  "9 GRAINS.",
+  "NONE",
+  "FOUND."
+ ],
+ "end_at": 41.5,
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 5.9,
+   "src": "clip:3.9",
+   "x": 0.5
+  },
+  {
+   "t0": 5.9,
+   "t1": 11.9,
+   "src": "clip:9.8",
+   "x": 0.45
+  },
+  {
+   "t0": 11.9,
+   "t1": 17.8,
+   "src": "clip:15.8",
+   "x": 0.5
+  },
+  {
+   "t0": 17.8,
+   "t1": 23.7,
+   "src": "clip:21.7",
+   "x": 0.4
+  },
+  {
+   "t0": 23.7,
+   "t1": 29.6,
+   "src": "clip:27.6",
+   "x": 0.5
+  },
+  {
+   "t0": 29.6,
+   "t1": 35.6,
+   "src": "clip:33.5",
+   "x": 0.45
+  },
+  {
+   "t0": 35.6,
+   "t1": 41.5,
+   "src": "clip:39.5",
+   "x": 0.5
+  }
+ ],
+ "_note": "Short 1 (slot 09:00, 17 Dec). Beats 01-03 (cold open, 'This is Precinct Archive' cut). Hook form: why-question, hookscore 42."
+}
