@@ -8,7 +8,7 @@ def D(head, lines, hi="", circle="", foot=OB):
 def B(text, sub=""): return {"anim": {"kind": "big", "text": text, "sub": sub}}
 def T(text, sub): return {"anim": {"kind": "title", "text": text, "sub": sub}}
 F = "assets/footage/"
-IL = "Illustrated Life and Career of William Palmer of Rugeley (1856) · Wellcome Collection"
+IL = "Illustrated Life of William Palmer, 1856 · Wellcome"
 CAP = {
  "palmer_cover": "William Palmer · engraving on a trial report, 1856 · Wellcome Collection",
  "palmer_portrait": "William Palmer · engraving, 1856 · Wellcome Collection",
@@ -36,7 +36,7 @@ S = {
 "01": [B("A PUSH", "the post-mortem · Talbot Arms, Rugeley · 26 November 1855"), I("il91_c"), D("DR JOHN HARLAND · EVIDENCE", ["\"a push was given by Palmer\"", "\"Palmer was over them at the same time", "and was smiling\""], hi="smiling")],
 "02": [I("palmer_cover"), B("0", "strychnine found in Cook's body by the Crown's analyst"), I("taylor_1868")],
 "03": [I("il66_c"), F + "horse_cart.mp4", I("verbatim_title"), T("PRECINCT ARCHIVE", "Rugeley · 1855")],
-"04": [T("THE DOCTOR ACROSS THE STREET", "Rugeley · 1855"), I("rugeley_town"), D("MARKET STREET, RUGELEY", ["the Talbot Arms", "across the road: William Palmer's house"], circle="across the road", foot="our place card"), I("il103_c")],
+"04": [T("ACROSS THE STREET", "Rugeley · 1855"), I("rugeley_town"), D("MARKET STREET, RUGELEY", ["the Talbot Arms", "across the road: William Palmer's house"], circle="across the road", foot="our place card"), I("il103_c")],
 "05": [I("palmer_portrait"), D("WILLIAM PALMER", ["b. 6 August 1824, Rugeley", "qualified as a doctor, 1846", "horse owner · gambler", "aged 31 at his trial"], hi="gambler", foot="our name card · trial record")],
 "06": [F + "racecourse.mp4", I("il54_c"), D("JOHN PARSONS COOK", ["a racing man", "owner of the mare Polestar", "friend of Palmer"], circle="Polestar", foot="our name card · trial record")],
 "07": [I("il87_c"), D("ISHMAEL FISHER · EVIDENCE", ["\"It burns my throat dreadfully\"", "\"There is nothing in it\""], hi="burns my throat")],
@@ -89,7 +89,7 @@ S = {
 "54": [I("palmer_cover"), D("CHARLES DICKENS · HOUSEHOLD WORDS, 1856", ["\"the greatest villain that ever stood", "in the Old Bailey\""], hi="greatest villain", foot="our typed quotation")],
 "55": [I("rugeley_town"), D("JOHN PARSONS COOK", ["died 21 November 1855", "Elizabeth Mills · Lavinia Barnes", "William Henry Jones · James Myatt", "who told the court what they saw"], hi="who told the court", foot="our card"), B("CASE CLOSED", "Rugeley · 1855")],
 }
-CH = {"01": "The push", "04": "The doctor across the street", "09": "Seven days at the Talbot Arms", "15": "Monday",
+CH = {"01": "The push", "04": "Across the street", "09": "Seven days at the Talbot Arms", "15": "Monday",
       "25": "The jar", "31": "Nothing found", "36": "The Old Bailey", "47": "Verdict", "51": "A poison never found"}
 FOG = {"01", "04", "09", "13", "17", "20", "23", "48", "55"}
 vdir = os.path.dirname(os.path.abspath(__file__))

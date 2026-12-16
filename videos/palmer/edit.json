@@ -2,7 +2,7 @@
  "music_db": -23,
  "chapters": {
   "01": "The push",
-  "04": "The doctor across the street",
+  "04": "Across the street",
   "09": "Seven days at the Talbot Arms",
   "15": "Monday",
   "25": "The jar",
@@ -42,7 +42,7 @@
     }
    ],
    "captions": {
-    "assets/img/il91_c.jpg": "a night street in Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/il91_c.jpg": "a night street in Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    },
    "fog": 0.5
   },
@@ -85,7 +85,7 @@
     }
    ],
    "captions": {
-    "assets/img/il66_c.jpg": "a man reads a note \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/il66_c.jpg": "a man reads a note \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome",
     "assets/img/verbatim_title.jpg": "The Queen v. Palmer \u00b7 verbatim report, 1856 \u00b7 Wellcome Collection",
     "assets/footage/horse_cart.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
    }
@@ -99,7 +99,7 @@
     {
      "anim": {
       "kind": "title",
-      "text": "THE DOCTOR ACROSS THE STREET",
+      "text": "ACROSS THE STREET",
       "sub": "Rugeley \u00b7 1855"
      }
     },
@@ -120,8 +120,8 @@
     "assets/img/il103_c.jpg"
    ],
    "captions": {
-    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
-    "assets/img/il103_c.jpg": "the drawing room of Palmer's house, Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome",
+    "assets/img/il103_c.jpg": "the drawing room of Palmer's house, Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    },
    "pause_before": 1.4,
    "fog": 0.5
@@ -177,7 +177,7 @@
     }
    ],
    "captions": {
-    "assets/img/il54_c.jpg": "a racehorse and jockey \u00b7 illustrative \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/il54_c.jpg": "a racehorse and jockey \u00b7 illustrative \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome",
     "assets/footage/racecourse.mp4": "a racecourse, 1897 \u00b7 illustrative \u00b7 Library of Congress"
    }
   },
@@ -203,7 +203,7 @@
     }
    ],
    "captions": {
-    "assets/img/il87_c.jpg": "two men at an inn fireside \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/il87_c.jpg": "two men at an inn fireside \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    }
   },
   {
@@ -258,7 +258,7 @@
     "assets/img/palmer_portrait.jpg"
    ],
    "captions": {
-    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome",
     "assets/img/palmer_portrait.jpg": "William Palmer \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
    },
    "pause_before": 1.4,
@@ -299,8 +299,8 @@
     "assets/img/il119_c.jpg"
    ],
    "captions": {
-    "assets/img/il31_c.jpg": "a man at his papers \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
-    "assets/img/il119_c.jpg": "William Palmer's Private Diary for 1855 \u00b7 printed from the Crown's copy \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/il31_c.jpg": "a man at his papers \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome",
+    "assets/img/il119_c.jpg": "William Palmer's Private Diary for 1855 \u00b7 printed from the Crown's copy \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    }
   },
   {
@@ -352,7 +352,7 @@
     "assets/img/il103_c.jpg"
    ],
    "captions": {
-    "assets/img/il103_c.jpg": "the drawing room of Palmer's house, Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/il103_c.jpg": "the drawing room of Palmer's house, Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    }
   },
   {
@@ -378,7 +378,7 @@
     "assets/img/rugeley_town.jpg"
    ],
    "captions": {
-    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    },
    "fog": 0.5
   },
@@ -404,7 +404,7 @@
     "assets/img/il91_c.jpg"
    ],
    "captions": {
-    "assets/img/il91_c.jpg": "a night street in Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/il91_c.jpg": "a night street in Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    }
   },
   {
@@ -437,7 +437,7 @@
     }
    ],
    "captions": {
-    "assets/img/il67_c.jpg": "a betting room \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/il67_c.jpg": "a betting room \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome",
     "assets/footage/train.mp4": "a train arrives, 1897 \u00b7 illustrative \u00b7 Library of Congress"
    },
    "pause_before": 1.4
@@ -466,7 +466,7 @@
     "assets/img/palmer_portrait.jpg"
    ],
    "captions": {
-    "assets/img/il91_c.jpg": "a night street in Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/il91_c.jpg": "a night street in Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome",
     "assets/img/palmer_portrait.jpg": "William Palmer \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
    }
   },
@@ -493,7 +493,7 @@
     "assets/img/rugeley_town.jpg"
    ],
    "captions": {
-    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    },
    "fog": 0.5
   },
@@ -521,7 +521,7 @@
     "assets/img/il66_c.jpg"
    ],
    "captions": {
-    "assets/img/il66_c.jpg": "a man reads a note \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/il66_c.jpg": "a man reads a note \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    }
   },
   {
@@ -572,7 +572,7 @@
     "assets/img/palmer_portrait.jpg"
    ],
    "captions": {
-    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome",
     "assets/img/palmer_portrait.jpg": "William Palmer \u00b7 engraving, 1856 \u00b7 Wellcome Collection"
    },
    "fog": 0.5
@@ -662,7 +662,7 @@
     "assets/img/rugeley_town.jpg"
    ],
    "captions": {
-    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    },
    "fog": 0.5
   },
@@ -752,7 +752,7 @@
     "assets/img/rugeley_town.jpg"
    ],
    "captions": {
-    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    }
   },
   {
@@ -835,7 +835,7 @@
     "assets/img/rugeley_town.jpg"
    ],
    "captions": {
-    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome",
     "assets/footage/horse_cart.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
    }
   },
@@ -927,7 +927,7 @@
     "assets/img/il66_c.jpg"
    ],
    "captions": {
-    "assets/img/il66_c.jpg": "a man reads a note \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/il66_c.jpg": "a man reads a note \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    }
   },
   {
@@ -991,7 +991,7 @@
     }
    ],
    "captions": {
-    "assets/img/stafford_gaol.jpg": "the gateway of Stafford Gaol \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/stafford_gaol.jpg": "the gateway of Stafford Gaol \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    }
   },
   {
@@ -1059,7 +1059,7 @@
    ],
    "captions": {
     "assets/img/trial_title.jpg": "Trial of William Palmer \u00b7 Central Criminal Court, 14 May 1856 \u00b7 Wellcome Collection",
-    "assets/img/il70_c.jpg": "the crowded court \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/il70_c.jpg": "the crowded court \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    },
    "pause_before": 1.4
   },
@@ -1270,7 +1270,7 @@
     "assets/img/il70_c.jpg"
    ],
    "captions": {
-    "assets/img/il70_c.jpg": "the crowded court \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/il70_c.jpg": "the crowded court \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    }
   },
   {
@@ -1413,7 +1413,7 @@
     }
    ],
    "captions": {
-    "assets/img/stafford_gaol.jpg": "the gateway of Stafford Gaol \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection",
+    "assets/img/stafford_gaol.jpg": "the gateway of Stafford Gaol \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome",
     "assets/footage/crowd.mp4": "a crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
    },
    "fog": 0.5
@@ -1447,7 +1447,7 @@
     "assets/img/stafford_gaol.jpg"
    ],
    "captions": {
-    "assets/img/stafford_gaol.jpg": "the gateway of Stafford Gaol \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/stafford_gaol.jpg": "the gateway of Stafford Gaol \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    }
   },
   {
@@ -1472,7 +1472,7 @@
     "assets/img/il103_c.jpg"
    ],
    "captions": {
-    "assets/img/il103_c.jpg": "the drawing room of Palmer's house, Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/il103_c.jpg": "the drawing room of Palmer's house, Rugeley \u00b7 contemporary illustration \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    }
   },
   {
@@ -1558,7 +1558,7 @@
     "assets/img/il119_c.jpg"
    ],
    "captions": {
-    "assets/img/il119_c.jpg": "William Palmer's Private Diary for 1855 \u00b7 printed from the Crown's copy \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/il119_c.jpg": "William Palmer's Private Diary for 1855 \u00b7 printed from the Crown's copy \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    }
   },
   {
@@ -1617,7 +1617,7 @@
     }
    ],
    "captions": {
-    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life and Career of William Palmer of Rugeley (1856) \u00b7 Wellcome Collection"
+    "assets/img/rugeley_town.jpg": "Rugeley \u00b7 Illustrated Life of William Palmer, 1856 \u00b7 Wellcome"
    },
    "fog": 0.5
   }
