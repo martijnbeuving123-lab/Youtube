@@ -591,6 +591,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Step 0 of `daily-run.md`: add the Pillow fix (P1) to `tools/setup.sh`.
 - `daily-check.md`: append the evening public numbers to `channel/performance-log.csv` (the file
   did not exist for Precinct before 1 Dec; the daily runs started it).
+- (16 Dec) **Network allow-list:** add `videogen.vidiq.com` (AI atmosphere downloads) and `mcp.vidiq.com` (image PUT uploads) to the cloud environment's allowed hosts, or the v2 atmosphere rule cannot be met (P65). Owner action in claude.ai environment settings.
+- (16 Dec) **Shorts card frames:** in step 6b, document/quote cards must use `"mode": "card"` with box ≈ [1,2,86,58]; `clip:` on a text card crops it unreadably in 9:16 (found in QA today, rebuilt).
+- vidIQ credits 16 Dec: L1 10 + read-back 5 + atmosphere library 540 (15 × 36) = 555. Balance before: 2,153.
 
 ## Week scores
 | Week | Videos | Median views 7 d | Median CTR | Median % viewed | Subs gained | Best / worst and why |
