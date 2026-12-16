@@ -6,7 +6,7 @@ within the credit limit, vidIQ read tools. Nothing is estimated. **Sample sizes 
 everything below as provisional.** Sister channel: `defector-files/learnings.md`.
 
 ## Rules (proven: ≥3 videos agree)
-- **R1 (14 Dec): the first Short of the day (09:00 Amsterdam) gets the most views, regardless of hook form or hookscore.** Evidence: 09:00 beat
+- ~~R1~~ **(downgraded to a Hypothesis 16 Dec: Maybrick 17:00 tally 76 beat 09:00 15; see 16 Dec look-back)** **R1 (14 Dec): the first Short of the day (09:00 Amsterdam) gets the most views, regardless of hook form or hookscore.** Evidence: 09:00 beat
   12:00 and 17:00 on 11, 12, 13 and (at 1 h) 14 Dec: 91/9/8, 31/9/7, 27/18/18, Mahon 227 at ~1 h with the day's weakest hook. n=4 days. Consequence:
   put the Short we most want seen (best moment, link to the long video) at 09:00. Not yet separated: clock time vs "first of the day".
 - *(none yet — the first long videos are 1–4 days old with 0–3 views; first fair judgements
@@ -200,6 +200,19 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   (owner's rewrite, no case name). Two of two E2 titles replaced (H10). Today's title keeps the case name inside the owner's "…" format so
   a rewrite is less likely to remove it.
 
+- **16 Dec look-back (vidiq_user_videos 5 cr + vidIQ by video 20 Nov–16 Dec 5 cr; yt-dlp flat list for long videos).** Long videos (n=20): 0–6 views,
+  median 0 (Burke & Hare f8tnjP-Z7bM 2 at ~14 h, Maybrick xwIwk5mDpEo 0 at ~38 h, Mahon 0 at ~62 h); still no analytics row for any video published
+  after 11 Dec, so v2 (Maybrick, Burke & Hare) cannot yet be judged on AVD. Burke & Hare title went live rewritten by the owner ("One Was Hanged. The Other
+  Walked Free… The Horrors of Burke and Hare.") — the case name survives but at the end: E2 void for the third time.
+- **E1 judged (16 Dec, 3 days): the slot beat the hook on 2 of 3 days, and on day 3 neither did.** Mahon at ~49 h (final): 09:00 weakest hook
+  A9Rq9ZmNsIo **634** / 12:00 best hook tOUfJm8u57A **177** / 17:00 wbJMt7Z-sMc 51. Maybrick at 17–26 h: 09:00 weakest ckFwOMiacWg **15** / 12:00 best
+  6wOKVzE85BA **21** / 17:00 tally question xLp_VOmMmy4 **76** — the first day since 11 Dec that 09:00 did not win. Burke & Hare 09:00 XEtPSdtxIrs 9 at ~1 h.
+  **R1 is downgraded to a Hypothesis (H12 again):** 5 of 6 days for 09:00, but the exception is large (76 vs 15) and came from a *number* hook.
+- **H14 (16 Dec): number/tally hooks ("2 X, 1 Y…") carry Shorts, whatever the slot.** Evidence: the two best Shorts of the week both open on numbers —
+  A9Rq9ZmNsIo "2 Tiny Spots of Blood. 1 Bent Leg…" 634 (09:00) and xLp_VOmMmy4 "2 Doctors, 1 Body, Half a Grain of Arsenic…" 76 (17:00, won its day).
+  Counter-evidence: Thompson "The Jury Took 2 Hours. She Said 4 Words." 7–9 at 17:00; Armstrong "1/33 of a Grain…" 22. n=4 number hooks: 634 / 76 / 22 / 9
+  (median 49) vs the 12:00–17:00 median of ~20. Provisional. Test E4 today: the tally hook again at 17:00.
+
 ## Disproven
 - *(none yet)*
 
@@ -264,6 +277,10 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-13 | Mahon Shorts ×3 | **slot vs form, crossed**: the day's highest-scoring hook goes to **12:00**, not 09:00; forms differ across the three | if 09:00 still wins with a weaker hook, the slot (or "first of the day") is the lever, not the hook | views at 48 h (16 Dec) | pending |
 | 2026-12-14 | Maybrick (long) | **E2 case name first** ("Florence Maybrick: Guilty in 1889 of a Murder Nobody Proved", title.py 94); also the first video in production standard v2 (moving pictures, 83 animated documents, 3 LoC film clips, thumbnail v2 real face + 2 words) | a searched case name at the front earns search views a curiosity title does not | search views and total views at 7 d vs the long-video median (0); v2 judged on AVD / % viewed vs v1 median (4–20 s) | pending (21 Dec) |
 | 2026-12-14 | Maybrick Shorts ×3 | **E1 day 2** — weakest hook (A, statement, 41) at 09:00, best (C, why-question, 48) at 12:00, B (tally question, 46) at 17:00; **E3** end label "FULL CASE: FLORENCE MAYBRICK" | if 09:00 wins again with the weakest hook, slot > hook (R1 confirmed); E3: long-video views in the 48 h after | views at 48 h (17 Dec) | pending |
+| 2026-12-13 (judged 16 Dec, ~49 h) | Mahon Shorts ×3 | E1 slot vs hook (best hook at 12:00) | slot > hook | 48 h | **09:00 weakest 634 / 12:00 best 177 / 17:00 51**: slot won. |
+| 2026-12-14 (judged 16 Dec, 17–26 h; final 17 Dec) | Maybrick Shorts ×3 | E1 day 2 | slot > hook | 48 h | interim **09:00 15 / 12:00 21 / 17:00 tally 76**: neither slot nor hookscore; the number hook won (H14). |
+| 2026-12-16 | Palmer (long) | **E2 case name first** (3 of 3): "William Palmer: 9 Grains of Strychnine… and None in the Body" (title.py 98) | the searched name first earns search views | search + total views at 7 d vs median (0) | pending (23 Dec; void if rewritten) |
+| 2026-12-16 | Palmer Shorts ×3 | **E4 number/tally hook at 17:00** ("2 OF 4 LEFT NO TRACE"), question at 09:00, verbatim quote at 12:00; E3 end card | a tally hook beats question and quote whatever the slot (H14) | views at 48 h (19 Dec) | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
