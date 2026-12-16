@@ -30,6 +30,15 @@ William Palmer, Rugeley, 1855: a doctor, a racing man deep in debt, and his frie
 This documentary reads the verbatim Old Bailey trial of May 1856: the chambermaid who saw Cook's last night, the two strychnine sales, the push at the post-mortem, the jar, the ten pounds offered to the post-boy, Dr Alfred Swaine Taylor's four rabbits, and the question the jury had to answer — can a poison that cannot be found still be proved?
 
 CHAPTERS
+0:00 The push
+0:49 Across the street
+2:27 Seven days at the Talbot Arms
+4:32 Monday
+8:05 The jar
+10:08 Nothing found
+12:05 The Old Bailey
+16:02 Verdict
+17:30 A poison never found
 
 SOURCES
 - Old Bailey Proceedings, trial of William Palmer, 14 May 1856 (t18560514-490): https://www.oldbaileyonline.org/record/t18560514-490
@@ -56,4 +65,21 @@ william palmer, william palmer poisoner, rugeley poisoner, the rugeley poisoner,
 Taylor found no strychnine in Cook's body — and admitted that in two of his four test rabbits he found none either. Would you have convicted on the symptoms, the purchases and the jar?
 
 ## Full credit list (from credits.json, not uploaded)
-CREDITS
+- Illustrated life and career of William Palmer of Rugeley : containing details of his conduct as schoolboy ... with original letters of William and Anne Palmer and other authentic documents ... / [William Palmer]. (1856), p. 101 (detail crop), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rgwp36j9/items?canvas=103
+- Illustrated life and career of William Palmer of Rugeley : containing details of his conduct as schoolboy ... with original letters of William and Anne Palmer and other authentic documents ... / [William Palmer]. (1856), p. 117 (detail crop), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rgwp36j9/items?canvas=119
+- Illustrated life and career of William Palmer of Rugeley : containing details of his conduct as schoolboy ... with original letters of William and Anne Palmer and other authentic documents ... / [William Palmer]. (1856), p. 29 (detail crop), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rgwp36j9/items?canvas=31
+- Illustrated life and career of William Palmer of Rugeley : containing details of his conduct as schoolboy ... with original letters of William and Anne Palmer and other authentic documents ... / [William Palmer]. (1856), p. 52 (detail crop), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rgwp36j9/items?canvas=54
+- Illustrated life and career of William Palmer of Rugeley : containing details of his conduct as schoolboy ... with original letters of William and Anne Palmer and other authentic documents ... / [William Palmer]. (1856), p. 64 (detail crop), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rgwp36j9/items?canvas=66
+- Illustrated life and career of William Palmer of Rugeley : containing details of his conduct as schoolboy ... with original letters of William and Anne Palmer and other authentic documents ... / [William Palmer]. (1856), p. 65 (detail crop), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rgwp36j9/items?canvas=67
+- Illustrated life and career of William Palmer of Rugeley : containing details of his conduct as schoolboy ... with original letters of William and Anne Palmer and other authentic documents ... / [William Palmer]. (1856), p. 68 (detail crop), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rgwp36j9/items?canvas=70
+- Illustrated life and career of William Palmer of Rugeley : containing details of his conduct as schoolboy ... with original letters of William and Anne Palmer and other authentic documents ... / [William Palmer]. (1856), p. 85 (detail crop), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rgwp36j9/items?canvas=87
+- Illustrated life and career of William Palmer of Rugeley : containing details of his conduct as schoolboy ... with original letters of William and Anne Palmer and other authentic documents ... / [William Palmer]. (1856), p. 89 (detail crop), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rgwp36j9/items?canvas=91
+- The trial of [William Palmer] for the Rugeley poisonings. (1856), p. image 1, Wellcome Collection (Public domain): https://wellcomecollection.org/works/ex4s6vh9/items?canvas=1
+- The most extraordinary trial of William Palmer, for the Rugeley poisonings, which lasted twelve days. ([1856]), p. image 11, Wellcome Collection (Public domain): https://wellcomecollection.org/works/x2tvwzrs/items?canvas=11
+- The trial of William Palmer for the Rugeley poisonings / [William Palmer]. ([1856]), p. image 5, Wellcome Collection (Public domain): https://wellcomecollection.org/works/cnffj55h/items?canvas=5
+- Illustrated life and career of William Palmer of Rugeley : containing details of his conduct as schoolboy ... with original letters of William and Anne Palmer and other authentic documents ... / [William Palmer]. (1856), p. 37 (detail crop), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rgwp36j9/items?canvas=39
+- Illustrated life and career of William Palmer of Rugeley : containing details of his conduct as schoolboy ... with original letters of William and Anne Palmer and other authentic documents ... / [William Palmer]. (1856), p. 96 (detail crop), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rgwp36j9/items?canvas=98
+- Alfred Swaine Taylor. Photograph by Ernest Edwards, 1868., Wellcome Collection (Public domain): https://wellcomecollection.org/works/j3r8kc6k/images?id=ge4y2bkb
+- Alfred Swaine Taylor. Photograph., Wellcome Collection (Public domain): https://wellcomecollection.org/works/wf9mvpak/images?id=vs3she3f
+- The most extraordinary trial of William Palmer, for the Rugeley poisonings, which lasted twelve days. ([1856]), p. 1, Wellcome Collection (Public domain): https://wellcomecollection.org/works/x2tvwzrs/items?canvas=15
+- The Queen v. Palmer : verbatim report of the trial of William Palmer at the Central Criminal Court, Old Bailey, London, May 14, and following days, 1856, before Lord Campbell, Mr. Justice Cresswell, and Mr. Baron Alderson / transcribed from the short-hand notes of Angelo Bennett. (1856), p. image 3, Wellcome Collection (Public domain): https://wellcomecollection.org/works/vzq6vtej/items?canvas=3
