@@ -1,0 +1,28 @@
+{{Short description|English murderer (1832–1875)}}
+{{Notability|date=October 2022}}
+{{Use dmy dates|date=December 2020}}
+'''Henry Wainwright''' (12 July 1832 – 21 December 1875) was an English murderer, dubbed the "Whitechapel murderer".<ref name=":0">{{cite book |last=Gregory |first=James |chapter='[T]he broken stave at the top of the ladder of England's civilisation' 1 |date=2020-11-29 |doi=10.4324/9780429318832-2 |title=Execution Culture in Nineteenth Century Britain |pages=22–42 |publisher=Routledge}}</ref>
+
+Wainwright was a brushmaker who murdered his mistress Harriet Louisa Lane in September 1874 and buried her body in a warehouse he owned.  When he was declared bankrupt the next year, he disinterred the body in September 1875 and attempted to rebury it with the assistance of his brother Thomas and another brushmaker, Alfred Stokes.  Stokes was suspicious of the contents of the parcels he had been given to carry, and opened one, revealing human body parts, which he immediately reported to police. Henry and Thomas were tried at the [[Old Bailey]] before [[Sir Alexander Cockburn, 12th Baronet|Sir Alexander Cockburn]]<ref>{{cite journal | title=The Judicial Work of Chief Justice Cockburn | journal=10 Jurid. Rev. | volume=395 | year=1898 | last=Renton | first=A. Wood | url=http://heinonline.org/HOL/LandingPage?collection=journals&handle=hein.journals/jure10&div=37&id=&page= }}</ref> and found guilty: Henry of murder and Thomas of being an accessory after the fact.  Henry Wainwright was sentenced to death and hanged by [[William Marwood]] on 21 December 1875 aged 43.<ref>{{cite book | title=The hangmen of England: how they hanged and whom they hanged : the life story of "Jack Ketch" through two centuries | first=Horace | last=Bleackley | authorlink=Horace Bleackley|publisher=Taylor & Francis | year=1929 | isbn=978-0-7158-1184-9 | page=235 }}</ref> Despite taking place after public executions had ended, it is reputed that roughly two hundred people witnessed his execution in prison,<ref name=":0" /> testifying to his local notoriety.
+
+==References==
+{{Reflist}}
+* {{cite book | title=The Invention of Murder: How the Victorians Revelled in Death and Detection and Created Modern Crime | first=Judith | last=Flanders | publisher=HarperCollins Publishers Limited | year=2011 | isbn=978-0-00-724888-9 | pages=338–343 }}
+* {{cite book | title=London's Shadows: The Dark Side of the Victorian City | first=Drew D. | last=Gray | publisher=Continuum International Publishing Group | year=2010 | isbn=978-1-84725-242-5 | page=23 }}
+* {{cite book | title=Trial of the Wainwrights | first=H. B. | last=Irving | publisher=William Hodge & Co. | location=Edinburgh | year=1920 |series=[[Notable British Trials]] }}
+* {{cite book | title=Taylor's principles and practice of medical jurisprudence, Volume 1 | edition=7th | first1=Frederick John | last1=Smith | first2=Alfred Swaine | last2=Taylor | publisher=Taylor & Francis | year=1920 | page=218 }}
+* {{cite book | title=Men of blood: violence, manliness and criminal justice in Victorian England | first=Martin J. | last=Wiener | publisher=[[Cambridge University Press]] | year=2004 | isbn=978-0-521-83198-7 }}
+* {{Old Bailey|id=t18751122-1|defendant=HENRY WAINWRIGHT. THOMAS GEORGE WAINWRIGHT.|trialdate=22 November 1875}}
+
+{{DEFAULTSORT:Wainwright, Henry}}
+[[Category:English people convicted of murder]]
+[[Category:1832 births]]
+[[Category:1875 deaths]]
+[[Category:Executed English people]]
+[[Category:19th-century executions by England and Wales]]
+[[Category:British people executed for murder]]
+[[Category:People convicted of murder by England and Wales]]
+[[Category:19th-century British murderers]]
+[[Category:Male murderers]]
+
+{{UK-crime-bio-stub}}

@@ -5,5 +5,163 @@
   "license": "Public domain",
   "artist": "",
   "credit": "Wellcome Collection"
+ },
+ "nbt_wainwright_oval": {
+  "title": "Henry Wainwright (frontispiece portrait) \u2014 Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 25",
+  "page": "https://archive.org/details/trialofwainwrigh00wainiala",
+  "license": "Public domain (published 1920)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "nbt_wainwright_seated": {
+  "title": "Henry Wainwright, seated portrait \u2014 Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 207",
+  "page": "https://archive.org/details/trialofwainwrigh00wainiala",
+  "license": "Public domain (published 1920)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "nbt_215_whitechapel": {
+  "title": "No. 215 Whitechapel Road (where Henry Wainwright carried on business as a brushmaker) \u2014 Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 61",
+  "page": "https://archive.org/details/trialofwainwrigh00wainiala",
+  "license": "Public domain (published 1920)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "nbt_plan": {
+  "title": "Plan of Whitechapel Road \u2014 Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 79",
+  "page": "https://archive.org/details/trialofwainwrigh00wainiala",
+  "license": "Public domain (published 1920)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "nbt_poland": {
+  "title": "Mr H. B. Poland (prosecuting counsel) \u2014 Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 53",
+  "page": "https://archive.org/details/trialofwainwrigh00wainiala",
+  "license": "Public domain (published 1920)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "wentworth_st": {
+  "title": "Wentworth st, Whitechapel",
+  "page": "https://wellcomecollection.org/works/hw56vnvj/images?id=k8jyhav9",
+  "license": "Public domain",
+  "artist": "Gustave Dore",
+  "credit": "Wellcome Collection"
+ },
+ "newgate_gaol": {
+  "title": "Newgate Gaol in the City of London: a long building with arches at the entrance and many windows. Engraving. (August 1st. 1781)",
+  "page": "https://wellcomecollection.org/works/prh2cw2b/images?id=tzajxw9t",
+  "license": "Public domain",
+  "artist": "George Dance the Younger",
+  "credit": "Wellcome Collection"
+ },
+ "newgate_yard": {
+  "title": "Newgate Prison, London: male prisoners taking exercise by walking around the prison yard. Wood engraving after M. Fitzgerald, 1873. (1873)",
+  "page": "https://wellcomecollection.org/works/ywqse52s/images?id=c9bxxm9f",
+  "license": "Public domain",
+  "artist": "Fitzgerald, Michael, active 1871-1891.",
+  "credit": "Wellcome Collection"
+ },
+ "newgate_visitors": {
+  "title": "Newgate Prison, London: visitors talking to prisoners through a grill. Wood engraving by W.B. Gardner, 1873, after M. Fitzgerald. ([1873])",
+  "page": "https://wellcomecollection.org/works/rh85ebu2/images?id=jpk92wwx",
+  "license": "Public domain",
+  "artist": "Fitzgerald, Michael, active 1871-1891., Gardner, W. Biscombe, approximately 1849-1919",
+  "credit": "Wellcome Collection"
+ },
+ "thames_london_bridge": {
+  "title": "London: the river Thames and the buildings of the City, looking northwards beside London Bridge. Coloured engraving, 1730, after J. Kip. (1730)",
+  "page": "https://wellcomecollection.org/works/y5zvbrzt/images?id=tzucbzcq",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "southwark_panorama": {
+  "title": "Southwark and London Bridge: a panorama with key. Etching by N. Whittock after A. van den Wyngaerde, c. 1546. (1850)",
+  "page": "https://wellcomecollection.org/works/rfhjahqd/images?id=gswppeev",
+  "license": "Public domain",
+  "artist": "Wyngaerde, Anthony van der., Nathaniel Whittock",
+  "credit": "Wellcome Collection"
+ },
+ "whitechapel_road": {
+  "title": "The London Hospital, Whitechapel: seen from the northern side of the Whitechapel Road. Wood engraving, after an engraving of c.1753.",
+  "page": "https://wellcomecollection.org/works/akn5ay9u/images?id=auux9cjs",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "whitechapel_road2": {
+  "title": "The London Hospital, Whitechapel: viewed from the north, across Whitechapel Road. Engraving by J.-B.-C. Chatelain and W.H. Toms, 1753, after W. Bellers, 1752, after B. Mainwaring, 1751. (1 May 1753)",
+  "page": "https://wellcomecollection.org/works/n9y8hhe4/images?id=cpjmxzzt",
+  "license": "Public domain",
+  "artist": "Bellers, William, active 1752-1773., Jean Baptiste Claude Chatelain, William Henry Toms, William Cavendish, 3rd Duke of Devonshire, Mainwearing, Boulton, 1702-1778",
+  "credit": "Wellcome Collection"
+ },
+ "old_bailey_court": {
+  "title": "Court sitting trying prisoners in the Justice Hall of Old Bailey. Engraving with etching.",
+  "page": "https://wellcomecollection.org/works/tqcf4sw5/images?id=sbgracfj",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "carriage": {
+  "title": "King Edward's funeral, 1910 [2] (1910), film, 72-84 s",
+  "page": "https://www.loc.gov/item/mp76000025/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "nbt_wainwright_oval_crop": {
+  "title": "Henry Wainwright (frontispiece portrait) \u2014 Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 25",
+  "page": "https://archive.org/details/trialofwainwrigh00wainiala",
+  "license": "Public domain (published 1920)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "nbt_wainwright_seated_crop": {
+  "title": "Henry Wainwright, seated portrait \u2014 Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 207",
+  "page": "https://archive.org/details/trialofwainwrigh00wainiala",
+  "license": "Public domain (published 1920)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "nbt_215_whitechapel_crop": {
+  "title": "No. 215 Whitechapel Road (where Henry Wainwright carried on business as a brushmaker) \u2014 Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 61",
+  "page": "https://archive.org/details/trialofwainwrigh00wainiala",
+  "license": "Public domain (published 1920)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "nbt_poland_crop": {
+  "title": "Mr H. B. Poland (prosecuting counsel) \u2014 Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 53",
+  "page": "https://archive.org/details/trialofwainwrigh00wainiala",
+  "license": "Public domain (published 1920)",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "procession": {
+  "title": "King Edward's funeral, 1910 [2] (1910), film, 99-108 s",
+  "page": "https://www.loc.gov/item/mp76000025/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "london_crowd": {
+  "title": "King Edward's funeral, 1910 [2] (1910), film, 15-27 s",
+  "page": "https://www.loc.gov/item/mp76000025/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "horse_cab": {
+  "title": "Single harness horses (1897), film, 21-33 s",
+  "page": "https://www.loc.gov/item/2016600201/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
  }
 }
