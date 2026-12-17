@@ -2,7 +2,7 @@
 
 Working title: **He Opened The Parcel: The Whitechapel Brushmaker, Henry Wainwright** (final title in metadata.md)
 Format: one video, about 21 minutes. Narrator: vidIQ voiceover, Daniel – Steady Broadcaster (British male; AI voice, disclosed). British spelling.
-Each beat = one visual block. `[ON SCREEN: …]` is the image or graphic; the text under it is the narration as written (beats.json carries the same words, with the TTS respellings listed in research.md). Maps, timelines, document cards, quote cards, number cards, plans and diagrams are ours and labelled "(ours)"; quotations on cards are typed from the Old Bailey Proceedings, trial of Henry and Thomas George Wainwright, t18751122-1 ("OB"), or, for the opening, the speeches, summing-up, verdict and sentence, from *Trial of the Wainwrights*, ed. H. B. Irving, Notable British Trials (Edinburgh: William Hodge, 1920; archive.org `trialofwainwrigh00wainiala`, "NBT"). Never show the OB page scans (non-commercial licence). Archive image names refer to the run's image set (public domain, to be confirmed in credits.md): nbt_wainwright_oval and nbt_wainwright_seated (NBT portrait plates; already in credits.json), nbt_215_whitechapel (NBT plate, "No. 215 Whitechapel Road"), nbt_plan (NBT plate, "Plan of Whitechapel Road"), wainwright_trial (Wellcome, "Scenes from the Wainwright trial", wood engraving 1875), whitechapel_road (Wellcome engraving), thames_london_bridge (Wellcome engraving), newgate_gaol (1781) and newgate_yard (1873) (Wellcome), horse_cab (LoC film 1897, illustrative) — all in credits.json; still to source: cockburn_portrait (NBT plate facing p. 206), pavilion_theatre (period engraving, if found), hen_and_chickens (period engraving, if found; otherwise our drawn front from Butler's model), harriet_lane (only if a genuine 1875 engraving is found; otherwise a name card, never a generic face). Period street film is captioned "illustrative". Two AI atmosphere clips (12, 29) carry "atmosphere · AI-generated" and show no person. **No AI imagery of any real person, and no depiction of the remains.**
+Each beat = one visual block. `[ON SCREEN: …]` is the image or graphic; the text under it is the narration as written (beats.json carries the same words, with the TTS respellings listed in research.md). Maps, timelines, document cards, quote cards, number cards, plans and diagrams are ours and labelled "(ours)"; quotations on cards are typed from the Old Bailey Proceedings, trial of Henry and Thomas George Wainwright, t18751122-1 ("OB"), or, for the opening, the speeches, summing-up, verdict and sentence, from *Trial of the Wainwrights*, ed. H. B. Irving, Notable British Trials (Edinburgh: William Hodge, 1920; archive.org `trialofwainwrigh00wainiala`, "NBT"). Never show the OB page scans (non-commercial licence). Archive image names refer to the run's image set (credits.json, public domain): nbt_wainwright_oval_crop and nbt_wainwright_seated_crop (Henry Wainwright, NBT plates), nbt_215_whitechapel_crop (No. 215 Whitechapel Road), nbt_plan (plan of the premises), nbt_poland_crop (H. B. Poland), wainwright_trial and its details trial_spectators, trial_medical, trial_dock_police, trial_waiting_verdict, trial_counsel, trial_books, trial_witnesses (1875 pen-and-ink court sketches), wentworth_st, whitechapel_road, whitechapel_road2, newgate_gaol, newgate_yard, newgate_visitors, old_bailey_court, thames_london_bridge, southwark_panorama; footage carriage, procession, london_crowd (London 1910, captioned 'illustrative'). **No portrait exists in the set of Harriet Lane, Alfred Stokes, Thomas Wainwright or Cockburn: they get name or quote cards (ours), never a generic face.** Two AI atmosphere clips (12, 29) carry "atmosphere · AI-generated" and show no person. **No AI imagery of any real person, and no depiction of the remains.**
 
 **Ethics / advertiser safety:** Henry Wainwright was convicted of the wilful murder of Harriet Louisa Lane; Thomas George Wainwright was convicted **only as an accessory after the fact** and acquitted of being an accessory before it (beats 47–48). The impersonation of "Frieake" is given as the evidence suggested and the judge called it unresolved (20, 47). Alice Day was charged with Wainwright at the police court on the first night's evidence and **discharged; she was never tried**, and the narration says so (36). The dismemberment is mentioned once, as "cut into pieces" (25), never described; the medical identification is told through scar, teeth, hair, height and bullets, without anatomical detail of wounds. The cut throat is not mentioned. Henry's Newgate document blaming Thomas, and Thomas's reported counter-statement, are labelled "reported" and given as unproved (51). Harriet Lane is named with respect throughout; her two daughters are named only as "two little girls" and are not shown. Victims and witnesses remembered in the close (55).
 
@@ -26,21 +26,21 @@ Words: 3,235 (narration, beats.json). Beats: 55. Cold open (01–03): 125 words.
 
 Five minutes alone on a Whitechapel pavement, beside two parcels wrapped in black American cloth. They smell. The man who left them said, for God's sake, don't drop them. Alfred Stokes kneels and unties the larger one. Inside, he sees a human hand.
 
-**02** [ON SCREEN: nbt_wainwright_oval (NBT engraving), slow push-in. Name card (ours): 'Harriet Louisa Lane · last seen 11 September 1874'. Number card (ours) builds: '11 Sept 1874' → '11 Sept 1875' · '1 year to the day']
+**02** [ON SCREEN: nbt_wainwright_oval_crop (NBT engraving), slow push-in. Name card (ours): 'Harriet Louisa Lane · last seen 11 September 1874'. Number card (ours) builds: '11 Sept 1874' → '11 Sept 1875' · '1 year to the day']
 
 The man fetching a cab was Henry Wainwright, a Whitechapel brushmaker. The parcels held Harriet Lane, the mother of two of his children, missing exactly one year to the day. He had buried her in a chemical meant to destroy her. It did the opposite.
 
-**03** [ON SCREEN: Quick cuts (ours): horse_cab (period film, 1897, captioned 'illustrative'); a folded letter card 'Charing Cross Hotel · E. Frieake'; a small glass bottle on a court table, drawn (ours); cockburn_portrait. Title card: 'This is Precinct Archive.']
+**03** [ON SCREEN: Quick cuts (ours): carriage (London street film, 1910, captioned 'illustrative'); a folded letter card 'Charing Cross Hotel · E. Frieake'; a small glass bottle on a court table, drawn (ours); trial_waiting_verdict (1875 court sketch). Title card: 'This is Precinct Archive.']
 
 What undid him was a workman who ran after a cab across London Bridge, and a body that, after a year in the ground, could still be made to say who she was. This is Precinct Archive.
 
 ## Chapter: Mr and Mrs King
 
-**04** [ON SCREEN: whitechapel_road (Wellcome engraving, the Whitechapel Road by the London Hospital), then nbt_plan (NBT plate), slow pan; map (ours) marks '84 Whitechapel Road · shop' and, across the road, '215 · warehouse', with the Pavilion Theatre next to no. 84. Then nbt_wainwright_oval, crop on the face. Name card (ours): 'Henry Wainwright · brushmaker · aged 37 at his trial · wife and four children, Tredegar Square, Bow']
+**04** [ON SCREEN: whitechapel_road (Wellcome engraving, the Whitechapel Road by the London Hospital), then nbt_plan (NBT plate), slow pan; map (ours) marks '84 Whitechapel Road · shop' and, across the road, '215 · warehouse', with the Pavilion Theatre next to no. 84. Then nbt_wainwright_oval_crop, crop on the face. Name card (ours): 'Henry Wainwright · brushmaker · aged 37 at his trial · wife and four children, Tredegar Square, Bow']
 
 In eighteen seventy-four, Henry Wainwright was one of the best-liked men on the Whitechapel Road. He ran the family brush business from a shop at number eighty-four, beside the Pavilion Theatre, and a long warehouse across the road at number two hundred and fifteen. He gave readings and recited poetry at suppers, and lived with his wife and four children in a smart square in Bow.
 
-**05** [ON SCREEN: harriet_lane engraving only if genuine; otherwise a name card (ours): 'Harriet Louisa Lane · youngest of nine daughters · trained as a milliner and dressmaker · about 23 in 1874'. Card (ours): newspaper notice, typed: '…Percy King, Esq., of Chelsea, to Harriet, ninth daughter of John Lane…' (Feb 1872, as quoted in NBT)]
+**05** [ON SCREEN: Name card (ours), no portrait: 'Harriet Louisa Lane · youngest of nine daughters · trained as a milliner and dressmaker · about 23 in 1874'. Card (ours): newspaper notice, typed: '…Percy King, Esq., of Chelsea, to Harriet, ninth daughter of John Lane…' (Feb 1872, as quoted in NBT)]
 
 He also had a second life. In eighteen seventy-one he met Harriet Louisa Lane, a young milliner, the youngest of nine daughters of a gas manager at the Royal Gunpowder Mills, north of London. In February eighteen seventy-two, a notice in a local paper announced her marriage to a Mr Percy King. Percy King was Henry Wainwright.
 
@@ -52,7 +52,7 @@ As Mrs King, Harriet had two little girls, born in eighteen seventy-two and eigh
 
 By eighteen seventy-four the brush business was failing. His debts ran past three thousand pounds, and in July, accounts say, he tried to pawn a revolver. On the tenth of September, an oil and colourman on the Whitechapel Road took an order from Wainwright's business for half a hundredweight of chloride of lime. Hold on to that chloride of lime.
 
-**08** [ON SCREEN: Exterior engraving of a Mile End terrace (period, captioned 'illustrative'). Card (ours): '3 Sidney Square · landlady Mrs Jemima Foster · notice to leave: Wed 9 Sept, extended to Fri 11 Sept 1874'. Quote card from the Attorney-General's opening (NBT): '"after that the poor woman was never seen"']
+**08** [ON SCREEN: wentworth_st (Whitechapel street engraving, captioned 'illustrative'). Card (ours): '3 Sidney Square · landlady Mrs Jemima Foster · notice to leave: Wed 9 Sept, extended to Fri 11 Sept 1874'. Quote card from the Attorney-General's opening (NBT): '"after that the poor woman was never seen"']
 
 Harriet was living in lodgings in Sidney Square, off the Mile End Road, with the children and her friend Ellen. After a late night that ended in a disturbance at the door, the landlady gave her notice. It was agreed that Ellen would take the girls to new rooms in Stratford, and that Harriet would go somewhere Mr King had found for her.
 
@@ -66,7 +66,7 @@ At four o'clock that afternoon, Harriet left Sidney Square with a nightdress in 
 
 ## Chapter: The man called Frieake
 
-**11** [ON SCREEN: nbt_215_whitechapel (NBT plate), slow push-in along the frontage. Diagram (ours) from the deputy surveyor's model: a long, narrow warehouse, about 40 yards deep, a raised 'paint room' at the far end with a wooden floor, a back door to 'Vine Court', and next door 'Wiseman's, coach-builders'. Caption: '215 Whitechapel Road (ours, after the Old Bailey model)']
+**11** [ON SCREEN: nbt_215_whitechapel_crop (NBT plate), slow push-in along the frontage. Diagram (ours) from the deputy surveyor's model: a long, narrow warehouse, about 40 yards deep, a raised 'paint room' at the far end with a wooden floor, a back door to 'Vine Court', and next door 'Wiseman's, coach-builders'. Caption: '215 Whitechapel Road (ours, after the Old Bailey model)']
 
 Across the road from the shop stood number two hundred and fifteen: a long, narrow warehouse, its far end raised one step into a boarded room called the paint room. A back door opened into a yard called Vine Court. Next door, behind a shared wall, was a coach-builder's forge.
 
@@ -106,7 +106,7 @@ Wainwright did not blink. It was not this Frieake, he said, but another man of t
 
 Analysis. Who wrote that letter? At the trial, a handwriting expert set it beside letters by Henry's younger brother, Thomas, and swore they were by the same hand, letter by letter. Thomas's counsel objected that this was only opinion. The judge later called the whole Frieake episode mysterious. It was never fully solved.
 
-**21** [ON SCREEN: Card (ours): '27 November 1874 · 84 Whitechapel Road destroyed by fire · insurance claim £3,000 · disputed'. Then a ledger card (ours): '£5 a month · for the keep of the children · paid to Miss Wilmore' fading to '5s… 3s…'. Then the 215 diagram again, the paint room glowing faintly]
+**21** [ON SCREEN: whitechapel_road engraving, slow pan. Card (ours): '27 November 1874 · 84 Whitechapel Road destroyed by fire · insurance claim £3,000 · disputed'. Then a ledger card (ours): '£5 a month · for the keep of the children · paid to Miss Wilmore' fading to '5s… 3s…'. Then the 215 diagram again, the paint room glowing faintly]
 
 Harriet's family let the matter rest. Wainwright paid Ellen to keep the two girls. In November his shop burned down, and the insurers disputed his claim. The secret held through the winter, the spring and the summer. But the warehouse at two hundred and fifteen, and the floor of its paint room, would not stay his for long.
 
@@ -130,7 +130,7 @@ On the tenth of September eighteen seventy-five, an ironmonger sold Thomas Wainw
 
 ## Chapter: Mind those parcels
 
-**26** [ON SCREEN: Name card (ours): 'Alfred Philip Stokes · brushmaker · worked for the Wainwrights 17–18 years · now a fellow manager at Mr Martin's'. Quote cards (OB): '"Will you carry a parcel for me, Stokes?"' · '"Yes sir, with the greatest of pleasure"']
+**26** [ON SCREEN: london_crowd film (captioned 'illustrative'), then Name card (ours), no portrait: 'Alfred Philip Stokes · brushmaker · worked for the Wainwrights 17–18 years · now a fellow manager at Mr Martin's'. Quote cards (OB): '"Will you carry a parcel for me, Stokes?"' · '"Yes sir, with the greatest of pleasure"']
 
 Late on Saturday afternoon, at Mr Martin's, Wainwright turned to Alfred Stokes. Stokes had made brushes for the Wainwright family for seventeen years, and now worked alongside Henry as a fellow manager. Will you carry a parcel for me, Stokes? Yes, sir, Stokes said, with the greatest of pleasure. They walked to the warehouse and let themselves in from Vine Court.
 
@@ -150,7 +150,7 @@ At Whitechapel Church, Wainwright put his parcel down beside the other. Mind tho
 
 Later accounts say Stokes claimed a voice had told him three times to open that parcel, and then to follow that cab. In the witness box he said only that he felt he must. Either way, he did not go back to work. As the cab pulled away, Alfred Stokes started to run.
 
-**31** [ON SCREEN: pavilion_theatre engraving (if found). Name card (ours): 'Alice Day · aged 20 · ballet dancer, Pavilion Theatre'. Quote card (OB, Alice Day): '"Don't speak to me, I am thinking"']
+**31** [ON SCREEN: whitechapel_road2 engraving, slow pan; carriage film (captioned 'illustrative'). Name card (ours): 'Alice Day · aged 20 · ballet dancer, Pavilion Theatre'. Quote card (OB, Alice Day): '"Don't speak to me, I am thinking"']
 
 The cab stopped in the Commercial Road. Wainwright got out and came back with a young woman he knew from the Pavilion Theatre, a ballet dancer named Alice Day, aged twenty. He offered her a ride to London Bridge. In the cab, smoking a cigar, he handed her a newspaper. Don't speak to me, he said. I am thinking.
 
@@ -162,7 +162,7 @@ Stokes ran behind it into the City. Near Leadenhall Street, exhausted, he called
 
 In the Borough, the cab drew up. Stokes found two more constables, Henry Turner and Arthur Cox. Turner said Stokes was very much exhausted, hat in hand, his face running with sweat. For God's sake, Stokes told them, run after the man with the high hat with the parcels in his hand. There is something wrong. This time, the police listened.
 
-**34** [ON SCREEN: hen_and_chickens engraving, or our drawn front after the Old Bailey model: a shuttered shop with a small wicket door and a padlock. Card (ours): 'the Hen and Chickens · Thomas Wainwright's ironmonger's · failed, sold up June 1875 · empty'. Map card: 'Whitechapel Church → the Borough · about 2 miles (ours)']
+**34** [ON SCREEN: southwark_panorama (detail, the Borough by London Bridge), then our drawn front of the Hen and Chickens (ours, after the Old Bailey model): a shuttered shop with a small wicket door and a padlock. Card (ours): 'the Hen and Chickens · Thomas Wainwright's ironmonger's · failed, sold up June 1875 · empty'. Map card: 'Whitechapel Church → the Borough · about 2 miles (ours)']
 
 Wainwright had carried one parcel into an empty shop called the Hen and Chickens. It had been his brother Thomas's ironmonger's, sold up by his creditors that summer, and Thomas had got hold of the key. Stokes had run about two miles. Wainwright came back for the second parcel, and Turner was waiting.
 
@@ -184,11 +184,11 @@ Wainwright had been caught carrying a body through London. But a body is not a n
 
 That night and the next morning, Inspector Matthew Fox went to the warehouse with Stokes. In the paint room he found loose boards and cut joists, and beneath them an empty grave, five feet long, two feet wide and two feet deep, its earth very largely mixed with chloride of lime. In the earth he found human hair of a light colour.
 
-**39** [ON SCREEN: Name cards (ours): 'Frederick George Larkin · surgeon, Trinity Square, Southwark' · 'Thomas Bond · assistant surgeon, Westminster Hospital · lecturer on forensic medicine'. Card (ours): 'about 5 feet · slender · small hands and feet · aged 20–25 (wisdom teeth: one still being cut)']
+**39** [ON SCREEN: trial_medical (1875 court sketch). Name cards (ours): 'Frederick George Larkin · surgeon, Trinity Square, Southwark' · 'Thomas Bond · assistant surgeon, Westminster Hospital · lecturer on forensic medicine'. Card (ours): 'about 5 feet · slender · small hands and feet · aged 20–25 (wisdom teeth: one still being cut)']
 
 Two surgeons examined the remains: Frederick Larkin and Thomas Bond of Westminster Hospital, who lectured on forensic medicine. They found a slender woman of about five feet, with small hands and feet. One wisdom tooth was still coming through, which put her between twenty and twenty-five. Harriet Lane was about five feet tall, with small hands. So far, it fitted. But so would many women.
 
-**40** [ON SCREEN: Card (ours): 'Southwark Police Court · 21 September 1875 · John Lane cross-examined'. Quote card (OB, John Lane): '"the scar on the leg, that I was certain of"' · '"I was given to understand it was done by a poker"']
+**40** [ON SCREEN: trial_witnesses (1875 court sketch). Card (ours): 'Southwark Police Court · 21 September 1875 · John Lane cross-examined'. Quote card (OB, John Lane): '"the scar on the leg, that I was certain of"' · '"I was given to understand it was done by a poker"']
 
 Then came a gift to the Crown. According to the published trial, Wainwright's own counsel pressed Harriet's father at the police court on how he could possibly recognise her. John Lane remembered something. When Harriet was a girl of seven or eight, a hot poker had burned her leg. It had left a scar. He thought it was the right leg.
 
@@ -212,21 +212,21 @@ Analysis. Was that enough? The defence called two doctors. One found what he sai
 
 There was one more thing that matters to this story, and the jury never heard it. As she left Sidney Square, Harriet told Ellen where she was going. The judge ruled it out, as only a statement of intention, which might or might not have been carried out. The Crown had to build her last journey from everything else.
 
-**46** [ON SCREEN: Card (ours): 'Thomas George Wainwright · aged 30 · arrested 1 October 1875 · charged as accessory'. Quote card (OB, Sergeant Forster): '"I bought a spade and wood-chopper, on Friday the 10th September for my brother"'. Witness card (OB, Jemima Foster's household): the visitor announced as "Mr. Frieake" · "a moustache and a clean shaven face"]
+**46** [ON SCREEN: Name card (ours), no portrait: 'Thomas George Wainwright · aged 30 · arrested 1 October 1875 · charged as accessory'. Quote card (OB, Sergeant Forster): '"I bought a spade and wood-chopper, on Friday the 10th September for my brother"'. Witness card (OB, Jemima Foster's household): the visitor announced as "Mr. Frieake" · "a moustache and a clean shaven face"]
 
 And Thomas? He was arrested on the first of October. He admitted buying the spade and the axe for his brother, for a house in the country, he said. A visitor at Sidney Square said the man announced there as Mr Frieake was Thomas, to the best of her knowledge. Had Thomas known, all along, what he was helping to hide?
 
 ## Chapter: The Old Bailey and Newgate
 
-**47** [ON SCREEN: wainwright_trial (Wellcome engraving, 1875: scenes from the trial), slow pans across the panels; then cockburn_portrait (NBT plate). Card (ours): 'Central Criminal Court · 22 November – 1 December 1875 · 9 days · Lord Chief Justice Sir Alexander Cockburn · for the Crown: Sir John Holker, Attorney-General'. Quote card (NBT, summing-up): Thomas could be guilty only if "he knew of the murder"]
+**47** [ON SCREEN: wainwright_trial (1875 pen-and-ink court sketches), slow pans; details trial_counsel, trial_dock_police, trial_spectators. Name card (ours), no portrait: 'Lord Chief Justice Sir Alexander Cockburn'. Card (ours): 'Central Criminal Court · 22 November – 1 December 1875 · 9 days · Lord Chief Justice Sir Alexander Cockburn · for the Crown: Sir John Holker, Attorney-General'. Quote card (NBT, summing-up): Thomas could be guilty only if "he knew of the murder"]
 
 The trial opened at the Old Bailey on the twenty-second of November eighteen seventy-five, before the Lord Chief Justice, Sir Alexander Cockburn. It ran for nine days. In his summing-up, Cockburn told the jury that the Frieake scheme could not make Thomas an accessory before the murder. They could convict him of helping afterwards only if they were sure he knew of the murder.
 
-**48** [ON SCREEN: Clock card (ours): 'jury out 3.45 pm · back 4.38 pm · Wed 1 December 1875'. Quote cards (NBT): '"We do all say he is guilty."' · '"Not guilty before, but guilty after."']
+**48** [ON SCREEN: trial_waiting_verdict (1875 court sketch). Clock card (ours): 'jury out 3.45 pm · back 4.38 pm · Wed 1 December 1875'. Quote cards (NBT): '"We do all say he is guilty."' · '"Not guilty before, but guilty after."']
 
 The jury went out at a quarter to four on the first of December, and came back fifty-three minutes later. Henry Wainwright, guilty of wilful murder. Thomas Wainwright, not guilty as an accessory before the fact, but guilty after.
 
-**49** [ON SCREEN: nbt_wainwright_seated (NBT plate), slow push-in. Document animation (ours), typed from NBT: '"standing as I do now upon the brink of eternity and in the presence of the God before whom I shall shortly appear, that I swear that I am not the murderer of the remains found in my possession"'. Red highlight on 'I swear that I am not the murderer']
+**49** [ON SCREEN: nbt_wainwright_seated_crop (NBT plate), slow push-in. Document animation (ours), typed from NBT: '"standing as I do now upon the brink of eternity and in the presence of the God before whom I shall shortly appear, that I swear that I am not the murderer of the remains found in my possession"'. Red highlight on 'I swear that I am not the murderer']
 
 Asked if he had anything to say, Henry Wainwright said: standing as I do now upon the brink of eternity, and in the presence of the God before whom I shall shortly appear, I swear that I am not the murderer of the remains found in my possession.
 
@@ -248,7 +248,7 @@ Henry Wainwright was hanged inside Newgate on the twenty-first of December eight
 
 What undid him? The plan had worked for a year: the letters, the telegram, a family that had stopped asking. It failed on a chemical that kept what it was meant to destroy, and on a man who was told not to look and looked anyway. After sentence, the Lord Chief Justice ordered that Alfred Stokes be paid thirty pounds for his perseverance in following that cab.
 
-**54** [ON SCREEN: Card (ours): 'identification without a face'. Icons (ours) build one by one: 'scar · father's memory' · 'tooth · friend's description' · 'hair · microscope' · 'height · age · hands' · 'buttons · boots · hair pad'. Then Thomas Bond name card again, caption 'later a leading police surgeon in London']
+**54** [ON SCREEN: Card (ours): 'identification without a face'. Icons (ours) build one by one: 'scar · father's memory' · 'tooth · friend's description' · 'hair · microscope' · 'height · age · hands' · 'buttons · boots · hair pad'. Then trial_books (1875 court sketch), Thomas Bond name card again, caption 'later a leading police surgeon in London']
 
 And the case left a lesson for the courts. A body with no face, a year in the ground, was given back its name not by one proof but by many small ones: a father's memory, a friend's description, a surgeon who scraped away the grease of a year to find a burn from childhood. Thomas Bond would later become one of London's best-known police surgeons.
 

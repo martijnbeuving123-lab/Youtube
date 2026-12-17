@@ -2,7 +2,6 @@
 
 - **carriage**: King Edward's funeral, 1910 [2] (1910), film, 72-84 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/mp76000025/
 - **crowd**: President McKinley's funeral, 1901. [No. 1] (1901), film, 100-112 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/mp76000323/
-- **harbour**: S.S. "Coptic" in the harbor (1897), film, 1-13 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00694292/
 - **horse_cab**: Single harness horses (1897), film, 21-33 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/2016600201/
 - **london_crowd**: King Edward's funeral, 1910 [2] (1910), film, 15-27 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/mp76000025/
 - **nbt_215_whitechapel**: No. 215 Whitechapel Road (where Henry Wainwright carried on business as a brushmaker) — Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 61. Internet Archive. Public domain (published 1920). https://archive.org/details/trialofwainwrigh00wainiala

@@ -6,22 +6,22 @@
  },
  {
   "id": "02",
-  "screen": "nbt_wainwright_oval (NBT engraving), slow push-in. Name card (ours): 'Harriet Louisa Lane · last seen 11 September 1874'. Number card (ours) builds: '11 Sept 1874' → '11 Sept 1875' · '1 year to the day'",
+  "screen": "nbt_wainwright_oval_crop (NBT engraving), slow push-in. Name card (ours): 'Harriet Louisa Lane · last seen 11 September 1874'. Number card (ours) builds: '11 Sept 1874' → '11 Sept 1875' · '1 year to the day'",
   "text": "The man fetching a cab was Henry Wainwright, a Whitechapel brushmaker. The parcels held Harriet Lane, the mother of two of his children, missing exactly one year to the day. He had buried her in a chemical meant to destroy her. It did the opposite."
  },
  {
   "id": "03",
-  "screen": "Quick cuts (ours): horse_cab (period film, 1897, captioned 'illustrative'); a folded letter card 'Charing Cross Hotel · E. Frieake'; a small glass bottle on a court table, drawn (ours); cockburn_portrait. Title card: 'This is Precinct Archive.'",
+  "screen": "Quick cuts (ours): carriage (London street film, 1910, captioned 'illustrative'); a folded letter card 'Charing Cross Hotel · E. Frieake'; a small glass bottle on a court table, drawn (ours); trial_waiting_verdict (1875 court sketch). Title card: 'This is Precinct Archive.'",
   "text": "What undid him was a workman who ran after a cab across London Bridge, and a body that, after a year in the ground, could still be made to say who she was. This is Precinct Archive."
  },
  {
   "id": "04",
-  "screen": "whitechapel_road (Wellcome engraving, the Whitechapel Road by the London Hospital), then nbt_plan (NBT plate), slow pan; map (ours) marks '84 Whitechapel Road · shop' and, across the road, '215 · warehouse', with the Pavilion Theatre next to no. 84. Then nbt_wainwright_oval, crop on the face. Name card (ours): 'Henry Wainwright · brushmaker · aged 37 at his trial · wife and four children, Tredegar Square, Bow'",
+  "screen": "whitechapel_road (Wellcome engraving, the Whitechapel Road by the London Hospital), then nbt_plan (NBT plate), slow pan; map (ours) marks '84 Whitechapel Road · shop' and, across the road, '215 · warehouse', with the Pavilion Theatre next to no. 84. Then nbt_wainwright_oval_crop, crop on the face. Name card (ours): 'Henry Wainwright · brushmaker · aged 37 at his trial · wife and four children, Tredegar Square, Bow'",
   "text": "In eighteen seventy-four, Henry Wainwright was one of the best-liked men on the Whitechapel Road. He ran the family brush business from a shop at number eighty-four, beside the Pavilion Theatre, and a long warehouse across the road at number two hundred and fifteen. He gave readings and recited poetry at suppers, and lived with his wife and four children in a smart square in Boh."
  },
  {
   "id": "05",
-  "screen": "harriet_lane engraving only if genuine; otherwise a name card (ours): 'Harriet Louisa Lane · youngest of nine daughters · trained as a milliner and dressmaker · about 23 in 1874'. Card (ours): newspaper notice, typed: '…Percy King, Esq., of Chelsea, to Harriet, ninth daughter of John Lane…' (Feb 1872, as quoted in NBT)",
+  "screen": "Name card (ours), no portrait: 'Harriet Louisa Lane · youngest of nine daughters · trained as a milliner and dressmaker · about 23 in 1874'. Card (ours): newspaper notice, typed: '…Percy King, Esq., of Chelsea, to Harriet, ninth daughter of John Lane…' (Feb 1872, as quoted in NBT)",
   "text": "He also had a second life. In eighteen seventy-one he met Harriet Louisa Lane, a young milliner, the youngest of nine daughters of a gas manager at the Royal Gunpowder Mills, north of London. In February eighteen seventy-two, a notice in a local paper announced her marriage to a Mr Percy King. Percy King was Henry Wainwright."
  },
  {
@@ -36,7 +36,7 @@
  },
  {
   "id": "08",
-  "screen": "Exterior engraving of a Mile End terrace (period, captioned 'illustrative'). Card (ours): '3 Sidney Square · landlady Mrs Jemima Foster · notice to leave: Wed 9 Sept, extended to Fri 11 Sept 1874'. Quote card from the Attorney-General's opening (NBT): '\"after that the poor woman was never seen\"'",
+  "screen": "wentworth_st (Whitechapel street engraving, captioned 'illustrative'). Card (ours): '3 Sidney Square · landlady Mrs Jemima Foster · notice to leave: Wed 9 Sept, extended to Fri 11 Sept 1874'. Quote card from the Attorney-General's opening (NBT): '\"after that the poor woman was never seen\"'",
   "text": "Harriet was living in lodgings in Sidney Square, off the Mile End Road, with the children and her friend Ellen. After a late night that ended in a disturbance at the door, the landlady gave her notice. It was agreed that Ellen would take the girls to new rooms in Stratford, and that Harriet would go somewhere Mr King had found for her."
  },
  {
@@ -51,7 +51,7 @@
  },
  {
   "id": "11",
-  "screen": "nbt_215_whitechapel (NBT plate), slow push-in along the frontage. Diagram (ours) from the deputy surveyor's model: a long, narrow warehouse, about 40 yards deep, a raised 'paint room' at the far end with a wooden floor, a back door to 'Vine Court', and next door 'Wiseman's, coach-builders'. Caption: '215 Whitechapel Road (ours, after the Old Bailey model)'",
+  "screen": "nbt_215_whitechapel_crop (NBT plate), slow push-in along the frontage. Diagram (ours) from the deputy surveyor's model: a long, narrow warehouse, about 40 yards deep, a raised 'paint room' at the far end with a wooden floor, a back door to 'Vine Court', and next door 'Wiseman's, coach-builders'. Caption: '215 Whitechapel Road (ours, after the Old Bailey model)'",
   "text": "Across the road from the shop stood number two hundred and fifteen: a long, narrow warehouse, its far end raised one step into a boarded room called the paint room. A back door opened into a yard called Vine Court. Next door, behind a shared wall, was a coach-builder's forge."
  },
  {
@@ -101,7 +101,7 @@
  },
  {
   "id": "21",
-  "screen": "Card (ours): '27 November 1874 · 84 Whitechapel Road destroyed by fire · insurance claim £3,000 · disputed'. Then a ledger card (ours): '£5 a month · for the keep of the children · paid to Miss Wilmore' fading to '5s… 3s…'. Then the 215 diagram again, the paint room glowing faintly",
+  "screen": "whitechapel_road engraving, slow pan. Card (ours): '27 November 1874 · 84 Whitechapel Road destroyed by fire · insurance claim £3,000 · disputed'. Then a ledger card (ours): '£5 a month · for the keep of the children · paid to Miss Wilmore' fading to '5s… 3s…'. Then the 215 diagram again, the paint room glowing faintly",
   "text": "Harriet's family let the matter rest. Wainwright paid Ellen to keep the two girls. In November his shop burned down, and the insurers disputed his claim. The secret held through the winter, the spring and the summer. But the warehouse at two hundred and fifteen, and the floor of its paint room, would not stay his for long."
  },
  {
@@ -126,7 +126,7 @@
  },
  {
   "id": "26",
-  "screen": "Name card (ours): 'Alfred Philip Stokes · brushmaker · worked for the Wainwrights 17–18 years · now a fellow manager at Mr Martin's'. Quote cards (OB): '\"Will you carry a parcel for me, Stokes?\"' · '\"Yes sir, with the greatest of pleasure\"'",
+  "screen": "london_crowd film (captioned 'illustrative'), then Name card (ours), no portrait: 'Alfred Philip Stokes · brushmaker · worked for the Wainwrights 17–18 years · now a fellow manager at Mr Martin's'. Quote cards (OB): '\"Will you carry a parcel for me, Stokes?\"' · '\"Yes sir, with the greatest of pleasure\"'",
   "text": "Late on Saturday afternoon, at Mr Martin's, Wainwright turned to Alfred Stokes. Stokes had made brushes for the Wainwright family for seventeen years, and now worked alongside Henry as a fellow manager. Will you carry a parcel for me, Stokes? Yes, sir, Stokes said, with the greatest of pleasure. They walked to the warehouse and let themselves in from Vine Court."
  },
  {
@@ -151,7 +151,7 @@
  },
  {
   "id": "31",
-  "screen": "pavilion_theatre engraving (if found). Name card (ours): 'Alice Day · aged 20 · ballet dancer, Pavilion Theatre'. Quote card (OB, Alice Day): '\"Don't speak to me, I am thinking\"'",
+  "screen": "whitechapel_road2 engraving, slow pan; carriage film (captioned 'illustrative'). Name card (ours): 'Alice Day · aged 20 · ballet dancer, Pavilion Theatre'. Quote card (OB, Alice Day): '\"Don't speak to me, I am thinking\"'",
   "text": "The cab stopped in the Commercial Road. Wainwright got out and came back with a young woman he knew from the Pavilion Theatre, a ballet dancer named Alice Day, aged twenty. He offered her a ride to London Bridge. In the cab, smoking a cigar, he handed her a newspaper. Don't speak to me, he said. I am thinking."
  },
  {
@@ -166,7 +166,7 @@
  },
  {
   "id": "34",
-  "screen": "hen_and_chickens engraving, or our drawn front after the Old Bailey model: a shuttered shop with a small wicket door and a padlock. Card (ours): 'the Hen and Chickens · Thomas Wainwright's ironmonger's · failed, sold up June 1875 · empty'. Map card: 'Whitechapel Church → the Borough · about 2 miles (ours)'",
+  "screen": "southwark_panorama (detail, the Borough by London Bridge), then our drawn front of the Hen and Chickens (ours, after the Old Bailey model): a shuttered shop with a small wicket door and a padlock. Card (ours): 'the Hen and Chickens · Thomas Wainwright's ironmonger's · failed, sold up June 1875 · empty'. Map card: 'Whitechapel Church → the Borough · about 2 miles (ours)'",
   "text": "Wainwright had carried one parcel into an empty shop called the Hen and Chickens. It had been his brother Thomas's ironmonger's, sold up by his creditors that summer, and Thomas had got hold of the key. Stokes had run about two miles. Wainwright came back for the second parcel, and Turner was waiting."
  },
  {
@@ -191,12 +191,12 @@
  },
  {
   "id": "39",
-  "screen": "Name cards (ours): 'Frederick George Larkin · surgeon, Trinity Square, Southwark' · 'Thomas Bond · assistant surgeon, Westminster Hospital · lecturer on forensic medicine'. Card (ours): 'about 5 feet · slender · small hands and feet · aged 20–25 (wisdom teeth: one still being cut)'",
+  "screen": "trial_medical (1875 court sketch). Name cards (ours): 'Frederick George Larkin · surgeon, Trinity Square, Southwark' · 'Thomas Bond · assistant surgeon, Westminster Hospital · lecturer on forensic medicine'. Card (ours): 'about 5 feet · slender · small hands and feet · aged 20–25 (wisdom teeth: one still being cut)'",
   "text": "Two surgeons examined the remains: Frederick Larkin and Thomas Bond of Westminster Hospital, who lectured on forensic medicine. They found a slender woman of about five feet, with small hands and feet. One wisdom tooth was still coming through, which put her between twenty and twenty-five. Harriet Lane was about five feet tall, with small hands. So far, it fitted. But so would many women."
  },
  {
   "id": "40",
-  "screen": "Card (ours): 'Southwark Police Court · 21 September 1875 · John Lane cross-examined'. Quote card (OB, John Lane): '\"the scar on the leg, that I was certain of\"' · '\"I was given to understand it was done by a poker\"'",
+  "screen": "trial_witnesses (1875 court sketch). Card (ours): 'Southwark Police Court · 21 September 1875 · John Lane cross-examined'. Quote card (OB, John Lane): '\"the scar on the leg, that I was certain of\"' · '\"I was given to understand it was done by a poker\"'",
   "text": "Then came a gift to the Crown. According to the published trial, Wainwright's own counsel pressed Harriet's father at the police court on how he could possibly recognise her. John Lane remembered something. When Harriet was a girl of seven or eight, a hot poker had burned her leg. It had left a scar. He thought it was the right leg."
  },
  {
@@ -226,22 +226,22 @@
  },
  {
   "id": "46",
-  "screen": "Card (ours): 'Thomas George Wainwright · aged 30 · arrested 1 October 1875 · charged as accessory'. Quote card (OB, Sergeant Forster): '\"I bought a spade and wood-chopper, on Friday the 10th September for my brother\"'. Witness card (OB, Jemima Foster's household): the visitor announced as \"Mr. Frieake\" · \"a moustache and a clean shaven face\"",
+  "screen": "Name card (ours), no portrait: 'Thomas George Wainwright · aged 30 · arrested 1 October 1875 · charged as accessory'. Quote card (OB, Sergeant Forster): '\"I bought a spade and wood-chopper, on Friday the 10th September for my brother\"'. Witness card (OB, Jemima Foster's household): the visitor announced as \"Mr. Frieake\" · \"a moustache and a clean shaven face\"",
   "text": "And Thomas? He was arrested on the first of October. He admitted buying the spade and the axe for his brother, for a house in the country, he said. A visitor at Sidney Square said the man announced there as Mr Freek was Thomas, to the best of her knowledge. Had Thomas known, all along, what he was helping to hide?"
  },
  {
   "id": "47",
-  "screen": "wainwright_trial (Wellcome engraving, 1875: scenes from the trial), slow pans across the panels; then cockburn_portrait (NBT plate). Card (ours): 'Central Criminal Court · 22 November – 1 December 1875 · 9 days · Lord Chief Justice Sir Alexander Cockburn · for the Crown: Sir John Holker, Attorney-General'. Quote card (NBT, summing-up): Thomas could be guilty only if \"he knew of the murder\"",
+  "screen": "wainwright_trial (1875 pen-and-ink court sketches), slow pans; details trial_counsel, trial_dock_police, trial_spectators. Name card (ours), no portrait: 'Lord Chief Justice Sir Alexander Cockburn'. Card (ours): 'Central Criminal Court · 22 November – 1 December 1875 · 9 days · Lord Chief Justice Sir Alexander Cockburn · for the Crown: Sir John Holker, Attorney-General'. Quote card (NBT, summing-up): Thomas could be guilty only if \"he knew of the murder\"",
   "text": "The trial opened at the Old Bailey on the twenty-second of November eighteen seventy-five, before the Lord Chief Justice, Sir Alexander Coburn. It ran for nine days. In his summing-up, Coburn told the jury that the Freek scheme could not make Thomas an accessory before the murder. They could convict him of helping afterwards only if they were sure he knew of the murder."
  },
  {
   "id": "48",
-  "screen": "Clock card (ours): 'jury out 3.45 pm · back 4.38 pm · Wed 1 December 1875'. Quote cards (NBT): '\"We do all say he is guilty.\"' · '\"Not guilty before, but guilty after.\"'",
+  "screen": "trial_waiting_verdict (1875 court sketch). Clock card (ours): 'jury out 3.45 pm · back 4.38 pm · Wed 1 December 1875'. Quote cards (NBT): '\"We do all say he is guilty.\"' · '\"Not guilty before, but guilty after.\"'",
   "text": "The jury went out at a quarter to four on the first of December, and came back fifty-three minutes later. Henry Wainwright, guilty of wilful murder. Thomas Wainwright, not guilty as an accessory before the fact, but guilty after."
  },
  {
   "id": "49",
-  "screen": "nbt_wainwright_seated (NBT plate), slow push-in. Document animation (ours), typed from NBT: '\"standing as I do now upon the brink of eternity and in the presence of the God before whom I shall shortly appear, that I swear that I am not the murderer of the remains found in my possession\"'. Red highlight on 'I swear that I am not the murderer'",
+  "screen": "nbt_wainwright_seated_crop (NBT plate), slow push-in. Document animation (ours), typed from NBT: '\"standing as I do now upon the brink of eternity and in the presence of the God before whom I shall shortly appear, that I swear that I am not the murderer of the remains found in my possession\"'. Red highlight on 'I swear that I am not the murderer'",
   "text": "Asked if he had anything to say, Henry Wainwright said: standing as I do now upon the brink of eternity, and in the presence of the God before whom I shall shortly appear, I swear that I am not the murderer of the remains found in my possession."
  },
  {
@@ -266,7 +266,7 @@
  },
  {
   "id": "54",
-  "screen": "Card (ours): 'identification without a face'. Icons (ours) build one by one: 'scar · father's memory' · 'tooth · friend's description' · 'hair · microscope' · 'height · age · hands' · 'buttons · boots · hair pad'. Then Thomas Bond name card again, caption 'later a leading police surgeon in London'",
+  "screen": "Card (ours): 'identification without a face'. Icons (ours) build one by one: 'scar · father's memory' · 'tooth · friend's description' · 'hair · microscope' · 'height · age · hands' · 'buttons · boots · hair pad'. Then trial_books (1875 court sketch), Thomas Bond name card again, caption 'later a leading police surgeon in London'",
   "text": "And the case left a lesson for the courts. A body with no face, a year in the ground, was given back its name not by one proof but by many small ones: a father's memory, a friend's description, a surgeon who scraped away the grease of a year to find a burn from childhood. Thomas Bond would later become one of London's best-known police surgeons."
  },
  {
