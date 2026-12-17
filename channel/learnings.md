@@ -213,7 +213,20 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   Counter-evidence: Thompson "The Jury Took 2 Hours. She Said 4 Words." 7–9 at 17:00; Armstrong "1/33 of a Grain…" 22. n=4 number hooks: 634 / 76 / 22 / 9
   (median 49) vs the 12:00–17:00 median of ~20. Provisional. Test E4 today: the tally hook again at 17:00.
 
+- **E1 judged (2026-12-17) — slot is NOT the lever; the hook is.** Burke & Hare Shorts (public 16 Dec; vidIQ user_videos 17 Dec ~09:00Z):
+  09:00 weakest hook (statement, 41) XEtPSdtxIrs **45** @25 h / 12:00 best hook (question, 52) X29Npvv0AUk **378** @22 h / 17:00 tally statement
+  Qnn1bNKjecc **125** @17 h. Maybrick final (≈48 h): 09:00 statement 15 / 12:00 why-question 29 / 17:00 tally question **92**. Mahon (16 Dec): 09:00 number 636 /
+  12:00 quote 180 / 17:00 54. Over the three E1 days 09:00 won once (Mahon, with a number hook). **R1 → Disproven.** What the three winners share: a
+  number/tally in the first words (636, 92) or the day's highest hookscore (378). H14 (number/tally hook) now 2 of 3 days; the B&H winner was a
+  "how do you prove it" question. n=3 days: provisional.
+- Long videos 17 Dec (vidIQ user_videos, n=16): 0–6 views each, median 0–1 (Palmer AOPbOCmacOw 0 @15 h, Burke & Hare f8tnjP-Z7bM 2 @39 h, Maybrick
+  xwIwk5mDpEo 0 @63 h, Mahon 1, Road Hill 6, Webster 4). v2 (moving pictures) has not changed long-video discovery yet: still nothing to compare at
+  24h/48h/7d. Shorts → long (E3): B&H Shorts 548 views in 24 h → B&H long +2 views; Maybrick Shorts 136 → long 0. E3 shows no lift so far (H11 holds).
+- Owner rewrote the Palmer long title again ("9 Grains of Poison… So Why Was There NONE in His Body?"): the case name was removed, so **E2 (Palmer) is void**;
+  E2 now has Maybrick (name removed too: void) and Burke & Hare (name kept at the end). E2 cannot be judged while live titles are rewritten (H10).
+
 ## Disproven
+- **R1 (09:00 Short wins regardless of hook)** — disproven 17 Dec by E1: 09:00 won 1 of 3 days (Mahon 636 with a number hook); Maybrick 17:00 tally 92 and Burke & Hare 12:00 best-hook 378 beat their 09:00 Shorts (15, 45).
 - *(none yet)*
 
 ## Experiments
@@ -281,6 +294,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-14 (judged 16 Dec, 17–26 h; final 17 Dec) | Maybrick Shorts ×3 | E1 day 2 | slot > hook | 48 h | interim **09:00 15 / 12:00 21 / 17:00 tally 76**: neither slot nor hookscore; the number hook won (H14). |
 | 2026-12-16 | Palmer (long) | **E2 case name first** (3 of 3): "William Palmer: 9 Grains of Strychnine… and None in the Body" (title.py 98) | the searched name first earns search views | search + total views at 7 d vs median (0) | pending (23 Dec; void if rewritten) |
 | 2026-12-16 | Palmer Shorts ×3 | **E4 number/tally hook at 17:00** ("2 OF 4 LEFT NO TRACE"), question at 09:00, verbatim quote at 12:00; E3 end card | a tally hook beats question and quote whatever the slot (H14) | views at 48 h (19 Dec) | pending |
+| 2026-12-13/16 (judged 17 Dec) | E1 slot vs hook, 3 days | best hook away from 09:00 | slot > hook | 48 h (B&H at 17–25 h) | **Hook wins, not slot**: Mahon 636/180/54 (09:00 number), Maybrick 15/29/**92** (17:00 tally), B&H 45/**378**/125 (12:00 best hook). R1 disproven. |
+| 2026-12-17 | Wainwright (long) | **E5 eyewitness cold open**: the first 8 s are told through an ordinary witness's eyes (Stokes alone with the parcels) instead of the killer, the police or a number | an ordinary person's discovery holds viewers longer in the first minute | AVD / % viewed at 7 d vs the v2 median (vidIQ by video) | pending (24 Dec) |
+| 2026-12-17 | Wainwright Shorts ×3 | **E4 day 2, slot crossed**: the number/tally hook goes to **09:00** (16 Dec it was 17:00), question at 12:00, statement at 17:00; E3 end card | a number/tally hook wins whatever its slot (H14) | views at 48 h (20 Dec) | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
