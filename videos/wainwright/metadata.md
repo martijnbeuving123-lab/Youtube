@@ -31,6 +31,14 @@ Henry Wainwright, Whitechapel, 1874: a respected brushmaker with a second family
 This documentary reads the verbatim Old Bailey trial of November 1875: the chloride of lime that preserved instead of destroying, the forged letter and the Dover telegram, Alfred Stokes's run behind the cab across London Bridge, the policemen who laughed and the two who didn't, and how surgeons named a body a year in the ground from a childhood scar, a tooth and a lock of hair.
 
 CHAPTERS
+0:00 Cold open
+0:50 Mr and Mrs King
+3:22 The man called Frieake
+7:05 A year under the floor
+8:36 Mind those parcels
+12:52 A woman unknown
+16:13 The Old Bailey and Newgate
+18:17 The parcel that was opened
 
 SOURCES
 - Old Bailey Proceedings, trial of Henry Wainwright and Thomas George Wainwright, 22 November 1875 (t18751122-1): https://www.oldbaileyonline.org/record/t18751122-1
@@ -56,4 +64,15 @@ henry wainwright, whitechapel murder 1875, harriet lane, harriet louisa lane, wa
 Wainwright chose chloride of lime to make her vanish — it preserved her instead. And a workmate he trusted untied the one parcel he was told not to drop. Which mistake do you think really undid him?
 
 ## Full credit list (from credits.json, not uploaded)
-CREDITS
+- No. 215 Whitechapel Road (where Henry Wainwright carried on business as a brushmaker) — Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 61 (Public domain (published 1920)): https://archive.org/details/trialofwainwrigh00wainiala
+- Plan of Whitechapel Road — Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 79 (Public domain (published 1920)): https://archive.org/details/trialofwainwrigh00wainiala
+- Henry Wainwright (frontispiece portrait) — Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 25 (Public domain (published 1920)): https://archive.org/details/trialofwainwrigh00wainiala
+- Henry Wainwright, seated portrait — Trial of the Wainwrights, ed. H. B. Irving (Notable British Trials, 1920), leaf 207 (Public domain (published 1920)): https://archive.org/details/trialofwainwrigh00wainiala
+- Newgate Gaol in the City of London: a long building with arches at the entrance and many windows. Engraving. (August 1st. 1781), Wellcome Collection (Public domain): https://wellcomecollection.org/works/prh2cw2b/images?id=tzajxw9t
+- Court sitting trying prisoners in the Justice Hall of Old Bailey. Engraving with etching., Wellcome Collection (Public domain): https://wellcomecollection.org/works/tqcf4sw5/images?id=sbgracfj
+- Southwark and London Bridge: a panorama with key. Etching by N. Whittock after A. van den Wyngaerde, c. 1546. (1850), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rfhjahqd/images?id=gswppeev
+- London: the river Thames and the buildings of the City, looking northwards beside London Bridge. Coloured engraving, 1730, after J. Kip. (1730), Wellcome Collection (Public domain): https://wellcomecollection.org/works/y5zvbrzt/images?id=tzucbzcq
+- Scenes from the Wainwright trial at the Central Criminal Court in December 1875. Wood engraving, 1875. (1875), Wellcome Collection (Public domain): https://wellcomecollection.org/works/er7awau6/images?id=qzpgceej
+- Wentworth st, Whitechapel, Wellcome Collection (Public domain): https://wellcomecollection.org/works/hw56vnvj/images?id=k8jyhav9
+- The London Hospital, Whitechapel: seen from the northern side of the Whitechapel Road. Wood engraving, after an engraving of c.1753., Wellcome Collection (Public domain): https://wellcomecollection.org/works/akn5ay9u/images?id=auux9cjs
+- The London Hospital, Whitechapel: viewed from the north, across Whitechapel Road. Engraving by J.-B.-C. Chatelain and W.H. Toms, 1753, after W. Bellers, 1752, after B. Mainwaring, 1751. (1 May 1753), Wellcome Collection (Public domain): https://wellcomecollection.org/works/n9y8hhe4/images?id=cpjmxzzt
