@@ -1,0 +1,126 @@
+{
+ "video": "videos/wainwright/out/wainwright.mp4",
+ "captions": "deliveries/wainwright/captions.srt",
+ "end_label": "FULL CASE: HENRY WAINWRIGHT",
+ "start": 641.9,
+ "end": 685.0,
+ "hook": [
+  "HE SAW A HUMAN HAND.",
+  "SO WHY DID"
+ ],
+ "hook_red": [
+  "THE POLICE",
+  "LAUGH?"
+ ],
+ "end_card": [
+  "\u00a350 EACH",
+  "TO SAY",
+  "NOTHING."
+ ],
+ "end_at": 39.1,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6.5,
+   "src": "frame:645",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 6.5,
+   "t1": 13.0,
+   "src": "videos/wainwright/assets/img/thames_london_bridge.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.55,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 13.0,
+   "t1": 19.6,
+   "src": "frame:655",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 19.6,
+   "t1": 26.1,
+   "src": "frame:666",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 26.1,
+   "t1": 32.6,
+   "src": "videos/wainwright/assets/img/southwark_panorama.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 32.6,
+   "t1": 39.1,
+   "src": "frame:676",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  }
+ ],
+ "_note": "Short 2 (slot 12:00, 18 Dec). Beats 32-33. Hook form: question, hookscore ~43."
+}

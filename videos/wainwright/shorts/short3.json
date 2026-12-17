@@ -1,0 +1,129 @@
+{
+ "video": "videos/wainwright/out/wainwright.mp4",
+ "captions": "deliveries/wainwright/captions.srt",
+ "end_label": "FULL CASE: HENRY WAINWRIGHT",
+ "start": 819.0,
+ "end": 861.6,
+ "hook": [
+  "A YEAR IN THE GROUND.",
+  "NO FACE LEFT TO KNOW."
+ ],
+ "hook_red": [
+  "ONE CHILDHOOD BURN",
+  "NAMED HER."
+ ],
+ "end_card": [
+  "GUILTY.",
+  "1 DEC",
+  "1875."
+ ],
+ "end_at": 38.6,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6.4,
+   "src": "videos/wainwright/assets/img/trial_witnesses.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.45,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 6.4,
+   "t1": 12.9,
+   "src": "frame:825",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 12.9,
+   "t1": 19.3,
+   "src": "frame:835",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 19.3,
+   "t1": 25.7,
+   "src": "videos/wainwright/assets/img/trial_medical.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 25.7,
+   "t1": 32.2,
+   "src": "frame:846",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 32.2,
+   "t1": 38.6,
+   "src": "videos/wainwright/assets/img/nbt_wainwright_seated_crop.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "sepia": true
+  }
+ ],
+ "_note": "Short 3 (slot 17:00, 18 Dec). Beats 40-41. Hook form: statement, hookscore 39."
+}
