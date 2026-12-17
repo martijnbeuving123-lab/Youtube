@@ -583,10 +583,30 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Time 16 Dec (Amsterdam): 09:51 start → L1 ~10:00 → case ~10:05 → script agent 8 min with images in parallel → voiceover ~20 min → preview →
   full render 10:17–~11:15.
 
+- P68 (17 Dec): **everything published first time, no refusal** (long 70d5a67d → 0x99awLMO0A; Shorts 3aba0d13 / 57dafe01 / 4b73781a). The long YouTube
+  destination sat at "submitted / attempts 0" for ~15 min before it completed (1.77 GB); do not mistake that for a failure. Shorts were drafted with the
+  channel link rather than the long video's link so the drafts did not wait on it (no draft_update → no lost scheduledFor, P38/P59).
+- P69 (17 Dec): **Facebook via Composio worked first time**: FACEBOOK_CREATE_VIDEO_POST (published false + scheduled_publish_time) with the vidIQ videoUrl
+  of a 1.77 GB file was accepted at once (post 1193324776385581, visible in GET_SCHEDULED_POSTS); three FACEBOOK_PUBLISH_PAGE_REEL calls with video_state
+  SCHEDULED returned video_ids, but scheduled Reels do **not** appear in LIST_PAGE_REELS before they publish — verify them the next day.
+- P70 (17 Dec): LoC loc.gov answered 503 all morning; a background retry loop (90 s apart) fetched the clips on its third try. The cached film
+  (`~/.cache/footage/mp76000025.mp4`, London 1910) gave three clips cut locally with ffmpeg while the API was down. One clip (00694292 @1-13)
+  was only the LoC logo: always look at a frame of every clip (P63 again).
+- P71 (17 Dec): the NBT 1920 plates were found by mean page darkness on 100-px IIIF thumbnails (plates are far darker than text pages) plus the
+  book's "List of Illustrations" page; montage sorts files by name, so read leaf numbers from the file names, not the tile position (cost ~10 min).
+- P72 (17 Dec): the script agent wrote two AI "atmosphere" shots into ON SCREEN although the library cannot be downloaded (P65); make_edit.py
+  replaced them with real engravings. Brief the agent: no atmosphere clips until `channel/atmos/` has files.
+- Time 17 Dec (Amsterdam): 09:51 start → L1 + case ~10:05 → images/footage/thumbnail in parallel with the script agent (11 min) → voiceover
+  18.8 min → preview 5 min → full v2 render 10:15–11:59 (~104 min, slower than 14–16 Dec: 75 document animations) → long upload/schedule 12:15 →
+  Shorts built in 2 min, scheduled ~12:30 → Facebook 12:20–12:35.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 
 ## Proposals for the runbook (the weekly review decides)
+- (17 Dec) Step 8: add the Facebook steps (Composio) to `channel/daily-run.md`; scheduled Reels are invisible in LIST_PAGE_REELS until published (P69).
+- (17 Dec) Step 6: budget ~100 min for a v2 render with 70+ document animations; start by 10:15 (P57 again).
+- (17 Dec) Thumbnail rule conflict: the stored task prompt still says "poster style (thumbnail_poster.py)", the runbook v2 says thumbnail_case.py; runs follow v2 (since 14 Dec). Owner: align the task prompt.
 - (14 Dec) Add `channel/footage-ids.md` with proven LoC film ids per theme (ships, trains, streets, crowds) so a LoC search outage does not block the ≥3-footage rule (P55).
 - (14 Dec) Step 4: add Internet Archive IIIF (`iiif.archive.org`) as a first image source for any case with an NBT volume or a period book (P56; replaces the 3 Dec proposal P15).
 - (14 Dec) Step 6b: with R1 (09:00 wins), put the Short with the clearest link to the long video at 09:00 once E1 ends (15 Dec).
