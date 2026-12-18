@@ -613,10 +613,21 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   18.8 min → preview 5 min → full v2 render 10:15–11:59 (~104 min, slower than 14–16 Dec: 75 document animations) → long upload/schedule 12:15 →
   Shorts built in 2 min, scheduled ~12:30 → Facebook 12:20–12:35.
 
+- P73 (18 Dec): **the Telegraph "wanted" drawing — the video's subject — has no reusable public-domain copy reachable here** (Commons 429; Wellcome/LoC have none). The script agent wrote the opening as "This is the face the Daily Telegraph printed", which would have shown the 1881 court sketch as the Telegraph drawing. Rewritten before the voiceover ("printed a drawing of one man's face"; cards say "the drawing itself is not shown"). Lesson: before an artefact-first opening, confirm the artefact image exists; brief the agent with the exact image list.
+- P74 (18 Dec): short.py `frame:` card shots must point at a second where the long video shows a document card (check the beat's shot order); three of six card frames caught photos and had to be replaced; also cap the last shot's t1 at `end_at` or the end card never shows (P48 again).
+- P75 (18 Dec): the Facebook long-video post (1.76 GB via vidIQ URL) took ~5 min to appear in GET_SCHEDULED_POSTS; the three Reels showed at once. Wait and re-check before any retry.
+- P76 (18 Dec): first viewer comment (Burke & Hare): `vidiq_reply_to_comment` returned **verification_required (YouTube MFA)** — nothing posted. Owner must open the vidIQ link once and allow comment replies; until then 8b cannot reply.
+- Owner swapped the live thumbnails to AI-painted scenes with AI faces again (row of 7 checked 18 Dec); our rule stays real archive only.
+- Time 18 Dec (Amsterdam): 09:51 start → L1 + images/footage + script agent in parallel (agent 8 min) → voiceover ~20 min → preview 8 min → full v2 render 10:14–11:38 (~84 min) → long upload/schedule 11:45 → Facebook long 11:46 → Shorts built 11:44–11:50 (two rebuilds) → scheduled ~11:52 → Reels ~11:53.
+- vidIQ credits 18 Dec: L1 user_videos 5 + analytics 5; 8b comments 5; read-back 5 = 20. Balance 1,593 → 1,573. Composio: no cost reported.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
+- 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (18 Dec) Step 3: before an artefact-first or "this is the X" opening, the artefact image must be in assets (P73); add to the script-agent brief.
+- (18 Dec) Owner: allow comment replies for vidIQ once (YouTube MFA link, P76), or 8b cannot run.
 - (17 Dec) Step 8: add the Facebook steps (Composio) to `channel/daily-run.md`; scheduled Reels are invisible in LIST_PAGE_REELS until published (P69).
 - (17 Dec) Step 6: budget ~100 min for a v2 render with 70+ document animations; start by 10:15 (P57 again).
 - (17 Dec) Thumbnail rule conflict: the stored task prompt still says "poster style (thumbnail_poster.py)", the runbook v2 says thumbnail_case.py; runs follow v2 (since 14 Dec). Owner: align the task prompt.
