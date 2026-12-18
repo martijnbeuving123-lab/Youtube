@@ -30,6 +30,15 @@ Percy Lefroy Mapleton, the Brighton line, June 1881: a young man stepped off the
 This documentary follows the murder of Isaac Frederick Gold from the two o'clock train to Maidstone Assizes: the third first-class ticket, the telegram from Balcombe, the detective who lost his man at Wallington, the hundreds of false sightings, the wages telegram that really gave him away — and how his own barrister turned the famous printed face against the witnesses.
 
 CHAPTERS
+0:00 Cold open
+0:48 The two o'clock express
+4:08 Preston Park
+7:14 The man who walked away
+9:03 A face in the paper
+11:14 Smith Street
+13:01 Maidstone
+16:41 Lewes
+18:39 What caught him
 
 SOURCES
 - Montagu Williams QC (Lefroy's defence counsel), Leaves of a Life, vol. II (1890), chapters XVIII–XIX and appendix (defence speech): https://archive.org/details/cu31924021669571
@@ -55,4 +64,27 @@ percy lefroy mapleton, lefroy case, brighton railway murder, brighton line murde
 The famous printed face sent the country chasing hundreds of strangers — a telegram asking for his wages took the police to his door. Do you think the picture helped catch Lefroy, or only made the witnesses less reliable?
 
 ## Full credit list (from credits.json, not uploaded)
-CREDITS
+- Fishermen at Brighton, and women outside a bathing hut at Brighton. Lithograph after L. Parez. (1800-1899), Wellcome Collection (Public domain): https://wellcomecollection.org/works/zbf7x7zq/images?id=g3bjym3u
+- Scenes in the trial of Percy Lefroy Mapleton at Maidstone Assizes for murder of Isaac Gold on the London-Brighton railway. Wood engraving, 1881. ([1881]) (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/eaj5gnx9/images?id=xc85g5cp
+- A pair of police constables, wearing stovepipe hats, rushing to send a telegraphic report of a murder. Engraving., Wellcome Collection (Public domain): https://wellcomecollection.org/works/sss9reqj/images?id=cpw5zcc8
+- Scenes in the trial of Percy Lefroy Mapleton at Maidstone Assizes for murder of Isaac Gold on the London-Brighton railway. Wood engraving, 1881. ([1881]) (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/eaj5gnx9/images?id=xc85g5cp
+- A steam train travelling on the London and Croydon Railway towards London Bridge. Tinted lithograph by E. Duncan, 1838. (1st June 1838), Wellcome Collection (Public domain): https://wellcomecollection.org/works/pym4r5pq/images?id=xufdcjhb
+- Scenes in the trial of Percy Lefroy Mapleton at Maidstone Assizes for murder of Isaac Gold on the London-Brighton railway. Wood engraving, 1881. ([1881]) (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/eaj5gnx9/images?id=xc85g5cp
+- Great Western Railway: east end of the tunnel at Fox's Wood, Bristol. Tinted lithograph by J.C. Bourne, 1846. (1846), Wellcome Collection (Public domain): https://wellcomecollection.org/works/y7r2a5pr/images?id=seuhzsuj
+- Scenes in the trial of Percy Lefroy Mapleton at Maidstone Assizes for murder of Isaac Gold on the London-Brighton railway. Wood engraving, 1881. ([1881]) (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/eaj5gnx9/images?id=xc85g5cp
+- Scenes in the trial of Percy Lefroy Mapleton at Maidstone Assizes for murder of Isaac Gold on the London-Brighton railway. Wood engraving, 1881. ([1881]) (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/eaj5gnx9/images?id=xc85g5cp
+- Scenes in the trial of Percy Lefroy Mapleton at Maidstone Assizes for murder of Isaac Gold on the London-Brighton railway. Wood engraving, 1881. ([1881]) (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/eaj5gnx9/images?id=xc85g5cp
+- Scenes in the trial of Percy Lefroy Mapleton at Maidstone Assizes for murder of Isaac Gold on the London-Brighton railway. Wood engraving, 1881. ([1881]) (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/eaj5gnx9/images?id=xc85g5cp
+- Scenes in the trial of Percy Lefroy Mapleton at Maidstone Assizes for murder of Isaac Gold on the London-Brighton railway. Wood engraving, 1881. ([1881]), Wellcome Collection (Public domain): https://wellcomecollection.org/works/eaj5gnx9/images?id=xc85g5cp
+- Scenes in the trial of Percy Lefroy Mapleton at Maidstone Assizes for murder of Isaac Gold on the London-Brighton railway. Wood engraving, 1881. ([1881]) (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/eaj5gnx9/images?id=xc85g5cp
+- Scenes in the trial of Percy Lefroy Mapleton at Maidstone Assizes for murder of Isaac Gold on the London-Brighton railway. Wood engraving, 1881. ([1881]) (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/eaj5gnx9/images?id=xc85g5cp
+- Newgate Gaol in the City of London: a long building with arches at the entrance and many windows. Engraving. (August 1st. 1781), Wellcome Collection (Public domain): https://wellcomecollection.org/works/prh2cw2b/images?id=tzajxw9t
+- Two men are standing behind the counter of a pawnbroker's shop in London, examining some articles of clothing which have been brought in to pawn. Etching by George Cruikshank, 1836. (1836), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rejh8scb/images?id=es3umgsc
+- Scenes in the trial of Percy Lefroy Mapleton at Maidstone Assizes for murder of Isaac Gold on the London-Brighton railway. Wood engraving, 1881. ([1881]) (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/eaj5gnx9/images?id=xc85g5cp
+- Scenes in the trial of Percy Lefroy Mapleton at Maidstone Assizes for murder of Isaac Gold on the London-Brighton railway. Wood engraving, 1881. ([1881]) (detail), Wellcome Collection (Public domain): https://wellcomecollection.org/works/eaj5gnx9/images?id=xc85g5cp
+- A Pullman railway car: interior. Photograph, ca. 1880. (1880), Wellcome Collection (Public domain): https://wellcomecollection.org/works/s7zrpmzz/images?id=njr2vtwn
+- Southwark and London Bridge: a panorama with key. Etching by N. Whittock after A. van den Wyngaerde, c. 1546. (1850), Wellcome Collection (Public domain): https://wellcomecollection.org/works/rfhjahqd/images?id=gswppeev
+- Gloucester railway station: a number of porters helping passengers to change trains owing to the change of gauge. Wood engraving by W.J. Linton, 1846. ([1846]), Wellcome Collection (Public domain): https://wellcomecollection.org/works/qtrj8mht/images?id=ee5zmjvg
+- Summit Tunnel, Manchester and Leeds Railway: a locomotive emerging. Coloured lithograph by A.F. Tait after himself, 1845. ([1845]), Wellcome Collection (Public domain): https://wellcomecollection.org/works/jehctr5w/images?id=sfcpf78a
+- One steam train is pulling a long line of enclosed passenger carriages and the other is pulling open trucks with the passengers standing. Chromolithograph., Wellcome Collection (Public domain): https://wellcomecollection.org/works/rsg2y4nu/images?id=vwzrjmzh
+- Wentworth st, Whitechapel, Wellcome Collection (Public domain): https://wellcomecollection.org/works/hw56vnvj/images?id=k8jyhav9
