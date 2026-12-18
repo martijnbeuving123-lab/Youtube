@@ -173,5 +173,53 @@
   "license": "Public domain",
   "artist": "",
   "credit": "Wellcome Collection"
+ },
+ "tunnel": {
+  "title": "Going through the tunnel (1898), film, 18-30 s",
+  "page": "https://www.loc.gov/item/00694216/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "line": {
+  "title": "Going through the tunnel (1898), film, 32-44 s",
+  "page": "https://www.loc.gov/item/00694216/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "train_pass": {
+  "title": "Going through the tunnel (1898), film, 46-57 s",
+  "page": "https://www.loc.gov/item/00694216/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "train_arrive": {
+  "title": "Overland Express arriving at Helena, Mont (1897), film, 14-28 s",
+  "page": "https://www.loc.gov/item/00694263/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "london_crowd": {
+  "title": "King Edward's funeral, 1910 [2] (1910), film, 15-27 s",
+  "page": "https://www.loc.gov/item/mp76000025/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "london_carriage": {
+  "title": "King Edward's funeral, 1910 [2] (1910), film, 72-84 s",
+  "page": "https://www.loc.gov/item/mp76000025/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
  }
 }
