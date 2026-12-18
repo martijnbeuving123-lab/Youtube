@@ -1,0 +1,19 @@
+# Cold-open hook options — Percy Lefroy Mapleton, the Brighton line murder (scored 2026-12-18)
+
+Scorer: `python3 .claude/skills/yt-script/hookscore.py <file>` (one hook per line; verdict 0–100). As voice.md notes, ADDRESS stays low on purpose
+(the channel does not say "you"), so every option lands in the WEAK band; judge on SPECIFICITY, STAKES, CURIOSITY.
+Lead's brief for today: **E6, artefact-first cold open** — the first sentence puts the real artefact on screen and names it (the Daily Telegraph's printed likeness of the wanted man, 1 July 1881), then cuts back to Preston Park.
+
+| # | Hook (first 1–2 sentences) | Verdict | Notes |
+|---|---|---|---|
+| 1 | Britain hunted this printed face in 1881. But the police had already held the real man, a dead man's watch in his shoe. How? | **50** | **Used** (beats 01–03), artefact first: "This is the face the Daily Telegraph printed on the first of July, eighteen eighty-one, so that a whole country could hunt one man", then four days back to Preston Park (blood, the chain in the shoe, MW), "He was believed", the body near Balcombe Tunnel; the "How?" becomes "did it catch him, or did something far smaller give him away?" (SPEC 68, STAKES 62, CUR 76). |
+| 2 | This face was printed so a nation could hunt it. 4 days before, police held him bloodied at Preston Park. Why did they let him go? | 49 | Close second, same shape; "why did they let him go" is kept for beats 18 and 26 (the analysis of why he was believed and who let him go). |
+| 3 | This face filled a newspaper so Britain could hunt it. 4 days earlier, at Preston Park, police believed him. Why, and what really found him? | 46 | Two questions dilute it; "what really found him" is the video's payoff (37), kept for the close of beat 03. |
+| 4 | A bloodied man with a gold chain in his shoe was believed and sent home. 4 days later, this face was printed. But did it catch him? | 42 | Scene-first, artefact second: fails E6 (artefact must be the first sentence). Its question is the one used in beat 03. |
+| 5 | This drawing was the first wanted face in a British paper. Police had held the man, bloodied, and let him go. But what caught him? | 41 | Leads with the "first" claim (forensic-first framing, which the v2 rules put at the climax; and the claim is ⚠ contested). STAKES 22. |
+
+First round, for the record (all ≤32, BREVITY 10 — every line over 24 words): "This drawing of a 21-year-old murderer was the first wanted face a British newspaper ever printed…" (32); "The Daily Telegraph printed this face so that a nation could hunt it. But the police had already had the man himself…" (28); "On the 1st of July 1881, a London newspaper printed a drawing of a wanted man's face…" (27); "A young man with blood on his face and a gold chain in his shoe told police he had been attacked…" (25); "This face was printed in the Daily Telegraph on the 1st of July 1881, and the whole country went looking for it…" (24). Tightened into the round above.
+
+Checked against the last openings (wainwright/script.md "Opening" list + Wainwright's "Five minutes alone… Stokes"): no witness-alone scene, no number first, no negation first, no "how do you prove"; the date sits inside the artefact sentence, not as a date-time-place stamp.
+
+As used in beats.json: 01 "This is the face the Daily Telegraph printed on the first of July, eighteen eighty-one, so that a whole country could hunt one man. Four days earlier, the man himself stood on the platform at Preston Park, his face dark with blood, a gold watch chain hanging out of his shoe." 02 ends "He was believed. That afternoon, back up the line, a platelayer found the body of a sixty-four-year-old man near Bawlcum Tunnel." 03 ends "But did it catch him, or did something far smaller give him away? This is Precinct Archive." (beats 01–03 = 124 words, about 0:48).
