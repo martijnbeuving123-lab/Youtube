@@ -225,6 +225,17 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Owner rewrote the Palmer long title again ("9 Grains of Poison… So Why Was There NONE in His Body?"): the case name was removed, so **E2 (Palmer) is void**;
   E2 now has Maybrick (name removed too: void) and Burke & Hare (name kept at the end). E2 cannot be judged while live titles are rewritten (H10).
 
+- **18 Dec look-back (vidiq_user_videos 5 cr + vidIQ by video 12–18 Dec 5 cr).** Long videos (n=21): 0–6 views each, median 0 (Wainwright 0x99awLMO0A 0
+  @15 h, Palmer AOPbOCmacOw 0 @39 h, Burke & Hare f8tnjP-Z7bM 6 @63 h, Maybrick 0 @87 h). First v2 long-video analytics row: **Burke & Hare AVD 28 s
+  (2.4 %)**, 2 views / 1 engaged — no better than the v1 median (4–20 s); n=1, provisional. Burke & Hare long has the channel's **first comment** (8b).
+  Owner rewrote the Wainwright title again ("Missing for 1 YEAR… Found in Just 5 MINUTES?!": numbers + caps, no name) — H10 holds, E2 stays unjudgeable.
+- **E4 day 1 early read (Palmer Shorts, 17–25 h): the tally hook won its day from the 17:00 slot** — 17:00 tally UkHbV79i_hM **40** @17 h vs 09:00
+  why-question uPiyPI8Z3hE 12 @25 h and 12:00 money question jFwezNZ3tSE 7 @22 h. Final at 48 h tomorrow. Burke & Hare final (~41–49 h): 12:00 how-question
+  **381**, 17:00 number-led 123, 09:00 statement 47. H14 (number/tally hook) now: wins on Mahon (636), Maybrick (92), Palmer (40 so far); lost to the
+  how-question on Burke & Hare (381 vs 123). **3 of 4 days → close to a Rule; one more day (Wainwright, 09:00 tally, judged 20 Dec) decides.**
+- Retention (vidIQ 12–18 Dec): number-hook Shorts hold 54–70 % (A9Rq9ZmNsIo 70 %, xLp_VOmMmy4 54 %); quote Short tOUfJm8u57A 89 %; statements/why 16–38 %
+  (ZvBBWtRacZw 16 %, 6wOKVzE85BA 29 %, HqzZdfAN-_g 37 %). Subs gained from Shorts this week: 1 (ckFwOMiacWg).
+
 ## Disproven
 - **R1 (09:00 Short wins regardless of hook)** — disproven 17 Dec by E1: 09:00 won 1 of 3 days (Mahon 636 with a number hook); Maybrick 17:00 tally 92 and Burke & Hare 12:00 best-hook 378 beat their 09:00 Shorts (15, 45).
 - *(none yet)*
