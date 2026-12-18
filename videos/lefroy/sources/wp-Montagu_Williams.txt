@@ -1,0 +1,33 @@
+{{Short description|English lawyer (1835–1892)}}
+{{Use dmy dates|date=April 2022}}
+[[Image:Montagu Williams, Vanity Fair, 1879-11-01.jpg|right|thumb|200px|[[Vanity Fair (British magazine)|Vanity Fair]] caricature of Williams by [[Leslie Ward|Spy]]]]
+
+'''Montagu Stephen Williams''' [[Queen's Counsel|Q.C.]] (30 September 1835 – 23 December 1892) was an English teacher, [[British Army]] officer, actor, playwright, barrister and magistrate.
+
+Williams was educated at [[Eton College]] and started his career as a schoolmaster at [[Ipswich School]]. On the outbreak of the [[Crimean War]] he joined the [[Royal South Lincoln Militia]], then the [[96th Regiment of Foot]] and finally the [[41st (Welch) Regiment of Foot]], but was too late and never got to fight at [[Sevastopol]]. Instead, he spent most of his service in [[Dublin]]. In the early 1860s he wrote several farces in partnership with [[F. C. Burnand]],<ref>{{cite web|url=https://trove.nla.gov.au/work/102804697 |author1=Williams, Montagu Stephen |author2=Burnand, F. C. (Francis Cowley) |title=B. B. : an original farce in one act |publisher=Samuel French, London |year=1860}}</ref> He later went onto the stage and was called to the bar in 1862. In 1879 he was appointed junior [[Treasury counsel]], retiring from the post in 1886 due to a growth on the [[larynx]] which seriously affected his voice,<ref name=bmj>{{cite journal | journal=British Medical Journal | date=31 December 1892 | page=1440 | title=The case of the late Mr Montague Williams }}</ref> being succeeded by Sir [[Charles Willie Mathews]], 1st Baronet. Williams took up a post as metropolitan [[stipendiary magistrate]] in 1886 and was appointed [[Queen's Counsel]] in 1888.
+
+His clients included [[Catherine Wilson]], whom he defended twice on murder charges; [[George Henry Lamson]], hanged in 1882 for poisoning his brother-in-law;<ref name=bleackley>{{cite book | title=The hangmen of England: how they hanged and whom they hanged : the life story of "Jack Ketch" through two centuries | author=Horace Bleackley | authorlink=Horace Bleackley|publisher=Taylor & Francis | year=1929 | isbn=0-7158-1184-3 | page=245 }}</ref> [[Percy Lefroy Mapleton]], the "railway murderer", hanged in 1881;<ref name=bleackley/> John Young, acquitted of manslaughter after his opponent in a boxing match died, establishing a legal precedent.<ref>{{cite book | title=Martial Arts of the World: An Encyclopedia of History and Innovation | editor1=Thomas A. Green | editor2=Joseph R. Svinth | publisher=ABC-CLIO | year=2010 | isbn=978-1-59884-243-2 | page=465 }}</ref>
+
+He married Louise Keeley, daughter of [[Robert Keeley (comedian)|Robert Keeley]] in 1858: she died in 1877.  He died at [[Ramsgate]] in 1892 of [[uraemia]].<ref name=bmj/>
+
+==Publications==
+* ''Leaves of a life'', 2 vols, 1890
+* ''Later leaves'' (Macmillan, London) 1891
+* ''Round London: Down East and Up West'' (Macmillan, London)  1892
+
+==References==
+{{Reflist}}
+* {{cite book | title=The Inner And Middle Temple: Legal, Literary And Historic Associations | author=Hugh H. L. Bellot | edition=reprint | publisher=Kessinger Publishing | year=2005 | isbn=1-4179-5438-8 | pages=85–87 }}
+* {{cite book | title=Dictionary of National Biography, 1885-1900 | volume=61 | chapter=Williams, Montagu Stephen | author=John Andrew Hamilton }}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Williams, Montagu}}
+[[Category:1835 births]]
+[[Category:1892 deaths]]
+[[Category:19th-century King's Counsel]]
+[[Category:People educated at Eton College]]
+[[Category:Stipendiary magistrates (England and Wales)]]
+[[Category:English barristers]]
+
+{{England-law-bio-stub}}

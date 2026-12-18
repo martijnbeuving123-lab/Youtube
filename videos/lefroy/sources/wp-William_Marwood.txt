@@ -1,0 +1,86 @@
+{{Short description|British state hangman (1818-1883)}}
+{{about||the English civil servant|William Francis Marwood}}
+{{Use British English|date=August 2014}}
+{{Use dmy dates|date=March 2024}}
+{{Infobox person
+| name               = William Marwood
+| image              = WilliamMarwood.jpg
+| alt                = 
+| caption            = 
+| birth_name         = <!--only use if different from name-->
+| birth_date         = 1818<!-- {{Birth date and age|df=yes|YYYY|MM|DD}} or {{Birth-date and age|Month DD, YYYY}} -->
+| birth_place        = [[Goulceby]], [[Lincolnshire]]
+| death_date         = {{Death date and age|1883|09|04|1818|||df=y}}
+| death_place        = Lincolnshire
+| other_names        = 
+| occupation         = Executioner
+| known_for          = 
+}}
+'''William Marwood''' (1818<ref>Free Reg Baptisms</ref> – 4 September 1883) was a British state hangman. He developed the technique of [[hanging]] known as the "[[hanging#Long drop|long drop]]".
+
+Between his debut execution of William Frederick Horry at [[Lincoln Castle]] on 1 April 1872 and his final hanging of James Burton at [[HM Prison Durham|Durham Gaol]] on 6 August 1883, Marwood carried out 176 executions across England, Wales, Scotland, and Ireland.<ref name="ClarkMarwood">{{cite web |last=Clark |first=Richard |title=William Marwood: The Inventor of the Long Drop |url=https://capitalpunishmentuk.org/william-marwood/ |access-date=2 December 2026 |website=Capital Punishment UK}}</ref> His clients included high-profile Victorian murderers such as [[Charles Peace]] (1879), [[Kate Webster]] (1879), and [[Percy Lefroy Mapleton]] (1881), as well as the five [[Phoenix Park Murders|Invincibles]] hanged at [[Kilmainham Gaol]] in Dublin in May and June 1883.<ref name="ClarkMarwood" />
+
+==Early life==
+Marwood was born in 1818 in the village of [[Goulceby]], the fifth of ten children born to William and Elizabeth Marwood. He was originally a [[Cobbling|cobbler]] like his father, of Church Lane, [[Horncastle, Lincolnshire]], England.
+
+In 1852 he appears on the electoral roll as a shoemaker, living in Old Bolingbroke, Lincolnshire. He was married twice: first to a woman named Jessey who died during the 1860s, then to Ellen Andrews (who died aged 55 shortly after Marwood himself).<ref>{{cite web|url= http://www.billgreenwell.com/page.php?id=67 |title= William Marwood|work= Bill Greenwell|accessdate=26 June 2020}}</ref>
+
+==Executioner==
+At the age of 54 he persuaded the governor of [[Lincoln Castle]] [[Gaol]] to allow him to conduct an execution. The efficient way in which he conducted the hanging of [[William Frederick Horry]] on 1 April 1872 assisted him in being appointed hangman by the Sheriffs of London and Middlesex in 1874, in succession to [[William Calcraft]], at a retainer of £20 a year plus £10 per execution.<ref>Brian P. Block, John Hostettler, ''Hanging in the balance: a history of the abolition of capital punishment in Britain'', Waterside Press, 1997, {{ISBN|1-872870-47-3}}, pp. 38–39.</ref>
+
+===The "Long Drop"===
+Marwood developed the "[[Hanging#Long drop|long drop]]" technique of hanging, which aimed to ensure that the prisoner's neck was broken instantly at the end of the drop, resulting in instantaneous death. This was considered more humane than the slow death by strangulation caused by the "[[Hanging#Short drop|short drop]]" method, particularly distressing to prison governors and staff who were required to witness executions at close quarters following abolition of public executions by the [[Capital Punishment Amendment Act 1868]].
+
+===Notable executions===
+[[Image:Wfh lincoln castle grave.jpg|thumb|150px|The grave of William Frederick Horry, the first person to be hanged by William Marwood.]]
+In his nine years as a hangman, Marwood hanged 176 people, including:
+* [[William Frederick Horry]], the first person to be hanged by William Marwood<ref>{{cite book | title=A history of Horncastle, from the earliest period to the present time | url=https://archive.org/details/ahistoryhorncas00waltgoog | author=James Conway Walter | publisher=W.K. Morton | year=1908 | page=155 }}</ref> and the first person to be hanged using the "long drop" method; executed at Lincoln Castle, [[Lincolnshire]] on 1 April 1872.
+* [[Henry Wainwright]], a brushmaker who murdered his mistress Harriet Lane in September 1874 and buried her body in a warehouse he owned. When declared bankrupt the next year, he disinterred the body (September 1875) and was arrested attempting to rebury it.<ref>{{cite book | title=The Invention of Murder: How the Victorians Revelled in Death and Detection and Created Modern Crime | author=Judith Flanders | publisher=HarperCollins Publishers Limited | year=2011 | isbn=978-0-00-724888-9 | pages=338–343 }}</ref> He was hanged in Newgate on 21 December 1875.<ref>{{cite book | title=The hangmen of England: how they hanged and whom they hanged : the life story of "Jack Ketch" through two centuries | authorlink=Horace Bleackley| author=Horace Bleackley | publisher=Taylor & Francis | year=1929 | isbn=0-7158-1184-3 | page=235 }}</ref>
+* [[Selina Wadge]], who dropped her disabled two-year-old son down a well.<ref name=":2">{{Cite web |last=Trewhela|first=Lee|date=2023-01-15|title=Unsettling stories of prisoners hanged in Cornwall|url=https://www.cornwalllive.com/news/history/unsettling-stories-prisoners-hanged-cornwall-8027782|access-date=2026-07-20|website=Cornwall Live|language=en}}</ref> She was hanged at [[Bodmin Jail]] on 15 August 1878.<ref>{{Cite web |title=Executions|url=https://www.bodminjail.org/bodmin-jail-its-inmates/about-bodmin-jail/executions/|access-date=2026-07-20|website=www.bodminjail.org|language=en}}</ref>
+* [[Charles Peace]], the archetypal Victorian burglar and murderer; hanged at Armley Jail, [[Leeds]], Yorkshire, on 25 February 1879.<ref>{{cite book | title=A mirror for ruffians | series=Essay index reprint series | author=Philip Lindsay | publisher=Ayer Publishing | year=1939 | edition=reprint | isbn=0-8369-2799-0 | pages=133–134 }}</ref> Marwood apparently met Charles Peace on a railway journey a few years before the execution. Peace asked Marwood about his experiences. At the time of the hanging, Marwood reassured Peace he would make it fast and painless with the long drop method.
+* [[Murder of Julia Martha Thomas|Kate Webster]], an Irish servant woman who murdered her employer; hanged at [[Wandsworth (HM Prison)|Wandsworth]] Prison, London, on 29 July 1879.
+* Charles Shurety who viciously beat his common-law wife's young daughter to death in London; he was executed at [[Newgate Prison]], London on 5 January 1880, after a failed attempt to stop the execution with a forged order from the Home Office.<ref>{{cite book | title=Some Famous Medical Trials | author1=Leonard A. Parry | author2=Willard H. Wright | publisher=Beard Books | year=2000 | isbn=1-58798-031-2 | page= 226 }}</ref><ref>{{cite book | title=Lord high executioner: an unashamed look at hangmen, headsmen, and their kind | author=Howard Engel | publisher=Robson Books | year=1997 | isbn=1-86105-096-8 | pages=67–68 }}</ref>
+* [[Percy Lefroy Mapleton]], who murdered Isaac Frederick Gold on a train between London and [[Brighton]] for his watch and some coins; Mapleton was arrested almost immediately, but escaped before being arrested again, convicted, and hanged at [[HM Prison Lewes|Lewes]] on 29 November 1881.
+* Dr [[George Henry Lamson]], who poisoned Percy Johns (his crippled brother-in-law) with [[aconitine]] at [[Wimbledon, London|Wimbledon]] so his wife could inherit some money. Lamson actually returned from France, certain he had covered his tracks; he was tried and convicted, and hanged at [[Wandsworth Prison]] on 28 April 1882.<ref>{{cite book |last=Adam |first=Hargrave L. |chapter=Dr George Lamson |title=Famous Trials 5 |editor=Hodge, James H. |publisher=Penguin |year=1955 |page=179}}</ref>
+* [[Maolra Seoighe]], convicted, along with six other men, of the murders of five members of the Joyce family in Maamtrasna. He was hanged, alongside two of the other convicted men, on 15 December 1882 in [[Galway]]. Seoighe's hanging did not go smoothly as during his vehement protests of innocence, right up to the drop, the rope became disarranged, and he took several minutes to die. Marwood was heard to say ‘bother the fellow’ and to sit at the edge of the scaffold and move the rope back and forward to aid the process. An inquest jury severely censured Marwood for his carelessness.<ref>{{cite news|url=https://timesmachine.nytimes.com/timesmachine/1882/12/16/106243887.html?pageNumber=1|title=IRISH ASSASSINS HANGED; THREE OF THE JOYCE MURDERERS EXPIATE THEIR CRIMES. MYLES JOYCE PROTESTS HIS INNOCENCE-- INVESTIGATING THE PHOENIX PARK MYSTERY--WESTGATE ARRIVES IN ENGLAND.|access-date=10 April 2018}}</ref><ref>{{cite news|url=https://www.irishtimes.com/life-and-style/people/a-wrongful-hanging-in-connemara-1882-1.2650574|title=A wrongful hanging in Connemara, 1882|work=The Irish Times|access-date=10 April 2018}}</ref> On 4 April 2018 the [[President of Ireland]] issued a posthumous pardon for Seoighe due to evidence that he was innocent of the murders.<ref>{{cite news|url=https://www.rte.ie/news/ireland/2018/0404/952165-mam-trasna/|title=Pardon granted to man executed over Mám Trasna murders|date=4 April 2018|work=RTE.ie|access-date=10 April 2018}}</ref>
+* Joe Brady and four other members of the ''[[Irish National Invincibles]]'' gang who [[Phoenix Park murders|murdered]] [[Lord Frederick Cavendish]], the Chief Secretary for Ireland, and [[Thomas Henry Burke (civil servant)|Thomas Henry Burke]], the Permanent Under-Secretary for Ireland, with surgical knives in [[Dublin]]'s [[Phoenix Park]]; they were hanged at [[Kilmainham Jail]] in Dublin in 1883.
+
+===Legacy===
+William Marwood influenced [[James Berry (executioner)|James Berry]], a retired police officer and friend, to take up the role of hangman. During his time Berry improved upon William Marwood's technique of the [[Hanging|long drop]].
+
+Examples of his business card as an executioner can now be found in the [[Boston Guildhall|Guildhall Museum]] in Boston<ref>'Time is now for museum's face-lift', ''Lincolnshire Standard and Boston Guardian'', 2 June 1988, page 21</ref> (18 miles south of Horncastle) and the [[Crime Museum]] at New Scotland Yard<ref>Keily and Hoffbrand, ''The Crime Museum Uncovered'' (London: Museum of London, 2015).</ref> - the latter was displayed to the public in 2025-2026 at the [[Metropolitan Police Museum]] in Sidcup.<ref>{{Cite web|url=https://guides.bloombergconnects.org/en-US/guide/metropolitanPoliceMuseum/item/6a803c87-f53a-4bdc-8592-0d0d1cb887e5|title=Special Visitors|work=[[Bloomberg Connects]]}}</ref>
+
+Marwood was one of two executioners to give their name to the character of the hangman in the British [[Punch and Judy]] puppet show ([[Jack Ketch]] being the better known one).
+
+In Marwood's time there was a popular quip as follows:
+:''If Pa killed Ma''
+:''Who'd kill Pa?''
+:''Marwood.''<ref>{{citation |title=Lost Lives: William Marwood |url=http://www.billgreenwell.com/page.php?id=67 |accessdate=6 January 2016}}.</ref>
+
+In the play ''The Life and Adventurers of Charles Peace'' (1927) Marwood's role of executioner was played by the former hangman [[John Ellis (executioner)|John Ellis]].<ref>{{cite news|title= Famous Hangman's Fate|newspaper= Londonderry Sentinel|date= 22 September 1932|page= 3}}</ref>
+
+==Death==
+Marwood died in 1883 from [[pneumonia]] and [[jaundice]] and was buried at Trinity Church, [[Horncastle, Lincolnshire]].<ref>{{cite web |url=http://www.oxforddnb.com/view/article/18244 |title=Oxford DNB article: Marwood, William |publisher=www.oxforddnb.com |accessdate=14 September 2010 }}</ref>
+
+==References==
+;Notes
+{{reflist}}
+
+;Bibliography
+* {{cite DNB|wstitle=Marwood, William |first=George Clement |last=Boase|authorlink = George Clement Boase|volume=36}}
+* Browne, Douglas G., ''The Rise of Scotland Yard: A History of the Metropolitan Police'', (London, Toronto, Wellington, Sydney: George G. Harrap & Co., Ltd., 1956), p.&nbsp;181 (re Charles Shurety).
+*[[Fullerty, Matt]], {{usurped|1=[https://web.archive.org/web/20090925011010/http://mattfullerty.com/katewebster_williammarwood_themurderessandthehangman.aspx 'The Murderess and the Hangman.']}} A [[biographical novel]] about Marwood's hangings of celebrated Victoria criminals [[Charles Peace]] and [[Murder of Julia Martha Thomas|Kate Webster]].
+* Hargrave, Adam L. (ed.), ''Notable British Trials Series: Trial of George Henry Lamson'' (London, Edinburgh, Glasgow: William Hodge & Co., Ltd., 1912, 1951), pp.&nbsp;210–13
+* Laurence, John, ''A History Of Capital Punishment'' (London: Sampson Low, Marston & Co., Ltd., [1930]), pp.&nbsp;114–20
+* Parry, Leonard A., ''Some Famous Medical Trials'' (New York: [[Charles Scribner's Sons]], 1928), p.&nbsp;226 (re Charles Shurety)
+
+==Further reading==
+* [https://gwenglish.blogspot.com/2010/10/crime-novel-becomes-reality-for-gw.html Crime Novel Becomes Reality for GW English Professor], GW English News, English Department, George Washington University, 28 October 2010
+
+{{Authority control}}
+
+{{DEFAULTSORT:Marwood, William}}
+[[Category:1818 births]]
+[[Category:1883 deaths]]
+[[Category:English executioners]]
+[[Category:People from Horncastle, Lincolnshire]]
