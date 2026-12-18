@@ -57,18 +57,21 @@
   {
    "t0": 14,
    "t1": 21,
-   "src": "frame:708",
-   "mode": "card",
-   "box": [
-    1,
-    2,
-    86,
-    58
-   ],
+   "src": "videos/lefroy/assets/img/pullman_interior.jpg",
+   "mode": "fill",
    "zoom": [
     1.0,
-    1.06
-   ]
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45
+   ],
+   "sepia": true
   },
   {
    "t0": 21,
@@ -107,7 +110,7 @@
   },
   {
    "t0": 35,
-   "t1": 41.4,
+   "t1": 37.4,
    "src": "videos/lefroy/assets/img/lefroy_face.jpg",
    "mode": "fill",
    "zoom": [
