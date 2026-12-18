@@ -1,0 +1,129 @@
+{
+ "video": "videos/lefroy/out/lefroy.mp4",
+ "captions": "deliveries/lefroy/captions.srt",
+ "end_label": "FULL CASE: THE BRIGHTON LINE MURDER",
+ "start": 696.2,
+ "end": 737.6,
+ "hook": [
+  "1 FACE IN EVERY PAPER.",
+  "1 TELEGRAM."
+ ],
+ "hook_red": [
+  "WHICH ONE",
+  "CAUGHT HIM?"
+ ],
+ "end_card": [
+  "THE",
+  "TELEGRAM.",
+  "8 JULY 1881."
+ ],
+ "end_at": 37.4,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 7,
+   "src": "frame:699",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 7,
+   "t1": 14,
+   "src": "videos/lefroy/assets/img/constables_telegraph.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 14,
+   "t1": 21,
+   "src": "frame:708",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 21,
+   "t1": 28,
+   "src": "videos/lefroy/assets/img/wentworth_st.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 28,
+   "t1": 35,
+   "src": "frame:720",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 35,
+   "t1": 41.4,
+   "src": "videos/lefroy/assets/img/lefroy_face.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.35
+   ],
+   "sepia": true
+  }
+ ],
+ "_note": "Short 2 (slot 12:00, 19 Dec). Beats 34-35. Hook form: number/tally (E4 day 3, slot 12:00), hookscore 47."
+}

@@ -1,0 +1,119 @@
+{
+ "video": "videos/lefroy/out/lefroy.mp4",
+ "captions": "deliveries/lefroy/captions.srt",
+ "end_label": "FULL CASE: THE BRIGHTON LINE MURDER",
+ "start": 268.6,
+ "end": 309.0,
+ "hook": [
+  "COVERED IN BLOOD.",
+  "A WATCH IN HIS SHOE."
+ ],
+ "hook_red": [
+  "WHY DID POLICE",
+  "LET HIM GO?"
+ ],
+ "end_card": [
+  "BELIEVED.",
+  "27 JUNE",
+  "1881."
+ ],
+ "end_at": 36.4,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6.5,
+   "src": "videos/lefroy/assets/img/station_porters.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.45
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 6.5,
+   "t1": 13,
+   "src": "frame:272",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 13,
+   "t1": 20,
+   "src": "videos/lefroy/assets/img/lefroy_dock.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.25
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 20,
+   "t1": 27,
+   "src": "clip:222",
+   "x": 0.5
+  },
+  {
+   "t0": 27,
+   "t1": 34,
+   "src": "frame:293",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 34,
+   "t1": 40.4,
+   "src": "videos/lefroy/assets/img/lefroy_face.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.35
+   ],
+   "sepia": true
+  }
+ ],
+ "_note": "Short 1 (slot 09:00, 19 Dec). Beats 14-15. Hook form: why-question (E4 day 3), hookscore 43."
+}
