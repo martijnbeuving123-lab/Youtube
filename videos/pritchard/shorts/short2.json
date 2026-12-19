@@ -76,18 +76,21 @@
   {
    "t0": 22,
    "t1": 29,
-   "src": "frame:480",
-   "mode": "card",
-   "box": [
-    0,
-    20,
-    100,
-    60
-   ],
+   "src": "videos/pritchard/assets/img/mrs_pritchard.jpg",
+   "mode": "fill",
    "zoom": [
     1.0,
-    1.06
-   ]
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "sepia": true
   },
   {
    "t0": 29,
@@ -111,7 +114,7 @@
   {
    "t0": 36,
    "t1": 44,
-   "src": "frame:494",
+   "src": "frame:490",
    "mode": "card",
    "box": [
     1,
