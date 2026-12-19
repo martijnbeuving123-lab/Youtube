@@ -236,6 +236,18 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Retention (vidIQ 12–18 Dec): number-hook Shorts hold 54–70 % (A9Rq9ZmNsIo 70 %, xLp_VOmMmy4 54 %); quote Short tOUfJm8u57A 89 %; statements/why 16–38 %
   (ZvBBWtRacZw 16 %, 6wOKVzE85BA 29 %, HqzZdfAN-_g 37 %). Subs gained from Shorts this week: 1 (ckFwOMiacWg).
 
+- **19 Dec look-back (vidiq_user_videos 5 cr + vidIQ by video 12–19 Dec 5 cr).** (1) **Burke & Hare long f8tnjP-Z7bM jumped 6 → 53 views
+  (63 h → 87 h)**, 2 likes, 1 comment: the first long video on the channel to pass 10 views. Analytics has no row yet for the jump (2-day lag), so the
+  source is unknown (search for "burke and hare"? suggested?). It is the only long title that keeps a famous searched name (E2 case-name), and it
+  carries the owner's AI-painted thumbnail like the others. n=1 — **H15 (19 Dec): a famous, searched case name in the title is what lets a long
+  video be found**; check its traffic source on 21 Dec (vidIQ by traffic source) before calling it. (2) **Shorts collapsed on 18 Dec**: Wainwright
+  Shorts at 17–25 h: 09:00 tally uNmC9qMidSY **0**, 12:00 why-question LteZr9tONWI **2**, 17:00 statement Dn6fKvTPBJc **0** (the channel's worst day
+  since 3 Dec; the 17 Dec Palmer trio had 13/8/44). Lefroy 09:00 D2I7yY957BA 0 at ~1 h. Cause unknown (same pipeline, same hooks style); watch whether
+  19 Dec recovers before changing anything. (3) Long videos otherwise 0–7 views (Wainwright 0x99awLMO0A 7 @39 h, Lefroy 1nfXld__SQc 2 @15 h).
+- **E4 judged day 1 (Palmer, 48 h): the tally hook won from 17:00** — UkHbV79i_hM 44 vs uPiyPI8Z3hE 13 (09:00 why-question) and jFwezNZ3tSE 8.
+  Day 2 (Wainwright, interim 17–25 h): the tally at 09:00 got **0** — no form won (0/2/0). H14 stays a Hypothesis: 3 wins (Mahon, Maybrick, Palmer),
+  1 loss (B&H), 1 void day. Final Wainwright judgement 20 Dec.
+
 ## Disproven
 - **R1 (09:00 Short wins regardless of hook)** — disproven 17 Dec by E1: 09:00 won 1 of 3 days (Mahon 636 with a number hook); Maybrick 17:00 tally 92 and Burke & Hare 12:00 best-hook 378 beat their 09:00 Shorts (15, 45).
 - *(none yet)*

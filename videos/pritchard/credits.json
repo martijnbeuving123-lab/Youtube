@@ -209,25 +209,36 @@
   "artist": "",
   "credit": "Internet Archive (University of Toronto)"
  },
- "glasgow_bridge": {
-  "title": "Glasgow Bridge, [Glasgow, Scotland] (1890-01-01)",
-  "page": "https://www.loc.gov/item/2001706006/",
-  "license": "No known restrictions on reproduction.",
+ "street_crowd": {
+  "title": "King Edward's funeral, 1910 [2] (1910), film, 15-27 s",
+  "page": "https://www.loc.gov/item/mp76000025/",
+  "license": "No known restrictions on publication (Library of Congress)",
   "artist": "",
-  "credit": "Library of Congress, Prints & Photographs Division"
+  "credit": "Library of Congress",
+  "kind": "footage"
  },
- "george_square": {
-  "title": "[George Square, Glasgow, Scotland] (1890-01-01)",
-  "page": "https://www.loc.gov/item/2001706007/",
-  "license": "No known restrictions on reproduction.",
+ "street_carriage": {
+  "title": "King Edward's funeral, 1910 [2] (1910), film, 72-84 s",
+  "page": "https://www.loc.gov/item/mp76000025/",
+  "license": "No known restrictions on publication (Library of Congress)",
   "artist": "",
-  "credit": "Library of Congress, Prints & Photographs Division"
+  "credit": "Library of Congress",
+  "kind": "footage"
  },
- "clyde": {
-  "title": "Glasgow Bridge and River Clyde, Glasgow, Scotland (1901)",
-  "page": "https://www.loc.gov/item/2021644234/",
-  "license": "No known restrictions on publication.",
+ "horse_cab": {
+  "title": "Single harness horses (1897), film, 21-33 s",
+  "page": "https://www.loc.gov/item/2016600201/",
+  "license": "No known restrictions on publication (Library of Congress)",
   "artist": "",
-  "credit": "Library of Congress, Prints & Photographs Division"
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "crowd": {
+  "title": "President McKinley's funeral, 1901. [No. 1] (1901), film, 100-112 s",
+  "page": "https://www.loc.gov/item/mp76000323/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
  }
 }
