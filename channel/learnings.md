@@ -322,6 +322,8 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-17 | Wainwright Shorts ×3 | **E4 day 2, slot crossed**: the number/tally hook goes to **09:00** (16 Dec it was 17:00), question at 12:00, statement at 17:00; E3 end card | a number/tally hook wins whatever its slot (H14) | views at 48 h (20 Dec) | pending |
 | 2026-12-18 | Lefroy (long) | **E6 artefact-first cold open**: the first sentence names a real artefact (the Telegraph printing one man's face), then cuts back four days to Preston Park | opening on an object the viewer can picture holds the first minute better than a scene or a witness | AVD / % viewed at 7 d vs the v2 median (vidIQ by video) | pending (25 Dec) |
 | 2026-12-18 | Lefroy Shorts ×3 | **E4 day 3, slot crossed again**: tally hook at **12:00** (17:00 on 16 Dec, 09:00 on 17 Dec), why-question at 09:00, quote-statement at 17:00; E3 end card | the tally form wins whatever its slot (H14) | views at 48 h (21 Dec) | pending |
+| 2026-12-19 | H8o6p5gbD6E Dr Pritchard (long) | **E7 perpetrator's-own-words cold open**: the first sentence is the killer's diary entry on his wife's death (verbatim), then "written by the man who killed her"; title follows H15 (famous name first: "Dr Pritchard: …") | the killer's own words in the first 8 s hold the first minute better than a scene (E5) or an artefact (E6) | AVD / % viewed at 7 d vs the v2 median (vidIQ by video); search views vs B&H | pending (26 Dec; void if the title is rewritten) |
+| 2026-12-19 | k5EJLCOam8U / q-PIU9Cx1uI / wCsbeK-G-_M Pritchard Shorts | how-question (52) at 09:00, verbatim quote (41) at 12:00, number/tally (48) at 17:00 (E4 day 4) | the how-question (B&H 381) and the tally (H14) beat the quote on views; the quote holds best on % viewed | views and % viewed at 48 h (22 Dec) | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
@@ -633,11 +635,21 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Time 18 Dec (Amsterdam): 09:51 start → L1 + images/footage + script agent in parallel (agent 8 min) → voiceover ~20 min → preview 8 min → full v2 render 10:14–11:38 (~84 min) → long upload/schedule 11:45 → Facebook long 11:46 → Shorts built 11:44–11:50 (two rebuilds) → scheduled ~11:52 → Reels ~11:53.
 - vidIQ credits 18 Dec: L1 user_videos 5 + analytics 5; 8b comments 5; read-back 5 = 20. Balance 1,593 → 1,573. Composio: no cost reported.
 
+- P77 (19 Dec): **the vidIQ YouTube destination now takes `containsSyntheticMedia`** — AI disclosure (altered/synthetic) = Yes was set at upload on the long video and all three Shorts. Only "made for kids" and captions remain owner-only in Studio.
+- P78 (19 Dec): `anim.py big` with a long quoted phrase (`"TO ME MYSTERIOUS"`) overflows the 1920-px frame — cut off at both edges for ~17 s in the uploaded long video (~7:31). Keep big cards to ≤12 characters per line, or use a doc card for quotes. Found only while planning Shorts frames; check every `big` card in the preview.
+- P79 (19 Dec): short.py `frame:` seconds computed from timeline.json land ~2–3 s late (shots start before the beat's speech start); three card frames caught the next shot. Sample the long video at 2-s steps around each card and pick the second where the card is fully typed (P74 again).
+- P80 (19 Dec): the NBT frontispiece face cut-out lost the dark beard (floating head) in thumbnail_case.py; a seated full-figure photo with `--pcrop 0.2,0,0.85,0.6` kept the figure. Dark-bearded/dark-background portraits: try the full-figure plate first.
+- P81 (19 Dec): the first `vidiq_video_upload` call for a Short was sent with sizeBytes 1 by mistake (upload fd8378c9 abandoned, nothing stored); always take the size from `wc -c` in the same step.
+- Time 19 Dec (Amsterdam): 09:51 start → L1 + case (Pritchard, images probed first) ~10:05 → script agent 10 min with images/thumbnail in parallel → voiceover 19.7 min → full v2 render (no preview) ~10:08–11:58 (~110 min, 65 docs) → long upload/schedule ~12:05 → Facebook long ~12:06 → Shorts built (one rebuild) and scheduled ~12:15 → Reels ~12:17. vidIQ credits: L1 user_videos 5 + analytics 5; 8b comments 5 + reply attempt (blocked, 0–1); read-back 5 = 20–21. Composio: no cost reported.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (19 Dec) Owner: allow comment replies for vidIQ once (YouTube MFA link) — 8b has now been blocked two days running (P76).
+- (19 Dec) `anim.py big`: auto-shrink the font to fit the frame (P78); step 6 QA: look at every `big` card.
+- (19 Dec) Step 8: set `containsSyntheticMedia: true` on every YouTube destination (P77) and drop "AI disclosure not settable" from the runbook.
 - (18 Dec) Step 3: before an artefact-first or "this is the X" opening, the artefact image must be in assets (P73); add to the script-agent brief.
 - (18 Dec) Owner: allow comment replies for vidIQ once (YouTube MFA link, P76), or 8b cannot run.
 - (17 Dec) Step 8: add the Facebook steps (Composio) to `channel/daily-run.md`; scheduled Reels are invisible in LIST_PAGE_REELS until published (P69).
