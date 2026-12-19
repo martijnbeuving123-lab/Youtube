@@ -240,5 +240,12 @@
   "artist": "",
   "credit": "Library of Congress",
   "kind": "footage"
+ },
+ "penny_title": {
+  "title": "Title page: F. Penny and J. Adams, On the Detection of Aconite by its Physiological Action (Glasgow, 1865)",
+  "page": "https://archive.org/details/b30566824",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive (Wellcome Library)"
  }
 }
