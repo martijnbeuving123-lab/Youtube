@@ -26,6 +26,18 @@ Dr Edward William Pritchard, Glasgow, 1865: a respected doctor nursed his mother
 This documentary follows the case from the chemist's ledger to the High Court in Edinburgh: two ounces of tartar emetic, Dr Paterson's careful letter to the registrar, the anonymous letter to the procurator fiscal, the antimony in both bodies — and the second poison, aconite, which no chemist could find and which Frederick Penny proved only by what it did, in thirty-five experiments on one small bottle.
 
 CHAPTERS
+0:00 Cold open
+0:51 The doctor of Sauchiehall Street
+2:38 Two ounces of tartar emetic
+4:05 Mrs Taylor
+7:12 The certificate
+8:27 Why did Paterson stop?
+9:56 Mary Jane
+12:21 The anonymous letter
+13:29 The analysts
+14:57 The rabbit experiments
+17:29 Edinburgh, July 1865
+19:21 Glasgow Green
 
 SOURCES
 - William Roughead (ed.), Trial of Dr. Pritchard (Notable Scottish Trials, 1906) — verbatim evidence, the judge's charge, the diaries and the confessions: https://archive.org/details/trialofdrpritcha00prit
@@ -52,4 +64,28 @@ dr pritchard, edward william pritchard, pritchard poisoner, glasgow poisoner, dr
 Dr Paterson suspected poison, refused to sign the certificate — and then wrote only to the registrar. Should he have gone to the police, or was the judge too hard on him?
 
 ## Full credit list (from credits.json, not uploaded)
-CREDITS
+- Aconite or monkshood (Aconitum napellus L.): flowering stem with separate labelled floral segments. Engraving by J.Caldwall, c.1804, after P. Henderson. (December 1804), Wellcome Collection (Public domain): https://wellcomecollection.org/works/w2x5d8qn/images?id=eguhfd82
+- Anderson's University, Glasgow; where David Livingstone studied medicine and theology. Lithograph., Wellcome Collection (Public domain): https://wellcomecollection.org/works/h8pckdyq/images?id=ykpgaavq
+- Facsimile of the anonymous letter to the Procurator-Fiscal — Plate in Trial of Dr. Pritchard, ed. William Roughead (Notable Scottish Trials, 1906) (Public domain): https://archive.org/details/trialofdrpritcha00prituoft
+- Annibal Barlet; antimony emetic, Wellcome Collection (Public domain): https://wellcomecollection.org/works/sbxp8we8/images?id=w7mndmzd
+- A chemist gives a demonstration involving arsenic to an audience. Coloured lithograph by H. Daumier, 1841. (1841), Wellcome Collection (Public domain): https://wellcomecollection.org/works/qjurmfkb/images?id=gs96hf8f
+- Glasgow: the Royal Infirmary, the cathedral, and Barony Church. Line engraving by J. Swan after J. Knox., Wellcome Collection (Public domain): https://wellcomecollection.org/works/akya47zz/images?id=wc78jkw7
+- The Cathedral, Royal Infirmary, Glasgow: from File Mills. Line engraving by J. Swan after himself., Wellcome Collection (Public domain): https://wellcomecollection.org/works/uyex69zb/images?id=em2y8v2w
+- Hutcheson's Hospital, Ingram Street, Glasgow. Aquatint by J. Scott after himself., Wellcome Collection (Public domain): https://wellcomecollection.org/works/hsarjt54/images?id=x4f664tp
+- The Lord Justice-Clerk (Inglis) — Plate in Trial of Dr. Pritchard, ed. William Roughead (Notable Scottish Trials, 1906) (Public domain): https://archive.org/details/trialofdrpritcha00prituoft
+- A chemical laboratory with four chemists; one looks into a furnace. Engraving., Wellcome Collection (Public domain): https://wellcomecollection.org/works/vfjymr43/images?id=r4wznww5
+- Dr. B. Higgins laboratory from, Gray, The operative Chemist., Wellcome Collection (Public domain): https://wellcomecollection.org/works/n5h28u43/images?id=sjrsxrdh
+- Douglas Maclagan. Photograph., Wellcome Collection (Public domain): https://wellcomecollection.org/works/zt378evb/images?id=fws8aqex
+- Sir Douglas Maclagan. Etching by W. Hole, 1884., Wellcome Collection (Public domain): https://wellcomecollection.org/works/su2utfd3/images?id=dgyvs2x4
+- Mrs Pritchard — Plate in Trial of Dr. Pritchard, ed. William Roughead (Notable Scottish Trials, 1906) (Public domain): https://archive.org/details/trialofdrpritcha00prituoft
+- Mrs Taylor — Plate in Trial of Dr. Pritchard, ed. William Roughead (Notable Scottish Trials, 1906) (Public domain): https://archive.org/details/trialofdrpritcha00prituoft
+- Entrance of Necropolis, Glasgow. Photograph., Wellcome Collection (Public domain): https://wellcomecollection.org/works/fcdtqj9t/images?id=pwgd4fk7
+- Title page: F. Penny and J. Adams, On the Detection of Aconite by its Physiological Action (Glasgow, 1865) (Public domain): https://archive.org/details/b30566824
+- Dr Pritchard — Plate in Trial of Dr. Pritchard, ed. William Roughead (Notable Scottish Trials, 1906) (Public domain): https://archive.org/details/trialofdrpritcha00prituoft
+- Dr Pritchard — Plate in Trial of Dr. Pritchard, ed. William Roughead (Notable Scottish Trials, 1906) (Public domain): https://archive.org/details/trialofdrpritcha00prituoft
+- No. 22 Royal Crescent, Glasgow — Plate in Trial of Dr. Pritchard, ed. William Roughead (Notable Scottish Trials, 1906) (Public domain): https://archive.org/details/trialofdrpritcha00prituoft
+- No. 249 (formerly 131) Sauchiehall Street, Glasgow — Plate in Trial of Dr. Pritchard, ed. William Roughead (Notable Scottish Trials, 1906) (Public domain): https://archive.org/details/trialofdrpritcha00prituoft
+- Facsimile of Dr Pritchard's signature — Plate in Trial of Dr. Pritchard, ed. William Roughead (Notable Scottish Trials, 1906) (Public domain): https://archive.org/details/trialofdrpritcha00prituoft
+- The Solicitor-General (Young) — Plate in Trial of Dr. Pritchard, ed. William Roughead (Notable Scottish Trials, 1906) (Public domain): https://archive.org/details/trialofdrpritcha00prituoft
+- St. Enoch's Church, Surgeons Hall and square, Glasgow, Scotland. Line engraving., Wellcome Collection (Public domain): https://wellcomecollection.org/works/ckbrt2ec/images?id=tvkdrszd
+- The trial of Dr Edward William Pritchard for murder by poisoning. Wood engraving, 1865. ([1865]), Wellcome Collection (Public domain): https://wellcomecollection.org/works/pprxt5eq/images?id=qt46r4h4
