@@ -1,0 +1,148 @@
+{
+ "video": "videos/pritchard/out/pritchard.mp4",
+ "captions": "deliveries/pritchard/captions.srt",
+ "end_label": "FULL CASE: DR PRITCHARD, GLASGOW 1865",
+ "start": 451.6,
+ "end": 506.3,
+ "hook": [
+  "\"TO ME",
+  "MYSTERIOUS.\""
+ ],
+ "hook_red": [
+  "1 DOCTOR REFUSED TO SIGN.",
+  "THE KILLER SIGNED IT."
+ ],
+ "end_card": [
+  "HE SIGNED",
+  "IT",
+  "HIMSELF."
+ ],
+ "end_at": 50.6,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 8,
+   "src": "frame:466",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 8,
+   "t1": 15,
+   "src": "videos/pritchard/assets/img/mrs_taylor.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.25
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 15,
+   "t1": 22,
+   "src": "videos/pritchard/assets/img/sauchiehall_house.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 22,
+   "t1": 29,
+   "src": "frame:480",
+   "mode": "card",
+   "box": [
+    0,
+    20,
+    100,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 29,
+   "t1": 36,
+   "src": "videos/pritchard/assets/img/st_enoch.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 36,
+   "t1": 44,
+   "src": "frame:494",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 44,
+   "t1": 50.6,
+   "src": "videos/pritchard/assets/img/pritchard_seated.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "sepia": true
+  }
+ ],
+ "_note": "Short 2 (slot 12:00, 20 Dec). Beats 24-25. Hook form: verbatim quote (quote form held 89% on tOUfJm8u57A), hookscore 41."
+}

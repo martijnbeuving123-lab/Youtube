@@ -1,0 +1,128 @@
+{
+ "video": "videos/pritchard/out/pritchard.mp4",
+ "captions": "deliveries/pritchard/captions.srt",
+ "end_label": "FULL CASE: DR PRITCHARD, GLASGOW 1865",
+ "start": 158.8,
+ "end": 200.3,
+ "hook": [
+  "2 GRAINS IS A DOSE.",
+  "HE BOUGHT 875\u2026"
+ ],
+ "hook_red": [
+  "WHY?"
+ ],
+ "end_card": [
+  "2 OUNCES.",
+  "UNDER",
+  "3 MONTHS."
+ ],
+ "end_at": 37.5,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6.6,
+   "src": "frame:164",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 6.6,
+   "t1": 13.3,
+   "src": "videos/pritchard/assets/img/antimony_barlet.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 13.3,
+   "t1": 20,
+   "src": "videos/pritchard/assets/img/sauchiehall_house.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 20,
+   "t1": 27,
+   "src": "videos/pritchard/assets/img/pritchard_seated.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 27,
+   "t1": 33,
+   "src": "frame:191.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 33,
+   "t1": 37.5,
+   "src": "frame:197",
+   "mode": "card",
+   "box": [
+    0,
+    20,
+    100,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  }
+ ],
+ "_note": "Short 3 (slot 17:00, 20 Dec). Beats 09-10. Hook form: number/tally (E4 day 4), hookscore 48."
+}
