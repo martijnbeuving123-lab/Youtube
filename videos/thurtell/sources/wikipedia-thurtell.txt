@@ -1,0 +1,67 @@
+{{Short description|English boxing promoter and convicted murderer (1793-1824)}}
+{{Use dmy dates|date=April 2022}}
+{{Infobox criminal
+| name          = John Thurtell
+| image         = John Thurtell.jpg
+| image_upright = yes
+| caption       = Portrait of John Thurtell, 1824
+| birth_date    = {{birth date|1793|12|21|df=y}}
+| birth_place   = Bradwell, [[Suffolk]], England, [[United Kingdom|U.K.]]
+| death_date    = {{death date and age|1824|01|09|1793|12|21|df=y}}
+| death_place   = Hertford, Hertfordshire, England
+| education     =
+| occupation    = 
+| penalty       = Death by hanging
+| motive        = Gambling debt
+| convictions   = Murder
+| trial         = Radlett murder
+| accomplices   = Joseph Hunt<br/>William Probert
+| victims       = William Weare
+| date          = {{end date|1823|10|24|df=y}}
+| locations     = Radlett, Hertfordshire, England
+| fatalities    = 1
+| weapons       = 
+| imprisoned    = Hertford Prison 
+}}
+
+'''John Thurtell''' (21 December 1793 – 9 January 1824) was an English sports promoter, amateur boxer, [[Royal Marines|Royal Marine]] officer and convicted murderer.
+
+==Early life==
+Thurtell was born In Bradwell, Suffolk, England, on 21 December 1793.<ref>"England Births and Christenings, 1538-1975", database, ''FamilySearch'' (<nowiki>https://www.familysearch.org/ark:/61903/1:1:NX9H-BBJ</nowiki> : 5 February 2023), John Thurtell, 1793.</ref> He was the second surviving son of Thomas Thurtell (1765–1846), who later served as [[Mayor of Norwich]] from 1828 to 1829.<ref name=DNB /><ref>{{cite web |title=Notes for Thomas THURTELL |url=http://www.thurtellfamily.net/geotf/gp/nti00035.html |access-date=26 August 2021}}</ref> His father wanted him to work in the family business, but John left to join the [[Royal Marines]], serving in the [[Napoleonic Wars]] on [[HMS Bellona (1760)|HMS ''Bellona'']] from 1812 to 1814.<ref>{{cite journal |title=An Historical Villain |journal=MacMillan's Magazine |date=1900 |volume=82 |page=130 |url=https://books.google.com/books?id=HyAAAAAAYAAJ&pg=PA130 |access-date=27 August 2021}}</ref> He then set up a business in [[Norwich]] manufacturing [[bombazine]], but this failed, and Thurtell moved to London, setting up a tavern in [[Long Acre]] in 1822.<ref name=DNB />
+
+==Boxing==
+Thurtell achieved fame as a [[boxing promoter]]. He organised the fight between [[Ned Painter]] and [[Tom Oliver (bare-knuckle boxer)|Tom Oliver]] in 1814.<ref>"An Historical Villain", p. 132.</ref>
+
+[[George Borrow]] describes how when he was 14 (in {{circa}}1817) he saw Thurtell:
+<blockquote>
+The terrible Thurtell was present, lord of the concourse; for wherever he moved he was master, and whenever he spoke, even when in chains, every other voice was silent. He stood on the mead, grim and pale as usual, with his bruisers around.<ref>{{cite book |last1=Borrow |first1=George |author1-link=George Borrow |title=The Zincali |date=1841 |url=https://www.widernet.org/pocketlibrary/mep/eGLibrary/www.worldwideschool.org/library/books/hst/european/TheZincali-AnAccountoftheGypsiesofSpain/Chap1.html |access-date=27 August 2021}}</ref>
+</blockquote>
+
+In 1822, [[William Hazlitt]] wrote an essay for ''[[The New Monthly Magazine]]'' called "The Fight"; in it he described Thurtell under the name "Tom Turtle".<ref>{{cite book |last1=Shorter |first1=Clement King |title=George Borrow and His Circle |date=1913 |page=126 |url=https://books.google.com/books?id=uAAMAQAAIAAJ&pg=PA126 |access-date=27 August 2021}}</ref>
+
+==Murder of William Weare==
+{{main|Radlett murder}}
+Thurtell became a notorious gambler.<ref name=DNB>{{cite DNB |wstitle=Thurtell, John|last=Seccombe|first=Thomas |authorlink=Thomas Seccombe|volume=56}}</ref> He owed William Weare, a [[solicitor]] of [[Lyon's Inn]], a gambling debt of £300, which he believed Weare had gained by cheating at [[blind hookey]].<ref name=DNB /> When Weare demanded the money, Thurtell decided to murder him rather than pay up. Thurtell invited Weare to join him and his friends – Joseph Hunt and William Probert – for a weekend of gambling in [[Radlett]], [[Hertfordshire]]. On 24 October 1823, as they journeyed from [[London]] in Thurtell's horse-drawn [[gig (carriage)|gig]], Thurtell shot Weare in the face with a [[flintlock]] [[muff pistol]]. This failed to kill him, so Thurtell slit his throat with a knife before driving the pistol into his head with such force that his brains were dashed over the ground. The trial attracted great publicity.<ref>{{cite web |title=The Elstree Murder |url=https://www.bbc.co.uk/threecounties/content/articles/2009/04/09/herts_elstree_murder_feature.shtml |publisher=[[BBC]] |access-date=27 August 2021}}</ref> Thurtell was found guilty and hanged on 9 January 1824 at Hertford Prison.<ref>{{cite web |title=John Thurtell the Murderer |url=https://famtrees.info/johnthurtell_murderer.htm |website=famtrees.info |access-date=2 October 2025}}</ref>
+
+==Legacy==
+A waxwork of Thurtell's body was displayed in Madame Tussauds for 150 years.<ref>{{cite book |last1=Bondeson |first1=Jan |title=The Ripper of Waterloo Road: The Murder of Eliza Grimwood in 1838 |date=2017 |publisher=[[The History Press]] |page=245 |isbn=9780750981866 |url=https://books.google.com/books?id=bu9ZDgAAQBAJ&pg=PT245 |access-date=27 August 2021}}</ref> [[Thomas De Quincey]]'s satirical 1827 essay "[[On Murder Considered as one of the Fine Arts]]" discusses Thurtell, as do several of [[Thomas Carlyle]]'s works and letters. In William Powell Frith's painting ''The Derby Day'' (1856), Thurtell can be seen in the middle of the crowd, clad in green and clutching a banknote.<ref>''The Victorians'' (2009), Jeremy Paxman, p.32</ref>
+
+{{Wikisource|Particular account of the murder of Mr Thos. Weare, the trial of John Thurtell and Joseph Hunt and the execution of J. Thurtell}}
+
+==References==
+{{reflist}}
+
+{{DEFAULTSORT:Thurtell, John}}
+[[Category:1794 births]]
+[[Category:1823 deaths]]
+[[Category:British boxing promoters]]
+[[Category:British people executed for murder]]
+[[Category:English gamblers]]
+[[Category:English male boxers]]
+[[Category:English people convicted of murder]]
+[[Category:Executed English people]]
+[[Category:19th-century executions by England and Wales]]
+[[Category:People executed by the United Kingdom by hanging]]
+[[Category:Royal Navy personnel of the Napoleonic Wars]]
+[[Category:Royal Marines officers]]
+[[Category:18th-century Royal Marines personnel]]
