@@ -268,6 +268,10 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   source that watches (vidIQ traffic 20 Nov–10 Dec: YT_SEARCH 34 views, 75 s avg, 13.6%; all other long sources ≤30 s). Compare search views at 7 d.
 - **E3 (2026-12-13) — Short → long.** Each Short's `end_label` names the long video ("FULL CASE: …"); compare long-video views in the 48 h after (H11).
 
+- **E9 (weekly review 2026-12-20) — tally vs how-question (Shorts), 21–23 Dec.** Each day one number/tally hook and one how-question, slots alternated; the third Short free. Judge at 48 h. Evidence for both: R2 (tally) and X29Npvv0AUk (how-question, 381).
+- **E10 (2026-12-20, needs the owner's OK: live-channel change) — "Notable British Trials" playlist** for all NBT cases; success = playlist + related traffic to long videos within 7 d (only sources where long videos are actually watched: RELATED_VIDEO 354 s, PLAYLIST 1,148 s, 13–20 Dec).
+- E5–E8 opening experiments judged together on 24–27 Dec (AVD / % viewed at 7 d).
+
 ### Log
 | Date | Video | Variable changed | Hypothesis | Judged by | Result |
 |---|---|---|---|---|---|
@@ -649,11 +653,20 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P81 (19 Dec): the first `vidiq_video_upload` call for a Short was sent with sizeBytes 1 by mistake (upload fd8378c9 abandoned, nothing stored); always take the size from `wc -c` in the same step.
 - Time 19 Dec (Amsterdam): 09:51 start → L1 + case (Pritchard, images probed first) ~10:05 → script agent 10 min with images/thumbnail in parallel → voiceover 19.7 min → full v2 render (no preview) ~10:08–11:58 (~110 min, 65 docs) → long upload/schedule ~12:05 → Facebook long ~12:06 → Shorts built (one rebuild) and scheduled ~12:15 → Reels ~12:17. vidIQ credits: L1 user_videos 5 + analytics 5; 8b comments 5 + reply attempt (blocked, 0–1); read-back 5 = 20–21. Composio: no cost reported.
 
+- P82 (20 Dec): **tall plates render as a narrow strip on dark** (P57 again): the first render had the playbill and the lane plate as strips; stopped after ~8 min, cut 16:9 crops (`egan_p68_gig`, `surrey_bill_head` …) and restarted. Fix: before the render, crop every image with height > width that is not a face portrait.
+- P83 (20 Dec): **captions.srt carries the TTS respellings** (Proh-bert, Thurtle, Weer, Harford) — they showed in the Shorts' burned captions and in the SRT for the owner. Reversed with a mapping before the Shorts and deliveries. Proposal: voiceover.py/render.py should write the SRT from script.md words, not beats.json.
+- P84 (20 Dec): short.py `frame:` for the last card of a beat landed on the next shot (P79 again); pick the second where the card is fully typed from a 2-s contact sheet of the long video before building.
+- P85 (20 Dec): the vidIQ localFile upload command for the Shorts is the same script as the long one with different arguments: building the three from the first command (python, split at `'vidiq-upload'`) saved ~5 min of copying.
+- Time 20 Dec (Amsterdam): 09:51 start → case + images ~10:00 (images probed first: 28 in 20 min) → script agent 8 min with thumbnail/music in parallel → voiceover 18.8 min → render 10:07, restarted 10:10 after the tall-plate fix → done 11:24 (~74 min, 62 docs) → long upload/schedule ~11:30 → Facebook long ~11:31 → Shorts built (two rebuilds for SRT + frames) and scheduled ~11:36 → Reels ~11:38 → weekly review.
+- vidIQ credits 20 Dec: L1 user_videos 5 + analytics 5; 8b comments 5; weekly review 15; read-back 5 = 35. Composio: no cost reported.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (20 Dec) Step 6: crop tall non-portrait images to 16:9 before the render (P82); step 6b: captions.srt from script.md words, not the respelled beats (P83).
+- (20 Dec) Task prompt still says thumbnail_poster.py; runbook v2 says thumbnail_case.py (P58/17 Dec proposal) — runs follow v2. Owner: align.
 - (19 Dec) Owner: allow comment replies for vidIQ once (YouTube MFA link) — 8b has now been blocked two days running (P76).
 - (19 Dec) `anim.py big`: auto-shrink the font to fit the frame (P78); step 6 QA: look at every `big` card.
 - (19 Dec) Step 8: set `containsSyntheticMedia: true` on every YouTube destination (P77) and drop "AI disclosure not settable" from the runbook.
