@@ -22,7 +22,7 @@ Thumbnail vs previous 7: the live row (H8o6p5gbD6E, 1nfXld__SQc, 0x99awLMO0A, AO
 
 ## Description
 
-A Theatre Staged This Murder in 1823… Before Any Jury Sat. The Radlett murder: in October 1823 William Weare, a London gambler, was killed in Gill's Hill Lane, Hertfordshire. Before John Thurtell and Joseph Hunt were tried, the newspapers had printed a confession and a Southwark theatre was acting out the crime — reportedly with the very horse and gig.
+The Radlett murder, Hertfordshire, 1823: in October 1823 William Weare, a London gambler, was killed in Gill's Hill Lane, Hertfordshire. Before John Thurtell and Joseph Hunt were tried, the newspapers had printed a confession and a Southwark theatre was acting out the crime — reportedly with the very horse and gig.
 
 This documentary follows the case from the lane to the gallows at Hertford: two road-menders who watched two gentlemen "grabble in the hedge", the pair of pistols, the Bow Street officer George Ruthven, the pond at Elstree, the King's-evidence bargain that set William Probert free — and the judge who said he trembled for the fate of the country.
 

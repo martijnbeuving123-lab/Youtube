@@ -4,7 +4,7 @@ A crowded theatre in Southwark.
 
 2
 00:00:03,184 --> 00:00:06,565
-An actor playing John Thurtle climbs into a gig.
+An actor playing John Thurtell climbs into a gig.
 
 3
 00:00:06,565 --> 00:00:13,540
@@ -16,11 +16,11 @@ The man he plays has not been tried.
 
 5
 00:00:16,077 --> 00:00:17,626
-He is in Harford gaol.
+He is in Hertford gaol.
 
 6
 00:00:18,077 --> 00:00:23,841
-Three weeks earlier, a gambler named William Weer had been killed in a Harfordshire lane.
+Three weeks earlier, a gambler named William Weare had been killed in a Hertfordshire lane.
 
 7
 00:00:23,841 --> 00:00:27,079
@@ -56,7 +56,7 @@ This is Precinct Archive.
 
 15
 00:00:52,735 --> 00:00:58,814
-John Thurtle was the son of a prosperous Norwich merchant who would later be the city's mayor.
+John Thurtell was the son of a prosperous Norwich merchant who would later be the city's mayor.
 
 16
 00:00:58,814 --> 00:01:06,381
@@ -72,7 +72,7 @@ By eighteen twenty-three, he was ruined.
 
 19
 00:01:14,656 --> 00:01:20,820
-William Weer had been a waiter, then made his living at the billiard table and the card table.
+William Weare had been a waiter, then made his living at the billiard table and the card table.
 
 20
 00:01:20,820 --> 00:01:27,247
@@ -84,7 +84,7 @@ He mistrusted banks, and was said to carry his savings, about two thousand pound
 
 22
 00:01:34,058 --> 00:01:36,415
-Thurtle's own affairs were desperate.
+Thurtell's own affairs were desperate.
 
 23
 00:01:36,415 --> 00:01:46,034
@@ -96,7 +96,7 @@ Their tavern's credit had been cut off, with about nine hundred pounds in bills 
 
 25
 00:01:51,895 --> 00:01:53,742
-Thurtle was expecting arrest.
+Thurtell was expecting arrest.
 
 26
 00:01:53,742 --> 00:01:54,952
@@ -120,11 +120,11 @@ He had once been held in Newgate, on a charge nobody has been able to trace.
 
 31
 00:02:14,207 --> 00:02:18,949
-William Proh-bert was a wine merchant, lately out of a debtors' prison.
+William Probert was a wine merchant, lately out of a debtors' prison.
 
 32
 00:02:18,949 --> 00:02:27,830
-He rented a cottage at Gill's Hill, near Elstree in Harfordshire, about fifteen miles north of London, for thirty-five pounds a year.
+He rented a cottage at Gill's Hill, near Elstree in Hertfordshire, about fifteen miles north of London, for thirty-five pounds a year.
 
 33
 00:02:27,830 --> 00:02:29,499
@@ -140,15 +140,15 @@ What was the motive?
 
 36
 00:02:35,649 --> 00:02:43,207
-Later, Thurtle was reported as saying that Weer had "robbed me of three hundred pounds at blind hookey", a card game.
+Later, Thurtell was reported as saying that Weare had "robbed me of three hundred pounds at blind hookey", a card game.
 
 37
 00:02:43,207 --> 00:02:49,344
-That is the only source for the debt: Thurtle's own alleged words, repeated by his accomplices.
+That is the only source for the debt: Thurtell's own alleged words, repeated by his accomplices.
 
 38
 00:02:49,344 --> 00:02:51,670
-Nobody proved that Weer cheated him.
+Nobody proved that Weare cheated him.
 
 39
 00:02:51,670 --> 00:02:58,131
@@ -156,15 +156,15 @@ Our reading is that a ruined man and a gambler carrying his savings in his pocke
 
 40
 00:02:59,980 --> 00:03:06,485
-On Thursday, the twenty-third of October, Weer was at a billiard saloon in Spring Gardens with Thurtle.
+On Thursday, the twenty-third of October, Weare was at a billiard saloon in Spring Gardens with Thurtell.
 
 41
 00:03:06,485 --> 00:03:14,569
-He told the owner, William Rexworthy, that he was going into Harfordshire next day with his companion, for a few days' shooting.
+He told the owner, William Rexworthy, that he was going into Hertfordshire next day with his companion, for a few days' shooting.
 
 42
 00:03:14,569 --> 00:03:20,064
-Rexworthy would be one of the first people to tell the magistrates where Weer had gone.
+Rexworthy would be one of the first people to tell the magistrates where Weare had gone.
 
 43
 00:03:20,514 --> 00:03:26,164
@@ -176,7 +176,7 @@ He could only describe them as "a tall man and a shorter one".
 
 45
 00:03:30,100 --> 00:03:33,592
-The description fitted Thurtle, who was tall, and Hunt.
+The description fitted Thurtell, who was tall, and Hunt.
 
 46
 00:03:33,592 --> 00:03:35,369
@@ -192,15 +192,15 @@ That evening, two gigs left London.
 
 49
 00:03:43,203 --> 00:03:47,668
-In the first, behind a grey, bald-faced horse, Thurtle drove Weer.
+In the first, behind a grey, bald-faced horse, Thurtell drove Weare.
 
 50
 00:03:47,668 --> 00:03:50,984
-Weer had brought his gun and his shooting things.
+Weare had brought his gun and his shooting things.
 
 51
 00:03:50,984 --> 00:03:55,044
-In the second gig, some way behind, came Hunt and Proh-bert.
+In the second gig, some way behind, came Hunt and Probert.
 
 52
 00:03:55,044 --> 00:03:58,021
@@ -212,7 +212,7 @@ The first gig went on ahead.
 
 54
 00:04:00,365 --> 00:04:10,649
-In the dark lane at Gill's Hill, a short way from Proh-bert's cottage, Weer was shot with one of the pistols, and then killed with a knife and the pistol itself.
+In the dark lane at Gill's Hill, a short way from Probert's cottage, Weare was shot with one of the pistols, and then killed with a knife and the pistol itself.
 
 55
 00:04:10,649 --> 00:04:13,076
@@ -224,11 +224,11 @@ He did not get far.
 
 57
 00:04:14,290 --> 00:04:18,314
-He was alone with Thurtle, a long way from anyone who knew him.
+He was alone with Thurtell, a long way from anyone who knew him.
 
 58
 00:04:18,764 --> 00:04:23,315
-When Proh-bert drove up to his cottage, Thurtle was waiting on foot, alone.
+When Probert drove up to his cottage, Thurtell was waiting on foot, alone.
 
 59
 00:04:23,315 --> 00:04:24,832
@@ -236,7 +236,7 @@ When Proh-bert drove up to his cottage, Thurtle was waiting on foot, alone.
 
 60
 00:04:24,832 --> 00:04:30,475
-Then, by Proh-bert's account at the trial: "I don't want him now, for I have done the trick."
+Then, by Probert's account at the trial: "I don't want him now, for I have done the trick."
 
 61
 00:04:30,475 --> 00:04:35,754
@@ -252,7 +252,7 @@ The three men came into the house.
 
 64
 00:04:41,984 --> 00:04:45,986
-Mrs Proh-bert, who later gave evidence, was introduced to Hunt.
+Mrs Probert, who later gave evidence, was introduced to Hunt.
 
 65
 00:04:45,986 --> 00:04:48,145
@@ -264,19 +264,19 @@ Hunt sang.
 
 67
 00:04:48,780 --> 00:04:54,624
-And Thurtle produced a gold watch and a chain, and put the chain round Mrs Proh-bert's neck.
+And Thurtell produced a gold watch and a chain, and put the chain round Mrs Probert's neck.
 
 68
 00:04:55,074 --> 00:05:00,383
-Weer's body was first put in a pond in Proh-bert's garden, weighted with stones.
+Weare's body was first put in a pond in Probert's garden, weighted with stones.
 
 69
 00:05:00,383 --> 00:05:04,695
-Proh-bert, by his own account, protested that it might ruin them.
+Probert, by his own account, protested that it might ruin them.
 
 70
 00:05:04,695 --> 00:05:14,581
-Soon afterwards Thurtle and Hunt came back, took it out, and drove it away in a gig to a pond called Hill's Slau, about two miles away, near Elstree.
+Soon afterwards Thurtell and Hunt came back, took it out, and drove it away in a gig to a pond called Hill's Slough, about two miles away, near Elstree.
 
 71
 00:05:16,432 --> 00:05:18,593
@@ -296,7 +296,7 @@ And they were not the only people in the lane that morning.
 
 75
 00:05:31,824 --> 00:05:39,733
-John Harrington, a labourer from Awl-denham, was mending the lane with his partner, Richard Hunt, no relation to Joseph.
+John Harrington, a labourer from Aldenham, was mending the lane with his partner, Richard Hunt, no relation to Joseph.
 
 76
 00:05:39,733 --> 00:05:41,248
@@ -364,7 +364,7 @@ Harrington did not know him then.
 
 92
 00:06:44,580 --> 00:06:45,656
-It was Proh-bert.
+It was Probert.
 
 93
 00:06:47,507 --> 00:06:50,214
@@ -380,7 +380,7 @@ One justice, Mr Clutterbuck, went straight to the lane to look for himself.
 
 96
 00:07:06,009 --> 00:07:09,296
-Before the day was out, Proh-bert was under arrest.
+Before the day was out, Probert was under arrest.
 
 97
 00:07:09,747 --> 00:07:13,900
@@ -388,7 +388,7 @@ There was no county police force; that would not come for decades.
 
 98
 00:07:13,900 --> 00:07:16,542
-Harfordshire had unpaid parish constables.
+Hertfordshire had unpaid parish constables.
 
 99
 00:07:16,542 --> 00:07:25,415
@@ -396,7 +396,7 @@ So the magistrates sent to London for professionals, two "robin redbreasts", as 
 
 100
 00:07:25,415 --> 00:07:27,429
-One of them was George Ruth-ven.
+One of them was George Ruthven.
 
 101
 00:07:27,429 --> 00:07:31,707
@@ -404,11 +404,11 @@ The examinations ran at Nicholls's house until three in the morning.
 
 102
 00:07:32,156 --> 00:07:39,589
-On Wednesday, the twenty-ninth, Ruth-ven found Thurtle at the Coach and Horses in Conduit Street, in the West End.
+On Wednesday, the twenty-ninth, Ruthven found Thurtell at the Coach and Horses in Conduit Street, in the West End.
 
 103
 00:07:39,589 --> 00:07:44,088
-By Ruth-ven's own later account, he said: "John, my boy, I want you."
+By Ruthven's own later account, he said: "John, my boy, I want you."
 
 104
 00:07:44,088 --> 00:07:45,849
@@ -416,7 +416,7 @@ By Ruth-ven's own later account, he said: "John, my boy, I want you."
 
 105
 00:07:45,849 --> 00:07:46,957
-Thurtle answered.
+Thurtell answered.
 
 106
 00:07:46,957 --> 00:07:50,021
@@ -424,7 +424,7 @@ He seemed to think it was the fire office case.
 
 107
 00:07:50,471 --> 00:07:53,915
-In Thurtle's coat pocket, Ruth-ven found a pistol.
+In Thurtell's coat pocket, Ruthven found a pistol.
 
 108
 00:07:53,915 --> 00:07:59,355
@@ -432,7 +432,7 @@ In his room he found a handkerchief, a shirt and a coat, all marked with blood.
 
 109
 00:07:59,355 --> 00:08:10,993
-That same day he arrested Hunt in Golden Square, and in Hunt's lodgings he later found Weer's gun, his shooting jacket, his boots, and a shirt marked with the letters W.
+That same day he arrested Hunt in Golden Square, and in Hunt's lodgings he later found Weare's gun, his shooting jacket, his boots, and a shirt marked with the letters W.
 
 110
 00:08:10,993 --> 00:08:11,130
@@ -444,7 +444,7 @@ Remember the pair.
 
 112
 00:08:12,718 --> 00:08:22,454
-During his examination, Thurtle was explaining away the pistol from his pocket when the magistrates slowly uncovered its companion, the one from the lane.
+During his examination, Thurtell was explaining away the pistol from his pocket when the magistrates slowly uncovered its companion, the one from the lane.
 
 113
 00:08:22,454 --> 00:08:31,622
@@ -456,7 +456,7 @@ Yet there was a problem the pistols could not solve.
 
 115
 00:08:36,859 --> 00:08:40,768
-Nobody knew where Weer was, except the three men in custody.
+Nobody knew where Weare was, except the three men in custody.
 
 116
 00:08:40,768 --> 00:08:46,891
@@ -472,7 +472,7 @@ One of the three would have to talk.
 
 119
 00:08:53,855 --> 00:09:02,768
-Hunt was approached first, by Weer's own solicitor, Mr Noel, who, as the trial volume puts it, "without authority, promised him his life".
+Hunt was approached first, by Weare's own solicitor, Mr Noel, who, as the trial volume puts it, "without authority, promised him his life".
 
 120
 00:09:02,768 --> 00:09:06,514
@@ -492,7 +492,7 @@ Hunt went with the searchers and pointed to the water.
 
 124
 00:09:17,565 --> 00:09:22,905
-Weer's body was found there, in a sack, and carried to the Artichoke inn at Elstree.
+Weare's body was found there, in a sack, and carried to the Artichoke inn at Elstree.
 
 125
 00:09:22,905 --> 00:09:26,592
@@ -500,15 +500,15 @@ From the magistrates' first hearing to the body: two days.
 
 126
 00:09:26,592 --> 00:09:34,984
-Our reading is that both mattered: the labourers and the pistols put the men in custody; only a promise and a confession found Weer.
+Our reading is that both mattered: the labourers and the pistols put the men in custody; only a promise and a confession found Weare.
 
 127
 00:09:35,434 --> 00:09:38,733
-Ruth-ven remembered one scene for the rest of his life.
+Ruthven remembered one scene for the rest of his life.
 
 128
 00:09:38,733 --> 00:09:47,908
-When he brought Thurtle to the inn where the other two were held, Thurtle shook hands with them, called for brandy and water, and said, "Give us a song."
+When he brought Thurtell to the inn where the other two were held, Thurtell shook hands with them, called for brandy and water, and said, "Give us a song."
 
 129
 00:09:47,908 --> 00:09:48,507
@@ -516,19 +516,19 @@ Hunt sang.
 
 130
 00:09:48,507 --> 00:09:54,024
-Ruth-ven stood at the door and asked himself: "Is it possible that these men are murderers?"
+Ruthven stood at the door and asked himself: "Is it possible that these men are murderers?"
 
 131
 00:09:54,475 --> 00:10:03,301
-At the inquest, at the Artichoke, Proh-bert fell to his knees and declared, "in the presence of my Maker", that he had never seen the man.
+At the inquest, at the Artichoke, Probert fell to his knees and declared, "in the presence of my Maker", that he had never seen the man.
 
 132
 00:10:03,301 --> 00:10:09,377
-The coroner's jury found wilful murder against Thurtle, with Hunt and Proh-bert as accessories.
+The coroner's jury found wilful murder against Thurtell, with Hunt and Probert as accessories.
 
 133
 00:10:09,377 --> 00:10:15,453
-That night, by candlelight, Weer was buried in Elstree churchyard, before a crowd of strangers.
+That night, by candlelight, Weare was buried in Elstree churchyard, before a crowd of strangers.
 
 134
 00:10:17,303 --> 00:10:18,645
@@ -540,7 +540,7 @@ Every examination, every rumour and every statement went into print, daily.
 
 136
 00:10:23,438 --> 00:10:35,643
-Hunt's confession, which could not be used against Thurtle in court, was printed, as Hunt himself later said, "in every newspaper in the kingdom", and "circulated in many thousand pamphlets".
+Hunt's confession, which could not be used against Thurtell in court, was printed, as Hunt himself later said, "in every newspaper in the kingdom", and "circulated in many thousand pamphlets".
 
 137
 00:10:35,643 --> 00:10:39,541
@@ -548,7 +548,7 @@ The jury pool was reading the case before the case was heard.
 
 138
 00:10:39,991 --> 00:10:50,190
-Thurtle's lawyers went to the Court of King's Bench and won a rule against three publishers for printing accounts "calculated to pervert the course of justice".
+Thurtell's lawyers went to the Court of King's Bench and won a rule against three publishers for printing accounts "calculated to pervert the course of justice".
 
 139
 00:10:50,190 --> 00:10:51,337
@@ -556,7 +556,7 @@ It changed little.
 
 140
 00:10:51,337 --> 00:10:58,730
-Crowds came out from London to walk round Proh-bert's cottage, the lane and the pond, as if the place were a shrine.
+Crowds came out from London to walk round Probert's cottage, the lane and the pond, as if the place were a shrine.
 
 141
 00:11:00,581 --> 00:11:10,088
@@ -564,7 +564,7 @@ And on Monday, the seventeenth of November, a playbill on the portico of the Sur
 
 142
 00:11:10,088 --> 00:11:12,805
-One of Thurtle's attorneys went to see it.
+One of Thurtell's attorneys went to see it.
 
 143
 00:11:12,805 --> 00:11:19,725
@@ -572,7 +572,7 @@ In a sworn statement he said the incidents on stage were "parallel with" the evi
 
 144
 00:11:20,176 --> 00:11:31,661
-Two days later, counsel for Thurtle told the court that the theatre had put actors representing Thurtle and Weer on the stage, and "had exhibited the identical horse and gig".
+Two days later, counsel for Thurtell told the court that the theatre had put actors representing Thurtell and Weare on the stage, and "had exhibited the identical horse and gig".
 
 145
 00:11:31,661 --> 00:11:35,993
@@ -620,7 +620,7 @@ By then, the poison had had six weeks.
 
 156
 00:12:25,437 --> 00:12:29,220
-On the fourth of December, the judges arrived at Harford.
+On the fourth of December, the judges arrived at Hertford.
 
 157
 00:12:29,220 --> 00:12:33,602
@@ -640,7 +640,7 @@ Then the Crown made its move.
 
 161
 00:12:45,139 --> 00:12:52,782
-Counsel for the prosecution rose and asked for an order to take William Proh-bert before the grand jury, as a witness.
+Counsel for the prosecution rose and asked for an order to take William Probert before the grand jury, as a witness.
 
 162
 00:12:52,782 --> 00:12:56,669
@@ -652,15 +652,15 @@ Mr Justice Park said he knew nothing whatever of the circumstances, but granted 
 
 164
 00:13:02,499 --> 00:13:07,163
-That evening the grand jury returned its bill: against Thurtle and Hunt.
+That evening the grand jury returned its bill: against Thurtell and Hunt.
 
 165
 00:13:07,613 --> 00:13:10,021
-Proh-bert had turned King's evidence.
+Probert had turned King's evidence.
 
 166
 00:13:10,021 --> 00:13:16,595
-In return for testifying against the other two, he would not be tried for the murder of William Weer.
+In return for testifying against the other two, he would not be tried for the murder of William Weare.
 
 167
 00:13:16,595 --> 00:13:22,062
@@ -672,11 +672,11 @@ He was never tried, and never convicted, for any part of it.
 
 169
 00:13:26,418 --> 00:13:28,180
-Why Proh-bert, and not Hunt?
+Why Probert, and not Hunt?
 
 170
 00:13:28,180 --> 00:13:39,502
-The trial volume, citing the Times, gives two reasons: Hunt's confession was full of reservations, and with Proh-bert out of the dock, his wife could give evidence against Thurtle.
+The trial volume, citing the Times, gives two reasons: Hunt's confession was full of reservations, and with Probert out of the dock, his wife could give evidence against Thurtell.
 
 171
 00:13:39,502 --> 00:13:43,024
@@ -700,7 +700,7 @@ Who can rest his life on magisterial assurances?"
 
 176
 00:13:58,591 --> 00:14:03,987
-There is an argument that Hunt was given nothing, and Proh-bert everything, for less.
+There is an argument that Hunt was given nothing, and Probert everything, for less.
 
 177
 00:14:03,987 --> 00:14:07,797
@@ -712,7 +712,7 @@ The record does not settle it.
 
 179
 00:14:10,152 --> 00:14:19,476
-Next day, Thurtle's counsel read sworn statements listing the libels in the papers and the performance at the Surrey Theatre, and asked for time.
+Next day, Thurtell's counsel read sworn statements listing the libels in the papers and the performance at the Surrey Theatre, and asked for time.
 
 180
 00:14:19,476 --> 00:14:21,534
@@ -732,7 +732,7 @@ Would a month be enough to cool it?
 
 184
 00:14:31,488 --> 00:14:37,341
-On the sixth of January, eighteen twenty-four, Thurtle and Hunt stood in the dock at Harford.
+On the sixth of January, eighteen twenty-four, Thurtell and Hunt stood in the dock at Hertford.
 
 185
 00:14:37,341 --> 00:14:40,551
@@ -740,7 +740,7 @@ The court was crowded to excess from early morning.
 
 186
 00:14:40,551 --> 00:14:46,971
-Hunt was defended by Frederick Thessi-jer, a young barrister who would one day become Lord Chancellor.
+Hunt was defended by Frederick Thesiger, a young barrister who would one day become Lord Chancellor.
 
 187
 00:14:46,971 --> 00:14:52,510
@@ -748,11 +748,11 @@ The Crown called its witnesses, one after another, through the day and into the 
 
 188
 00:14:52,960 --> 00:14:57,306
-Proh-bert gave his account, with the words "I have done the trick".
+Probert gave his account, with the words "I have done the trick".
 
 189
 00:14:57,306 --> 00:15:00,743
-Mrs Proh-bert described the chain put round her neck.
+Mrs Probert described the chain put round her neck.
 
 190
 00:15:00,743 --> 00:15:04,441
@@ -760,7 +760,7 @@ Harrington described the hedge, the penknife, the pistol.
 
 191
 00:15:04,441 --> 00:15:07,944
-Ruth-ven described the pocket, the pistol, the shirts.
+Ruthven described the pocket, the pistol, the shirts.
 
 192
 00:15:07,944 --> 00:15:12,808
@@ -768,7 +768,7 @@ The bloodstains, the pistols and the body did not depend on any confession.
 
 193
 00:15:13,259 --> 00:15:16,977
-Then Thurtle spoke for himself, for a long time, and well.
+Then Thurtell spoke for himself, for a long time, and well.
 
 194
 00:15:16,977 --> 00:15:20,311
@@ -820,7 +820,7 @@ So was the trial unfair?
 
 206
 00:16:19,552 --> 00:16:26,759
-Our reading is that the press did not convict Thurtle; the evidence in this case would have done it in any year.
+Our reading is that the press did not convict Thurtell; the evidence in this case would have done it in any year.
 
 207
 00:16:26,759 --> 00:16:32,423
@@ -844,7 +844,7 @@ Both men were guilty.
 
 212
 00:16:48,050 --> 00:16:51,230
-By one account, "Thurtle shook not to the last".
+By one account, "Thurtell shook not to the last".
 
 213
 00:16:51,230 --> 00:16:52,423
@@ -852,7 +852,7 @@ Hunt sobbed aloud.
 
 214
 00:16:52,423 --> 00:16:59,712
-Before sentence, Thurtle's counsel tried one last objection: the trial had begun on the feast of the Epiphany.
+Before sentence, Thurtell's counsel tried one last objection: the trial had begun on the feast of the Epiphany.
 
 215
 00:17:00,163 --> 00:17:02,025
@@ -864,15 +864,15 @@ Park, under great emotion, passed sentence of death on both.
 
 217
 00:17:06,015 --> 00:17:15,792
-In London, the ballad printer James Catnack had his execution broadsides ready, and is said to have made five hundred pounds from them, in pennies.
+In London, the ballad printer James Catnach had his execution broadsides ready, and is said to have made five hundred pounds from them, in pennies.
 
 218
 00:17:15,792 --> 00:17:20,779
-The road to Harford was choked with carriages the night before the hanging.
+The road to Hertford was choked with carriages the night before the hanging.
 
 219
 00:17:22,628 --> 00:17:30,852
-On Friday, the ninth of January, John Thurtle was hanged at Harford, on the first gallows of its kind the town had built.
+On Friday, the ninth of January, John Thurtell was hanged at Hertford, on the first gallows of its kind the town had built.
 
 220
 00:17:30,852 --> 00:17:36,629
@@ -896,11 +896,11 @@ Because of his help in finding the body, his sentence became transportation for 
 
 225
 00:17:51,978 --> 00:17:57,356
-In March he sailed for New South Wales on the convict ship Countess of Harkurt.
+In March he sailed for New South Wales on the convict ship Countess of Harcourt.
 
 226
 00:17:57,356 --> 00:17:58,649
-Proh-bert was free.
+Probert was free.
 
 227
 00:17:58,649 --> 00:18:02,733
@@ -908,7 +908,7 @@ For the moment, the bargain looked exactly like what it was.
 
 228
 00:18:03,183 --> 00:18:06,334
-Proh-bert left Harford to the jeers of the town.
+Probert left Hertford to the jeers of the town.
 
 229
 00:18:06,334 --> 00:18:11,847
@@ -916,7 +916,7 @@ He threatened newspapers with libel, and was driven from place to place, in pove
 
 230
 00:18:11,847 --> 00:18:19,395
-A farmer named Meredith took him in; Proh-bert stole his mare, valued at twenty-five pounds, and sold it in London.
+A farmer named Meredith took him in; Probert stole his mare, valued at twenty-five pounds, and sold it in London.
 
 231
 00:18:19,395 --> 00:18:23,661
@@ -960,7 +960,7 @@ The other is of a public that tried the case first, in print and on stage, and a
 
 241
 00:19:09,563 --> 00:19:20,077
-Remember William Weer, who went into Harfordshire for a few days' shooting, and who became a song, a play and a waxwork before anyone remembered him as a man.
+Remember William Weare, who went into Hertfordshire for a few days' shooting, and who became a song, a play and a waxwork before anyone remembered him as a man.
 
 242
 00:19:20,077 --> 00:19:25,268
