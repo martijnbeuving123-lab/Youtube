@@ -226,5 +226,40 @@
   "license": "Public domain (1824 originals; 1920 book, public domain in the US)",
   "artist": "William Mulready / contemporary lithographs",
   "credit": "Internet Archive (University of California Libraries)"
+ },
+ "surrey_bill": {
+  "title": "Positively for this night only! : Surrey Theatre. This present Monday, the 12th of May, 1823, will be presented the highly-popular melo drama, taken from the play of the Mountaineers, Octavian, by a professional gentleman ... for this night only will be exhibited the two real esquimaux indians from the frozen regions where Captain Parry is making discoveries ... (1823)",
+  "page": "https://wellcomecollection.org/works/j45ztek5/images?id=ersyuksd",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "billiards": {
+  "title": "A group of man and boys are gathered around a billiard table watching as two people play a game. Coloured lithograph.",
+  "page": "https://wellcomecollection.org/works/m6bx7892/images?id=r3f65fq9",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "bow_street": {
+  "title": "Tom Delolme, a medical student, gives evidence as a witness in Bow Street magistrates' court, London: the magistrate and his clerk are seated on the left. Etching after G. Cruikshank, 1844. ([1844])",
+  "page": "https://wellcomecollection.org/works/crk5vgzv/images?id=cbvjzam4",
+  "license": "Public domain",
+  "artist": "George Cruikshank",
+  "credit": "Wellcome Collection"
+ },
+ "newgate_yard": {
+  "title": "Newgate Prison, London: male prisoners taking exercise by walking around the prison yard. Wood engraving after M. Fitzgerald, 1873. (1873)",
+  "page": "https://wellcomecollection.org/works/ywqse52s/images?id=c9bxxm9f",
+  "license": "Public domain",
+  "artist": "Fitzgerald, Michael, active 1871-1891.",
+  "credit": "Wellcome Collection"
+ },
+ "london_street": {
+  "title": "A crowded street in London. Coloured etching by G. Cruikshank, 1812. ([1812])",
+  "page": "https://wellcomecollection.org/works/p7q5c3w7/images?id=akejyd9s",
+  "license": "Public domain",
+  "artist": "George Cruikshank",
+  "credit": "Wellcome Collection"
  }
 }

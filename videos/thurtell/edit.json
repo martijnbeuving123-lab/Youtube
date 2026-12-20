@@ -1,0 +1,1655 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "Cold open",
+  "04": "Three men with nothing to lose",
+  "10": "A few days' shooting",
+  "17": "The road-menders",
+  "22": "Magistrates and a Bow Street man",
+  "27": "The pond",
+  "32": "Tried in print",
+  "34": "The Gamblers",
+  "38": "King's evidence",
+  "44": "Hertford, January 1824",
+  "49": "Was it fair?",
+  "52": "Three fates"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/surrey_bill.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/surrey_bill.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SURREY THEATRE \u00b7 17 NOVEMBER 1823",
+      "lines": [
+       "\"The Gamblers\"",
+       "a new piece \u00b7 a crowded house",
+       "the accused not yet tried"
+      ],
+      "hi": "",
+      "circle": "not yet tried",
+      "foot": "our card \u00b7 Fenton's affidavit, Egan's Account (1824) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/egan_p68.jpg"
+   ],
+   "captions": {
+    "assets/img/surrey_bill.jpg": "a Surrey Theatre playbill, 1820s (not The Gamblers) \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/court_sketch.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WILLIAM WEARE",
+      "lines": [
+       "gambler \u00b7 Lyon's Inn, London",
+       "killed 24 October 1823"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card \u00b7 no portrait known"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE PAPERS \u00b7 NOVEMBER 1823",
+      "lines": [
+       "\"a supposed confession of Hunt",
+       "has been published\""
+      ],
+      "hi": "confession",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MR JUSTICE PARK \u00b7 SUMMING-UP",
+      "lines": [
+       "\"\u2026if they are not checked,",
+       "I tremble for the fate",
+       "of our country.\""
+      ],
+      "hi": "I tremble",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/court_sketch.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/court_sketch.jpg",
+    "assets/img/egan_p68.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "Hertfordshire \u00b7 1823"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, from a sketch taken in court \u00b7 engraving by White \u00b7 Wellcome Collection",
+    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/fatal_p8.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/fatal_p8.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN THURTELL",
+      "lines": [
+       "son of a Norwich merchant",
+       "ex-marine \u00b7 prize-fight promoter"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    "assets/footage/racecourse.mp4"
+   ],
+   "captions": {
+    "assets/img/fatal_p8.jpg": "John Thurtell \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
+    "assets/footage/racecourse.mp4": "a racecourse crowd, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/billiards.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/billiards.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN PAYNE COLLIER ON WEARE",
+      "lines": [
+       "\"He was a regular blackleg\""
+      ],
+      "hi": "",
+      "circle": "blackleg",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/fatal_p394.jpg"
+   ],
+   "captions": {
+    "assets/img/billiards.jpg": "a billiard room \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/fatal_p394.jpg": "a London gaming house \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/london_street.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE THURTELLS \u00b7 1823",
+      "lines": [
+       "fire at Watling Street",
+       "the County Fire Office sues",
+       "about \u00a3900 in bills falling due"
+      ],
+      "hi": "",
+      "circle": "about \u00a3900",
+      "foot": "our card \u00b7 NBT 1920"
+     }
+    },
+    "assets/img/london_street.jpg",
+    "assets/footage/carriage.mp4"
+   ],
+   "captions": {
+    "assets/img/london_street.jpg": "a crowded London street \u00b7 etching by G. Cruikshank, 1812 \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/footage/carriage.mp4": "a carriage in the street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/nbt_hunt.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/nbt_hunt.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOSEPH HUNT",
+      "lines": [
+       "singer \u00b7 about 26",
+       "former landlord \u00b7 left in debt"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    "assets/img/egan_portraits.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
+    "assets/img/egan_portraits.jpg": "Probert, Hunt and Thurtell \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/fatal_p121.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/fatal_p121.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WILLIAM PROBERT",
+      "lines": [
+       "wine merchant \u00b7 out of a debtors' prison",
+       "Gill's Hill cottage \u00b7 \u00a335 a year"
+      ],
+      "hi": "\u00a335 a year",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    "assets/img/nbt_cottage.jpg",
+    "assets/img/nbt_plan_roads.jpg"
+   ],
+   "captions": {
+    "assets/img/fatal_p121.jpg": "William Probert \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
+    "assets/img/nbt_cottage.jpg": "Gill's Hill Cottage, after a contemporary lithograph \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
+    "assets/img/nbt_plan_roads.jpg": "plan of the roads about Radlett, 1824 \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/fatal_p394.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what was the motive?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AS REPORTED IN HUNT'S STATEMENT",
+      "lines": [
+       "\"\u2026robbed me of \u00a3300",
+       "at blind hookey.\"",
+       "the only source: Thurtell's words"
+      ],
+      "hi": "",
+      "circle": "the only source",
+      "foot": "NBT 1920 \u00b7 our typed transcription \u00b7 interpretation"
+     }
+    },
+    "assets/img/fatal_p394.jpg"
+   ],
+   "captions": {
+    "assets/img/fatal_p394.jpg": "a London gaming house \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/billiards.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/billiards.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THURSDAY 23 OCTOBER 1823",
+      "lines": [
+       "Rexworthy's billiard rooms",
+       "Spring Gardens",
+       "\"a few days' shooting\""
+      ],
+      "hi": "a few days' shooting",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/billiards.jpg": "a billiard room \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/london_street.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRIDAY 24 OCTOBER \u00b7 A PAWNBROKER",
+      "lines": [
+       "a pair of pistols sold",
+       "\"a tall man and a shorter one\""
+      ],
+      "hi": "",
+      "circle": "a pair of pistols",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/london_street.jpg",
+    "assets/img/fatal_p8.jpg"
+   ],
+   "captions": {
+    "assets/img/london_street.jpg": "a crowded London street \u00b7 etching by G. Cruikshank, 1812 \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/fatal_p8.jpg": "John Thurtell \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/fatal_p202.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/footage/horse_cab.mp4",
+    "assets/img/fatal_p202.jpg",
+    "assets/img/nbt_plan_roads.jpg"
+   ],
+   "captions": {
+    "assets/img/fatal_p202.jpg": "a night scene in the lanes, with lantern and horse \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
+    "assets/img/nbt_plan_roads.jpg": "plan of the roads about Radlett, 1824 \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
+    "assets/footage/horse_cab.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/egan_p68.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/egan_p68.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GILL'S HILL LANE",
+      "lines": [
+       "near Probert's cottage",
+       "about 8 p.m. \u00b7 24 October"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/nbt_cottage.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PROBERT'S EVIDENCE",
+      "lines": [
+       "\"I don't want him now,",
+       "for I have done the trick.\""
+      ],
+      "hi": "done the trick",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/nbt_cottage.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_cottage.jpg": "Gill's Hill Cottage, after a contemporary lithograph \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/nbt_cottage.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/nbt_cottage.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MRS PROBERT'S EVIDENCE",
+      "lines": [
+       "supper \u00b7 Hunt sang",
+       "a gold chain",
+       "\"put round my neck\""
+      ],
+      "hi": "put round my neck",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/egan_portraits.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_cottage.jpg": "Gill's Hill Cottage, after a contemporary lithograph \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
+    "assets/img/egan_portraits.jpg": "Probert, Hunt and Thurtell \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/fatal_p213.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/fatal_p213.jpg",
+    "assets/img/egan_p76.jpg",
+    "assets/img/nbt_plan_cottage.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GILL'S HILL \u2192 HILL'S SLOUGH",
+      "lines": [
+       "the body moved by gig",
+       "about 2 miles"
+      ],
+      "hi": "",
+      "circle": "about 2 miles",
+      "foot": "our map card \u00b7 NBT 1920"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/fatal_p213.jpg": "the pond in Probert's garden \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
+    "assets/img/egan_p76.jpg": "the pond in the garden \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection",
+    "assets/img/nbt_plan_cottage.jpg": "plan of Gill's Hill Cottage and grounds, 1824 \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/fatal_p202.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/fatal_p202.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SATURDAY 25 OCTOBER 1823",
+      "lines": [
+       "6.10 a.m. \u00b7 Gill's Hill Lane"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/egan_p68.jpg"
+   ],
+   "captions": {
+    "assets/img/fatal_p202.jpg": "a night scene in the lanes, with lantern and horse \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
+    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/nbt_plan_roads.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN HARRINGTON \u00b7 RICHARD HUNT",
+      "lines": [
+       "labourers, Aldenham",
+       "mending the lane from 6 a.m.",
+       "Richard Hunt: no relation"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    "assets/img/nbt_plan_roads.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_plan_roads.jpg": "plan of the roads about Radlett, 1824 \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/egan_p68.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HARRINGTON'S EVIDENCE",
+      "lines": [
+       "\"\u2026and then grabbled",
+       "in the hedge.\""
+      ],
+      "hi": "",
+      "circle": "grabbled",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE TALL MAN'S STORY",
+      "lines": [
+       "\"capsized out of his gig\"",
+       "\"lost his penknife",
+       "and a handkerchief\""
+      ],
+      "hi": "capsized out of his gig",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/egan_p68.jpg"
+   ],
+   "captions": {
+    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/egan_p68.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/egan_p68.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IN THE LANE",
+      "lines": [
+       "\u2248 8 a.m. \u00b7 a penknife, in the ruts",
+       "\u2248 10 a.m. \u00b7 a pistol, in the brambles"
+      ],
+      "hi": "",
+      "circle": "a pistol",
+      "foot": "our card \u00b7 NBT 1920"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "A PISTOL",
+      "sub": "among the brambles"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/fatal_p121.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHARLES NICHOLLS",
+      "lines": [
+       "farmer, Batler's Green, Aldenham",
+       "takes the pistol and the knife"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HARRINGTON'S EVIDENCE",
+      "lines": [
+       "\"\u2026a good job I had done",
+       "in mending the road.\""
+      ],
+      "hi": "mending the road",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/fatal_p121.jpg"
+   ],
+   "captions": {
+    "assets/img/fatal_p121.jpg": "William Probert \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/bow_street.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TUESDAY 28 OCTOBER 1823",
+      "lines": [
+       "Watford petty sessions",
+       "informant: Charles Nicholls",
+       "\"singular circumstances\""
+      ],
+      "hi": "singular circumstances",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/bow_street.jpg"
+   ],
+   "captions": {
+    "assets/img/bow_street.jpg": "a witness at Bow Street \u00b7 etching \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/bow_street.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HERTFORDSHIRE \u00b7 1823",
+      "lines": [
+       "no paid police",
+       "unpaid parish constables only"
+      ],
+      "hi": "",
+      "circle": "no paid police",
+      "foot": "our card"
+     }
+    },
+    "assets/img/bow_street.jpg",
+    "assets/footage/carriage.mp4"
+   ],
+   "captions": {
+    "assets/img/bow_street.jpg": "a witness at Bow Street \u00b7 etching \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/footage/carriage.mp4": "a carriage in the street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/london_street.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/london_street.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "RUTHVEN'S ACCOUNT",
+      "lines": [
+       "\"John, my boy, I want you.\"",
+       "\"What do you want, George?\""
+      ],
+      "hi": "I want you",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/london_street.jpg": "a crowded London street \u00b7 etching by G. Cruikshank, 1812 \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/fatal_p8.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "RUTHVEN'S SEARCH \u00b7 29 OCTOBER",
+      "lines": [
+       "coat pocket: a pistol",
+       "a handkerchief marked with blood",
+       "a shirt \u00b7 a coat \u00b7 blood on the cuffs"
+      ],
+      "hi": "",
+      "circle": "a pistol",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/fatal_p8.jpg",
+    "assets/img/nbt_hunt.jpg"
+   ],
+   "captions": {
+    "assets/img/fatal_p8.jpg": "John Thurtell \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
+    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/court_sketch.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ONE PAIR",
+      "lines": [
+       "pistol 1 \u00b7 found in the lane, 25 Oct",
+       "pistol 2 \u00b7 Thurtell's pocket, 29 Oct"
+      ],
+      "hi": "",
+      "circle": "one pair",
+      "foot": "our diagram"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ONE PAIR",
+      "sub": "two pistols"
+     }
+    },
+    "assets/img/court_sketch.jpg"
+   ],
+   "captions": {
+    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, from a sketch taken in court \u00b7 engraving by White \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/court_sketch.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE PROBLEM",
+      "lines": [
+       "no body",
+       "the belief: thrown into the Thames"
+      ],
+      "hi": "",
+      "circle": "no body",
+      "foot": "our card \u00b7 NBT 1920"
+     }
+    },
+    "assets/footage/carriage.mp4"
+   ],
+   "captions": {
+    "assets/footage/carriage.mp4": "a carriage in the street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/nbt_hunt.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/nbt_hunt.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MR NOEL \u00b7 WEARE'S SOLICITOR",
+      "lines": [
+       "\"without authority,",
+       "promised him his life\""
+      ],
+      "hi": "without authority",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/egan_p61.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/egan_p61.jpg",
+    "assets/img/fatal_p95.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO DAYS",
+      "lines": [
+       "Tue 28 \u00b7 the magistrates hear",
+       "Wed 29 \u00b7 arrests",
+       "Thu 30 \u00b7 the body found"
+      ],
+      "hi": "",
+      "circle": "Thu 30",
+      "foot": "our timeline \u00b7 interpretation"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/egan_p61.jpg": "the pond at Elstree in which the body was found \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection",
+    "assets/img/fatal_p95.jpg": "the pond in which the body of Weare was found \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/egan_portraits.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "RUTHVEN'S ACCOUNT",
+      "lines": [
+       "\"Give us a song,\" said Thurtell",
+       "\"Is it possible that these men",
+       "are murderers?\""
+      ],
+      "hi": "Give us a song",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/egan_portraits.jpg"
+   ],
+   "captions": {
+    "assets/img/egan_portraits.jpg": "Probert, Hunt and Thurtell \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/fatal_p121.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/fatal_p121.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PROBERT AT THE INQUEST",
+      "lines": [
+       "\"I never saw the man;",
+       "I never knew the man\""
+      ],
+      "hi": "I never saw the man",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/egan_p61.jpg"
+   ],
+   "captions": {
+    "assets/img/fatal_p121.jpg": "William Probert \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
+    "assets/img/egan_p61.jpg": "the pond at Elstree in which the body was found \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/hist_title.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE PAPERS \u00b7 NOVEMBER 1823",
+      "lines": [
+       "THE MURDER OF MR. WEARE",
+       "CONFESSION OF HUNT",
+       "FURTHER PARTICULARS"
+      ],
+      "hi": "CONFESSION OF HUNT",
+      "circle": "",
+      "foot": "illustrative headlines \u00b7 our card"
+     }
+    },
+    "assets/img/hist_title.jpg",
+    "assets/footage/crowd.mp4"
+   ],
+   "captions": {
+    "assets/img/hist_title.jpg": "A Complete History \u2026 of the Murder of Mr. Weare (1824), title page \u00b7 Wellcome Collection",
+    "assets/footage/crowd.mp4": "a crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/nbt_cottage.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "COURT OF KING'S BENCH",
+      "lines": [
+       "a rule against three publishers",
+       "\"calculated to pervert",
+       "the course of justice\""
+      ],
+      "hi": "",
+      "circle": "pervert",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/nbt_cottage.jpg",
+    "assets/img/fatal_p9.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_cottage.jpg": "Gill's Hill Cottage, after a contemporary lithograph \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
+    "assets/img/fatal_p9.jpg": "title page \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/surrey_bill.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/surrey_bill.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FENTON'S AFFIDAVIT",
+      "lines": [
+       "\"\u2026to witness the performance",
+       "of the said spectacle,",
+       "called The Gamblers\""
+      ],
+      "hi": "",
+      "circle": "spectacle",
+      "foot": "Egan's Account (1824) \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/surrey_bill.jpg": "a Surrey Theatre playbill, 1820s (not The Gamblers) \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/fatal_p202.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHITTY'S MOTION \u00b7 19 NOV 1823",
+      "lines": [
+       "\"\u2026the identical horse and gig\"",
+       "\u26a0 a claim in court \u00b7 never tested"
+      ],
+      "hi": "the identical horse and gig",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription \u00b7 App. III"
+     }
+    },
+    "assets/img/fatal_p202.jpg",
+    "assets/footage/horse_cab.mp4"
+   ],
+   "captions": {
+    "assets/img/fatal_p202.jpg": "a night scene in the lanes, with lantern and horse \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
+    "assets/footage/horse_cab.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/court_sketch.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FENTON'S AFFIDAVIT",
+      "lines": [
+       "\"\u2026appears to exculpate one",
+       "of the supposed murderers",
+       "at the expense of the other two\""
+      ],
+      "hi": "",
+      "circle": "exculpate",
+      "foot": "Egan's Account (1824) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/court_sketch.jpg",
+    "assets/img/egan_portraits.jpg"
+   ],
+   "captions": {
+    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, from a sketch taken in court \u00b7 engraving by White \u00b7 Wellcome Collection",
+    "assets/img/egan_portraits.jpg": "Probert, Hunt and Thurtell \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/surrey_bill.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "24 NOVEMBER 1823",
+      "lines": [
+       "rule absolute \u00b7 play withdrawn",
+       "\"promptly resumed",
+       "after the conviction\""
+      ],
+      "hi": "promptly resumed",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/surrey_bill.jpg"
+   ],
+   "captions": {
+    "assets/img/surrey_bill.jpg": "a Surrey Theatre playbill, 1820s (not The Gamblers) \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/egan_p115.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/egan_p115.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HERTFORD \u00b7 4 DECEMBER 1823",
+      "lines": [
+       "Mr Justice Park",
+       "grand jury foreman: William Lamb,",
+       "later Lord Melbourne"
+      ],
+      "hi": "Lord Melbourne",
+      "circle": "",
+      "foot": "our card \u00b7 NBT 1920"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/egan_p115.jpg": "Hertford, 1824 \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/egan_p58.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PROBERT AS KING'S EVIDENCE",
+      "lines": [
+       "\"\u2026thought essential",
+       "to the ends of justice\""
+      ],
+      "hi": "",
+      "circle": "essential",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/egan_p58.jpg"
+   ],
+   "captions": {
+    "assets/img/egan_p58.jpg": "the court house at Hertford during the trial \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/nbt_probert.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/nbt_probert.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WILLIAM PROBERT",
+      "lines": [
+       "admitted King's evidence",
+       "never tried for the murder",
+       "of William Weare"
+      ],
+      "hi": "never tried",
+      "circle": "",
+      "foot": "our name card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/nbt_probert.jpg": "William Probert, after a sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/court_sketch.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "why Probert, not Hunt?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CROWN'S REASONS",
+      "lines": [
+       "Hunt's confession: reservations",
+       "Mrs Probert could then testify"
+      ],
+      "hi": "Mrs Probert could then testify",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription \u00b7 citing the Times"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE BARGAIN",
+      "lines": [
+       "Hunt: named the pond",
+       "Probert: helped hide the body"
+      ],
+      "hi": "",
+      "circle": "named the pond",
+      "foot": "our card \u00b7 interpretation"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/nbt_hunt.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/nbt_hunt.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HUNT'S DEFENCE",
+      "lines": [
+       "\"Who can confide",
+       "in promises hereafter?\""
+      ],
+      "hi": "promises",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/court_sketch.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "5 DECEMBER 1823",
+      "lines": [
+       "\"the libels in the papers\"",
+       "\"the infamous performance\"",
+       "trial adjourned to January"
+      ],
+      "hi": "",
+      "circle": "adjourned",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TIMELINE",
+      "lines": [
+       "24 Oct \u00b7 the murder",
+       "17 Nov \u00b7 the play",
+       "6 Jan \u00b7 the trial"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our timeline"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/hist_court.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/hist_court.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HERTFORD \u00b7 6 JANUARY 1824",
+      "lines": [
+       "for Hunt: Mr Thesiger",
+       "for the Crown: Mr Gurney",
+       "\"crowded to excess\""
+      ],
+      "hi": "crowded to excess",
+      "circle": "",
+      "foot": "our card \u00b7 NBT 1920"
+     }
+    },
+    "assets/img/egan_p58.jpg"
+   ],
+   "captions": {
+    "assets/img/hist_court.jpg": "the Crown Court at Hertford, at the moment the prisoners were brought up \u00b7 A Complete History (1824) \u00b7 Wellcome Collection",
+    "assets/img/egan_p58.jpg": "the court house at Hertford during the trial \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/court_sketch.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/court_sketch.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CROWN'S WITNESSES",
+      "lines": [
+       "Probert \u00b7 Mrs Probert",
+       "John Harrington \u00b7 George Ruthven"
+      ],
+      "hi": "",
+      "circle": "Probert",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, from a sketch taken in court \u00b7 engraving by White \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/nbt_thurtell.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/nbt_thurtell.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THURTELL'S DEFENCE",
+      "lines": [
+       "\"\u2026not alone daily, but I may say",
+       "hourly, by the public journals\""
+      ],
+      "hi": "hourly",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/nbt_thurtell.jpg": "John Thurtell, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/hist_court.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THURTELL TO THE JURY",
+      "lines": [
+       "\"Beware then, gentlemen,",
+       "of preconceived opinions;",
+       "beware of an anticipated verdict!\""
+      ],
+      "hi": "",
+      "circle": "anticipated",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/hist_court.jpg"
+   ],
+   "captions": {
+    "assets/img/hist_court.jpg": "the Crown Court at Hertford, at the moment the prisoners were brought up \u00b7 A Complete History (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/egan_p58.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/egan_p58.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MR JUSTICE PARK \u00b7 SUMMING-UP",
+      "lines": [
+       "\"\u2026if they are not checked,",
+       "I tremble for the fate",
+       "of our country.\""
+      ],
+      "hi": "I tremble",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/egan_p58.jpg": "the court house at Hertford during the trial \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/court_sketch.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "was the trial unfair?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PRINTED BEFORE TRIAL",
+      "lines": [
+       "Hunt's confession",
+       "the inquest evidence \u00b7 the play"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our analysis \u00b7 interpretation"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PROVED AT TRIAL",
+      "lines": [
+       "the pair of pistols \u00b7 the blood",
+       "Weare's things at Hunt's lodgings",
+       "the pond"
+      ],
+      "hi": "",
+      "circle": "the pair of pistols",
+      "foot": "our analysis \u00b7 interpretation"
+     }
+    }
+   ],
+   "captions": {},
+   "pause_before": 1.4
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/court_sketch.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "7 JANUARY 1824",
+      "lines": [
+       "the jury out twenty minutes",
+       "\"the foreman was in tears\"",
+       "guilty \u00b7 both men"
+      ],
+      "hi": "the foreman was in tears",
+      "circle": "",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "GUILTY",
+      "sub": "Thurtell and Hunt"
+     }
+    },
+    "assets/img/court_sketch.jpg"
+   ],
+   "captions": {
+    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, from a sketch taken in court \u00b7 engraving by White \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/london_street.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE OBJECTION",
+      "lines": [
+       "6 January: the Epiphany",
+       "\"a dies non like a Sunday\"",
+       "overruled"
+      ],
+      "hi": "",
+      "circle": "overruled",
+      "foot": "NBT 1920 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/london_street.jpg",
+    "assets/footage/crowd.mp4"
+   ],
+   "captions": {
+    "assets/img/london_street.jpg": "a crowded London street \u00b7 etching by G. Cruikshank, 1812 \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/footage/crowd.mp4": "a crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/nbt_execution.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/nbt_execution.jpg",
+    "assets/img/thurtell_head.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN THURTELL",
+      "lines": [
+       "hanged at Hertford",
+       "Friday 9 January 1824"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/nbt_execution.jpg": "the execution of John Thurtell, after a contemporary lithograph \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
+    "assets/img/thurtell_head.jpg": "the head of John Thurtell after his hanging \u00b7 pen drawing by J. Wentzell, 1824 \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/nbt_hunt.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/nbt_hunt.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOSEPH HUNT",
+      "lines": [
+       "reprieved \u00b7 transported for life",
+       "Countess of Harcourt \u00b7 March 1824"
+      ],
+      "hi": "transported for life",
+      "circle": "",
+      "foot": "our card \u00b7 NBT 1920"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/nbt_probert.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/nbt_probert.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WILLIAM PROBERT",
+      "lines": [
+       "Old Bailey \u00b7 April 1825",
+       "a mare valued at \u00a325",
+       "hanged 20 June 1825"
+      ],
+      "hi": "",
+      "circle": "hanged 20 June 1825",
+      "foot": "our card \u00b7 NBT 1920"
+     }
+    },
+    "assets/img/newgate_yard.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_probert.jpg": "William Probert, after a sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
+    "assets/img/newgate_yard.jpg": "Newgate prison yard \u00b7 wood engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/nbt_hunt.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOSEPH HUNT \u00b7 NEW SOUTH WALES",
+      "lines": [
+       "assigned servant at Bathurst, 1837",
+       "\u26a0 later accounts: married,",
+       "a constable, died 1861 \u2014 reportedly"
+      ],
+      "hi": "",
+      "circle": "reportedly",
+      "foot": "Home Office records \u00b7 NBT 1920"
+     }
+    },
+    "assets/img/nbt_hunt.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/egan_p68.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO RECORDS",
+      "lines": [
+       "\"\u2026and then grabbled in the hedge\"",
+       "\"I tremble for the fate of our country\""
+      ],
+      "hi": "grabbled",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/egan_p68.jpg",
+    "assets/img/hist_court.jpg"
+   ],
+   "captions": {
+    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection",
+    "assets/img/hist_court.jpg": "the Crown Court at Hertford, at the moment the prisoners were brought up \u00b7 A Complete History (1824) \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "57",
+   "visual": "assets/img/fatal_p81.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_sketch.jpg",
+   "shots": [
+    "assets/img/fatal_p81.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IN MEMORY",
+      "lines": [
+       "William Weare",
+       "killed in Gill's Hill Lane, 24 October 1823",
+       "buried at Elstree"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "in memory"
+     }
+    },
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "in memory of William Weare"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/fatal_p81.jpg": "Elstree church and the grave of Weare \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  }
+ ]
+}
