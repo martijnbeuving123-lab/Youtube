@@ -14,6 +14,8 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - House rules that are owner decisions, not learnings (never experimented with): house thumbnail
   style, voice, ethics and image rules, originality rules, daily cadence, deadlines.
 
+- **R2 (20 Dec, provisional — n=4 days, tiny counts): a number/tally hook is the day's best Short whatever its slot.** Evidence (views at 48 h or latest, yt-dlp/vidIQ user_videos): Mahon 13 Dec 09:00 number A9Rq9ZmNsIo 636 vs 180/54; Maybrick 14 Dec 17:00 tally 92 vs 15/29; Palmer 16 Dec 17:00 tally UkHbV79i_hM 63 vs 13/9; Lefroy 18 Dec 12:00 tally 8EL0LSGah6Q 63 vs why-question 30 / quote 23 (at ~22–25 h, 20 Dec). Exceptions: B&H 15 Dec how-question X29Npvv0AUk 381 beat its number Short 125; Wainwright 17 Dec all three flat (tally 1, why 2, statement 0). Consequence: every day one Short carries a number/tally hook, in the slot with the most-watched moment; keep testing forms on the other two.
+
 ## Hypotheses (1–2 videos, still to test)
 - H1 (2026-12-01): **Shorts are the channel's discovery engine; long videos are not found yet.**
   Evidence 1 Dec (yt-dlp public counts): 4 Shorts 27–76 views (mqsBx6G3Aa8 35, Lt6eWgP37zY 76,
@@ -324,6 +326,11 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-18 | Lefroy Shorts ×3 | **E4 day 3, slot crossed again**: tally hook at **12:00** (17:00 on 16 Dec, 09:00 on 17 Dec), why-question at 09:00, quote-statement at 17:00; E3 end card | the tally form wins whatever its slot (H14) | views at 48 h (21 Dec) | pending |
 | 2026-12-19 | H8o6p5gbD6E Dr Pritchard (long) | **E7 perpetrator's-own-words cold open**: the first sentence is the killer's diary entry on his wife's death (verbatim), then "written by the man who killed her"; title follows H15 (famous name first: "Dr Pritchard: …") | the killer's own words in the first 8 s hold the first minute better than a scene (E5) or an artefact (E6) | AVD / % viewed at 7 d vs the v2 median (vidIQ by video); search views vs B&H | pending (26 Dec; void if the title is rewritten) |
 | 2026-12-19 | k5EJLCOam8U / q-PIU9Cx1uI / wCsbeK-G-_M Pritchard Shorts | how-question (52) at 09:00, verbatim quote (41) at 12:00, number/tally (48) at 17:00 (E4 day 4) | the how-question (B&H 381) and the tally (H14) beat the quote on views; the quote holds best on % viewed | views and % viewed at 48 h (22 Dec) | pending |
+| 2026-12-17 (judged 20 Dec, ~48–72 h) | Wainwright Shorts uNmC9qMidSY / LteZr9tONWI / Dn6fKvTPBJc | E4 day 2: tally at 09:00 | tally wins whatever its slot | 48 h | **1 / 2 / 0 views** — the whole day flopped (every form); E4 day 2 not judgeable, counts as no support. Long 0x99awLMO0A 12 views at ~63 h. |
+| 2026-12-18 (interim 20 Dec, 17–25 h) | Lefroy Shorts D2I7yY957BA / 8EL0LSGah6Q / dWoAHc4xuPU | E4 day 3: tally at 12:00 | tally wins whatever its slot | 48 h (21 Dec) | interim **09:00 why-q 30 / 12:00 tally 63 / 17:00 quote 23**: tally leads again → R2 (provisional). |
+| 2026-12-15 (5 d, 20 Dec) | f8tnjP-Z7bM Burke & Hare (long) | E2 name in title | search views | 7 d (22 Dec) | interim 56 public views (vidIQ analytics to 20 Dec: 9 views, AVD 303 s, 25.5 % viewed, 2 likes, 1 comment) — the best long video since v2 by views and AVD; 2 days left. |
+| 2026-12-20 | Thurtell & Hunt (long) | **E8 spectacle-first cold open**: the first 8 s show the public frenzy before any jury sat (a Southwark theatre acting out the untried murder) | a social spectacle in the first 8 s holds the first minute better than scene (E5), artefact (E6) or killer's words (E7) | AVD / % viewed at 7 d (27 Dec) vs the v2 median | pending |
+| 2026-12-20 | Thurtell Shorts ×3 | three forms: 09:00 number/tally (49), 12:00 why-question (45), 17:00 statement/irony (44) | R2: the tally Short wins; why-q vs statement on the other two | views at 48 h (23 Dec) | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
