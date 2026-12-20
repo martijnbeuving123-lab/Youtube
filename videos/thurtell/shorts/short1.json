@@ -1,0 +1,177 @@
+{
+ "video": "videos/thurtell/out/thurtell.mp4",
+ "captions": "deliveries/thurtell/captions.srt",
+ "end_label": "FULL CASE: THURTELL AND HUNT, 1823",
+ "start": 351.0,
+ "end": 405.6,
+ "hook": [
+  "2 ROAD-MENDERS.",
+  "1 HEDGE AT DAWN\u2026"
+ ],
+ "hook_red": [
+  "WHO LOST",
+  "THE PISTOL?"
+ ],
+ "end_card": [
+  "CRACKED",
+  "IN TWO",
+  "DAYS."
+ ],
+ "end_at": 51.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 5.7,
+   "src": "frame:354.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 5.7,
+   "t1": 11.3,
+   "src": "frame:360.0",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 11.3,
+   "t1": 17.0,
+   "src": "videos/thurtell/assets/img/egan_p68_gig.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 17.0,
+   "t1": 23.6,
+   "src": "videos/thurtell/assets/img/egan_p68.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 23.6,
+   "t1": 30.2,
+   "src": "frame:378.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 30.2,
+   "t1": 36.8,
+   "src": "frame:385.0",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 36.8,
+   "t1": 42.5,
+   "src": "frame:391.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 42.5,
+   "t1": 48.1,
+   "src": "frame:397.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 48.1,
+   "t1": 51.0,
+   "src": "videos/thurtell/assets/img/fatal_p121.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "sepia": true
+  }
+ ],
+ "_note": "Short 1 (slot 09:00, 21 Dec). Beats 19-21. Hook form: number/tally (R2), hookscore 49."
+}

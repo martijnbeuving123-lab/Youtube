@@ -17,11 +17,11 @@
  "beats": [
   {
    "id": "01",
-   "visual": "assets/img/surrey_bill.jpg",
+   "visual": "assets/img/surrey_bill_head.jpg",
    "motion": "left",
    "fallback": "assets/img/court_sketch.jpg",
    "shots": [
-    "assets/img/surrey_bill.jpg",
+    "assets/img/surrey_bill_head.jpg",
     {
      "anim": {
       "kind": "doc",
@@ -36,11 +36,11 @@
       "foot": "our card \u00b7 Fenton's affidavit, Egan's Account (1824) \u00b7 our typed transcription"
      }
     },
-    "assets/img/egan_p68.jpg"
+    "assets/img/egan_p68_gig.jpg"
    ],
    "captions": {
-    "assets/img/surrey_bill.jpg": "a Surrey Theatre playbill, 1820s (not The Gamblers) \u00b7 illustrative \u00b7 Wellcome Collection",
-    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/surrey_bill_head.jpg": "a Surrey Theatre playbill, May 1823 (not The Gamblers) \u00b7 Wellcome",
+    "assets/img/egan_p68_gig.jpg": "the gig in Gill's Hill Lane \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -109,8 +109,8 @@
     }
    ],
    "captions": {
-    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, from a sketch taken in court \u00b7 engraving by White \u00b7 Wellcome Collection",
-    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, sketched in court \u00b7 engraving \u00b7 Wellcome",
+    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -136,7 +136,7 @@
     "assets/footage/racecourse.mp4"
    ],
    "captions": {
-    "assets/img/fatal_p8.jpg": "John Thurtell \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
+    "assets/img/fatal_p8.jpg": "John Thurtell \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome",
     "assets/footage/racecourse.mp4": "a racecourse crowd, 1897 \u00b7 illustrative \u00b7 Library of Congress"
    },
    "pause_before": 1.4
@@ -163,8 +163,8 @@
     "assets/img/fatal_p394.jpg"
    ],
    "captions": {
-    "assets/img/billiards.jpg": "a billiard room \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection",
-    "assets/img/fatal_p394.jpg": "a London gaming house \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+    "assets/img/billiards.jpg": "a billiard room \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome",
+    "assets/img/fatal_p394.jpg": "a London gaming house \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -191,7 +191,7 @@
     "assets/footage/carriage.mp4"
    ],
    "captions": {
-    "assets/img/london_street.jpg": "a crowded London street \u00b7 etching by G. Cruikshank, 1812 \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/london_street.jpg": "a crowded London street \u00b7 etching by G. Cruikshank, 1812 \u00b7 illustrative \u00b7 Wellcome",
     "assets/footage/carriage.mp4": "a carriage in the street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
    }
   },
@@ -218,8 +218,8 @@
     "assets/img/egan_portraits.jpg"
    ],
    "captions": {
-    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
-    "assets/img/egan_portraits.jpg": "Probert, Hunt and Thurtell \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 NBT 1920 \u00b7 Internet Archive",
+    "assets/img/egan_portraits.jpg": "Probert, Hunt and Thurtell \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -246,9 +246,9 @@
     "assets/img/nbt_plan_roads.jpg"
    ],
    "captions": {
-    "assets/img/fatal_p121.jpg": "William Probert \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
-    "assets/img/nbt_cottage.jpg": "Gill's Hill Cottage, after a contemporary lithograph \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
-    "assets/img/nbt_plan_roads.jpg": "plan of the roads about Radlett, 1824 \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+    "assets/img/fatal_p121.jpg": "William Probert \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome",
+    "assets/img/nbt_cottage.jpg": "Gill's Hill Cottage, after a contemporary lithograph \u00b7 NBT 1920 \u00b7 Internet Archive",
+    "assets/img/nbt_plan_roads.jpg": "plan of the roads about Radlett, 1824 \u00b7 NBT 1920 \u00b7 Internet Archive"
    }
   },
   {
@@ -281,7 +281,7 @@
     "assets/img/fatal_p394.jpg"
    ],
    "captions": {
-    "assets/img/fatal_p394.jpg": "a London gaming house \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+    "assets/img/fatal_p394.jpg": "a London gaming house \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -307,7 +307,7 @@
     }
    ],
    "captions": {
-    "assets/img/billiards.jpg": "a billiard room \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+    "assets/img/billiards.jpg": "a billiard room \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome"
    },
    "pause_before": 1.4
   },
@@ -334,8 +334,8 @@
     "assets/img/fatal_p8.jpg"
    ],
    "captions": {
-    "assets/img/london_street.jpg": "a crowded London street \u00b7 etching by G. Cruikshank, 1812 \u00b7 illustrative \u00b7 Wellcome Collection",
-    "assets/img/fatal_p8.jpg": "John Thurtell \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+    "assets/img/london_street.jpg": "a crowded London street \u00b7 etching by G. Cruikshank, 1812 \u00b7 illustrative \u00b7 Wellcome",
+    "assets/img/fatal_p8.jpg": "John Thurtell \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -349,19 +349,19 @@
     "assets/img/nbt_plan_roads.jpg"
    ],
    "captions": {
-    "assets/img/fatal_p202.jpg": "a night scene in the lanes, with lantern and horse \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
-    "assets/img/nbt_plan_roads.jpg": "plan of the roads about Radlett, 1824 \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
+    "assets/img/fatal_p202.jpg": "a night scene in the lanes, with lantern and horse \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome",
+    "assets/img/nbt_plan_roads.jpg": "plan of the roads about Radlett, 1824 \u00b7 NBT 1920 \u00b7 Internet Archive",
     "assets/footage/horse_cab.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
    },
    "fog": 0.5
   },
   {
    "id": "13",
-   "visual": "assets/img/egan_p68.jpg",
+   "visual": "assets/img/egan_p68_gig.jpg",
    "motion": "left",
    "fallback": "assets/img/court_sketch.jpg",
    "shots": [
-    "assets/img/egan_p68.jpg",
+    "assets/img/egan_p68_gig.jpg",
     {
      "anim": {
       "kind": "doc",
@@ -377,7 +377,7 @@
     }
    ],
    "captions": {
-    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/egan_p68_gig.jpg": "the gig in Gill's Hill Lane \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    },
    "fog": 0.5
   },
@@ -403,7 +403,7 @@
     "assets/img/nbt_cottage.jpg"
    ],
    "captions": {
-    "assets/img/nbt_cottage.jpg": "Gill's Hill Cottage, after a contemporary lithograph \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+    "assets/img/nbt_cottage.jpg": "Gill's Hill Cottage, after a contemporary lithograph \u00b7 NBT 1920 \u00b7 Internet Archive"
    }
   },
   {
@@ -430,8 +430,8 @@
     "assets/img/egan_portraits.jpg"
    ],
    "captions": {
-    "assets/img/nbt_cottage.jpg": "Gill's Hill Cottage, after a contemporary lithograph \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
-    "assets/img/egan_portraits.jpg": "Probert, Hunt and Thurtell \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/nbt_cottage.jpg": "Gill's Hill Cottage, after a contemporary lithograph \u00b7 NBT 1920 \u00b7 Internet Archive",
+    "assets/img/egan_portraits.jpg": "Probert, Hunt and Thurtell \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -458,9 +458,9 @@
     }
    ],
    "captions": {
-    "assets/img/fatal_p213.jpg": "the pond in Probert's garden \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
-    "assets/img/egan_p76.jpg": "the pond in the garden \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection",
-    "assets/img/nbt_plan_cottage.jpg": "plan of Gill's Hill Cottage and grounds, 1824 \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+    "assets/img/fatal_p213.jpg": "the pond in Probert's garden \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome",
+    "assets/img/egan_p76.jpg": "the pond in the garden \u00b7 Egan's Account (1824) \u00b7 Wellcome",
+    "assets/img/nbt_plan_cottage.jpg": "plan of Gill's Hill Cottage and grounds, 1824 \u00b7 NBT 1920 \u00b7 Internet Archive"
    },
    "fog": 0.5
   },
@@ -486,8 +486,8 @@
     "assets/img/egan_p68.jpg"
    ],
    "captions": {
-    "assets/img/fatal_p202.jpg": "a night scene in the lanes, with lantern and horse \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
-    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/fatal_p202.jpg": "a night scene in the lanes, with lantern and horse \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome",
+    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    },
    "pause_before": 1.4,
    "fog": 0.5
@@ -515,7 +515,7 @@
     "assets/img/nbt_plan_roads.jpg"
    ],
    "captions": {
-    "assets/img/nbt_plan_roads.jpg": "plan of the roads about Radlett, 1824 \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+    "assets/img/nbt_plan_roads.jpg": "plan of the roads about Radlett, 1824 \u00b7 NBT 1920 \u00b7 Internet Archive"
    }
   },
   {
@@ -554,16 +554,16 @@
     "assets/img/egan_p68.jpg"
    ],
    "captions": {
-    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    }
   },
   {
    "id": "20",
-   "visual": "assets/img/egan_p68.jpg",
+   "visual": "assets/img/egan_p68_gig.jpg",
    "motion": "in",
    "fallback": "assets/img/court_sketch.jpg",
    "shots": [
-    "assets/img/egan_p68.jpg",
+    "assets/img/egan_p68_gig.jpg",
     {
      "anim": {
       "kind": "doc",
@@ -586,7 +586,7 @@
     }
    ],
    "captions": {
-    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/egan_p68_gig.jpg": "the gig in Gill's Hill Lane \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    },
    "fog": 0.5
   },
@@ -625,7 +625,7 @@
     "assets/img/fatal_p121.jpg"
    ],
    "captions": {
-    "assets/img/fatal_p121.jpg": "William Probert \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+    "assets/img/fatal_p121.jpg": "William Probert \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -651,7 +651,7 @@
     "assets/img/bow_street.jpg"
    ],
    "captions": {
-    "assets/img/bow_street.jpg": "a witness at Bow Street \u00b7 etching \u00b7 illustrative \u00b7 Wellcome Collection"
+    "assets/img/bow_street.jpg": "a witness at Bow Street \u00b7 etching \u00b7 illustrative \u00b7 Wellcome"
    },
    "pause_before": 1.4
   },
@@ -678,7 +678,7 @@
     "assets/footage/carriage.mp4"
    ],
    "captions": {
-    "assets/img/bow_street.jpg": "a witness at Bow Street \u00b7 etching \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/bow_street.jpg": "a witness at Bow Street \u00b7 etching \u00b7 illustrative \u00b7 Wellcome",
     "assets/footage/carriage.mp4": "a carriage in the street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
    }
   },
@@ -704,7 +704,7 @@
     }
    ],
    "captions": {
-    "assets/img/london_street.jpg": "a crowded London street \u00b7 etching by G. Cruikshank, 1812 \u00b7 illustrative \u00b7 Wellcome Collection"
+    "assets/img/london_street.jpg": "a crowded London street \u00b7 etching by G. Cruikshank, 1812 \u00b7 illustrative \u00b7 Wellcome"
    }
   },
   {
@@ -731,8 +731,8 @@
     "assets/img/nbt_hunt.jpg"
    ],
    "captions": {
-    "assets/img/fatal_p8.jpg": "John Thurtell \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
-    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+    "assets/img/fatal_p8.jpg": "John Thurtell \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome",
+    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 NBT 1920 \u00b7 Internet Archive"
    }
   },
   {
@@ -764,7 +764,7 @@
     "assets/img/court_sketch.jpg"
    ],
    "captions": {
-    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, from a sketch taken in court \u00b7 engraving by White \u00b7 Wellcome Collection"
+    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, sketched in court \u00b7 engraving \u00b7 Wellcome"
    }
   },
   {
@@ -815,7 +815,7 @@
     }
    ],
    "captions": {
-    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 NBT 1920 \u00b7 Internet Archive"
    }
   },
   {
@@ -842,8 +842,8 @@
     }
    ],
    "captions": {
-    "assets/img/egan_p61.jpg": "the pond at Elstree in which the body was found \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection",
-    "assets/img/fatal_p95.jpg": "the pond in which the body of Weare was found \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+    "assets/img/egan_p61.jpg": "the pond at Elstree in which the body was found \u00b7 Egan's Account (1824) \u00b7 Wellcome",
+    "assets/img/fatal_p95.jpg": "the pond in which the body of Weare was found \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome"
    },
    "fog": 0.5
   },
@@ -870,7 +870,7 @@
     "assets/img/egan_portraits.jpg"
    ],
    "captions": {
-    "assets/img/egan_portraits.jpg": "Probert, Hunt and Thurtell \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/egan_portraits.jpg": "Probert, Hunt and Thurtell \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -896,8 +896,8 @@
     "assets/img/egan_p61.jpg"
    ],
    "captions": {
-    "assets/img/fatal_p121.jpg": "William Probert \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
-    "assets/img/egan_p61.jpg": "the pond at Elstree in which the body was found \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/fatal_p121.jpg": "William Probert \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome",
+    "assets/img/egan_p61.jpg": "the pond at Elstree in which the body was found \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -924,7 +924,7 @@
     "assets/footage/crowd.mp4"
    ],
    "captions": {
-    "assets/img/hist_title.jpg": "A Complete History \u2026 of the Murder of Mr. Weare (1824), title page \u00b7 Wellcome Collection",
+    "assets/img/hist_title.jpg": "A Complete History (1824), title page \u00b7 Wellcome",
     "assets/footage/crowd.mp4": "a crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
    },
    "pause_before": 1.4
@@ -953,17 +953,17 @@
     "assets/img/fatal_p9.jpg"
    ],
    "captions": {
-    "assets/img/nbt_cottage.jpg": "Gill's Hill Cottage, after a contemporary lithograph \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
-    "assets/img/fatal_p9.jpg": "title page \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+    "assets/img/nbt_cottage.jpg": "Gill's Hill Cottage, after a contemporary lithograph \u00b7 NBT 1920 \u00b7 Internet Archive",
+    "assets/img/fatal_p9.jpg": "title page \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome"
    }
   },
   {
    "id": "34",
-   "visual": "assets/img/surrey_bill.jpg",
+   "visual": "assets/img/surrey_bill_head.jpg",
    "motion": "out",
    "fallback": "assets/img/court_sketch.jpg",
    "shots": [
-    "assets/img/surrey_bill.jpg",
+    "assets/img/surrey_bill_head.jpg",
     {
      "anim": {
       "kind": "doc",
@@ -980,7 +980,7 @@
     }
    ],
    "captions": {
-    "assets/img/surrey_bill.jpg": "a Surrey Theatre playbill, 1820s (not The Gamblers) \u00b7 illustrative \u00b7 Wellcome Collection"
+    "assets/img/surrey_bill_head.jpg": "a Surrey Theatre playbill, May 1823 (not The Gamblers) \u00b7 Wellcome"
    },
    "pause_before": 1.4
   },
@@ -1007,7 +1007,7 @@
     "assets/footage/horse_cab.mp4"
    ],
    "captions": {
-    "assets/img/fatal_p202.jpg": "a night scene in the lanes, with lantern and horse \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection",
+    "assets/img/fatal_p202.jpg": "a night scene in the lanes, with lantern and horse \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome",
     "assets/footage/horse_cab.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
    }
   },
@@ -1035,8 +1035,8 @@
     "assets/img/egan_portraits.jpg"
    ],
    "captions": {
-    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, from a sketch taken in court \u00b7 engraving by White \u00b7 Wellcome Collection",
-    "assets/img/egan_portraits.jpg": "Probert, Hunt and Thurtell \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, sketched in court \u00b7 engraving \u00b7 Wellcome",
+    "assets/img/egan_portraits.jpg": "Probert, Hunt and Thurtell \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -1062,7 +1062,7 @@
     "assets/img/surrey_bill.jpg"
    ],
    "captions": {
-    "assets/img/surrey_bill.jpg": "a Surrey Theatre playbill, 1820s (not The Gamblers) \u00b7 illustrative \u00b7 Wellcome Collection"
+    "assets/img/surrey_bill.jpg": "a Surrey Theatre playbill, May 1823 (not The Gamblers) \u00b7 Wellcome"
    }
   },
   {
@@ -1088,7 +1088,7 @@
     }
    ],
    "captions": {
-    "assets/img/egan_p115.jpg": "Hertford, 1824 \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/egan_p115.jpg": "Hertford, 1824 \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    },
    "pause_before": 1.4
   },
@@ -1114,7 +1114,7 @@
     "assets/img/egan_p58.jpg"
    ],
    "captions": {
-    "assets/img/egan_p58.jpg": "the court house at Hertford during the trial \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/egan_p58.jpg": "the court house at Hertford during the trial \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -1140,7 +1140,7 @@
     }
    ],
    "captions": {
-    "assets/img/nbt_probert.jpg": "William Probert, after a sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+    "assets/img/nbt_probert.jpg": "William Probert, after a sketch by William Mulready \u00b7 NBT 1920 \u00b7 Internet Archive"
    }
   },
   {
@@ -1207,7 +1207,7 @@
     }
    ],
    "captions": {
-    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 NBT 1920 \u00b7 Internet Archive"
    }
   },
   {
@@ -1271,8 +1271,8 @@
     "assets/img/egan_p58.jpg"
    ],
    "captions": {
-    "assets/img/hist_court.jpg": "the Crown Court at Hertford, at the moment the prisoners were brought up \u00b7 A Complete History (1824) \u00b7 Wellcome Collection",
-    "assets/img/egan_p58.jpg": "the court house at Hertford during the trial \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/hist_court.jpg": "the Crown Court at Hertford, 1824 \u00b7 A Complete History \u00b7 Wellcome",
+    "assets/img/egan_p58.jpg": "the court house at Hertford during the trial \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    },
    "pause_before": 1.4
   },
@@ -1298,7 +1298,7 @@
     }
    ],
    "captions": {
-    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, from a sketch taken in court \u00b7 engraving by White \u00b7 Wellcome Collection"
+    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, sketched in court \u00b7 engraving \u00b7 Wellcome"
    }
   },
   {
@@ -1323,7 +1323,7 @@
     }
    ],
    "captions": {
-    "assets/img/nbt_thurtell.jpg": "John Thurtell, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+    "assets/img/nbt_thurtell.jpg": "John Thurtell, after a pencil sketch by William Mulready \u00b7 NBT 1920 \u00b7 Internet Archive"
    }
   },
   {
@@ -1349,7 +1349,7 @@
     "assets/img/hist_court.jpg"
    ],
    "captions": {
-    "assets/img/hist_court.jpg": "the Crown Court at Hertford, at the moment the prisoners were brought up \u00b7 A Complete History (1824) \u00b7 Wellcome Collection"
+    "assets/img/hist_court.jpg": "the Crown Court at Hertford, 1824 \u00b7 A Complete History \u00b7 Wellcome"
    }
   },
   {
@@ -1375,7 +1375,7 @@
     }
    ],
    "captions": {
-    "assets/img/egan_p58.jpg": "the court house at Hertford during the trial \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection"
+    "assets/img/egan_p58.jpg": "the court house at Hertford during the trial \u00b7 Egan's Account (1824) \u00b7 Wellcome"
    }
   },
   {
@@ -1452,7 +1452,7 @@
     "assets/img/court_sketch.jpg"
    ],
    "captions": {
-    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, from a sketch taken in court \u00b7 engraving by White \u00b7 Wellcome Collection"
+    "assets/img/court_sketch.jpg": "Hunt, Probert and Thurtell, sketched in court \u00b7 engraving \u00b7 Wellcome"
    }
   },
   {
@@ -1479,7 +1479,7 @@
     "assets/footage/crowd.mp4"
    ],
    "captions": {
-    "assets/img/london_street.jpg": "a crowded London street \u00b7 etching by G. Cruikshank, 1812 \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/london_street.jpg": "a crowded London street \u00b7 etching by G. Cruikshank, 1812 \u00b7 illustrative \u00b7 Wellcome",
     "assets/footage/crowd.mp4": "a crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
    }
   },
@@ -1506,8 +1506,8 @@
     }
    ],
    "captions": {
-    "assets/img/nbt_execution.jpg": "the execution of John Thurtell, after a contemporary lithograph \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
-    "assets/img/thurtell_head.jpg": "the head of John Thurtell after his hanging \u00b7 pen drawing by J. Wentzell, 1824 \u00b7 Wellcome Collection"
+    "assets/img/nbt_execution.jpg": "the execution of John Thurtell, after a contemporary lithograph \u00b7 NBT 1920 \u00b7 Internet Archive",
+    "assets/img/thurtell_head.jpg": "Thurtell after his hanging \u00b7 pen drawing, 1824 \u00b7 Wellcome"
    },
    "pause_before": 1.4
   },
@@ -1533,7 +1533,7 @@
     }
    ],
    "captions": {
-    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 NBT 1920 \u00b7 Internet Archive"
    }
   },
   {
@@ -1560,8 +1560,8 @@
     "assets/img/newgate_yard.jpg"
    ],
    "captions": {
-    "assets/img/nbt_probert.jpg": "William Probert, after a sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive",
-    "assets/img/newgate_yard.jpg": "Newgate prison yard \u00b7 wood engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+    "assets/img/nbt_probert.jpg": "William Probert, after a sketch by William Mulready \u00b7 NBT 1920 \u00b7 Internet Archive",
+    "assets/img/newgate_yard.jpg": "Newgate prison yard \u00b7 wood engraving \u00b7 illustrative \u00b7 Wellcome"
    }
   },
   {
@@ -1587,7 +1587,7 @@
     "assets/img/nbt_hunt.jpg"
    ],
    "captions": {
-    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 Trial of Thurtell and Hunt (Notable British Trials, 1920) \u00b7 Internet Archive"
+    "assets/img/nbt_hunt.jpg": "Joseph Hunt, after a pencil sketch by William Mulready \u00b7 NBT 1920 \u00b7 Internet Archive"
    }
   },
   {
@@ -1613,8 +1613,8 @@
     "assets/img/hist_court.jpg"
    ],
    "captions": {
-    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Pierce Egan's Account of the Trial (1824) \u00b7 Wellcome Collection",
-    "assets/img/hist_court.jpg": "the Crown Court at Hertford, at the moment the prisoners were brought up \u00b7 A Complete History (1824) \u00b7 Wellcome Collection"
+    "assets/img/egan_p68.jpg": "the scene of the murder, with the gig in the lane \u00b7 Egan's Account (1824) \u00b7 Wellcome",
+    "assets/img/hist_court.jpg": "the Crown Court at Hertford, 1824 \u00b7 A Complete History \u00b7 Wellcome"
    }
   },
   {
@@ -1647,7 +1647,7 @@
     }
    ],
    "captions": {
-    "assets/img/fatal_p81.jpg": "Elstree church and the grave of Weare \u00b7 The Fatal Effects of Gambling (1824) \u00b7 Wellcome Collection"
+    "assets/img/fatal_p81.jpg": "Elstree church and the grave of Weare \u00b7 Fatal Effects of Gambling (1824) \u00b7 Wellcome"
    },
    "fog": 0.5
   }

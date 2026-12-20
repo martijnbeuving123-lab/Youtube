@@ -1,0 +1,95 @@
+{
+ "video": "videos/thurtell/out/thurtell.mp4",
+ "captions": "deliveries/thurtell/captions.srt",
+ "end_label": "FULL CASE: THURTELL AND HUNT, 1823",
+ "start": 660.6,
+ "end": 700.7,
+ "hook": [
+  "WHY DID A THEATRE",
+  "ACT OUT A MURDER\u2026"
+ ],
+ "hook_red": [
+  "BEFORE THE",
+  "TRIAL?"
+ ],
+ "end_card": [
+  "BEFORE",
+  "ANY JURY",
+  "SAT."
+ ],
+ "end_at": 37.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 9.8,
+   "src": "videos/thurtell/assets/img/surrey_bill_head.jpg",
+   "mode": "wide",
+   "zoom": [
+    1.35,
+    1.6
+   ],
+   "pan": [
+    0.15,
+    0.85
+   ]
+  },
+  {
+   "t0": 9.8,
+   "t1": 19.6,
+   "src": "frame:677.0",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 19.6,
+   "t1": 26.4,
+   "src": "frame:685.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 26.4,
+   "t1": 33.3,
+   "src": "videos/thurtell/assets/img/fatal_p202.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 33.3,
+   "t1": 37.0,
+   "src": "clip:695.0",
+   "x": 0.5
+  }
+ ],
+ "_note": "Short 2 (slot 12:00, 21 Dec). Beats 34-35. Hook form: why-question, hookscore 45."
+}

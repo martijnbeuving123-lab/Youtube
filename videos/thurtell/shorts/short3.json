@@ -1,0 +1,112 @@
+{
+ "video": "videos/thurtell/out/thurtell.mp4",
+ "captions": "deliveries/thurtell/captions.srt",
+ "end_label": "FULL CASE: THURTELL AND HUNT, 1823",
+ "start": 1083.2,
+ "end": 1128.8,
+ "hook": [
+  "HE WALKED FREE",
+  "FROM A MURDER\u2026"
+ ],
+ "hook_red": [
+  "THEN A \u00a325 MARE",
+  "HANGED HIM."
+ ],
+ "end_card": [
+  "3 MEN.",
+  "3 FATES."
+ ],
+ "end_at": 42.5,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 7.7,
+   "src": "videos/thurtell/assets/img/nbt_probert.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.45,
+    0.4
+   ],
+   "to": [
+    0.45,
+    0.35
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 7.7,
+   "t1": 15.4,
+   "src": "frame:1096.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 15.4,
+   "t1": 23.1,
+   "src": "videos/thurtell/assets/img/newgate_yard.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 23.1,
+   "t1": 34.4,
+   "src": "frame:1114.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 34.4,
+   "t1": 42.5,
+   "src": "videos/thurtell/assets/img/nbt_hunt.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.35
+   ],
+   "sepia": true
+  }
+ ],
+ "_note": "Short 3 (slot 17:00, 21 Dec). Beats 54-55. Hook form: statement/irony, hookscore 44."
+}
