@@ -1,0 +1,6 @@
+{"channel":"UCdRfVXC9tY_Poq1cNZ-JXGA","collected":"2026-12-20T09:15Z",
+ "traffic_sources_2026-12-13_20":{"SHORTS":[1668,864,439,28,68.73],"YT_SEARCH":[30,10,2,13,8.7],"YT_OTHER_PAGE":[21,13,5,26,63.88],"RELATED_VIDEO":[6,4,42,354,29.71],"EXT_URL":[2,2,7,232,37.62],"PLAYLIST":[1,1,19,1148,99.95],"YT_CHANNEL":[1,1,0,28,2.36],"NO_LINK_OTHER":[1,1,0,5,0.45],"_cols":"views,engagedViews,minutes,avgViewDuration_s,avgViewPct"},
+ "day_views_engaged_minutes_subs":{"2026-12-08":[744,370,179,1],"2026-12-09":[45,24,36,0],"2026-12-10":[22,14,6,0],"2026-12-11":[117,50,21,0],"2026-12-12":[52,15,3,0],"2026-12-13":[72,29,13,0],"2026-12-14":[800,439,230,0],"2026-12-15":[205,109,68,1],"2026-12-16":[577,286,141,0],"2026-12-17":[76,33,64,0],"_note":"no rows after 17 Dec (2-3 day lag)"},
+ "content_split_365d":{"shorts":[28438,12240,4835,22],"videoOnDemand":[47,25,98,187],"_cols":"views,engagedViews,minutes,avgViewDuration_s"},
+ "by_video_2026-12-12_20":"see channel/performance-log.csv rows of 2026-12-20 (vidiq analytics video dimension)",
+ "public_counts":"vidiq_user_videos 2026-12-20 ~09:10Z, in performance-log.csv"}
