@@ -21,8 +21,23 @@
   Her father drank the gruel she stirred. The maids saw what was at the bottom. 	 VERDICT 36 WEAK
   The maid saw something white at the bottom of her master's gruel. She hid the pan. 	 VERDICT 34 WEAK
 
+## Short 1 (rewritten: contiguous beats 22–23)
+  1 pan. 2 maids. Something white and gritty at the bottom. Who do you tell?	 VERDICT 52 WEAK
+  2 maids, 1 pan of gruel, and something white at the bottom. What did they do next?	 VERDICT 47 WEAK
+  2 maids, 1 pan of gruel, and a powder "as white as flour". What did they do next?	 VERDICT 47 WEAK
+  1 sip of gruel. 1 white streak at the bottom. 2 maids who could not tell their master.	 VERDICT 44 WEAK
+  2 maids. 1 pan of gruel. A powder "as white as flour". Their master was still drinking it.	 VERDICT 43 WEAK
+
+## Short 2 (rewritten: contiguous beats 54–55)
+  "I am afraid I shall fall." 1 ladder, 1 crowd, 1 question nobody could answer: did she know?	 VERDICT 49 WEAK
+  "I am afraid I shall fall." Her last words, five steps up a ladder in 1752. What had she done?	 VERDICT 46 WEAK
+  "Do not hang me high." Oxford, 1752. She swore she never knew it was poison.	 VERDICT 43 WEAK
+  Five steps up the ladder she asked one thing: don't hang me high. Why was she there?	 VERDICT 38 WEAK
+  She told the crowd she gave her father the powder. Then she climbed the ladder. Did she know?	 VERDICT 37 WEAK
+
 ## Chosen (E9 day 1: tally vs how-question, slots alternated; the third form free)
-- 09:00 Short 1 — beats 06 + 39 (the £10,000 rumour → under £4,000) — **number/tally** (52): "1 DAUGHTER. 1 POWDER." / "£10,000… WHAT WAS IT WORTH?"
-- 12:00 Short 2 — beats 22–23 (the maids and the pan) — **verbatim quote + why** (42): "\"AS WHITE AS FLOUR.\"" / "THE MAIDS KEPT THE PAN. WHY?"
-- 17:00 Short 3 — beats 44 + 47 (the red-hot iron) — **how-question** (54): "NO LAB. NO TEST. 1751." / "HOW DO YOU PROVE ARSENIC?"
+short.py takes one contiguous passage, so the £10,000 pair (beats 06 + 39) was dropped and the maids/ladder passages used.
+- 09:00 Short 1 — beats 22–23 (the maids and the pan, 36 s) — **number/tally** (52): "1 PAN. 2 MAIDS. / WHITE AND GRITTY…" + red "WHO DO / YOU TELL?"
+- 12:00 Short 2 — beats 54–55 (the ladder, 40 s) — **verbatim quote** (46): "\"I AM AFRAID / I SHALL FALL.\"" + red "HER LAST WORDS… / WHAT HAD SHE DONE?"
+- 17:00 Short 3 — beats 46–47 (Addington's side-by-side test, 37 s) — **how-question** (54): "NO LAB. NO TEST. / 1751." + red "HOW DO YOU / PROVE ARSENIC?"
 E9 day 2 (22 Dec) swaps: how-question at 09:00, tally at 17:00.

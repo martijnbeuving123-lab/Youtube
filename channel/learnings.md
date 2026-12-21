@@ -663,6 +663,11 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Time 20 Dec (Amsterdam): 09:51 start → case + images ~10:00 (images probed first: 28 in 20 min) → script agent 8 min with thumbnail/music in parallel → voiceover 18.8 min → render 10:07, restarted 10:10 after the tall-plate fix → done 11:24 (~74 min, 62 docs) → long upload/schedule ~11:30 → Facebook long ~11:31 → Shorts built (two rebuilds for SRT + frames) and scheduled ~11:36 → Reels ~11:38 → weekly review.
 - vidIQ credits 20 Dec: L1 user_videos 5 + analytics 5; 8b comments 5; weekly review 15; read-back 5 = 35. Composio: no cost reported.
 
+- P86 (21 Dec): **both carried-over candidates (Daniel Good, Courvoisier) failed the image probe in 2 min**; the next three (Mannings, Aram, Chantrelle) too. What worked: list Notable British Trials volumes on IA (`advancedsearch` title "trial of", 1900–1929), then rank pages of the chosen volume by mean darkness on 120-px IIIF thumbnails (P71) → 8 plates in ~3 min (Trial of Mary Blandy, 1914). Lesson: when the queue is thin, start from "which NBT volume is reachable", not from the case name.
+- P87 (21 Dec): archive.org *download* URLs are blocked (P-known), but `archive.org/stream/<id>/<file>_djvu.txt` serves the OCR text inside a <pre> — full trial transcripts (560 kB) in seconds. Use this for every NBT/IA source text.
+- P88 (21 Dec): started the render before cropping tall plates (P82 again, third time); stopped after ~2 min and re-cropped 11 images to 16:9 (`assets/img/orig/` keeps the originals). Make the 16:9 crop part of image download, not a pre-render step.
+- P89 (21 Dec): the script agent proposed Shorts from two non-adjacent beats (06 + 39); short.py takes one contiguous passage. Brief the agent: "Shorts = one contiguous run of beats, 30–55 s".
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
