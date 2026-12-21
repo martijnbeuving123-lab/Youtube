@@ -87,7 +87,7 @@ S = {
 "42": [I("addington_essay"), D("ADDINGTON · THE BODY", ["the symptoms · the post-mortem", "\"not the least trace", "of a natural decay\""], hi="natural decay")],
 "43": [I("letter_wide2"), D("THE FIRE PAPER", ["\"the quantity was too small\""], circle="too small")],
 "44": [I("arsenic_furnace"), D("DR ADDINGTON · EVIDENCE", ["thrown on red-hot iron", "does not flame", "but rises in thick white fumes", "the stench of garlic"], hi="thick white fumes", circle="garlic")],
-"45": [I("apothecary_shop"), D("THE COMPARISON", ["gruel powder → boiled, filtered, 5 glasses", "druggist's arsenic → the same, 5 glasses"], circle="the same", foot="our diagram · NBT 1914"), I("chemist_demo")],
+"45": [I("apothecary_shop"), D("THE COMPARISON", ["gruel powder → boiled, filtered, 5 glasses", "druggist's arsenic → the same, 5 glasses"], circle="the same", foot="our diagram · NBT 1914")],
 "46": [I("arsenic_furnace"), D("DR ADDINGTON · EVIDENCE", ["white arsenic, bought of Mr. Wilcock,", "druggist in Reading"], hi="bought", circle="Wilcock")],
 "47": [I("addington_essay"), D("DR ANTHONY ADDINGTON", ["\"I never saw any two things", "in Nature more alike\""], hi="more alike"), B("ALIKE", "1752")],
 "48": [D("CHAIN OF CUSTODY", ["Susan Gunnell → Mrs Mounteney", "→ Mr Norton → Dr Addington", "→ Mr King, chemist", "sealed with two lords' seals"], circle="sealed", foot="our diagram · NBT 1914"), I("tryal_page1")],
