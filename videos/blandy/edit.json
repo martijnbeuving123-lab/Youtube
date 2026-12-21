@@ -1,0 +1,1654 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "The ladder",
+  "04": "Henley's heiress",
+  "10": "Love powders",
+  "15": "The summer of 1751",
+  "18": "The gruel",
+  "26": "The fire",
+  "33": "The letter",
+  "38": "Death and flight",
+  "41": "Oxford, March 1752",
+  "44": "The red-hot iron",
+  "49": "How strong was the proof?",
+  "54": "Two endings"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/blandy_etching.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/blandy_etching.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "NOT HIGH",
+      "sub": "Oxford \u00b7 6 April 1752"
+     }
+    },
+    "assets/img/execution_crowd.jpg"
+   ],
+   "captions": {
+    "assets/img/blandy_etching.jpg": "Mary (Molly) Blandy before her execution \u00b7 etching, 1752 \u00b7 Wellcome",
+    "assets/img/execution_crowd.jpg": "the execution at Oxford, 6 April 1752 \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/cell_oxford.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/cell_oxford.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NAME CARD",
+      "lines": [
+       "Mary Blandy \u00b7 only child of",
+       "Francis Blandy, attorney, Henley"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "INDICTMENT \u00b7 OXFORD ASSIZES 1752",
+      "lines": [
+       "Mary Blandy, spinster",
+       "for the wilful murder",
+       "of Francis Blandy, her father"
+      ],
+      "hi": "",
+      "circle": "wilful murder",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cell_oxford.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/tryal_titlepage.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/tryal_titlepage.jpg",
+    "assets/img/addington_essay.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "Henley-upon-Thames \u00b7 1751"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/tryal_titlepage.jpg": "The Tryal of Mary Blandy, Spinster (London, 1752) \u00b7 Internet Archive",
+    "assets/img/addington_essay.jpg": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) \u00b7 Wellcome"
+   }
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/tryal_page1.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/footage/horse_cab.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HENLEY-UPON-THAMES \u00b7 1740s",
+      "lines": [
+       "a market town on the Thames",
+       "Oxford \u00b7 Reading \u00b7 London"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/tryal_page1.jpg"
+   ],
+   "captions": {
+    "assets/img/tryal_page1.jpg": "The Tryal of Mary Blandy, Spinster (London, 1752) \u00b7 Internet Archive",
+    "assets/footage/horse_cab.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/mezzotint_face.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/footage/carriage.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MARY BLANDY",
+      "lines": [
+       "baptised Henley, 15 July 1720"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card \u00b7 NBT 1914"
+     }
+    },
+    "assets/img/mezzotint_face.jpg"
+   ],
+   "captions": {
+    "assets/img/mezzotint_face.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley after L. Wilson \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/footage/carriage.mp4": "a carriage in the street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/blandy_mezzotint.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/blandy_mezzotint.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HER FORTUNE",
+      "lines": [
+       "\u00a310,000 \u2014 \"the figure at which",
+       "public opinion put it\""
+      ],
+      "hi": "",
+      "circle": "\u00a310,000",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "\u00a310,000",
+      "sub": "the rumour"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/blandy_mezzotint.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley after L. Wilson \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/cranstoun_blandy_wide.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/cranstoun_blandy_wide.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CAPT. THE HON. W. H. CRANSTOUN",
+      "lines": [
+       "son of a Scottish peer",
+       "about 32 in 1746"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    "assets/img/cranstoun_face.jpg"
+   ],
+   "captions": {
+    "assets/img/cranstoun_blandy_wide.jpg": "Captain Cranstoun and Miss Blandy \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/img/cranstoun_face.jpg": "Captain William Henry Cranstoun \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/cranstoun_and_blandy.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "COMMISSARY COURT \u00b7 EDINBURGH",
+      "lines": [
+       "marriage of W. H. Cranstoun",
+       "and Anne Murray",
+       "upheld, 1 March 1748"
+      ],
+      "hi": "upheld",
+      "circle": "Anne Murray",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ANNE MURRAY",
+      "lines": [
+       "married 22 May 1744",
+       "a daughter born February 1745"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card \u00b7 NBT 1914"
+     }
+    },
+    "assets/img/cranstoun_and_blandy.jpg"
+   ],
+   "captions": {
+    "assets/img/cranstoun_and_blandy.jpg": "Captain Cranstoun and Miss Blandy \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/cranstoun_and_blandy.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/cranstoun_and_blandy.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE VISITS",
+      "lines": [
+       "1747 \u00b7 six months at Henley",
+       "1748 \u00b7 six months",
+       "1749 \u00b7 Mrs Blandy dies",
+       "1750 \u00b7 another long visit"
+      ],
+      "hi": "",
+      "circle": "Mrs Blandy dies",
+      "foot": "our timeline \u00b7 NBT 1914"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cranstoun_and_blandy.jpg": "Captain Cranstoun and Miss Blandy \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/cranstoun_face.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/cranstoun_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HER ACCOUNT",
+      "lines": [
+       "\"love-powders\"",
+       "to make her father approve"
+      ],
+      "hi": "love-powders",
+      "circle": "",
+      "foot": "NBT 1914 \u00b7 our typed transcription \u00b7 her account"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cranstoun_face.jpg": "Captain William Henry Cranstoun \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/apothecary_shop.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/apothecary_shop.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AUGUST 1750",
+      "lines": [
+       "powder in Mr Blandy's tea",
+       "\u2014 her own account"
+      ],
+      "hi": "her own account",
+      "circle": "",
+      "foot": "our card \u00b7 NBT 1914"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/apothecary_shop.jpg": "an eighteenth-century apothecary's shop \u00b7 illustrative \u00b7 Wellcome"
+   }
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/mezzotint_face.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/mezzotint_face.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "a trial run?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO READINGS",
+      "lines": [
+       "a harmless love charm?",
+       "or a test of her nerve?"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our analysis \u00b7 interpretation"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/mezzotint_face.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley after L. Wilson \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/letter_wide.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/letter_wide.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NOVEMBER 1750",
+      "lines": [
+       "Cranstoun leaves Henley",
+       "for the last time"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/letter_wide.jpg": "her intercepted letter to Cranstoun \u00b7 facsimile \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/letter_wide2.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CRANSTOUN'S LETTER \u00b7 1751",
+      "lines": [
+       "he had seen Mrs. Morgan",
+       "and will send powder",
+       "with pebbles"
+      ],
+      "hi": "pebbles",
+      "circle": "powder",
+      "foot": "NBT 1914 \u00b7 our typed transcription \u00b7 her account"
+     }
+    },
+    "assets/img/letter_wide2.jpg",
+    "assets/img/cranstoun_face.jpg"
+   ],
+   "captions": {
+    "assets/img/letter_wide2.jpg": "her intercepted letter to Cranstoun \u00b7 facsimile \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/img/cranstoun_face.jpg": "Captain William Henry Cranstoun \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/gaol_tea_wide.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/gaol_tea_wide.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JUNE 1751",
+      "lines": [
+       "Mr Blandy unwell",
+       "Susan Gunnell and Ann Emmet",
+       "ill after his tea"
+      ],
+      "hi": "",
+      "circle": "ill after his tea",
+      "foot": "our card \u00b7 NBT 1914"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/gaol_tea_wide.jpg": "Mary Blandy in Oxford Castle gaol, 1752 \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/blandy_cole.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ELIZABETH BINFIELD \u00b7 EVIDENCE",
+      "lines": [
+       "\"Who would grudge to send",
+       "an old father to hell",
+       "for \u00a310,000?\""
+      ],
+      "hi": "\u00a310,000",
+      "circle": "grudge",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/blandy_cole.jpg"
+   ],
+   "captions": {
+    "assets/img/blandy_cole.jpg": "Mary Blandy, from a drawing she sat for in Oxford Castle \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/cole_face.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/cole_face.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "memory vs denial"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHO TO BELIEVE?",
+      "lines": [
+       "a servant's memory",
+       "her denial on oath"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our analysis \u00b7 interpretation"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cole_face.jpg": "Mary Blandy, from a drawing she sat for in Oxford Castle \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/cell_oxford_wide.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/footage/horse_cab.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AUGUST 1751",
+      "lines": [
+       "Sun 4 \u00b7 Mon 5 \u00b7 Tue 6 \u00b7 Wed 7"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our timeline"
+     }
+    },
+    "assets/img/cell_oxford_wide.jpg"
+   ],
+   "captions": {
+    "assets/img/cell_oxford_wide.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/footage/horse_cab.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/gaol_tea_wide.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SUSAN GUNNELL \u00b7 EVIDENCE",
+      "lines": [
+       "Miss Blandy had been in the pantry",
+       "stirring her father's water gruel"
+      ],
+      "hi": "stirring",
+      "circle": "pantry",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/gaol_tea_wide.jpg",
+    "assets/img/apothecary_shop.jpg"
+   ],
+   "captions": {
+    "assets/img/gaol_tea_wide.jpg": "Mary Blandy in Oxford Castle gaol, 1752 \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/img/apothecary_shop.jpg": "an eighteenth-century apothecary's shop \u00b7 illustrative \u00b7 Wellcome"
+   }
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/gaol_tea.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/gaol_tea.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TUESDAY 6 AUGUST",
+      "lines": [
+       "the same pan, warmed again"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card \u00b7 NBT 1914"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/gaol_tea.jpg": "Mary Blandy in Oxford Castle gaol, 1752 \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/gaol_tea_window.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ANN EMMET",
+      "lines": [
+       "charwoman \u00b7 \"Dame\"",
+       "Wed 7 Aug \u00b7 eats the leftover gruel"
+      ],
+      "hi": "",
+      "circle": "leftover gruel",
+      "foot": "our name card \u00b7 NBT 1914"
+     }
+    },
+    "assets/img/gaol_tea_window.jpg"
+   ],
+   "captions": {
+    "assets/img/gaol_tea_window.jpg": "Oxford Castle gaol, 1752 \u00b7 engraving (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/apothecary_shop.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SUSAN GUNNELL \u00b7 EVIDENCE",
+      "lines": [
+       "I observed some whiteness",
+       "at the bottom",
+       "white and gritty"
+      ],
+      "hi": "gritty",
+      "circle": "whiteness",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/apothecary_shop.jpg"
+   ],
+   "captions": {
+    "assets/img/apothecary_shop.jpg": "an eighteenth-century apothecary's shop \u00b7 illustrative \u00b7 Wellcome"
+   }
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/cell_oxford.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AS SUSAN GUNNELL RECALLED",
+      "lines": [
+       "\"What oatmeal is this?",
+       "I think it looks",
+       "as white as flour.\""
+      ],
+      "hi": "white as flour",
+      "circle": "",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "GRITTY",
+      "sub": "not oatmeal"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/cell_oxford.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/footage/carriage.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MRS MARY MOUNTENEY",
+      "lines": [
+       "Mary Blandy's godmother"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BENJAMIN NORTON \u00b7 APOTHECARY",
+      "lines": [
+       "I laid it on white paper",
+       "and delivered it",
+       "to Mrs. Mounteney"
+      ],
+      "hi": "white paper",
+      "circle": "",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/footage/carriage.mp4": "a carriage in the street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/cell_oxford.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/cell_oxford.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THURSDAY 8 AUGUST",
+      "lines": [
+       "the evidence in a locked drawer",
+       "the master still drinking",
+       "from the same kitchen"
+      ],
+      "hi": "",
+      "circle": "locked drawer",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cell_oxford.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/cell_oxford.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/footage/horse_cab.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SATURDAY 10 AUGUST 1751",
+      "lines": [
+       "the kitchen fire"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/footage/horse_cab.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/gaol_tea_window.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SUSAN GUNNELL \u00b7 EVIDENCE",
+      "lines": [
+       "I saw her put a paper",
+       "into the fire",
+       "and stir it down with a stick"
+      ],
+      "hi": "into the fire",
+      "circle": "stick",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/gaol_tea_window.jpg"
+   ],
+   "captions": {
+    "assets/img/gaol_tea_window.jpg": "Oxford Castle gaol, 1752 \u00b7 engraving (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/cell_oxford.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "PEBBLES",
+      "sub": "the label"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE BURNT PAPER",
+      "lines": [
+       "\"The powder to clean",
+       "the pebbles with\""
+      ],
+      "hi": "pebbles",
+      "circle": "",
+      "foot": "our card \u00b7 NBT 1914"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/addington_essay.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR ANTHONY ADDINGTON \u00b7 EVIDENCE",
+      "lines": [
+       "The superscription was",
+       "\"The powder to clean",
+       "the pebbles with.\""
+      ],
+      "hi": "pebbles",
+      "circle": "powder",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/addington_essay.jpg"
+   ],
+   "captions": {
+    "assets/img/addington_essay.jpg": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) \u00b7 Wellcome"
+   }
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/addington_essay.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/addington_essay.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR ANTHONY ADDINGTON",
+      "lines": [
+       "physician, Reading",
+       "1713\u20131790"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/addington_essay.jpg": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) \u00b7 Wellcome"
+   }
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/cole_face.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/cole_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AS ADDINGTON REPORTED HER",
+      "lines": [
+       "\"he was at peace with all the world,",
+       "and all the world",
+       "was at peace with him\""
+      ],
+      "hi": "at peace",
+      "circle": "",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cole_face.jpg": "Mary Blandy, from a drawing she sat for in Oxford Castle \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/blandy_mezzotint.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/blandy_mezzotint.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "why send for him?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO READINGS",
+      "lines": [
+       "to save him?",
+       "or to look innocent?"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our analysis \u00b7 interpretation"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/blandy_mezzotint.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley after L. Wilson \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/letter_facsimile.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/letter_facsimile.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MARY BLANDY TO CRANSTOUN \u00b7 11 AUG 1751",
+      "lines": [
+       "Lest any accident should happen",
+       "to your letters,",
+       "take care what you write"
+      ],
+      "hi": "take care",
+      "circle": "accident",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/letter_wide.jpg"
+   ],
+   "captions": {
+    "assets/img/letter_facsimile.jpg": "her intercepted letter to Cranstoun \u00b7 facsimile \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/img/letter_wide.jpg": "her intercepted letter to Cranstoun \u00b7 facsimile \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/letter_wide2.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/letter_wide2.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRANCIS BLANDY \u00b7 AS REPORTED",
+      "lines": [
+       "\"Poor love-sick girl!",
+       "What won't a girl do",
+       "for a man she loves?\""
+      ],
+      "hi": "love-sick",
+      "circle": "",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/letter_wide2.jpg": "her intercepted letter to Cranstoun \u00b7 facsimile \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/cell_oxford_wide.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/cell_oxford_wide.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MONDAY 12 AUGUST 1751",
+      "lines": [
+       "Mr Blandy's bedroom",
+       "present: Susan Gunnell, Mr Norton"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card \u00b7 NBT 1914"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cell_oxford_wide.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/cole_face.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SUSAN GUNNELL \u00b7 EVIDENCE",
+      "lines": [
+       "I have put powder into water gruel",
+       "it was given me",
+       "with another intent"
+      ],
+      "hi": "another intent",
+      "circle": "water gruel",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/cole_face.jpg"
+   ],
+   "captions": {
+    "assets/img/cole_face.jpg": "Mary Blandy, from a drawing she sat for in Oxford Castle \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/cranstoun_face.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/cranstoun_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRANCIS BLANDY \u00b7 AS REPORTED",
+      "lines": [
+       "\"Oh, such a villain!",
+       "come to my house, ate of the best,",
+       "and drank of the best\""
+      ],
+      "hi": "villain",
+      "circle": "",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cranstoun_face.jpg": "Captain William Henry Cranstoun \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/cell_oxford.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AUGUST 1751",
+      "lines": [
+       "Tue 13 \u00b7 confined to her room",
+       "Wed 14 \u00b7 about 2 p.m.",
+       "Francis Blandy dies"
+      ],
+      "hi": "",
+      "circle": "Francis Blandy dies",
+      "foot": "our timeline \u00b7 NBT 1914"
+     }
+    },
+    "assets/img/cell_oxford.jpg"
+   ],
+   "captions": {
+    "assets/img/cell_oxford.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/cell_oxford.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CORONER'S INQUEST \u00b7 HENLEY",
+      "lines": [
+       "15 August 1751",
+       "Francis Blandy was poisoned",
+       "Mary Blandy did poison",
+       "and murder him"
+      ],
+      "hi": "murder",
+      "circle": "Mary Blandy",
+      "foot": "verdict as summarised in NBT 1914"
+     }
+    },
+    "assets/img/cell_oxford.jpg"
+   ],
+   "captions": {
+    "assets/img/cell_oxford.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/cranstoun_funeral.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/cranstoun_funeral.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CRANSTOUN'S FLIGHT",
+      "lines": [
+       "Coldstream \u2192 Calais, 4 Sept 1751",
+       "\u2192 France \u2192 Flanders",
+       "never tried"
+      ],
+      "hi": "",
+      "circle": "never tried",
+      "foot": "our card \u00b7 NBT 1914"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cranstoun_funeral.jpg": "Captain William Henry Cranstoun \u00b7 engraving by B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/tryal_titlepage.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/tryal_titlepage.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "OXFORD \u00b7 3 MARCH 1752",
+      "lines": [
+       "Tuesday \u00b7 Divinity School",
+       "8 a.m."
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card \u00b7 NBT 1914"
+     }
+    },
+    "assets/footage/crowd.mp4"
+   ],
+   "captions": {
+    "assets/img/tryal_titlepage.jpg": "The Tryal of Mary Blandy, Spinster (London, 1752) \u00b7 Internet Archive",
+    "assets/footage/crowd.mp4": "a crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/addington_essay.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/addington_essay.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ADDINGTON \u00b7 THE BODY",
+      "lines": [
+       "the symptoms \u00b7 the post-mortem",
+       "\"not the least trace",
+       "of a natural decay\""
+      ],
+      "hi": "natural decay",
+      "circle": "",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/addington_essay.jpg": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) \u00b7 Wellcome"
+   }
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/letter_wide2.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/letter_wide2.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE FIRE PAPER",
+      "lines": [
+       "\"the quantity was too small\""
+      ],
+      "hi": "",
+      "circle": "too small",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/letter_wide2.jpg": "her intercepted letter to Cranstoun \u00b7 facsimile \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/arsenic_furnace.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/arsenic_furnace.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR ADDINGTON \u00b7 EVIDENCE",
+      "lines": [
+       "thrown on red-hot iron",
+       "does not flame",
+       "but rises in thick white fumes",
+       "the stench of garlic"
+      ],
+      "hi": "thick white fumes",
+      "circle": "garlic",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/arsenic_furnace.jpg": "a furnace for processing arsenic \u00b7 18th-century etching \u00b7 illustrative \u00b7 Wellcome"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/apothecary_shop.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/apothecary_shop.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE COMPARISON",
+      "lines": [
+       "gruel powder \u2192 boiled, filtered, 5 glasses",
+       "druggist's arsenic \u2192 the same, 5 glasses"
+      ],
+      "hi": "",
+      "circle": "the same",
+      "foot": "our diagram \u00b7 NBT 1914"
+     }
+    },
+    "assets/img/chemist_demo.jpg"
+   ],
+   "captions": {
+    "assets/img/apothecary_shop.jpg": "an eighteenth-century apothecary's shop \u00b7 illustrative \u00b7 Wellcome",
+    "assets/img/chemist_demo.jpg": "a chemist demonstrates arsenic to an audience \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome"
+   }
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/arsenic_furnace.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/arsenic_furnace.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR ADDINGTON \u00b7 EVIDENCE",
+      "lines": [
+       "white arsenic, bought of Mr. Wilcock,",
+       "druggist in Reading"
+      ],
+      "hi": "bought",
+      "circle": "Wilcock",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/arsenic_furnace.jpg": "a furnace for processing arsenic \u00b7 18th-century etching \u00b7 illustrative \u00b7 Wellcome"
+   }
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/addington_essay.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/addington_essay.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR ANTHONY ADDINGTON",
+      "lines": [
+       "\"I never saw any two things",
+       "in Nature more alike\""
+      ],
+      "hi": "more alike",
+      "circle": "",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ALIKE",
+      "sub": "1752"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/addington_essay.jpg": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) \u00b7 Wellcome"
+   }
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/tryal_page1.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHAIN OF CUSTODY",
+      "lines": [
+       "Susan Gunnell \u2192 Mrs Mounteney",
+       "\u2192 Mr Norton \u2192 Dr Addington",
+       "\u2192 Mr King, chemist",
+       "sealed with two lords' seals"
+      ],
+      "hi": "",
+      "circle": "sealed",
+      "foot": "our diagram \u00b7 NBT 1914"
+     }
+    },
+    "assets/img/tryal_page1.jpg"
+   ],
+   "captions": {
+    "assets/img/tryal_page1.jpg": "The Tryal of Mary Blandy, Spinster (London, 1752) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/cell_oxford.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "how strong was it?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT ADDINGTON PROVED",
+      "lines": [
+       "the powder behaved like arsenic",
+       "the body showed no natural cause"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our analysis \u00b7 interpretation"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT HE COULD NOT",
+      "lines": [
+       "arsenic in the body itself",
+       "the Marsh test: 1836"
+      ],
+      "hi": "",
+      "circle": "1836",
+      "foot": "our analysis \u00b7 interpretation"
+     }
+    }
+   ],
+   "captions": {},
+   "pause_before": 1.4
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/tryal_titlepage.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/tryal_titlepage.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "C. AINSWORTH MITCHELL",
+      "lines": [
+       "\"the first \u2026 in which",
+       "convincing scientific proof",
+       "of poisoning was given\""
+      ],
+      "hi": "the first",
+      "circle": "",
+      "foot": "NBT 1914 \u00b7 our typed transcription \u00b7 often cited \u00b7 contested"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/tryal_titlepage.jpg": "The Tryal of Mary Blandy, Spinster (London, 1752) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/blandy_cole.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/blandy_cole.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE PRISONER'S DEFENCE \u00b7 1752",
+      "lines": [
+       "some hasty expressions",
+       "might have dropped",
+       "I own I am passionate"
+      ],
+      "hi": "passionate",
+      "circle": "hasty",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/blandy_cole.jpg": "Mary Blandy, from a drawing she sat for in Oxford Castle \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/cell_oxford.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/cell_oxford.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MR BARON LEGGE \u00b7 CHARGE",
+      "lines": [
+       "whether the prisoner, at the time",
+       "she gave it to her father,",
+       "knew that it was poison"
+      ],
+      "hi": "",
+      "circle": "knew",
+      "foot": "NBT 1914 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cell_oxford.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/tryal_page1.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/tryal_page1.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "GUILTY",
+      "sub": "five minutes"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE VERDICT",
+      "lines": [
+       "about 9 p.m. \u00b7 trial of 13 hours",
+       "the jury out five minutes"
+      ],
+      "hi": "",
+      "circle": "five minutes",
+      "foot": "our card \u00b7 NBT 1914"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/tryal_page1.jpg": "The Tryal of Mary Blandy, Spinster (London, 1752) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/gaol_tea.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/gaol_tea.jpg",
+    "assets/img/gaol_tea_window.jpg",
+    "assets/img/cole_face.jpg"
+   ],
+   "captions": {
+    "assets/img/gaol_tea.jpg": "Mary Blandy in Oxford Castle gaol, 1752 \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/img/gaol_tea_window.jpg": "Oxford Castle gaol, 1752 \u00b7 engraving (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/img/cole_face.jpg": "Mary Blandy, from a drawing she sat for in Oxford Castle \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/execution_scene.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/execution_scene.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "6 APRIL 1752 \u00b7 A CONTEMPORARY ACCOUNT",
+      "lines": [
+       "\"I am afraid I shall fall.\""
+      ],
+      "hi": "fall",
+      "circle": "",
+      "foot": "NBT 1914 \u00b7 our typed transcription \u00b7 appendix"
+     }
+    },
+    "assets/img/execution_crowd.jpg"
+   ],
+   "captions": {
+    "assets/img/execution_scene.jpg": "Mary Blandy, with a scene of her execution \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/img/execution_crowd.jpg": "the execution at Oxford, 6 April 1752 \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/execution_crowd.jpg",
+   "motion": "in",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/execution_crowd.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HENLEY PARISH CHURCH",
+      "lines": [
+       "buried about 1 a.m., 7 April 1752",
+       "between her father and mother"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card \u00b7 her last words vary between accounts"
+     }
+    },
+    "assets/footage/crowd.mp4"
+   ],
+   "captions": {
+    "assets/img/execution_crowd.jpg": "the execution at Oxford, 6 April 1752 \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/footage/crowd.mp4": "a crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "57",
+   "visual": "assets/img/cranstoun_funeral.jpg",
+   "motion": "left",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/cranstoun_funeral.jpg",
+    "assets/img/funeral_procession.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CAPTAIN CRANSTOUN",
+      "lines": [
+       "died Furnes, Flanders",
+       "2 December 1752 \u00b7 never tried"
+      ],
+      "hi": "",
+      "circle": "never tried",
+      "foot": "our card \u00b7 NBT 1914"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cranstoun_funeral.jpg": "Captain William Henry Cranstoun \u00b7 engraving by B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/img/funeral_procession.jpg": "Cranstoun's funeral procession in Flanders \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/addington_essay.jpg",
+   "motion": "out",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/addington_essay.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HENRY ADDINGTON",
+      "lines": [
+       "son of Anthony",
+       "Prime Minister 1801\u20131804"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/addington_essay.jpg": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) \u00b7 Wellcome"
+   }
+  },
+  {
+   "id": "59",
+   "visual": "assets/img/blandy_mezzotint.jpg",
+   "motion": "right",
+   "fallback": "assets/img/cell_oxford.jpg",
+   "shots": [
+    "assets/img/blandy_mezzotint.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IN MEMORY",
+      "lines": [
+       "Francis Blandy, d. 14 August 1751",
+       "Ann Emmet \u00b7 Susan Gunnell",
+       "Elizabeth Binfield"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "in memory"
+     }
+    },
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "this case file is closed"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/blandy_mezzotint.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley after L. Wilson \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+   }
+  }
+ ]
+}
