@@ -1,0 +1,115 @@
+{
+ "video": "videos/blandy/out/blandy.mp4",
+ "captions": "deliveries/blandy/captions.srt",
+ "end_label": "FULL CASE: MARY BLANDY, 1752",
+ "start": 1050.4,
+ "end": 1092.0,
+ "hook": [
+  "\"I AM AFRAID",
+  "I SHALL FALL.\""
+ ],
+ "hook_red": [
+  "HER LAST WORDS\u2026",
+  "WHAT HAD SHE DONE?"
+ ],
+ "end_card": [
+  "DID SHE",
+  "KNOW?"
+ ],
+ "end_at": 39.8,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 7,
+   "src": "videos/blandy/assets/img/orig/execution_scene.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.35,
+    0.86
+   ],
+   "to": [
+    0.45,
+    0.86
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 7,
+   "t1": 14,
+   "src": "videos/blandy/assets/img/gaol_tea.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.45,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 14,
+   "t1": 21,
+   "src": "videos/blandy/assets/img/orig/blandy_cole.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.25
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 21,
+   "t1": 33,
+   "src": "videos/blandy/assets/img/orig/execution_scene.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.45
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 33,
+   "t1": 39.8,
+   "src": "frame:1084.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  }
+ ],
+ "_note": "Short 2 (slot 12:00, 22 Dec). Beats 54-55. Hook form: verbatim quote, hookscore 46."
+}

@@ -270,6 +270,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 
 - **E9 (weekly review 2026-12-20) — tally vs how-question (Shorts), 21–23 Dec.** Each day one number/tally hook and one how-question, slots alternated; the third Short free. Judge at 48 h. Evidence for both: R2 (tally) and X29Npvv0AUk (how-question, 381).
 - **E10 (2026-12-20, needs the owner's OK: live-channel change) — "Notable British Trials" playlist** for all NBT cases; success = playlist + related traffic to long videos within 7 d (only sources where long videos are actually watched: RELATED_VIDEO 354 s, PLAYLIST 1,148 s, 13–20 Dec).
+- **E11 (2026-12-21) — ending-first cold open** (Blandy): judged with E5–E8.
 - E5–E8 opening experiments judged together on 24–27 Dec (AVD / % viewed at 7 d).
 
 ### Log
@@ -668,6 +669,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P88 (21 Dec): started the render before cropping tall plates (P82 again, third time); stopped after ~2 min and re-cropped 11 images to 16:9 (`assets/img/orig/` keeps the originals). Make the 16:9 crop part of image download, not a pre-render step.
 - P89 (21 Dec): the script agent proposed Shorts from two non-adjacent beats (06 + 39); short.py takes one contiguous passage. Brief the agent: "Shorts = one contiguous run of beats, 30–55 s".
 
+- P90 (21 Dec): first render's captions ran off the right edge ("…Internet Arc"): the credit captions were ~85 characters. Restarted with captions ≤68 characters (make_edit.py now warns above 62). Cost ~25 min. Keep image captions short: "<what> · <source short>".
+- Time 21 Dec (Amsterdam): 09:51 start → L1 ~10:00 → case after 6 image probes ~10:05 → images + script agent in parallel (agent 8 min) → voiceover 18.8 min → render restarted twice (tall plates, long captions) → final render ~10:35–12:00 → long upload/schedule 12:05 → Facebook long 12:06 → Shorts built (one rebuild) and scheduled ~12:12 → Reels ~12:13.
+- vidIQ credits 21 Dec: L1 user_videos 5 + analytics 5; 8b comments 5; read-back 5 = 20. Balance 1,513 → 1,493. Composio: no cost reported.
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.

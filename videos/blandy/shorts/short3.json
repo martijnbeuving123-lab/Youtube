@@ -1,0 +1,128 @@
+{
+ "video": "videos/blandy/out/blandy.mp4",
+ "captions": "deliveries/blandy/captions.srt",
+ "end_label": "FULL CASE: MARY BLANDY, 1752",
+ "start": 882.5,
+ "end": 920.5,
+ "hook": [
+  "NO LAB. NO TEST.",
+  "1751."
+ ],
+ "hook_red": [
+  "HOW DO YOU",
+  "PROVE ARSENIC?"
+ ],
+ "end_card": [
+  "SIDE",
+  "BY SIDE."
+ ],
+ "end_at": 35.5,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6,
+   "src": "videos/blandy/assets/img/orig/arsenic_furnace.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 6,
+   "t1": 12.5,
+   "src": "frame:898.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 12.5,
+   "t1": 20,
+   "src": "videos/blandy/assets/img/orig/addington_essay.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.55
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 20,
+   "t1": 26.5,
+   "src": "videos/blandy/assets/img/apothecary_shop.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 26.5,
+   "t1": 32,
+   "src": "frame:914.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 32,
+   "t1": 35.5,
+   "src": "frame:917",
+   "mode": "card",
+   "box": [
+    20,
+    30,
+    60,
+    40
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  }
+ ],
+ "_note": "Short 3 (slot 17:00, 22 Dec). Beats 46-47. Hook form: how-question (E9 day 1), hookscore 54."
+}
