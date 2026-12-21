@@ -2,7 +2,7 @@
 import json, os, sys
 sys.path.insert(0, "/tmp/claude-0")
 I = lambda n: f"assets/img/{n}.jpg"
-NBT = "Trial of Mary Blandy (NBT 1914) · Internet Archive"
+NBT = "NBT 1914 · Internet Archive"
 NB = "NBT 1914 · our typed transcription"
 def D(head, lines, hi="", circle="", foot=NB):
     return {"anim": {"kind": "doc", "head": head, "lines": lines, "hi": hi, "circle": circle, "foot": foot}}
@@ -10,33 +10,33 @@ def B(text, sub=""): return {"anim": {"kind": "big", "text": text, "sub": sub}}
 def T(text, sub): return {"anim": {"kind": "title", "text": text, "sub": sub}}
 F = "assets/footage/"
 CAP = {
- "cell_oxford": f"Miss Blandy in her cell in Oxford Castle · sepia drawing · {NBT}",
- "cell_oxford_wide": f"Miss Blandy in her cell in Oxford Castle · sepia drawing · {NBT}",
- "letter_facsimile": f"her intercepted letter to Cranstoun · facsimile · {NBT}",
- "letter_wide": f"her intercepted letter to Cranstoun · facsimile · {NBT}",
- "letter_wide2": f"her intercepted letter to Cranstoun · facsimile · {NBT}",
- "blandy_mezzotint": f"Miss Blandy · mezzotint by T. Ryley after L. Wilson · {NBT}",
- "mezzotint_face": f"Miss Blandy · mezzotint by T. Ryley after L. Wilson · {NBT}",
- "gaol_tea": f"Mary Blandy in Oxford Castle gaol, 1752 · engraving · {NBT}",
- "gaol_tea_wide": f"Mary Blandy in Oxford Castle gaol, 1752 · engraving · {NBT}",
- "gaol_tea_window": f"Oxford Castle gaol, 1752 · engraving (detail) · {NBT}",
- "cranstoun_and_blandy": f"Captain Cranstoun and Miss Blandy · engraving · {NBT}",
- "cranstoun_blandy_wide": f"Captain Cranstoun and Miss Blandy · engraving · {NBT}",
- "blandy_cole": f"Mary Blandy, from a drawing she sat for in Oxford Castle · B. Cole · {NBT}",
- "cole_face": f"Mary Blandy, from a drawing she sat for in Oxford Castle · B. Cole · {NBT}",
- "execution_scene": f"Mary Blandy, with a scene of her execution · B. Cole · {NBT}",
- "execution_portrait": f"Mary Blandy · engraving by B. Cole (detail) · {NBT}",
- "execution_crowd": f"the execution at Oxford, 6 April 1752 · B. Cole (detail) · {NBT}",
- "cranstoun_funeral": f"Captain William Henry Cranstoun · engraving by B. Cole · {NBT}",
- "cranstoun_face": f"Captain William Henry Cranstoun · B. Cole (detail) · {NBT}",
- "funeral_procession": f"Cranstoun's funeral procession in Flanders · B. Cole (detail) · {NBT}",
- "blandy_etching": "Mary (Molly) Blandy before her execution · etching, 1752 · Wellcome",
- "arsenic_furnace": "a furnace for processing arsenic · 18th-century etching · illustrative · Wellcome",
- "apothecary_shop": "an eighteenth-century apothecary's shop · illustrative · Wellcome",
+ "cell_oxford": f"Mary Blandy in her cell, Oxford Castle · {NBT}",
+ "cell_oxford_wide": f"Mary Blandy in her cell, Oxford Castle · {NBT}",
+ "letter_facsimile": f"her intercepted letter · facsimile · {NBT}",
+ "letter_wide": f"her intercepted letter · facsimile · {NBT}",
+ "letter_wide2": f"her intercepted letter · facsimile · {NBT}",
+ "blandy_mezzotint": f"Miss Blandy · mezzotint by T. Ryley · {NBT}",
+ "mezzotint_face": f"Miss Blandy · mezzotint by T. Ryley · {NBT}",
+ "gaol_tea": f"Mary Blandy in Oxford gaol, 1752 · {NBT}",
+ "gaol_tea_wide": f"Mary Blandy in Oxford gaol, 1752 · {NBT}",
+ "gaol_tea_window": f"Oxford Castle gaol, 1752 (detail) · {NBT}",
+ "cranstoun_and_blandy": f"Captain Cranstoun and Miss Blandy · {NBT}",
+ "cranstoun_blandy_wide": f"Captain Cranstoun and Miss Blandy · {NBT}",
+ "blandy_cole": f"Mary Blandy · B. Cole, from life · {NBT}",
+ "cole_face": f"Mary Blandy · B. Cole, from life · {NBT}",
+ "execution_scene": f"Mary Blandy · B. Cole, 1752 · {NBT}",
+ "execution_portrait": f"Mary Blandy · B. Cole (detail) · {NBT}",
+ "execution_crowd": f"Oxford, 6 April 1752 · B. Cole · {NBT}",
+ "cranstoun_funeral": f"Captain W. H. Cranstoun · B. Cole · {NBT}",
+ "cranstoun_face": f"Captain W. H. Cranstoun · B. Cole · {NBT}",
+ "funeral_procession": f"his funeral in Flanders · B. Cole · {NBT}",
+ "blandy_etching": "Molly Blandy · etching, 1752 · Wellcome",
+ "arsenic_furnace": "an arsenic furnace · etching · illustrative · Wellcome",
+ "apothecary_shop": "an 18th-century apothecary's shop · illustrative · Wellcome",
  "chemist_demo": "a chemist demonstrates arsenic to an audience · lithograph · illustrative · Wellcome",
- "addington_essay": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) · Wellcome",
- "tryal_titlepage": "The Tryal of Mary Blandy, Spinster (London, 1752) · Internet Archive",
- "tryal_page1": "The Tryal of Mary Blandy, Spinster (London, 1752) · Internet Archive",
+ "addington_essay": "Anthony Addington's own book, 1753 · Wellcome",
+ "tryal_titlepage": "The Tryal of Mary Blandy (1752) · Internet Archive",
+ "tryal_page1": "The Tryal of Mary Blandy (1752) · Internet Archive",
 }
 FCAP = {F + "horse_cab.mp4": "a horse and carriage, 1897 · illustrative · Library of Congress",
         F + "crowd.mp4": "a crowd, 1901 · illustrative · Library of Congress",
@@ -123,6 +123,8 @@ for b in json.load(open(f"{vdir}/beats.json")):
     shots = [v for v in shots if have(v)] or [DEF]
     caps = {v: CAP[os.path.basename(v)[:-4]] for v in shots if isinstance(v, str) and os.path.basename(v)[:-4] in CAP}
     caps.update({k: v for k, v in FCAP.items() if k in shots})
+    for c in caps.values():
+        if len(c) > 62: print("long caption", i, len(c), c)
     first_img = next((v for v in shots if isinstance(v, str) and v.startswith("assets/img")), DEF)
     e = {"id": i, "visual": first_img, "motion": ["in", "left", "out", "right"][int(i) % 4], "fallback": DEF,
          "shots": shots, "captions": caps}

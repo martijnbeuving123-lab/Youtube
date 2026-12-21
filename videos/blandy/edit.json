@@ -32,8 +32,8 @@
     "assets/img/execution_crowd.jpg"
    ],
    "captions": {
-    "assets/img/blandy_etching.jpg": "Mary (Molly) Blandy before her execution \u00b7 etching, 1752 \u00b7 Wellcome",
-    "assets/img/execution_crowd.jpg": "the execution at Oxford, 6 April 1752 \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/blandy_etching.jpg": "Molly Blandy \u00b7 etching, 1752 \u00b7 Wellcome",
+    "assets/img/execution_crowd.jpg": "Oxford, 6 April 1752 \u00b7 B. Cole \u00b7 NBT 1914 \u00b7 Internet Archive"
    },
    "fog": 0.5
   },
@@ -73,7 +73,7 @@
     }
    ],
    "captions": {
-    "assets/img/cell_oxford.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cell_oxford.jpg": "Mary Blandy in her cell, Oxford Castle \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -93,8 +93,8 @@
     }
    ],
    "captions": {
-    "assets/img/tryal_titlepage.jpg": "The Tryal of Mary Blandy, Spinster (London, 1752) \u00b7 Internet Archive",
-    "assets/img/addington_essay.jpg": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) \u00b7 Wellcome"
+    "assets/img/tryal_titlepage.jpg": "The Tryal of Mary Blandy (1752) \u00b7 Internet Archive",
+    "assets/img/addington_essay.jpg": "Anthony Addington's own book, 1753 \u00b7 Wellcome"
    }
   },
   {
@@ -120,7 +120,7 @@
     "assets/img/tryal_page1.jpg"
    ],
    "captions": {
-    "assets/img/tryal_page1.jpg": "The Tryal of Mary Blandy, Spinster (London, 1752) \u00b7 Internet Archive",
+    "assets/img/tryal_page1.jpg": "The Tryal of Mary Blandy (1752) \u00b7 Internet Archive",
     "assets/footage/horse_cab.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
    },
    "pause_before": 1.4,
@@ -148,7 +148,7 @@
     "assets/img/mezzotint_face.jpg"
    ],
    "captions": {
-    "assets/img/mezzotint_face.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley after L. Wilson \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/img/mezzotint_face.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley \u00b7 NBT 1914 \u00b7 Internet Archive",
     "assets/footage/carriage.mp4": "a carriage in the street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
    }
   },
@@ -181,7 +181,7 @@
     }
    ],
    "captions": {
-    "assets/img/blandy_mezzotint.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley after L. Wilson \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/blandy_mezzotint.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -207,8 +207,8 @@
     "assets/img/cranstoun_face.jpg"
    ],
    "captions": {
-    "assets/img/cranstoun_blandy_wide.jpg": "Captain Cranstoun and Miss Blandy \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
-    "assets/img/cranstoun_face.jpg": "Captain William Henry Cranstoun \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cranstoun_blandy_wide.jpg": "Captain Cranstoun and Miss Blandy \u00b7 NBT 1914 \u00b7 Internet Archive",
+    "assets/img/cranstoun_face.jpg": "Captain W. H. Cranstoun \u00b7 B. Cole \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -247,7 +247,7 @@
     "assets/img/cranstoun_and_blandy.jpg"
    ],
    "captions": {
-    "assets/img/cranstoun_and_blandy.jpg": "Captain Cranstoun and Miss Blandy \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cranstoun_and_blandy.jpg": "Captain Cranstoun and Miss Blandy \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -274,7 +274,7 @@
     }
    ],
    "captions": {
-    "assets/img/cranstoun_and_blandy.jpg": "Captain Cranstoun and Miss Blandy \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cranstoun_and_blandy.jpg": "Captain Cranstoun and Miss Blandy \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -299,7 +299,7 @@
     }
    ],
    "captions": {
-    "assets/img/cranstoun_face.jpg": "Captain William Henry Cranstoun \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cranstoun_face.jpg": "Captain W. H. Cranstoun \u00b7 B. Cole \u00b7 NBT 1914 \u00b7 Internet Archive"
    },
    "pause_before": 1.4
   },
@@ -325,7 +325,7 @@
     }
    ],
    "captions": {
-    "assets/img/apothecary_shop.jpg": "an eighteenth-century apothecary's shop \u00b7 illustrative \u00b7 Wellcome"
+    "assets/img/apothecary_shop.jpg": "an 18th-century apothecary's shop \u00b7 illustrative \u00b7 Wellcome"
    }
   },
   {
@@ -357,7 +357,7 @@
     }
    ],
    "captions": {
-    "assets/img/mezzotint_face.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley after L. Wilson \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/mezzotint_face.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -382,7 +382,7 @@
     }
    ],
    "captions": {
-    "assets/img/letter_wide.jpg": "her intercepted letter to Cranstoun \u00b7 facsimile \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/letter_wide.jpg": "her intercepted letter \u00b7 facsimile \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -409,8 +409,8 @@
     "assets/img/cranstoun_face.jpg"
    ],
    "captions": {
-    "assets/img/letter_wide2.jpg": "her intercepted letter to Cranstoun \u00b7 facsimile \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
-    "assets/img/cranstoun_face.jpg": "Captain William Henry Cranstoun \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/letter_wide2.jpg": "her intercepted letter \u00b7 facsimile \u00b7 NBT 1914 \u00b7 Internet Archive",
+    "assets/img/cranstoun_face.jpg": "Captain W. H. Cranstoun \u00b7 B. Cole \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -436,7 +436,7 @@
     }
    ],
    "captions": {
-    "assets/img/gaol_tea_wide.jpg": "Mary Blandy in Oxford Castle gaol, 1752 \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/gaol_tea_wide.jpg": "Mary Blandy in Oxford gaol, 1752 \u00b7 NBT 1914 \u00b7 Internet Archive"
    },
    "pause_before": 1.4
   },
@@ -463,7 +463,7 @@
     "assets/img/blandy_cole.jpg"
    ],
    "captions": {
-    "assets/img/blandy_cole.jpg": "Mary Blandy, from a drawing she sat for in Oxford Castle \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/blandy_cole.jpg": "Mary Blandy \u00b7 B. Cole, from life \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -495,7 +495,7 @@
     }
    ],
    "captions": {
-    "assets/img/cole_face.jpg": "Mary Blandy, from a drawing she sat for in Oxford Castle \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cole_face.jpg": "Mary Blandy \u00b7 B. Cole, from life \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -520,7 +520,7 @@
     "assets/img/cell_oxford_wide.jpg"
    ],
    "captions": {
-    "assets/img/cell_oxford_wide.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/img/cell_oxford_wide.jpg": "Mary Blandy in her cell, Oxford Castle \u00b7 NBT 1914 \u00b7 Internet Archive",
     "assets/footage/horse_cab.mp4": "a horse and carriage, 1897 \u00b7 illustrative \u00b7 Library of Congress"
    },
    "pause_before": 1.4,
@@ -549,8 +549,8 @@
     "assets/img/apothecary_shop.jpg"
    ],
    "captions": {
-    "assets/img/gaol_tea_wide.jpg": "Mary Blandy in Oxford Castle gaol, 1752 \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
-    "assets/img/apothecary_shop.jpg": "an eighteenth-century apothecary's shop \u00b7 illustrative \u00b7 Wellcome"
+    "assets/img/gaol_tea_wide.jpg": "Mary Blandy in Oxford gaol, 1752 \u00b7 NBT 1914 \u00b7 Internet Archive",
+    "assets/img/apothecary_shop.jpg": "an 18th-century apothecary's shop \u00b7 illustrative \u00b7 Wellcome"
    }
   },
   {
@@ -574,7 +574,7 @@
     }
    ],
    "captions": {
-    "assets/img/gaol_tea.jpg": "Mary Blandy in Oxford Castle gaol, 1752 \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/gaol_tea.jpg": "Mary Blandy in Oxford gaol, 1752 \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -599,7 +599,7 @@
     "assets/img/gaol_tea_window.jpg"
    ],
    "captions": {
-    "assets/img/gaol_tea_window.jpg": "Oxford Castle gaol, 1752 \u00b7 engraving (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/gaol_tea_window.jpg": "Oxford Castle gaol, 1752 (detail) \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -625,7 +625,7 @@
     "assets/img/apothecary_shop.jpg"
    ],
    "captions": {
-    "assets/img/apothecary_shop.jpg": "an eighteenth-century apothecary's shop \u00b7 illustrative \u00b7 Wellcome"
+    "assets/img/apothecary_shop.jpg": "an 18th-century apothecary's shop \u00b7 illustrative \u00b7 Wellcome"
    }
   },
   {
@@ -719,7 +719,7 @@
     }
    ],
    "captions": {
-    "assets/img/cell_oxford.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cell_oxford.jpg": "Mary Blandy in her cell, Oxford Castle \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -771,7 +771,7 @@
     "assets/img/gaol_tea_window.jpg"
    ],
    "captions": {
-    "assets/img/gaol_tea_window.jpg": "Oxford Castle gaol, 1752 \u00b7 engraving (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/gaol_tea_window.jpg": "Oxford Castle gaol, 1752 (detail) \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -826,7 +826,7 @@
     "assets/img/addington_essay.jpg"
    ],
    "captions": {
-    "assets/img/addington_essay.jpg": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) \u00b7 Wellcome"
+    "assets/img/addington_essay.jpg": "Anthony Addington's own book, 1753 \u00b7 Wellcome"
    }
   },
   {
@@ -851,7 +851,7 @@
     }
    ],
    "captions": {
-    "assets/img/addington_essay.jpg": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) \u00b7 Wellcome"
+    "assets/img/addington_essay.jpg": "Anthony Addington's own book, 1753 \u00b7 Wellcome"
    }
   },
   {
@@ -877,7 +877,7 @@
     }
    ],
    "captions": {
-    "assets/img/cole_face.jpg": "Mary Blandy, from a drawing she sat for in Oxford Castle \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cole_face.jpg": "Mary Blandy \u00b7 B. Cole, from life \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -909,7 +909,7 @@
     }
    ],
    "captions": {
-    "assets/img/blandy_mezzotint.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley after L. Wilson \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/blandy_mezzotint.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -936,8 +936,8 @@
     "assets/img/letter_wide.jpg"
    ],
    "captions": {
-    "assets/img/letter_facsimile.jpg": "her intercepted letter to Cranstoun \u00b7 facsimile \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
-    "assets/img/letter_wide.jpg": "her intercepted letter to Cranstoun \u00b7 facsimile \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/letter_facsimile.jpg": "her intercepted letter \u00b7 facsimile \u00b7 NBT 1914 \u00b7 Internet Archive",
+    "assets/img/letter_wide.jpg": "her intercepted letter \u00b7 facsimile \u00b7 NBT 1914 \u00b7 Internet Archive"
    },
    "pause_before": 1.4
   },
@@ -964,7 +964,7 @@
     }
    ],
    "captions": {
-    "assets/img/letter_wide2.jpg": "her intercepted letter to Cranstoun \u00b7 facsimile \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/letter_wide2.jpg": "her intercepted letter \u00b7 facsimile \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -989,7 +989,7 @@
     }
    ],
    "captions": {
-    "assets/img/cell_oxford_wide.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cell_oxford_wide.jpg": "Mary Blandy in her cell, Oxford Castle \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -1015,7 +1015,7 @@
     "assets/img/cole_face.jpg"
    ],
    "captions": {
-    "assets/img/cole_face.jpg": "Mary Blandy, from a drawing she sat for in Oxford Castle \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cole_face.jpg": "Mary Blandy \u00b7 B. Cole, from life \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -1041,7 +1041,7 @@
     }
    ],
    "captions": {
-    "assets/img/cranstoun_face.jpg": "Captain William Henry Cranstoun \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cranstoun_face.jpg": "Captain W. H. Cranstoun \u00b7 B. Cole \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -1067,7 +1067,7 @@
     "assets/img/cell_oxford.jpg"
    ],
    "captions": {
-    "assets/img/cell_oxford.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cell_oxford.jpg": "Mary Blandy in her cell, Oxford Castle \u00b7 NBT 1914 \u00b7 Internet Archive"
    },
    "pause_before": 1.4
   },
@@ -1095,7 +1095,7 @@
     "assets/img/cell_oxford.jpg"
    ],
    "captions": {
-    "assets/img/cell_oxford.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cell_oxford.jpg": "Mary Blandy in her cell, Oxford Castle \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -1121,7 +1121,7 @@
     }
    ],
    "captions": {
-    "assets/img/cranstoun_funeral.jpg": "Captain William Henry Cranstoun \u00b7 engraving by B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cranstoun_funeral.jpg": "Captain W. H. Cranstoun \u00b7 B. Cole \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -1147,7 +1147,7 @@
     "assets/footage/crowd.mp4"
    ],
    "captions": {
-    "assets/img/tryal_titlepage.jpg": "The Tryal of Mary Blandy, Spinster (London, 1752) \u00b7 Internet Archive",
+    "assets/img/tryal_titlepage.jpg": "The Tryal of Mary Blandy (1752) \u00b7 Internet Archive",
     "assets/footage/crowd.mp4": "a crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
    },
    "pause_before": 1.4
@@ -1175,7 +1175,7 @@
     }
    ],
    "captions": {
-    "assets/img/addington_essay.jpg": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) \u00b7 Wellcome"
+    "assets/img/addington_essay.jpg": "Anthony Addington's own book, 1753 \u00b7 Wellcome"
    }
   },
   {
@@ -1199,7 +1199,7 @@
     }
    ],
    "captions": {
-    "assets/img/letter_wide2.jpg": "her intercepted letter to Cranstoun \u00b7 facsimile \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/letter_wide2.jpg": "her intercepted letter \u00b7 facsimile \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -1226,7 +1226,7 @@
     }
    ],
    "captions": {
-    "assets/img/arsenic_furnace.jpg": "a furnace for processing arsenic \u00b7 18th-century etching \u00b7 illustrative \u00b7 Wellcome"
+    "assets/img/arsenic_furnace.jpg": "an arsenic furnace \u00b7 etching \u00b7 illustrative \u00b7 Wellcome"
    },
    "pause_before": 1.4
   },
@@ -1252,7 +1252,7 @@
     }
    ],
    "captions": {
-    "assets/img/apothecary_shop.jpg": "an eighteenth-century apothecary's shop \u00b7 illustrative \u00b7 Wellcome"
+    "assets/img/apothecary_shop.jpg": "an 18th-century apothecary's shop \u00b7 illustrative \u00b7 Wellcome"
    }
   },
   {
@@ -1277,7 +1277,7 @@
     }
    ],
    "captions": {
-    "assets/img/arsenic_furnace.jpg": "a furnace for processing arsenic \u00b7 18th-century etching \u00b7 illustrative \u00b7 Wellcome"
+    "assets/img/arsenic_furnace.jpg": "an arsenic furnace \u00b7 etching \u00b7 illustrative \u00b7 Wellcome"
    }
   },
   {
@@ -1309,7 +1309,7 @@
     }
    ],
    "captions": {
-    "assets/img/addington_essay.jpg": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) \u00b7 Wellcome"
+    "assets/img/addington_essay.jpg": "Anthony Addington's own book, 1753 \u00b7 Wellcome"
    }
   },
   {
@@ -1336,7 +1336,7 @@
     "assets/img/tryal_page1.jpg"
    ],
    "captions": {
-    "assets/img/tryal_page1.jpg": "The Tryal of Mary Blandy, Spinster (London, 1752) \u00b7 Internet Archive"
+    "assets/img/tryal_page1.jpg": "The Tryal of Mary Blandy (1752) \u00b7 Internet Archive"
    }
   },
   {
@@ -1405,7 +1405,7 @@
     }
    ],
    "captions": {
-    "assets/img/tryal_titlepage.jpg": "The Tryal of Mary Blandy, Spinster (London, 1752) \u00b7 Internet Archive"
+    "assets/img/tryal_titlepage.jpg": "The Tryal of Mary Blandy (1752) \u00b7 Internet Archive"
    }
   },
   {
@@ -1431,7 +1431,7 @@
     }
    ],
    "captions": {
-    "assets/img/blandy_cole.jpg": "Mary Blandy, from a drawing she sat for in Oxford Castle \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/blandy_cole.jpg": "Mary Blandy \u00b7 B. Cole, from life \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -1457,7 +1457,7 @@
     }
    ],
    "captions": {
-    "assets/img/cell_oxford.jpg": "Miss Blandy in her cell in Oxford Castle \u00b7 sepia drawing \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cell_oxford.jpg": "Mary Blandy in her cell, Oxford Castle \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -1489,7 +1489,7 @@
     }
    ],
    "captions": {
-    "assets/img/tryal_page1.jpg": "The Tryal of Mary Blandy, Spinster (London, 1752) \u00b7 Internet Archive"
+    "assets/img/tryal_page1.jpg": "The Tryal of Mary Blandy (1752) \u00b7 Internet Archive"
    }
   },
   {
@@ -1503,9 +1503,9 @@
     "assets/img/cole_face.jpg"
    ],
    "captions": {
-    "assets/img/gaol_tea.jpg": "Mary Blandy in Oxford Castle gaol, 1752 \u00b7 engraving \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
-    "assets/img/gaol_tea_window.jpg": "Oxford Castle gaol, 1752 \u00b7 engraving (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
-    "assets/img/cole_face.jpg": "Mary Blandy, from a drawing she sat for in Oxford Castle \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/gaol_tea.jpg": "Mary Blandy in Oxford gaol, 1752 \u00b7 NBT 1914 \u00b7 Internet Archive",
+    "assets/img/gaol_tea_window.jpg": "Oxford Castle gaol, 1752 (detail) \u00b7 NBT 1914 \u00b7 Internet Archive",
+    "assets/img/cole_face.jpg": "Mary Blandy \u00b7 B. Cole, from life \u00b7 NBT 1914 \u00b7 Internet Archive"
    },
    "pause_before": 1.4
   },
@@ -1531,8 +1531,8 @@
     "assets/img/execution_crowd.jpg"
    ],
    "captions": {
-    "assets/img/execution_scene.jpg": "Mary Blandy, with a scene of her execution \u00b7 B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
-    "assets/img/execution_crowd.jpg": "the execution at Oxford, 6 April 1752 \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/execution_scene.jpg": "Mary Blandy \u00b7 B. Cole, 1752 \u00b7 NBT 1914 \u00b7 Internet Archive",
+    "assets/img/execution_crowd.jpg": "Oxford, 6 April 1752 \u00b7 B. Cole \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -1558,7 +1558,7 @@
     "assets/footage/crowd.mp4"
    ],
    "captions": {
-    "assets/img/execution_crowd.jpg": "the execution at Oxford, 6 April 1752 \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
+    "assets/img/execution_crowd.jpg": "Oxford, 6 April 1752 \u00b7 B. Cole \u00b7 NBT 1914 \u00b7 Internet Archive",
     "assets/footage/crowd.mp4": "a crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
    },
    "fog": 0.5
@@ -1586,8 +1586,8 @@
     }
    ],
    "captions": {
-    "assets/img/cranstoun_funeral.jpg": "Captain William Henry Cranstoun \u00b7 engraving by B. Cole \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive",
-    "assets/img/funeral_procession.jpg": "Cranstoun's funeral procession in Flanders \u00b7 B. Cole (detail) \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/cranstoun_funeral.jpg": "Captain W. H. Cranstoun \u00b7 B. Cole \u00b7 NBT 1914 \u00b7 Internet Archive",
+    "assets/img/funeral_procession.jpg": "his funeral in Flanders \u00b7 B. Cole \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   },
   {
@@ -1612,7 +1612,7 @@
     }
    ],
    "captions": {
-    "assets/img/addington_essay.jpg": "Anthony Addington, An Essay on the Sea-Scurvy (Reading, 1753) \u00b7 Wellcome"
+    "assets/img/addington_essay.jpg": "Anthony Addington's own book, 1753 \u00b7 Wellcome"
    }
   },
   {
@@ -1645,7 +1645,7 @@
     }
    ],
    "captions": {
-    "assets/img/blandy_mezzotint.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley after L. Wilson \u00b7 Trial of Mary Blandy (NBT 1914) \u00b7 Internet Archive"
+    "assets/img/blandy_mezzotint.jpg": "Miss Blandy \u00b7 mezzotint by T. Ryley \u00b7 NBT 1914 \u00b7 Internet Archive"
    }
   }
  ]

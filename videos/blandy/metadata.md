@@ -26,6 +26,18 @@ The Love Powder That Hanged Mary Blandy in 1752: in August 1751, in Henley-upon-
 This documentary follows the case from the kitchen at Henley to the ladder at Oxford: two maids who saw "whiteness at the bottom" of the pan and kept it, a paper burnt in the fire, an intercepted letter — and Dr Anthony Addington, who tested the powder on a red-hot iron beside arsenic from a Reading druggist, in what is often called the first convincing scientific proof of poisoning given at an English trial. The one question the jury had to answer: did she know?
 
 CHAPTERS
+0:00 The ladder
+0:52 Henley's heiress
+2:48 Love powders
+4:32 The summer of 1751
+5:29 The gruel
+8:01 The fire
+10:08 The letter
+11:47 Death and flight
+12:54 Oxford, March 1752
+13:56 The red-hot iron
+15:41 How strong was the proof?
+17:30 Two endings
 
 SOURCES
 - William Roughead (ed.), Trial of Mary Blandy (Notable British Trials, 1914) — the official 1752 report reprinted: the witnesses' evidence, Addington's tests, her defence, the judge's charge, the appendices: https://archive.org/details/TrialOfMaryBlandy
@@ -51,4 +63,17 @@ mary blandy, mary blandy 1752, francis blandy, henley on thames murder, captain 
 She admitted putting the powder in the gruel. The only question was whether she knew it was arsenic. Having heard the maids, the letter and Addington's red-hot iron — would you have convicted her?
 
 ## Full credit list (from credits.json, not uploaded)
-CREDITS
+- An essay on the sea-scurvy: wherein is proposed an easy method of curing that distemper at sea; and of preserving water sweet for any cruize or voyage ... / [Anthony Addington]. (1753), Wellcome Collection (Public domain): https://wellcomecollection.org/works/gk9hcbzt/images?id=af3vb7x5
+- An eighteenth-century apothecary's shop with intricately carved wooden showcases; recreated for the Deutsches Museum in Nürnberg. Photograph., Wellcome Collection (Public domain): https://wellcomecollection.org/works/pxfawgj3/images?id=e97zdjw6
+- Furnace used in processing arsenic. Etching., Wellcome Collection (Public domain): https://wellcomecollection.org/works/zjdtrnmn/images?id=fardc37s
+- Miss Mary Blandy, engraving by B. Cole after a drawing for which she sat in Oxford Castle — plate in Trial of Mary Blandy, ed. William Roughead (Notable British Trials, 1914) (Public domain): https://archive.org/details/TrialOfMaryBlandy
+- Mary (Molly) Blandy, before her execution for poisoning her father. Etching, 1752. (Feb. 3, 1752), Wellcome Collection (Public domain): https://wellcomecollection.org/works/uu2fjay2/images?id=yj4hfn3q
+- Miss Blandy, mezzotint by T. Ryley after L. Wilson — plate in Trial of Mary Blandy, ed. William Roughead (Notable British Trials, 1914) (Public domain): https://archive.org/details/TrialOfMaryBlandy
+- Miss Blandy in her cell in Oxford Castle (sepia drawing, frontispiece) — plate in Trial of Mary Blandy, ed. William Roughead (Notable British Trials, 1914) (Public domain): https://archive.org/details/TrialOfMaryBlandy
+- Captain Cranstoun and Miss Blandy, engraving — plate in Trial of Mary Blandy, ed. William Roughead (Notable British Trials, 1914) (Public domain): https://archive.org/details/TrialOfMaryBlandy
+- Captain William Henry Cranstoun, with his funeral procession in Flanders, engraving by B. Cole — plate in Trial of Mary Blandy, ed. William Roughead (Notable British Trials, 1914) (Public domain): https://archive.org/details/TrialOfMaryBlandy
+- Miss Mary Blandy, with scene of her execution, engraving by B. Cole — plate in Trial of Mary Blandy, ed. William Roughead (Notable British Trials, 1914) (Public domain): https://archive.org/details/TrialOfMaryBlandy
+- Miss Mary Blandy in Oxford Castle gaol, 1752 engraving — plate in Trial of Mary Blandy, ed. William Roughead (Notable British Trials, 1914) (Public domain): https://archive.org/details/TrialOfMaryBlandy
+- Facsimile of the intercepted letter to Cranstoun written by Mary Blandy — plate in Trial of Mary Blandy, ed. William Roughead (Notable British Trials, 1914) (Public domain): https://archive.org/details/TrialOfMaryBlandy
+- First page of the trial report, The Tryal of Mary Blandy, Spinster (London, 1752) (Public domain): https://archive.org/details/TheTryalOfMaryBlandySpinsterForTheMurderOfHerFatherFrancis
+- Title page of The Tryal of Mary Blandy, Spinster; for the Murder of her Father, Francis Blandy, Gent. (London: J. & J. Rivington, 1752) (Public domain): https://archive.org/details/TheTryalOfMaryBlandySpinsterForTheMurderOfHerFatherFrancis
