@@ -1,0 +1,68 @@
+{{Short description|English murderer}}
+{{One source|date=April 2024}}
+{{Infobox mass murderer
+| name       = Mary Blandy
+| image      = Mary-blandy-1.jpg
+| image_size = 
+| caption    = Blandy in 1751/52
+| birth_name = Mary Blandy
+| birth_date = c. 1720
+| birth_place= [[Henley-on-Thames|Henley]], [[Kingdom of Great Britain]]
+| occupation =
+| penalty    = [[Hanged]] 6 April 1752 (aged 31-32)
+| date       =
+| targets    = Francis Blandy - father
+| locations  = [[Henley-on-Thames|Henley]], [[United Kingdom]]
+| fatalities = 1
+| injuries   =
+| weapons    = Poisoning by [[arsenic]]
+}}
+
+'''Mary Blandy''' (c. 1720 – 6 April 1752) was an eighteenth century British murderer. In 1751, she [[Poisoning|poisoned]] her father, Francis Blandy, with [[arsenic]]. She claimed that she thought the arsenic was a [[love potion]] that would make her father approve of her relationship with William Henry Cranstoun, an army officer and son of a Scottish nobleman.
+
+== Biography ==
+Mary's parents raised her to be an intelligent, articulate [[Anglican]] woman. Her reputation in [[Henley-on-Thames|Henley]], where she lived her entire life, was that of a well-respected, well-mannered, and well-educated young woman. In 1746, Mary met Captain William Henry Cranstoun. The two intended to marry in 1751. However, it was exposed that he was married to a woman in [[Scotland]] and had a child by this marriage. Cranstoun denied the validity of this marriage and made several trips to Scotland over the course of his relationship with Mary to have the marriage annulled.{{sfn|Stephen|1886}}
+
+After months of stalling, Mary's father, Francis Blandy, became suspicious of Cranstoun and believed that he did not intend to leave his wife. Mr. Blandy made no attempt to hide his disapproval of Cranstoun's marriage. What happened next is unclear. Mary claimed that Cranstoun sent her a love potion (which later turned out to be arsenic) and asked her to place it in her father's food to make him approve of their relationship. Mary did this, and her father died.{{sfn|Stephen|1886}}
+
+The trial on 3 March 1752 was of some forensic interest, as there was expert testimony about the arsenic poisoning that was presented by Dr. [[Anthony Addington]]. Addington had done testing that would be rudimentary by today's standards, but was quite fascinating in the eighteenth century, based on testing residue for traces of arsenic, to such an extent that Dr. Addington's career was made. The doctor eventually became the family doctor to [[William Pitt, Earl of Chatham]]. His son was [[Henry Addington]], future Prime Minister and Home Secretary (as [[Viscount Sidmouth]]).
+
+On [[Easter Monday]], 6 April 1752, Blandy was hanged outside [[Oxford Castle]] prison for the crime of [[parricide]].  Her case attracted a great deal of attention from the press. Many pamphlets claiming to be the "genuine account" or the "genuine letters" of Mary Blandy were published in the months following her execution. The reaction among the press was mixed. While some believed her version of the story, most thought that she was lying. The debate over whether or not she was morally culpable for her crime continued for years after her death. In the nineteenth century, her case was re-examined in several texts with a more sympathetic light, and people began to think of her as a "poor lovesick girl".
+
+== In literature ==
+''The First Forensic Hanging: The Toxic Truth that Killed Mary Blandy,'' by Summer Strevens (Pen and Sword History, 2018).
+
+A theatrical adaptation, ''BLANDY,'' by Coco Cottam (2025) first performed at the Edinburgh Fringe and Theatre503.<ref>{{Cite web |title=Theatre503 {{!}} BLANDY |url=https://theatre503.com/whats-on/blandy/ |access-date=2026-01-16 |language=en-GB}}</ref>
+
+[[Charles Lamb]]'s essay "The Old Benchers of the Inner Temple" includes an anecdote about a local wit's [[faux pas]] in referencing the execution of Mary Blandy on the day-of while dining with one of her relatives.<ref>{{Cite book |last=Lamb |first=Charles |title=The Portable Charles Lamb |publisher=Viking Press |year=1949 |editor-last=Brown |editor-first=John Mason |pages=334-335}}</ref>
+
+==References==
+{{reflist}}
+{{DNB|first=Leslie |last=Stephen|wstitle=Blandy, Mary |volume=5 |page=202}}
+* ''Trial of Mary Blandy'', edited by [[William Roughead]] (William Hodge & Co., 1914)
+
+==External links==
+*[http://www.berkshirehistory.com/bios/mblandy.html Royal Berkshire History: Mary Blandy (1720-1752)]
+*{{Gutenberg|no=12640|name=Trial of Mary Blandy}}
+
+
+{{Authority control}}
+{{Use dmy dates|date=June 2018}}
+
+{{DEFAULTSORT:Blandy, Mary}}
+[[Category:1720 births]]
+[[Category:1752 deaths]]
+[[Category:18th-century British criminals]]
+[[Category:18th-century murderers]]
+[[Category:18th-century British women]]
+[[Category:British female murderers]]
+[[Category:People from Henley-on-Thames]]
+[[Category:People executed by the Kingdom of Great Britain]]
+[[Category:Executed people from Oxfordshire]]
+[[Category:British people executed for murder]]
+[[Category:Poisoners]]
+[[Category:Executed English women]]
+[[Category:People executed by England and Wales by hanging]]
+[[Category:People convicted of murder by England and Wales]]
+[[Category:English people convicted of murder]]
+[[Category:Perpetrators of patricide]]
