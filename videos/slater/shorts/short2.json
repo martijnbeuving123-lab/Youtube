@@ -1,0 +1,131 @@
+{
+ "video": "videos/slater/out/slater.mp4",
+ "captions": "deliveries/slater/captions.srt",
+ "end_label": "FULL CASE: OSCAR SLATER, 1908",
+ "start": 0.9,
+ "end": 33.6,
+ "hook": [
+  "\"I DID SEE",
+  "HIS FACE.\""
+ ],
+ "hook_red": [
+  "SHE HAD SWORN",
+  "THE OPPOSITE."
+ ],
+ "end_card": [
+  "ONE FACE.",
+  "TWO",
+  "ANSWERS."
+ ],
+ "end_at": 30.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 5,
+   "src": "videos/slater/assets/img/hall_door.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.75,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 5,
+   "t1": 10.5,
+   "src": "frame:10.9",
+   "mode": "card",
+   "box": [
+    3,
+    3,
+    94,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 10.5,
+   "t1": 16,
+   "src": "frame:16.6",
+   "mode": "card",
+   "box": [
+    3,
+    3,
+    94,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 16,
+   "t1": 22,
+   "src": "videos/slater/assets/img/slater_face.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 22,
+   "t1": 26.5,
+   "src": "videos/slater/assets/img/court_dock.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.75,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 26.5,
+   "t1": 30,
+   "src": "videos/slater/assets/img/street_lamp.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.2,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  }
+ ]
+}

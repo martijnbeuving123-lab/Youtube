@@ -1,0 +1,128 @@
+{
+ "video": "videos/slater/out/slater.mp4",
+ "captions": "deliveries/slater/captions.srt",
+ "end_label": "FULL CASE: OSCAR SLATER, 1908",
+ "start": 448.7,
+ "end": 485.0,
+ "hook": [
+  "HOW DO YOU PICK",
+  "1 FOREIGNER…"
+ ],
+ "hook_red": [
+  "OUT OF 11",
+  "SCOTSMEN?"
+ ],
+ "end_card": [
+  "NOT THE",
+  "PRACTICE IN",
+  "GLASGOW."
+ ],
+ "end_at": 33.2,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6.5,
+   "src": "videos/slater/assets/img/slater_face.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 6.5,
+   "t1": 13.5,
+   "src": "frame:461",
+   "mode": "card",
+   "box": [
+    3,
+    3,
+    94,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 13.5,
+   "t1": 19,
+   "src": "videos/slater/assets/img/slater.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.35
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 19,
+   "t1": 25,
+   "src": "videos/slater/assets/img/trench_face.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 25,
+   "t1": 29.5,
+   "src": "frame:478.4",
+   "mode": "card",
+   "box": [
+    3,
+    3,
+    94,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 29.5,
+   "t1": 33.2,
+   "src": "frame:484.2",
+   "mode": "card",
+   "box": [
+    3,
+    3,
+    94,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  }
+ ]
+}

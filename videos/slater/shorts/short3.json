@@ -1,0 +1,128 @@
+{
+ "video": "videos/slater/out/slater.mp4",
+ "captions": "deliveries/slater/captions.srt",
+ "end_label": "FULL CASE: OSCAR SLATER, 1908",
+ "start": 678.5,
+ "end": 714.4,
+ "hook": [
+  "15 JURORS.",
+  "2 VOTES…"
+ ],
+ "hook_red": [
+  "WOULD YOU HAVE",
+  "HANGED HIM?"
+ ],
+ "end_card": [
+  "AND THEN",
+  "CONAN DOYLE",
+  "READ THE FILE."
+ ],
+ "end_at": 32.6,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6,
+   "src": "videos/slater/assets/img/court_wide.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.25,
+    0.5
+   ],
+   "to": [
+    0.7,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 6,
+   "t1": 12,
+   "src": "frame:690.1",
+   "mode": "card",
+   "box": [
+    3,
+    3,
+    94,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 12,
+   "t1": 18,
+   "src": "frame:696.0",
+   "mode": "card",
+   "box": [
+    3,
+    3,
+    94,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 18,
+   "t1": 23.5,
+   "src": "videos/slater/assets/img/slater_face.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 23.5,
+   "t1": 28,
+   "src": "frame:705.9",
+   "mode": "card",
+   "box": [
+    3,
+    3,
+    94,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 28,
+   "t1": 32.6,
+   "src": "videos/slater/assets/img/guthrie_face.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.55,
+    0.35
+   ],
+   "to": [
+    0.55,
+    0.35
+   ],
+   "sepia": true
+  }
+ ]
+}
