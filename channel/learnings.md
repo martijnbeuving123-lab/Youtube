@@ -16,6 +16,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 
 - **R2 (20 Dec; strengthened 21 Dec — n=6 days, small counts): a number/tally hook is the day's best Short whatever its slot.** 21 Dec: Lefroy 48 h tally 62 vs 33/25; Pritchard tally wCsbeK-G-_M 62 vs how-q 0 / quote 7 (interim). Tally won in all three slots (09:00 Mahon, 12:00 Lefroy, 17:00 Maybrick/Palmer/Pritchard). Evidence (views at 48 h or latest, yt-dlp/vidIQ user_videos): Mahon 13 Dec 09:00 number A9Rq9ZmNsIo 636 vs 180/54; Maybrick 14 Dec 17:00 tally 92 vs 15/29; Palmer 16 Dec 17:00 tally UkHbV79i_hM 63 vs 13/9; Lefroy 18 Dec 12:00 tally 8EL0LSGah6Q 63 vs why-question 30 / quote 23 (at ~22–25 h, 20 Dec). Exceptions: B&H 15 Dec how-question X29Npvv0AUk 381 beat its number Short 125; Wainwright 17 Dec all three flat (tally 1, why 2, statement 0). Consequence: every day one Short carries a number/tally hook, in the slot with the most-watched moment; keep testing forms on the other two.
 
+- **R3 (22 Dec; n=3 long videos, small counts): production standard v2 keeps the viewers who do arrive for ~7 minutes.** vidIQ analytics 14–22 Dec: Burke & Hare f8tnjP-Z7bM 453 s / 38 % (38 engaged views), Wainwright 0x99awLMO0A 468 s / 40 % (13), Lefroy 1nfXld__SQc 415 s / 35 % (4); v1 median was 4–20 s. Counter-example: Maybrick xwIwk5mDpEo 16 s (1 engaged view). Consequence: the long video's problem is being found, not being watched; spend effort on case name, title and thumbnail before changing the format again.
+- R2 caveat (22 Dec): the tally won again on Pritchard (62 vs 7 and 0 at 48 h, final), but Thurtell's tally yPoU7wF1LX8 had **0 views at 25 h** (why-question 3, statement 1). As on 18 Dec (Wainwright 1/2/0), the whole day got no reach. R2 only shows on days when the feed tests the channel at all.
+
 ## Hypotheses (1–2 videos, still to test)
 - H1 (2026-12-01): **Shorts are the channel's discovery engine; long videos are not found yet.**
   Evidence 1 Dec (yt-dlp public counts): 4 Shorts 27–76 views (mqsBx6G3Aa8 35, Lt6eWgP37zY 76,
@@ -250,6 +253,10 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
   Day 2 (Wainwright, interim 17–25 h): the tally at 09:00 got **0** — no form won (0/2/0). H14 stays a Hypothesis: 3 wins (Mahon, Maybrick, Palmer),
   1 loss (B&H), 1 void day. Final Wainwright judgement 20 Dec.
 
+- **22 Dec look-back (vidiq_user_videos 5 cr + vidIQ by video 14–22 Dec 5 cr).** Long videos: Blandy 2 @15 h, Thurtell 1 @39 h, Pritchard 13 @63 h (4 yesterday), Lefroy 31 @87 h (21 yesterday), Wainwright 18, B&H 57 (flat). Lefroy is the second long video to grow after day 3. **H16 (22 Dec): long videos get their first real views on day 3–4, not in the first 48 h** (B&H 6 → 53 between 63 and 87 h; Lefroy 2 @15 h → 21 @63 h → 31 @87 h; Pritchard 4 @39 h → 13 @63 h). n=3; so judge long videos at 7 d, never at 48 h.
+- **H17 (22 Dec): dead Short days.** All three Shorts of a day stay at 0–3 views, whatever the hook: 18 Dec (Wainwright) and 21 Dec (Thurtell). n=2 days; cause unknown. Compare hooks only within days where at least one Short passes ~20 views.
+- E2 judged (22 Dec, 6.6 d): B&H is the only one of the three whose live title kept the case name: **57 views vs Maybrick 4 and Palmer 0** at the same stage. Supports H15 (a famous, searched name in the title), but n=1 and the case itself is far better known. Owner's live titles for Thurtell and Pritchard dropped the name again; Blandy's kept it.
+
 ## Disproven
 - **R1 (09:00 Short wins regardless of hook)** — disproven 17 Dec by E1: 09:00 won 1 of 3 days (Mahon 636 with a number hook); Maybrick 17:00 tally 92 and Burke & Hare 12:00 best-hook 378 beat their 09:00 Shorts (15, 45).
 - *(none yet)*
@@ -339,6 +346,11 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-18 (judged 21 Dec, ~48–73 h) | Lefroy Shorts D2I7yY957BA / 8EL0LSGah6Q / dWoAHc4xuPU | E4 day 3: tally at 12:00 | tally wins whatever its slot | 48 h | **09:00 why-q 33 / 12:00 tally 62 / 17:00 quote 25** (vidiq_user_videos 21 Dec). Tally wins (3rd slot crossed). E4 closed: tally won 4 of 5 judgeable days (Maybrick 17:00, Palmer 17:00, Lefroy 12:00, Pritchard 17:00; Wainwright void). |
 | 2026-12-19 (interim 21 Dec, 25–49 h) | Pritchard Shorts k5EJLCOam8U / q-PIU9Cx1uI / wCsbeK-G-_M | how-q 09:00 / quote 12:00 / tally 17:00 | how-q and tally beat quote | 48 h (22 Dec) | interim **how-q 0 / quote 7 / tally 62**: the how-question got no views at all (B&H 381 not repeated). Final 22 Dec. |
 | 2026-12-21 | Mary Blandy (long) | **E11 ending-first cold open**: the first 8 s are the last morning (the ladder at Oxford, "don't hang me high"), then the question; a fifth opening type next to E5–E8 | starting at the end (the outcome known, the "how" open) holds the first minute better than scene/artefact/killer's-words/spectacle | AVD / % viewed at 7 d (28 Dec) vs the v2 median; judged with E5–E8 | pending |
+
+| 2026-12-19 (judged 22 Dec, 48 h) | Pritchard Shorts k5EJLCOam8U / q-PIU9Cx1uI / wCsbeK-G-_M | how-q 09:00 / quote 12:00 / tally 17:00 | how-q and tally beat quote | 48 h | **0 / 7 / 62**: the tally won, the how-question got nothing (B&H's 381 not repeated). |
+| 2026-12-15 (judged 22 Dec, 6.6 d) | f8tnjP-Z7bM Burke & Hare (long) | E2 name in title | search views | 7 d | **57 views, 453 s / 38 %**: best long video on the channel; see H15. |
+| 2026-12-22 | Oscar Slater (long) | **E12 wrongful-conviction case**: the man on trial is the wronged party, not the killer (every video so far followed a convicted killer or an open doubt about guilt) | an injustice story with a famous helper (Conan Doyle) is found and watched more than a killer story | views and AVD at 7 d (29 Dec) vs B&H 57 / 453 s and the week's median | pending |
+| 2026-12-22 | Slater Shorts ×3 | **E9 day 2, slots swapped**: how-question 09:00, quote-question 12:00, number/tally 17:00 | R2: the tally wins whatever its slot | views at 48 h (25 Dec) | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
