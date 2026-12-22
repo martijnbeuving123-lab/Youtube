@@ -690,7 +690,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P94 (22 Dec): U2Net drops a dark suit on a dark ground (floating head, P80 again). `videos/slater/make_thumbnail.py` shows a hand-drawn mask as the fix.
 - P95 (22 Dec): anim.py marks every occurrence of the `circle`/`hi` text, headings included ("9" also circled "1909"). Use a string that occurs once.
 - P96 (22 Dec): the script was written in the main session straight from the trial text instead of by a sub-agent; case choice to script took about 15 min.
-FBLINE
+- P97 (22 Dec): the Facebook long-video call timed out after 60 s, and the post appeared in GET_SCHEDULED_POSTS only between 9 and 18 minutes later (P75 said ~5). After a timeout, wait 15–20 minutes and re-check before any retry, or it is posted twice.
 - Time 22 Dec (Amsterdam): 09:50 start → case, images and script ready ~10:02 → voiceover done ~10:11 → render 10:16–~12:25 → long uploaded and scheduled ~12:36 → Shorts and Reels ~12:39. Everything on YouTube and TikTok published first time.
 - vidIQ credits 22 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 5 = 20. Composio: no cost reported.
 ## Audience
