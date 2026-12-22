@@ -1,7 +1,7 @@
 """Slater: single source for the narration. Writes beats.json (with TTS respellings) and script.md. Run from repo root."""
 import json, os, re
 V = os.path.dirname(os.path.abspath(__file__))
-RESPELL = {"Gilchrist": "Gilkrist", "Aitchison": "Aytchison", "MacBrayne": "MacBrain", "Alexander Ure": "Alexander Yoor", "Ayr": "Air", "Peterhead": "Peter-head", "Lambie": "Lamby", "Lusitania": "Loositania"}
+RESPELL = {"Gilchrist": "Gilkrist", "Aitchison": "Aytchison", "MacBrayne": "MacBrain", "Alexander Ure": "Alexander Yoor", "Ayr": "Air", "Peterhead": "Peter-head", "Lambie": "Lamby", "Antoine": "Ontwahn"}
 C = [  # (chapter title, [(id, on-screen note, text), ...])
 ("Two answers", [
 ("01", "hall_east; DOC New York evidence", "\"I never saw his face.\" A housemaid said that on oath, in New York, in January nineteen-oh-nine. Some fourteen weeks later, in Edinburgh, she was asked about the same man, and the same moment. \"I did see his face,\" she said."),
