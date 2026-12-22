@@ -22,6 +22,16 @@ Oscar Slater, Glasgow, 1908: a pawn ticket for the wrong brooch put him on trial
 On 21 December 1908, an 82-year-old woman was killed in her Glasgow flat while her maid was out for ten minutes. The police had a suspect within days, and their only clue against him collapsed almost as fast. What was left was a face. This documentary follows the three witnesses, the line-up of eleven Scotsmen, the sentence that a judge should never have spoken, the detective who lost his career for speaking up, and Sir Arthur Conan Doyle's campaign, to the appeal of 1928. What did the jury never hear?
 
 CHAPTERS
+0:00 Two answers
+0:49 Ten minutes
+3:30 The wrong brooch
+5:35 The corridor
+7:28 Eleven Scotsmen
+9:09 Four days in Edinburgh
+11:55 The reprieve
+13:00 The detective's secret
+15:41 A message from Peterhead
+17:59 What the photograph shows
 
 SOURCES
 - William Roughead (ed.), Trial of Oscar Slater (Notable British Trials, 1910, 1915 and 1929 editions): the evidence, the 1914 inquiry and the 1928 judgment: https://archive.org/details/TrialOfOscarSlater

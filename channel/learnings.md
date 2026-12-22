@@ -684,11 +684,23 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P90 (21 Dec): first render's captions ran off the right edge ("…Internet Arc"): the credit captions were ~85 characters. Restarted with captions ≤68 characters (make_edit.py now warns above 62). Cost ~25 min. Keep image captions short: "<what> · <source short>".
 - Time 21 Dec (Amsterdam): 09:51 start → L1 ~10:00 → case after 6 image probes ~10:05 → images + script agent in parallel (agent 8 min) → voiceover 18.8 min → render restarted twice (tall plates, long captions) → final render ~10:35–12:00 → long upload/schedule 12:05 → Facebook long 12:06 → Shorts built (one rebuild) and scheduled ~12:12 → Reels ~12:13.
 - vidIQ credits 21 Dec: L1 user_videos 5 + analytics 5; 8b comments 5; read-back 5 = 20. Balance 1,513 → 1,493. Composio: no cost reported.
+- P91 (22 Dec): **start from the list of reachable NBT volumes** (P86): one Internet Archive search listed about 60 volumes in seconds; Oscar Slater's 1915 edition has 13 plates, including police photographs of the scene and a photograph taken in court. 1914/1915 US-library scans (`...00slat`, `...iala`) are greyscale; the DLI-type scan of the 1929 edition is bilevel.
+- P92 (22 Dec): the voiceover was split over two processes (`taskset`, beats odd/even) and merged: 11 min instead of ~19. One mispronounced name (Antoine) was found by printing Kokoro's phonemes, not by listening. Check every name with the tokenizer before the run.
+- P93 (22 Dec): portrait crops with width/height between 1.0 and 1.7 lose the chin or the hat (the render crops them to 16:9). Below 1.0 they are staged whole on a dark ground. Rule: crop faces to 0.85–0.95 and everything else to 16:9 before the render. Caught in the first 3 beats; restart cost 4 min.
+- P94 (22 Dec): U2Net drops a dark suit on a dark ground (floating head, P80 again). `videos/slater/make_thumbnail.py` shows a hand-drawn mask as the fix.
+- P95 (22 Dec): anim.py marks every occurrence of the `circle`/`hi` text, headings included ("9" also circled "1909"). Use a string that occurs once.
+- P96 (22 Dec): the script was written in the main session straight from the trial text instead of by a sub-agent; case choice to script took about 15 min.
+FBLINE
+- Time 22 Dec (Amsterdam): 09:50 start → case, images and script ready ~10:02 → voiceover done ~10:11 → render 10:16–~12:25 → long uploaded and scheduled ~12:36 → Shorts and Reels ~12:39. Everything on YouTube and TikTok published first time.
+- vidIQ credits 22 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 5 = 20. Composio: no cost reported.
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (22 Dec) Step 4: crop rule for the render: faces to width/height 0.85–0.95, everything else to 16:9 (P93). Step 5: run the voiceover in two processes and check names with the Kokoro tokenizer first (P92).
+- (22 Dec) Judge long videos at 7 d only (H16): the three best ones all grew after day 3.
+- (22 Dec) Owner: comment replies are still blocked (vidiq_comment_reply_permission: canReply false); the Burke & Hare comment has waited since 17 Dec.
 - (20 Dec) Step 6: crop tall non-portrait images to 16:9 before the render (P82); step 6b: captions.srt from script.md words, not the respelled beats (P83).
 - (20 Dec) Task prompt still says thumbnail_poster.py; runbook v2 says thumbnail_case.py (P58/17 Dec proposal) — runs follow v2. Owner: align.
 - (19 Dec) Owner: allow comment replies for vidIQ once (YouTube MFA link) — 8b has now been blocked two days running (P76).

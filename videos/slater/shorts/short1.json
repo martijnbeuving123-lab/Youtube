@@ -21,6 +21,25 @@
  "shots": [
   {
    "t0": 0,
+   "t1": 3.4,
+   "src": "videos/slater/assets/img/court_dock.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.75,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 3.4,
    "t1": 6.5,
    "src": "videos/slater/assets/img/slater_face.jpg",
    "mode": "fill",
@@ -41,13 +60,13 @@
   {
    "t0": 6.5,
    "t1": 13.5,
-   "src": "frame:461",
+   "src": "frame:462.4",
    "mode": "card",
    "box": [
-    3,
-    3,
-    94,
-    60
+    6,
+    7,
+    60,
+    52
    ],
    "zoom": [
     1.0,
@@ -98,10 +117,10 @@
    "src": "frame:478.4",
    "mode": "card",
    "box": [
-    3,
-    3,
-    94,
-    60
+    6,
+    7,
+    60,
+    44
    ],
    "zoom": [
     1.0,
@@ -114,10 +133,10 @@
    "src": "frame:484.2",
    "mode": "card",
    "box": [
-    3,
-    3,
-    94,
-    60
+    6,
+    7,
+    60,
+    44
    ],
    "zoom": [
     1.0,
