@@ -1,0 +1,2051 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "Two answers",
+  "04": "Ten minutes",
+  "14": "The wrong brooch",
+  "22": "The corridor",
+  "29": "Eleven Scotsmen",
+  "35": "Four days in Edinburgh",
+  "44": "The reprieve",
+  "48": "The detective's secret",
+  "56": "A message from Peterhead",
+  "63": "What the photograph shows"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/hall_east.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/hall_east.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HELEN LAMBIE · NEW YORK, JANUARY 1909",
+      "lines": [
+       "\"I could not tell his face;",
+       "I never saw his face.\""
+      ],
+      "hi": "never saw his face",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HELEN LAMBIE · EDINBURGH, MAY 1909",
+      "lines": [
+       "\"I did see his face.\""
+      ],
+      "hi": "",
+      "circle": "did see",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/hall_east.jpg": "the hall of the flat · police photograph · NBT"
+   }
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/slater_face.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/slater_face.jpg",
+    "assets/img/court_dock.jpg",
+    "assets/img/hall_dark.jpg"
+   ],
+   "captions": {
+    "assets/img/slater_face.jpg": "Oscar Slater · Trial of Oscar Slater, NBT",
+    "assets/img/court_dock.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT",
+    "assets/img/hall_dark.jpg": "the hall of the flat · police photograph · NBT"
+   }
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/doyle_boater.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/doyle_boater.jpg",
+    "assets/img/trench_face.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "Glasgow · 1908"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/doyle_boater.jpg": "Sir Arthur Conan Doyle · Library of Congress",
+    "assets/img/trench_face.jpg": "Lieutenant John T. Trench · W. Park, 1927"
+   }
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/argyle_street.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/argyle_street.jpg",
+    "assets/img/street_wide.jpg",
+    "assets/img/house_steps.jpg"
+   ],
+   "captions": {
+    "assets/img/argyle_street.jpg": "Argyle Street, Glasgow, about 1902 · Library of Congress",
+    "assets/img/street_wide.jpg": "West Princes Street, Glasgow · NBT",
+    "assets/img/house_steps.jpg": "Queen's Terrace, West Princes Street · NBT"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/gilchrist_face.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/gilchrist_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MISS MARION GILCHRIST",
+      "lines": [
+       "aged 82 · one servant",
+       "jewels worth about £3,000",
+       "kept among her clothes"
+      ],
+      "hi": "",
+      "circle": "£3,000",
+      "foot": "our card"
+     }
+    },
+    "assets/img/bedroom_wide.jpg"
+   ],
+   "captions": {
+    "assets/img/gilchrist_face.jpg": "Miss Marion Gilchrist · photograph produced in court · NBT",
+    "assets/img/bedroom_wide.jpg": "the bedroom · police photograph · NBT"
+   }
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/stair_door.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/stair_door.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HER PRECAUTIONS",
+      "lines": [
+       "two extra locks on the door",
+       "a signal to the flat below:",
+       "knock on the floor"
+      ],
+      "hi": "knock on the floor",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/stair_door.jpg": "her front door · police photograph · NBT"
+   }
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/hall_west.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/hall_west.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MONDAY 21 DECEMBER 1908",
+      "lines": [
+       "7.00 p.m. · the maid goes out",
+       "for a newspaper",
+       "away about ten minutes"
+      ],
+      "hi": "",
+      "circle": "ten minutes",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/hall_west.jpg": "the hall of the flat · police photograph · NBT"
+   }
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/dining_room2.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/dining_room2.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ARTHUR ADAMS · EVIDENCE",
+      "lines": [
+       "\"a sound like a thud,",
+       "and three distinct knocks\""
+      ],
+      "hi": "",
+      "circle": "three",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/door.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ARTHUR ADAMS · EVIDENCE",
+      "lines": [
+       "\"as if it was some one",
+       "chopping sticks\""
+      ],
+      "hi": "chopping sticks",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/dining_room2.jpg": "the dining-room · police photograph · NBT",
+    "assets/img/door.jpg": "her front door · police photograph · NBT"
+   }
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/stair_door.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/stair_door.jpg",
+    "assets/img/street_lamp.jpg",
+    "assets/img/door.jpg"
+   ],
+   "captions": {
+    "assets/img/stair_door.jpg": "her front door · police photograph · NBT",
+    "assets/img/street_lamp.jpg": "West Princes Street, Glasgow · NBT",
+    "assets/img/door.jpg": "her front door · police photograph · NBT"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/hall_door.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/hall_door.jpg",
+    "assets/img/hall_dark.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ARTHUR ADAMS · EVIDENCE",
+      "lines": [
+       "the man passed",
+       "\"like greased lightning\""
+      ],
+      "hi": "greased lightning",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/stair_door.jpg"
+   ],
+   "captions": {
+    "assets/img/hall_door.jpg": "the hall of the flat · police photograph · NBT",
+    "assets/img/hall_dark.jpg": "the hall of the flat · police photograph · NBT",
+    "assets/img/stair_door.jpg": "her front door · police photograph · NBT"
+   }
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/hall_clock.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/hall_clock.jpg",
+    "assets/img/dining_east.jpg",
+    "assets/img/gilchrist.jpg"
+   ],
+   "captions": {
+    "assets/img/hall_clock.jpg": "the hall of the flat · police photograph · NBT",
+    "assets/img/dining_east.jpg": "the dining-room · police photograph · NBT",
+    "assets/img/gilchrist.jpg": "Miss Marion Gilchrist · photograph produced in court · NBT"
+   }
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/bedroom.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/bedroom.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LEFT BEHIND",
+      "lines": [
+       "a box of matches",
+       "rings · a gold watch",
+       "a gold bracelet"
+      ],
+      "hi": "gold",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DISTURBED",
+      "lines": [
+       "a box of private papers",
+       "broken open"
+      ],
+      "hi": "",
+      "circle": "papers",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MISSING, SAID THE MAID",
+      "lines": [
+       "one diamond crescent brooch"
+      ],
+      "hi": "",
+      "circle": "brooch",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/bedroom.jpg": "the bedroom · police photograph · NBT"
+   }
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/bedroom_wide.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/bedroom_wide.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what the room says"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HELEN LAMBIE · NEW YORK",
+      "lines": [
+       "\"Miss Gilchrist must have",
+       "opened the door.\""
+      ],
+      "hi": "opened the door",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/door.jpg"
+   ],
+   "captions": {
+    "assets/img/bedroom_wide.jpg": "the bedroom · police photograph · NBT",
+    "assets/img/door.jpg": "her front door · police photograph · NBT"
+   }
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/hall_dark.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GLASGOW POLICE · FIRST DESCRIPTION",
+      "lines": [
+       "between 25 and 30 · slim build",
+       "clean shaven",
+       "light grey overcoat",
+       "dark cloth cap",
+       "\"Cannot be further described.\""
+      ],
+      "hi": "clean shaven",
+      "circle": "grey",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/hall_dark.jpg"
+   ],
+   "captions": {
+    "assets/img/hall_dark.jpg": "the hall of the flat · police photograph · NBT"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/street_lamp.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/street_lamp.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MARY BARROWMAN, 14",
+      "lines": [
+       "tall and thin · clean shaven",
+       "nose turned to one side",
+       "round tweed hat",
+       "fawn waterproof"
+      ],
+      "hi": "fawn waterproof",
+      "circle": "nose",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/street_wide.jpg"
+   ],
+   "captions": {
+    "assets/img/street_lamp.jpg": "West Princes Street, Glasgow · NBT",
+    "assets/img/street_wide.jpg": "West Princes Street, Glasgow · NBT"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/house_front.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "POLICE NOTICE",
+      "lines": [
+       "Man 1 · grey overcoat, cloth cap",
+       "Man 2 · fawn coat, tweed hat"
+      ],
+      "hi": "",
+      "circle": "Man 2",
+      "foot": "our card"
+     }
+    },
+    "assets/img/house_front.jpg"
+   ],
+   "captions": {
+    "assets/img/house_front.jpg": "Queen's Terrace, West Princes Street · NBT"
+   }
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/buchanan_street.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/buchanan_street.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "25 DECEMBER 1908 · INFORMATION",
+      "lines": [
+       "\"a German Jew\" known as Oscar",
+       "offering a pawn ticket:",
+       "a diamond crescent brooch"
+      ],
+      "hi": "pawn ticket",
+      "circle": "Oscar",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/argyle_street.jpg"
+   ],
+   "captions": {
+    "assets/img/buchanan_street.jpg": "Buchanan Street, Glasgow · Library of Congress",
+    "assets/img/argyle_street.jpg": "Argyle Street, Glasgow, about 1902 · Library of Congress"
+   }
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/slater.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/slater.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALSO KNOWN AS",
+      "lines": [
+       "Oscar Leschziner · his real name",
+       "Anderson · on the doorplate",
+       "George · in New York"
+      ],
+      "hi": "",
+      "circle": "Leschziner",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "69 ST GEORGE'S ROAD",
+      "lines": [
+       "A. ANDERSON",
+       "DENTIST"
+      ],
+      "hi": "",
+      "circle": "DENTIST",
+      "foot": "our reconstruction of the doorplate"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/slater.jpg": "Oscar Slater · Trial of Oscar Slater, NBT"
+   }
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/royal_infirmary.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/royal_infirmary.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHRISTMAS NIGHT 1908",
+      "lines": [
+       "9.05 p.m. train to Liverpool",
+       "nine trunks, two passengers"
+      ],
+      "hi": "",
+      "circle": "nine trunks",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lusitania_bow.jpg"
+   ],
+   "captions": {
+    "assets/img/royal_infirmary.jpg": "Glasgow, about 1910 · illustrative · Wellcome Collection",
+    "assets/img/lusitania_bow.jpg": "the Lusitania · Library of Congress"
+   }
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/lusitania_sea.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/lusitania_sea.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE BROOCH",
+      "lines": [
+       "pawned 18 November 1908",
+       "murder 21 December 1908"
+      ],
+      "hi": "18 November",
+      "circle": "murder",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE BROOCH",
+      "lines": [
+       "never belonged to",
+       "Marion Gilchrist"
+      ],
+      "hi": "",
+      "circle": "never",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/lusitania_sea.jpg": "the Lusitania · Library of Congress"
+   }
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/lusitania_ny.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "NO CLUE",
+      "sub": "and still the chase"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GLASGOW POLICE",
+      "lines": [
+       "£200 REWARD",
+       "31 December 1908"
+      ],
+      "hi": "",
+      "circle": "£200",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/footage/harbour.mp4",
+    "assets/img/lusitania_ny.jpg"
+   ],
+   "captions": {
+    "assets/img/lusitania_ny.jpg": "the Lusitania · Library of Congress",
+    "assets/footage/harbour.mp4": "New York harbour, 1899 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/lusitania_1.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/footage/ellis.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TO NEW YORK, JANUARY 1909",
+      "lines": [
+       "Arthur Adams · neighbour",
+       "Helen Lambie · maid, 21",
+       "Mary Barrowman · message girl, 14"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lusitania_1.jpg"
+   ],
+   "captions": {
+    "assets/img/lusitania_1.jpg": "the Lusitania · Library of Congress",
+    "assets/footage/ellis.mp4": "arrivals, New York, 1906 · illustrative · Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/hall_east.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE MAID'S MAN CHANGES",
+      "lines": [
+       "grey overcoat → fawn waterproof",
+       "cloth cap → tweed hat"
+      ],
+      "hi": "fawn waterproof",
+      "circle": "tweed hat",
+      "foot": "our card"
+     }
+    },
+    "assets/img/hall_east.jpg",
+    "assets/footage/emigrants.mp4"
+   ],
+   "captions": {
+    "assets/img/hall_east.jpg": "the hall of the flat · police photograph · NBT",
+    "assets/footage/emigrants.mp4": "landing at New York, 1903 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/slater_face.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/footage/ellis2.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "26 JANUARY 1909 · THE CORRIDOR",
+      "lines": [
+       "the witnesses wait outside court",
+       "Slater is led past them",
+       "\"That's the man!\""
+      ],
+      "hi": "That's the man",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/slater_face.jpg"
+   ],
+   "captions": {
+    "assets/img/slater_face.jpg": "Oscar Slater · Trial of Oscar Slater, NBT",
+    "assets/footage/ellis2.mp4": "arrivals, New York, 1906 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/slater.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN PINCKLEY · U.S. MARSHAL · 1928",
+      "lines": [
+       "Slater was handcuffed to him",
+       "the lawyer pointed:",
+       "\"Is that the man?\""
+      ],
+      "hi": "handcuffed",
+      "circle": "Is that the man?",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/slater.jpg"
+   ],
+   "captions": {
+    "assets/img/slater.jpg": "Oscar Slater · Trial of Oscar Slater, NBT"
+   }
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/hall_dark.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/hall_dark.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HELEN LAMBIE · NEW YORK",
+      "lines": [
+       "\"it is not the face",
+       "I went by, but the walk\""
+      ],
+      "hi": "",
+      "circle": "walk",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HELEN LAMBIE · NEW YORK",
+      "lines": [
+       "\"I could not tell his face;",
+       "I never saw his face.\""
+      ],
+      "hi": "never saw his face",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/hall_dark.jpg": "the hall of the flat · police photograph · NBT"
+   }
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/street_wide.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what was left?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THREE WITNESSES",
+      "lines": [
+       "Adams · \"resembled\"",
+       "Lambie · a walk",
+       "Barrowman · a glimpse, in the dark"
+      ],
+      "hi": "",
+      "circle": "resembled",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/img/street_wide.jpg",
+    "assets/img/slater_face.jpg"
+   ],
+   "captions": {
+    "assets/img/street_wide.jpg": "West Princes Street, Glasgow · NBT",
+    "assets/img/slater_face.jpg": "Oscar Slater · Trial of Oscar Slater, NBT"
+   }
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/lusitania_sea.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/footage/harbour.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "6 FEBRUARY 1909",
+      "lines": [
+       "Slater consents to return",
+       "to Scotland for trial"
+      ],
+      "hi": "consents",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lusitania_sea.jpg"
+   ],
+   "captions": {
+    "assets/img/lusitania_sea.jpg": "the Lusitania · Library of Congress",
+    "assets/footage/harbour.mp4": "New York harbour, 1899 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/argyle_street.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/argyle_street.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LINE-UP · 21 FEBRUARY 1909",
+      "lines": [
+       "1 prisoner, German accent",
+       "2 railway officials",
+       "9 policemen in plain clothes"
+      ],
+      "hi": "",
+      "circle": "9 policemen",
+      "foot": "our card"
+     }
+    },
+    "assets/img/slater.jpg"
+   ],
+   "captions": {
+    "assets/img/argyle_street.jpg": "Argyle Street, Glasgow, about 1902 · Library of Congress",
+    "assets/img/slater.jpg": "Oscar Slater · Trial of Oscar Slater, NBT"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/trench.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/trench.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DETECTIVE TRENCH · EVIDENCE",
+      "lines": [
+       "\"None of them",
+       "resembled Slater.\""
+      ],
+      "hi": "",
+      "circle": "None",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DETECTIVE TRENCH · EVIDENCE",
+      "lines": [
+       "\"It might be the fairest way,",
+       "but it is not the practice",
+       "in Glasgow.\""
+      ],
+      "hi": "not the practice",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/trench.jpg": "Lieutenant John T. Trench · W. Park, 1927"
+   }
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/street_wide.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/street_wide.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BEFORE THE LINE-UP",
+      "lines": [
+       "his photograph shown to witnesses",
+       "his photograph in the newspapers"
+      ],
+      "hi": "",
+      "circle": "photograph",
+      "foot": "our card"
+     }
+    },
+    "assets/img/house_front.jpg",
+    "assets/img/street_lamp.jpg"
+   ],
+   "captions": {
+    "assets/img/street_wide.jpg": "West Princes Street, Glasgow · NBT",
+    "assets/img/house_front.jpg": "Queen's Terrace, West Princes Street · NBT",
+    "assets/img/street_lamp.jpg": "West Princes Street, Glasgow · NBT"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/hammer_mid.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/hammer_mid.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BOUGHT 10 NOVEMBER 1908",
+      "lines": [
+       "a card of household tools",
+       "hammer · pliers · screwdriver",
+       "2s. 6d."
+      ],
+      "hi": "",
+      "circle": "hammer",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/hammer_mid.jpg": "duplicate of the hammer, produced in court · NBT"
+   }
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/hammer_head.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/hammer_head.jpg",
+    "assets/img/glaister_wide.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BLOODSTAINS FOUND",
+      "lines": [
+       "on the hammer · none",
+       "on the waterproof · none"
+      ],
+      "hi": "",
+      "circle": "none",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/hammer_head.jpg": "duplicate of the hammer, produced in court · NBT",
+    "assets/img/glaister_wide.jpg": "Professor John Glaister · Annan · Wellcome Collection"
+   }
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/dining_table.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/dining_table.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR JOHN ADAMS · FIRST ON THE SCENE",
+      "lines": [
+       "his view of the weapon:",
+       "the leg of a chair"
+      ],
+      "hi": "leg of a chair",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LIST OF CROWN WITNESSES",
+      "lines": [
+       "Dr John Adams",
+       "not on the list"
+      ],
+      "hi": "",
+      "circle": "not on the list",
+      "foot": "our card"
+     }
+    },
+    "assets/img/hearth.jpg"
+   ],
+   "captions": {
+    "assets/img/dining_table.jpg": "the dining-room · police photograph · NBT",
+    "assets/img/hearth.jpg": "the dining-room · police photograph · NBT"
+   }
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/court_wide.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/court_wide.jpg",
+    "assets/img/court_public.jpg",
+    "assets/img/slater_face.jpg"
+   ],
+   "captions": {
+    "assets/img/court_wide.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT",
+    "assets/img/court_public.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT",
+    "assets/img/slater_face.jpg": "Oscar Slater · Trial of Oscar Slater, NBT"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/buchanan_street.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "21 DECEMBER · HIS EVENING",
+      "lines": [
+       "6.12 p.m. · telegram",
+       "6.30 p.m. · billiard room",
+       "7.00 p.m. · dinner at home"
+      ],
+      "hi": "dinner at home",
+      "circle": "7.00",
+      "foot": "our card"
+     }
+    },
+    "assets/img/buchanan_street.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HIS WITNESSES",
+      "lines": [
+       "Andrée Antoine · companion",
+       "Catherine Schmalz · maid"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/court_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/buchanan_street.jpg": "Buchanan Street, Glasgow · Library of Congress",
+    "assets/img/court_dock.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT"
+   }
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/court_dock.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/court_dock.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LORD ADVOCATE · TO THE JURY",
+      "lines": [
+       "\"We shall see in the sequel how",
+       "it was that the prisoner came",
+       "to know that she was possessed",
+       "of these jewels\""
+      ],
+      "hi": "We shall see",
+      "circle": "jewels",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/court_public.jpg"
+   ],
+   "captions": {
+    "assets/img/court_dock.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT",
+    "assets/img/court_public.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT"
+   }
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/lusitania_bow.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LORD ADVOCATE'S CLAIM",
+      "lines": [
+       "he fled the day his name",
+       "was in the newspapers"
+      ],
+      "hi": "fled",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE RECORD",
+      "lines": [
+       "police first hear of him: 25 Dec",
+       "named in print: after he sailed"
+      ],
+      "hi": "",
+      "circle": "after he sailed",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lusitania_bow.jpg"
+   ],
+   "captions": {
+    "assets/img/lusitania_bow.jpg": "the Lusitania · Library of Congress"
+   }
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/court_wide.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/court_wide.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LORD ADVOCATE · TO THE JURY",
+      "lines": [
+       "\"That difficulty removed,",
+       "I say without hesitation",
+       "that the man in the dock",
+       "is capable\""
+      ],
+      "hi": "capable",
+      "circle": "difficulty",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/slater.jpg"
+   ],
+   "captions": {
+    "assets/img/court_wide.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT",
+    "assets/img/slater.jpg": "Oscar Slater · Trial of Oscar Slater, NBT"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/guthrie.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/guthrie.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LORD GUTHRIE · CHARGE TO THE JURY",
+      "lines": [
+       "\"A man of that kind has not",
+       "the presumption of innocence",
+       "in his favour\""
+      ],
+      "hi": "has not",
+      "circle": "innocence",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/guthrie_face.jpg"
+   ],
+   "captions": {
+    "assets/img/guthrie.jpg": "Lord Guthrie · NBT",
+    "assets/img/guthrie_face.jpg": "Lord Guthrie · NBT"
+   }
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/guthrie_face.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/guthrie_face.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ONLY A FORM",
+      "sub": "for this man"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE RULE",
+      "lines": [
+       "every accused person",
+       "is presumed innocent"
+      ],
+      "hi": "",
+      "circle": "every",
+      "foot": "our card"
+     }
+    },
+    "assets/img/court_public.jpg"
+   ],
+   "captions": {
+    "assets/img/guthrie_face.jpg": "Lord Guthrie · NBT",
+    "assets/img/court_public.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT"
+   }
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/court_wide.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/court_wide.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "6 MAY 1909 · THE VOTE",
+      "lines": [
+       "Guilty · 9",
+       "Not proven · 5",
+       "Not guilty · 1"
+      ],
+      "hi": "",
+      "circle": "9",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO VOTES",
+      "lines": [
+       "9 of 15 · a majority",
+       "7 of 15 · he goes free"
+      ],
+      "hi": "he goes free",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/court_wide.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT"
+   }
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/slater_face.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/slater_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE PRISONER",
+      "lines": [
+       "\"I know nothing about the affair.",
+       "You are convicting",
+       "an innocent man.\""
+      ],
+      "hi": "an innocent man",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/guthrie.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SENTENCE",
+      "lines": [
+       "Glasgow prison",
+       "Thursday 27 May 1909"
+      ],
+      "hi": "",
+      "circle": "27 May",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/slater_face.jpg": "Oscar Slater · Trial of Oscar Slater, NBT",
+    "assets/img/guthrie.jpg": "Lord Guthrie · NBT"
+   }
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/argyle_street.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/argyle_street.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PETITION",
+      "lines": [
+       "more than 20,000 signatures"
+      ],
+      "hi": "",
+      "circle": "20,000",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "25 MAY 1909",
+      "lines": [
+       "death sentence commuted",
+       "penal servitude for life"
+      ],
+      "hi": "for life",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/convict_wide.jpg"
+   ],
+   "captions": {
+    "assets/img/argyle_street.jpg": "Argyle Street, Glasgow, about 1902 · Library of Congress",
+    "assets/img/convict_wide.jpg": "a convict, another prison · engraving · illustrative · Wellcome"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/court_wide.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE REWARD",
+      "lines": [
+       "Mary Barrowman · £100",
+       "three other witnesses · £100"
+      ],
+      "hi": "",
+      "circle": "£100",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/nbt_title.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/nbt_title.jpg",
+    "assets/img/doyle_hat.jpg",
+    "assets/img/doyle_book.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_title.jpg": "the printed trial · Internet Archive",
+    "assets/img/doyle_hat.jpg": "Sir Arthur Conan Doyle · Library of Congress",
+    "assets/img/doyle_book.jpg": "Conan Doyle's book, 1912 · Internet Archive"
+   }
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/doyle_desk.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/doyle_desk.jpg",
+    "assets/img/bedroom_wide.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CONAN DOYLE'S QUESTION",
+      "lines": [
+       "jewels — or a document?"
+      ],
+      "hi": "",
+      "circle": "document",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SCOTTISH OFFICE · 1912",
+      "lines": [
+       "steps proposed: none"
+      ],
+      "hi": "none",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/doyle_desk.jpg": "Sir Arthur Conan Doyle · Library of Congress",
+    "assets/img/bedroom_wide.jpg": "the bedroom · police photograph · NBT"
+   }
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/trench.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/trench.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN THOMSON TRENCH",
+      "lines": [
+       "detective lieutenant, Glasgow",
+       "joined 1893 · King's medallist"
+      ],
+      "hi": "King's medallist",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/argyle_street.jpg",
+    "assets/img/trench_face.jpg"
+   ],
+   "captions": {
+    "assets/img/trench.jpg": "Lieutenant John T. Trench · W. Park, 1927",
+    "assets/img/argyle_street.jpg": "Argyle Street, Glasgow, about 1902 · Library of Congress",
+    "assets/img/trench_face.jpg": "Lieutenant John T. Trench · W. Park, 1927"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/trench_face.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BROUGHTY FERRY · 1912",
+      "lines": [
+       "five witnesses",
+       "one wrong man"
+      ],
+      "hi": "",
+      "circle": "wrong man",
+      "foot": "our card"
+     }
+    },
+    "assets/img/trench_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ANTWERP · THE SAME DAY",
+      "lines": [
+       "pawned: one waistcoat"
+      ],
+      "hi": "one waistcoat",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/trench_face.jpg": "Lieutenant John T. Trench · W. Park, 1927"
+   }
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/hall_dark.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TRENCH'S STATEMENT · 1914",
+      "lines": [
+       "\"This is the first real clue",
+       "we have got.\"",
+       "— his chief, as Trench recalled"
+      ],
+      "hi": "first real clue",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/hall_dark.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TRENCH'S STATEMENT · 1914",
+      "lines": [
+       "the maid had named a man",
+       "she knew as a visitor"
+      ],
+      "hi": "",
+      "circle": "visitor",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT (summary)"
+     }
+    },
+    "assets/img/trench.jpg"
+   ],
+   "captions": {
+    "assets/img/hall_dark.jpg": "the hall of the flat · police photograph · NBT",
+    "assets/img/trench.jpg": "Lieutenant John T. Trench · W. Park, 1927"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/dining_room2.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GOVERNMENT PAPER · 1914",
+      "lines": [
+       "the name replaced throughout:",
+       "A. B."
+      ],
+      "hi": "",
+      "circle": "A. B.",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/dining_room2.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DENIED BY",
+      "lines": [
+       "the relative · Helen Lambie",
+       "Trench's superior officers"
+      ],
+      "hi": "superior officers",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/dining_room2.jpg": "the dining-room · police photograph · NBT"
+   }
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/buchanan_street.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/buchanan_street.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DUNCAN MACBRAYNE · GROCER'S",
+      "lines": [
+       "8.15 p.m., 21 December 1908:",
+       "Slater, at his own street door"
+      ],
+      "hi": "at his own street door",
+      "circle": "8.15",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/slater.jpg"
+   ],
+   "captions": {
+    "assets/img/buchanan_street.jpg": "Buchanan Street, Glasgow · Library of Congress",
+    "assets/img/slater.jpg": "Oscar Slater · Trial of Oscar Slater, NBT"
+   }
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/court_public.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "never told"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT THE JURY NEVER HEARD",
+      "lines": [
+       "1 · the first doctor's opinion",
+       "2 · the grocer, 8.15 p.m.",
+       "3 · Agnes Brown: two men",
+       "4 · the name Trench reported"
+      ],
+      "hi": "the grocer",
+      "circle": "two men",
+      "foot": "our list · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/court_public.jpg",
+    "assets/img/court_wide.jpg"
+   ],
+   "captions": {
+    "assets/img/court_public.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT",
+    "assets/img/court_wide.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT"
+   }
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/trench_face.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GLASGOW · 14 SEPTEMBER 1914",
+      "lines": [
+       "Detective Lieutenant Trench",
+       "dismissed"
+      ],
+      "hi": "",
+      "circle": "dismissed",
+      "foot": "our typed transcription · Trial of Oscar Slater, NBT"
+     }
+    },
+    "assets/img/trench_face.jpg",
+    "assets/img/park_dedication.jpg"
+   ],
+   "captions": {
+    "assets/img/trench_face.jpg": "Lieutenant John T. Trench · W. Park, 1927",
+    "assets/img/park_dedication.jpg": "Park's dedication to Trench · Internet Archive"
+   }
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/trench.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "EDINBURGH · 17 AUGUST 1915",
+      "lines": [
+       "the judge directs the jury",
+       "to acquit"
+      ],
+      "hi": "acquit",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/trench.jpg",
+    "assets/img/argyle_1920s.jpg"
+   ],
+   "captions": {
+    "assets/img/trench.jpg": "Lieutenant John T. Trench · W. Park, 1927",
+    "assets/img/argyle_1920s.jpg": "Argyle Street, Glasgow, 1920s · Library of Congress"
+   }
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/convict_wide.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/convict_wide.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FEBRUARY 1925",
+      "lines": [
+       "a message out of Peterhead",
+       "for Sir Arthur Conan Doyle"
+      ],
+      "hi": "",
+      "circle": "Conan Doyle",
+      "foot": "our card"
+     }
+    },
+    "assets/img/doyle_1914.jpg"
+   ],
+   "captions": {
+    "assets/img/convict_wide.jpg": "a convict, another prison · engraving · illustrative · Wellcome",
+    "assets/img/doyle_1914.jpg": "Sir Arthur Conan Doyle · Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "57",
+   "visual": "assets/img/park_title.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/park_title.jpg",
+    "assets/img/argyle_1920s.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MARY BARROWMAN · NOVEMBER 1927",
+      "lines": [
+       "\"very like the man\"",
+       "her evidence, rehearsed",
+       "every day for a fortnight"
+      ],
+      "hi": "very like",
+      "circle": "rehearsed",
+      "foot": "as summarised in NBT 1929"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/park_title.jpg": "William Park's book · Internet Archive",
+    "assets/img/argyle_1920s.jpg": "Argyle Street, Glasgow, 1920s · Library of Congress"
+   }
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/slater_face.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "14 NOVEMBER 1927 · 3 P.M.",
+      "lines": [
+       "the gates of Peterhead open"
+      ],
+      "hi": "open",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/slater_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "OSCAR SLATER",
+      "lines": [
+       "\"I am tired.",
+       "I want rest. I want rest.\""
+      ],
+      "hi": "",
+      "circle": "tired",
+      "foot": "NBT 1929"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/slater_face.jpg": "Oscar Slater · Trial of Oscar Slater, NBT"
+   }
+  },
+  {
+   "id": "59",
+   "visual": "assets/img/court_public.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/court_public.jpg",
+    "assets/img/doyle_1914.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CONAN DOYLE · IN COURT, 1928",
+      "lines": [
+       "\"One terrible face stands out",
+       "among all those others.\""
+      ],
+      "hi": "terrible face",
+      "circle": "",
+      "foot": "NBT 1929"
+     }
+    },
+    "assets/img/slater_1928_wide.jpg"
+   ],
+   "captions": {
+    "assets/img/court_public.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT",
+    "assets/img/doyle_1914.jpg": "Sir Arthur Conan Doyle · Library of Congress",
+    "assets/img/slater_1928_wide.jpg": "Oscar Slater in 1928 · NBT 1929"
+   }
+  },
+  {
+   "id": "60",
+   "visual": "assets/img/hall_east.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/hall_east.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A SUNDAY NEWSPAPER · 23 OCTOBER 1927",
+      "lines": [
+       "a statement, said to be",
+       "Helen Lambie's"
+      ],
+      "hi": "",
+      "circle": "said to be",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HELEN LAMBIE · 1928",
+      "lines": [
+       "found in America",
+       "declines to come"
+      ],
+      "hi": "declines",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/hall_east.jpg": "the hall of the flat · police photograph · NBT"
+   }
+  },
+  {
+   "id": "61",
+   "visual": "assets/img/slater_1928_wide.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE COURT · 20 JULY 1928",
+      "lines": [
+       "1 · unreasonable verdict? No",
+       "2 · new facts? No",
+       "3 · evidence withheld? No"
+      ],
+      "hi": "No",
+      "circle": "",
+      "foot": "our summary · NBT 1929"
+     }
+    },
+    "assets/img/slater_1928_wide.jpg",
+    "assets/img/court_wide.jpg"
+   ],
+   "captions": {
+    "assets/img/slater_1928_wide.jpg": "Oscar Slater in 1928 · NBT 1929",
+    "assets/img/court_wide.jpg": "Slater's trial, Edinburgh, May 1909 · photograph in court · NBT"
+   }
+  },
+  {
+   "id": "62",
+   "visual": "assets/img/guthrie_face.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/guthrie_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE COURT · 20 JULY 1928",
+      "lines": [
+       "\"misdirections in law\"",
+       "the judgment",
+       "\"should be set aside\""
+      ],
+      "hi": "set aside",
+      "circle": "misdirections",
+      "foot": "NBT 1929"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "SET ASIDE",
+      "sub": "after 19 years"
+     }
+    },
+    "assets/img/guthrie.jpg"
+   ],
+   "captions": {
+    "assets/img/guthrie_face.jpg": "Lord Guthrie · NBT",
+    "assets/img/guthrie.jpg": "Lord Guthrie · NBT"
+   }
+  },
+  {
+   "id": "63",
+   "visual": "assets/img/hearth.jpg",
+   "motion": "right",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/hearth.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE EDITOR'S NOTE · 1929",
+      "lines": [
+       "on the back of the chair:",
+       "\"the imprint of a hand —",
+       "possibly bloody\""
+      ],
+      "hi": "imprint of a hand",
+      "circle": "possibly",
+      "foot": "NBT 1929"
+     }
+    },
+    "assets/img/dining_table.jpg"
+   ],
+   "captions": {
+    "assets/img/hearth.jpg": "the dining-room · police photograph · NBT",
+    "assets/img/dining_table.jpg": "the dining-room · police photograph · NBT"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "64",
+   "visual": "assets/img/dining_east.jpg",
+   "motion": "in",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "one last question"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DEPTFORD, LONDON · 1905",
+      "lines": [
+       "a thumbprint on a cash box",
+       "two brothers convicted"
+      ],
+      "hi": "",
+      "circle": "thumbprint",
+      "foot": "our card"
+     }
+    },
+    "assets/img/dining_east.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GLASGOW · 1908",
+      "lines": [
+       "the hand on the chair",
+       "not produced at the trial"
+      ],
+      "hi": "not produced",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/dining_east.jpg": "the dining-room · police photograph · NBT"
+   }
+  },
+  {
+   "id": "65",
+   "visual": "assets/img/slater_1928_wide.jpg",
+   "motion": "left",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AFTERWARDS",
+      "lines": [
+       "£6,000 · the government's payment",
+       "£1,500 · about the legal bill"
+      ],
+      "hi": "",
+      "circle": "£6,000",
+      "foot": "our card"
+     }
+    },
+    "assets/img/slater_1928_wide.jpg",
+    "assets/img/doyle_desk.jpg",
+    "assets/img/slater.jpg"
+   ],
+   "captions": {
+    "assets/img/slater_1928_wide.jpg": "Oscar Slater in 1928 · NBT 1929",
+    "assets/img/doyle_desk.jpg": "Sir Arthur Conan Doyle · Library of Congress",
+    "assets/img/slater.jpg": "Oscar Slater · Trial of Oscar Slater, NBT"
+   }
+  },
+  {
+   "id": "66",
+   "visual": "assets/img/gilchrist_face.jpg",
+   "motion": "out",
+   "fallback": "assets/img/court_wide.jpg",
+   "shots": [
+    "assets/img/gilchrist_face.jpg",
+    "assets/img/trench.jpg",
+    "assets/img/street_wide.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "this case file is closed"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/gilchrist_face.jpg": "Miss Marion Gilchrist · photograph produced in court · NBT",
+    "assets/img/trench.jpg": "Lieutenant John T. Trench · W. Park, 1927",
+    "assets/img/street_wide.jpg": "West Princes Street, Glasgow · NBT"
+   }
+  }
+ ]
+}
