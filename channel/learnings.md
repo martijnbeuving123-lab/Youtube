@@ -257,6 +257,11 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **H17 (22 Dec): dead Short days.** All three Shorts of a day stay at 0–3 views, whatever the hook: 18 Dec (Wainwright) and 21 Dec (Thurtell). n=2 days; cause unknown. Compare hooks only within days where at least one Short passes ~20 views.
 - E2 judged (22 Dec, 6.6 d): B&H is the only one of the three whose live title kept the case name: **57 views vs Maybrick 4 and Palmer 0** at the same stage. Supports H15 (a famous, searched name in the title), but n=1 and the case itself is far better known. Owner's live titles for Thurtell and Pritchard dropped the name again; Blandy's kept it.
 
+- **23 Dec look-back (vidiq_user_videos 5 cr + vidIQ by video 15–23 Dec 5 cr).** Long videos: Pritchard 19 @87 h (13 yesterday), Lefroy 31 @111 h (flat), Wainwright 18, Blandy 5 @39 h, Thurtell 4 @63 h, Slater 3 @15 h. Watch time on the few engaged views is good: B&H 483 s (40.6 %, 39 engaged), Wainwright 467 s (40.0 %, 16), Lefroy 440 s (37.0 %, 19). v2 long videos are watched for 7–8 minutes once somebody finds them (n=3); v1 was 4–20 s.
+- **H16 supported (23 Dec):** Pritchard grew 4 → 13 → 19 between 39 and 87 h: fourth long video whose views come on day 3–4 (n=4, small numbers).
+- **H17 now 3 dead Short days of the last 5** (final counts): 18 Dec Wainwright 1/2/0, 21 Dec Thurtell 0/4/3 (41–49 h), 22 Dec Blandy 5/3/0 (17–25 h, interim). 19 and 20 Dec had one live Short each (62, 62). Before 18 Dec no day of three was dead. Hook form cannot explain it: tally, why, how, quote and statement all sat in dead days.
+- **H18 (23 Dec): Short reach per video fell as output rose.** One-a-day Shorts got 126 and 620 on 7–8 Dec, but also 39, 25 and (1–5 Dec) 1–4; since three a day (11 Dec) the daily best ran 92 / 31 / 29 / 636 / 92 / 381 / 63 / 2 / 62 / 62 / 4 / 5. Confounded with topic and date; a test needs days with one Short, which is the owner's decision (see Proposals).
+
 ## Disproven
 - **R1 (09:00 Short wins regardless of hook)** — disproven 17 Dec by E1: 09:00 won 1 of 3 days (Mahon 636 with a number hook); Maybrick 17:00 tally 92 and Burke & Hare 12:00 best-hook 378 beat their 09:00 Shorts (15, 45).
 - *(none yet)*
@@ -278,6 +283,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **E9 (weekly review 2026-12-20) — tally vs how-question (Shorts), 21–23 Dec.** Each day one number/tally hook and one how-question, slots alternated; the third Short free. Judge at 48 h. Evidence for both: R2 (tally) and X29Npvv0AUk (how-question, 381).
 - **E10 (2026-12-20, needs the owner's OK: live-channel change) — "Notable British Trials" playlist** for all NBT cases; success = playlist + related traffic to long videos within 7 d (only sources where long videos are actually watched: RELATED_VIDEO 354 s, PLAYLIST 1,148 s, 13–20 Dec).
 - **E11 (2026-12-21) — ending-first cold open** (Blandy): judged with E5–E8.
+- **E13 (2026-12-23) — borrowed famous name** (Ardlamont): a household name (Sherlock Holmes) in title, thumbnail and first line, case name kept at the end of the title. Judge at 7 d (30 Dec) on views and AVD vs B&H 57 / 453 s and the week's median.
 - E5–E8 opening experiments judged together on 24–27 Dec (AVD / % viewed at 7 d).
 
 ### Log
@@ -351,6 +357,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-15 (judged 22 Dec, 6.6 d) | f8tnjP-Z7bM Burke & Hare (long) | E2 name in title | search views | 7 d | **57 views, 453 s / 38 %**: best long video on the channel; see H15. |
 | 2026-12-22 | Oscar Slater (long) | **E12 wrongful-conviction case**: the man on trial is the wronged party, not the killer (every video so far followed a convicted killer or an open doubt about guilt) | an injustice story with a famous helper (Conan Doyle) is found and watched more than a killer story | views and AVD at 7 d (29 Dec) vs B&H 57 / 453 s and the week's median | pending |
 | 2026-12-22 | Slater Shorts ×3 | **E9 day 2, slots swapped**: how-question 09:00, quote-question 12:00, number/tally 17:00 | R2: the tally wins whatever its slot | views at 48 h (25 Dec) | pending |
+| 2026-12-23 | Ardlamont (long) | **E13 borrowed famous name**: Sherlock Holmes in the title, the thumbnail ("SHERLOCK LOST", Dr Bell's real portrait) and the first sentence | a name everybody knows gets an unknown case found | views and AVD at 7 d (30 Dec) vs B&H 57 / 453 s and the week's median | pending |
+| 2026-12-23 | Ardlamont Shorts | E9 day 3: tally 09:00, famous-name statement 12:00, how-question 17:00 | see E9 | views at 48 h (26 Dec) | pending |
+| 2026-12-23 | Blandy Shorts (E9 day 1) | judged early, 17–25 h | — | tally 5, quote 3, how-question 0 | **void: dead day (H17)**, no Short passed 20 views |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.
