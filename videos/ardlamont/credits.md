@@ -5,6 +5,7 @@
 - **bell**: Joseph Bell — J. M. E. Saxby (1914); Wellcome Collection. Wikimedia Commons. CC BY 4.0 / PD-US. https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg
 - **bell_face**: Joseph Bell — J. M. E. Saxby (1914); Wellcome Collection. Wikimedia Commons. CC BY 4.0 / PD-US. https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg
 - **bell_paper**: Joseph Bell — J. M. E. Saxby (1914); Wellcome Collection. Wikimedia Commons. CC BY 4.0 / PD-US. https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg
+- **bell_tall**: Joseph Bell — J. M. E. Saxby (1914); Wellcome Collection. Wikimedia Commons. CC BY 4.0 / PD-US. https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg
 - **bell_wide**: Joseph Bell — J. M. E. Saxby (1914); Wellcome Collection. Wikimedia Commons. CC BY 4.0 / PD-US. https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg
 - **coptic**: S.S. "Coptic" in the harbor (1897), film, 14-24 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00694292/
 - **doyle_2**: Conan Doyle (1913-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html. https://www.loc.gov/item/2014692316/

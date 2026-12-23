@@ -702,11 +702,21 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P97 (22 Dec): the Facebook long-video call timed out after 60 s, and the post appeared in GET_SCHEDULED_POSTS only between 9 and 18 minutes later (P75 said ~5). After a timeout, wait 15–20 minutes and re-check before any retry, or it is posted twice.
 - Time 22 Dec (Amsterdam): 09:50 start → case, images and script ready ~10:02 → voiceover done ~10:11 → render 10:16–~12:25 → long uploaded and scheduled ~12:36 → Shorts and Reels ~12:39. Everything on YouTube and TikTok published first time.
 - vidIQ credits 22 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 5 = 20. Composio: no cost reported.
+- P98 (23 Dec): Internet Archive IIIF now redirects v2 page URLs and sometimes answers 502; use the v3 image ids from `iiif/3/<id>/manifest.json` with `curl -L` and retries: 500 pages in 25 s. Check the volume's printed "List of illustrations" in the OCR first: it ruled out Dickman (lawyers and a map only) in one minute.
+- P99 (23 Dec): `commons.wikimedia.org/wiki/Special:FilePath/<name>` gave the two decisive portraits (Bell, Hambrough) while the Commons API answered 429; the licence text is readable with `index.php?title=File:...&action=raw`.
+- P100 (23 Dec): the first illustration crop showed mostly wallpaper (faces cut off). Caught in the first five clips; restart cost 3 minutes. Look at every crop on a sheet BEFORE the render, not only the sources.
+- P101 (23 Dec): in Shorts the hook band covers the top 26 % of the frame, so a portrait with the face high up is hidden exactly when it matters. Pad the photo's plain backdrop upwards (`bell_tall.jpg`) so the face sits below the band. And `frame:` cards: take the second from the 2-s sheet, minus ~1 s.
+- P102 (23 Dec): the arthur-conan-doyle.com, paperspast.natlib.govt.nz and api.parliament.uk hosts are outside the session's network policy; the Old Bailey record replaced them as the primary source for 1898.
+- Time 23 Dec (Amsterdam): 09:51 start → case + script ~10:07 → voiceover 10:10–10:14 (two processes) → render 10:17–12:20 (~2 h, slower than 14–21 Dec: 108 documents) → long uploaded and scheduled 12:27 → Shorts and Reels 12:32.
+- vidIQ credits 23 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 10 (two calls) = 25. Composio: no cost reported.
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (23 Dec) **Owner decision: test one Short a day for a week** (H18). Three a day has had 3 dead days out of the last 5; one a day would show whether volume is the cause.
+- (23 Dec) Step 6: cap document cards at ~75 per video; 108 made the render take two hours.
+- (23 Dec) Step 6b: make a tall version of any portrait used under the hook (P101).
 - (22 Dec) Step 4: crop rule for the render: faces to width/height 0.85–0.95, everything else to 16:9 (P93). Step 5: run the voiceover in two processes and check names with the Kokoro tokenizer first (P92).
 - (22 Dec) Judge long videos at 7 d only (H16): the three best ones all grew after day 3.
 - (22 Dec) Owner: comment replies are still blocked (vidiq_comment_reply_permission: canReply false); the Burke & Hare comment has waited since 17 Dec.

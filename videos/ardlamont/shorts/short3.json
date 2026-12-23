@@ -1,0 +1,144 @@
+{
+ "video": "videos/ardlamont/out/ardlamont.mp4",
+ "captions": "deliveries/ardlamont/captions.srt",
+ "end_label": "FULL CASE: THE ARDLAMONT MYSTERY",
+ "start": 773.4,
+ "end": 808.4,
+ "hook": [
+  "HOW DO YOU TEST",
+  "A GUNSHOT IN 1893?"
+ ],
+ "hook_red": [
+  "ON YOUR",
+  "WIFE'S HAIR."
+ ],
+ "end_card": [
+  "EXACTLY",
+  "WHAT HE'D",
+  "EXPECT."
+ ],
+ "end_at": 31.8,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 4.4,
+   "src": "videos/ardlamont/assets/img/duck_1_w.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.45,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 4.4,
+   "t1": 8.2,
+   "src": "videos/ardlamont/assets/img/hambrough.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 8.2,
+   "t1": 12.7,
+   "src": "frame:777.5",
+   "mode": "card",
+   "box": [
+    18,
+    28,
+    64,
+    44
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 12.7,
+   "t1": 17.9,
+   "src": "frame:788.3",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    68,
+    44
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 17.9,
+   "t1": 19.4,
+   "src": "frame:792",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    44
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 19.4,
+   "t1": 25.6,
+   "src": "videos/ardlamont/assets/img/house_door.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 25.6,
+   "t1": 31.8,
+   "src": "frame:800.4",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    70,
+    44
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  }
+ ]
+}

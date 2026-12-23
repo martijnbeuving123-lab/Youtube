@@ -1,0 +1,169 @@
+{
+ "video": "videos/ardlamont/out/ardlamont.mp4",
+ "captions": "deliveries/ardlamont/captions.srt",
+ "end_label": "FULL CASE: THE ARDLAMONT MYSTERY",
+ "start": 0.9,
+ "end": 45.3,
+ "hook": [
+  "HE INSPIRED",
+  "SHERLOCK HOLMES…"
+ ],
+ "hook_red": [
+  "BUT A JURY",
+  "DOUBTED HIM."
+ ],
+ "end_card": [
+  "THE VERDICT:",
+  "NOT",
+  "PROVEN."
+ ],
+ "end_at": 41.2,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 3.6,
+   "src": "videos/ardlamont/assets/img/bell_tall.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.45,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 3.6,
+   "t1": 8.6,
+   "src": "videos/ardlamont/assets/img/ss_fight.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.55,
+    0.5
+   ],
+   "to": [
+    0.55,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 8.6,
+   "t1": 15.9,
+   "src": "videos/ardlamont/assets/img/edin_grass_w.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 15.9,
+   "t1": 22,
+   "src": "videos/ardlamont/assets/img/hambrough.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 22,
+   "t1": 26.2,
+   "src": "frame:28.4",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    44
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 26.2,
+   "t1": 33.1,
+   "src": "frame:33.6",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    68,
+    44
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 33.1,
+   "t1": 37,
+   "src": "videos/ardlamont/assets/img/littlejohn.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 37,
+   "t1": 41.2,
+   "src": "videos/ardlamont/assets/img/bell_face.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.33,
+    0.4
+   ],
+   "to": [
+    0.33,
+    0.4
+   ],
+   "sepia": true
+  }
+ ]
+}
