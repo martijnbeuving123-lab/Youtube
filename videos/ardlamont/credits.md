@@ -1,0 +1,93 @@
+# Image credits
+
+- **asher**: The Solicitor-General (Asher), Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **asher_face**: The Solicitor-General (Asher), Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **bell**: Joseph Bell — J. M. E. Saxby (1914); Wellcome Collection. Wikimedia Commons. CC BY 4.0 / PD-US. https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg
+- **bell_face**: Joseph Bell — J. M. E. Saxby (1914); Wellcome Collection. Wikimedia Commons. CC BY 4.0 / PD-US. https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg
+- **bell_paper**: Joseph Bell — J. M. E. Saxby (1914); Wellcome Collection. Wikimedia Commons. CC BY 4.0 / PD-US. https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg
+- **bell_wide**: Joseph Bell — J. M. E. Saxby (1914); Wellcome Collection. Wikimedia Commons. CC BY 4.0 / PD-US. https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg
+- **coptic**: S.S. "Coptic" in the harbor (1897), film, 14-24 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00694292/
+- **doyle_2**: Conan Doyle (1913-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html. https://www.loc.gov/item/2014692316/
+- **doyle_hat**: Conan Doyle (1913-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html. https://www.loc.gov/item/2014692316/
+- **doyle_young**: Dr. Conan Doyle (1900-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html. https://www.loc.gov/item/2014686258/
+- **doyle_young_face**: Dr. Conan Doyle (1900-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html. https://www.loc.gov/item/2014686258/
+- **duck_1**: The duck hunters--A day at Long Point, Canada (1890). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2025162540/
+- **duck_1_w**: The duck hunters--A day at Long Point, Canada (1890). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2025162540/
+- **duck_2**: The duck hunters--A day at Long Point, Canada (1891). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2025162541/
+- **duck_3**: The duck hunters--A day at Long Point, Canada (1894). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2025162542/
+- **duck_face**: The duck hunters--A day at Long Point, Canada (1890). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2025162540/
+- **dunoon_bay**: [East Bay, Dunoon, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001705989/
+- **dunoon_bay_w**: [East Bay, Dunoon, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001705989/
+- **dunoon_pier**: [The pier, Dunoon, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001705990/
+- **dunoon_pier_w**: [The pier, Dunoon, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001705990/
+- **dunoon_steamer**: [The pier, Dunoon, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001705990/
+- **edin_castle**: [Edinburgh from the castle, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001705991/
+- **edin_castle_w**: [Edinburgh from the castle, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001705991/
+- **edin_grass**: [Edinburgh Castle and the Grassmarket, Edinburgh, Scotland] (1901-01-01). Library of Congress, Prints & Photographs Division. No known restriction on publication.. https://www.loc.gov/item/2021642588/
+- **edin_grass_w**: [Edinburgh Castle and the Grassmarket, Edinburgh, Scotland] (1901-01-01). Library of Congress, Prints & Photographs Division. No known restriction on publication.. https://www.loc.gov/item/2021642588/
+- **edin_north**: North Bridge, Edinburgh, Scotland (1908-01-01). Library of Congress, Prints & Photographs Division. No known restriction on publication.. https://www.loc.gov/item/2021642575/
+- **edin_north_w**: North Bridge, Edinburgh, Scotland (1908-01-01). Library of Congress, Prints & Photographs Division. No known restriction on publication.. https://www.loc.gov/item/2021642575/
+- **edin_princes**: Princes Street, Edinburgh, Scotland (1901-01-01). Library of Congress, Prints & Photographs Division. No known restriction on publication.. https://www.loc.gov/item/2021642542/
+- **edin_princes_w**: Princes Street, Edinburgh, Scotland (1901-01-01). Library of Congress, Prints & Photographs Division. No known restriction on publication.. https://www.loc.gov/item/2021642542/
+- **george_square**: [George Square, Glasgow, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706007/
+- **george_square_w**: [George Square, Glasgow, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706007/
+- **glasgow_bridge**: Glasgow Bridge, [Glasgow, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706006/
+- **glasgow_bridge2**: Glasgow Bridge and River Clyde, Glasgow, Scotland (1901). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2021644234/
+- **glasgow_bridge2_w**: Glasgow Bridge and River Clyde, Glasgow, Scotland (1901). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2021644234/
+- **glasgow_bridge_w**: Glasgow Bridge, [Glasgow, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706006/
+- **glasgow_univ**: Glasgow University [Glasgow, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706004/
+- **glasgow_univ_w**: Glasgow University [Glasgow, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706004/
+- **greenock_pier**: [Prince's Pier, Greenock, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706009/
+- **greenock_pier_w**: [Prince's Pier, Greenock, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706009/
+- **greenock_ship**: [Prince's Pier, Greenock, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706009/
+- **hambrough**: Windsor Dudley Cecil Hambrough — Unknown Victorian photographer. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Windsor_Dudley_Cecil_Hambrough.jpg
+- **hambrough_face**: Windsor Dudley Cecil Hambrough — Unknown Victorian photographer. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Windsor_Dudley_Cecil_Hambrough.jpg
+- **hambrough_wide**: Windsor Dudley Cecil Hambrough — Unknown Victorian photographer. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Windsor_Dudley_Cecil_Hambrough.jpg
+- **house**: Ardlamont House, frontispiece, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **house_door**: Ardlamont House, frontispiece, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **house_left**: Ardlamont House, frontispiece, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **house_wide**: Ardlamont House, frontispiece, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **inveraray**: [General view, Inveraray, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706021/
+- **inveraray_boat**: [Inveraray from S. (i.e., South), Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706022/
+- **inveraray_s**: [Inveraray from S. (i.e., South), Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706022/
+- **inveraray_s_w**: [Inveraray from S. (i.e., South), Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706022/
+- **inveraray_w**: [General view, Inveraray, Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2001706021/
+- **judge**: The Lord Justice-Clerk (Macdonald), Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **judge_face**: The Lord Justice-Clerk (Macdonald), Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **judge_wide**: The Lord Justice-Clerk (Macdonald), Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **littlejohn**: Sir Henry Duncan Littlejohn. Photograph.. Wellcome Collection. Public domain. https://wellcomecollection.org/works/yvuw8gqw
+- **littlejohn_face**: Sir Henry Duncan Littlejohn. Photograph.. Wellcome Collection. Public domain. https://wellcomecollection.org/works/yvuw8gqw
+- **littlejohn_wide**: Sir Henry Duncan Littlejohn. Photograph.. Wellcome Collection. Public domain. https://wellcomecollection.org/works/yvuw8gqw
+- **plan_estate**: Plan of Ardlamont House and policies, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **plan_estate_house**: Plan of Ardlamont House and policies, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **plan_estate_w**: Plan of Ardlamont House and policies, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **plan_estate_wood**: Plan of Ardlamont House and policies, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **plan_line**: Enlarged plan of the scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **plan_line_head**: Enlarged plan of the scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **plan_line_mid**: Enlarged plan of the scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **plan_line_top**: Enlarged plan of the scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **races**: Racing at Sheepshead Bay (1897), film, 12-32 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00694285/
+- **races2**: Racing at Sheepshead Bay (1897), film, 22-32 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00694285/
+- **rothesay_boats**: [West Bay, Rothsay (i.e. Rothesay), Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2002695047/
+- **rothesay_castle**: [The castle, Rothsay (i.e. Rothesay), Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2002695046/
+- **rothesay_castle_w**: [The castle, Rothsay (i.e. Rothesay), Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2002695046/
+- **rothesay_east**: [East Bay, Rothsay (i.e. Rothesay), Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2002695048/
+- **rothesay_east_w**: [East Bay, Rothsay (i.e. Rothesay), Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2002695048/
+- **rothesay_west**: [West Bay, Rothsay (i.e. Rothesay), Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2002695047/
+- **rothesay_west_w**: [West Bay, Rothsay (i.e. Rothesay), Scotland] (1890-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on reproduction.. https://www.loc.gov/item/2002695047/
+- **sardine**: Pêche aux sardines (1896), film, 16-28 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/71710469/
+- **smacks**: Fishing smacks (1897), film, 14-26 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00694209/
+- **ss_fight**: Frontispiece by George Hutchinson, A Study in Scarlet (Ward, Lock). Internet Archive. Public domain. https://archive.org/details/studyinscarletwi00doyluoft
+- **ss_fight2**: Frontispiece by George Hutchinson, A Study in Scarlet (Ward, Lock). Internet Archive. Public domain. https://archive.org/details/studyinscarletwi00doyluoft
+- **ss_front**: Frontispiece by George Hutchinson, A Study in Scarlet (Ward, Lock). Internet Archive. Public domain. https://archive.org/details/studyinscarletwi00doyluoft
+- **ss_name**: Title page, A Study in Scarlet, with a note by Dr Joseph Bell (Ward, Lock). Internet Archive. Public domain. https://archive.org/details/studyinscarletwi00doyluoft
+- **ss_note**: 'Mr Sherlock Holmes' by Dr Joseph Bell, A Study in Scarlet (Ward, Lock). Internet Archive. Public domain. https://archive.org/details/studyinscarletwi00doyluoft
+- **ss_note_w**: 'Mr Sherlock Holmes' by Dr Joseph Bell, A Study in Scarlet (Ward, Lock). Internet Archive. Public domain. https://archive.org/details/studyinscarletwi00doyluoft
+- **ss_title**: Title page, A Study in Scarlet, with a note by Dr Joseph Bell (Ward, Lock). Internet Archive. Public domain. https://archive.org/details/studyinscarletwi00doyluoft
+- **ss_title_w**: Title page, A Study in Scarlet, with a note by Dr Joseph Bell (Ward, Lock). Internet Archive. Public domain. https://archive.org/details/studyinscarletwi00doyluoft
+- **thomson**: Mr Comrie Thomson, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **thomson_face**: Mr Comrie Thomson, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **wood**: Scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **wood_dark**: Scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **wood_stones**: Scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons
+- **wood_wide**: Scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908). Internet Archive. Public domain. https://archive.org/details/trialofajmonson00mons

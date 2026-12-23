@@ -1,0 +1,644 @@
+{
+ "rothesay_castle": {
+  "title": "[The castle, Rothsay (i.e. Rothesay), Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2002695046/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "rothesay_west": {
+  "title": "[West Bay, Rothsay (i.e. Rothesay), Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2002695047/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "rothesay_east": {
+  "title": "[East Bay, Rothsay (i.e. Rothesay), Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2002695048/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "dunoon_pier": {
+  "title": "[The pier, Dunoon, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001705990/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "dunoon_bay": {
+  "title": "[East Bay, Dunoon, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001705989/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "greenock_pier": {
+  "title": "[Prince's Pier, Greenock, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706009/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "inveraray": {
+  "title": "[General view, Inveraray, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706021/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "smacks": {
+  "title": "Fishing smacks (1897), film, 14-26 s",
+  "page": "https://www.loc.gov/item/00694209/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "sardine": {
+  "title": "P\u00eache aux sardines (1896), film, 16-28 s",
+  "page": "https://www.loc.gov/item/71710469/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "races": {
+  "title": "Racing at Sheepshead Bay (1897), film, 12-32 s",
+  "page": "https://www.loc.gov/item/00694285/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "coptic": {
+  "title": "S.S. \"Coptic\" in the harbor (1897), film, 14-24 s",
+  "page": "https://www.loc.gov/item/00694292/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "inveraray_s": {
+  "title": "[Inveraray from S. (i.e., South), Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706022/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "glasgow_bridge": {
+  "title": "Glasgow Bridge, [Glasgow, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706006/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "george_square": {
+  "title": "[George Square, Glasgow, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706007/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "glasgow_bridge2": {
+  "title": "Glasgow Bridge and River Clyde, Glasgow, Scotland (1901)",
+  "page": "https://www.loc.gov/item/2021644234/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "edin_castle": {
+  "title": "[Edinburgh from the castle, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001705991/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "edin_north": {
+  "title": "North Bridge, Edinburgh, Scotland (1908-01-01)",
+  "page": "https://www.loc.gov/item/2021642575/",
+  "license": "No known restriction on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "edin_princes": {
+  "title": "Princes Street, Edinburgh, Scotland (1901-01-01)",
+  "page": "https://www.loc.gov/item/2021642542/",
+  "license": "No known restriction on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "edin_grass": {
+  "title": "[Edinburgh Castle and the Grassmarket, Edinburgh, Scotland] (1901-01-01)",
+  "page": "https://www.loc.gov/item/2021642588/",
+  "license": "No known restriction on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "doyle_young": {
+  "title": "Dr. Conan Doyle (1900-01-01)",
+  "page": "https://www.loc.gov/item/2014686258/",
+  "license": "No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "doyle_2": {
+  "title": "Conan Doyle (1913-01-01)",
+  "page": "https://www.loc.gov/item/2014692316/",
+  "license": "No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "duck_1": {
+  "title": "The duck hunters--A day at Long Point, Canada (1890)",
+  "page": "https://www.loc.gov/item/2025162540/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "duck_2": {
+  "title": "The duck hunters--A day at Long Point, Canada (1891)",
+  "page": "https://www.loc.gov/item/2025162541/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "duck_3": {
+  "title": "The duck hunters--A day at Long Point, Canada (1894)",
+  "page": "https://www.loc.gov/item/2025162542/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "glasgow_univ": {
+  "title": "Glasgow University [Glasgow, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706004/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "house": {
+  "title": "Ardlamont House, frontispiece, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "plan_estate": {
+  "title": "Plan of Ardlamont House and policies, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "plan_line": {
+  "title": "Enlarged plan of the scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "wood": {
+  "title": "Scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "asher": {
+  "title": "The Solicitor-General (Asher), Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "thomson": {
+  "title": "Mr Comrie Thomson, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "judge": {
+  "title": "The Lord Justice-Clerk (Macdonald), Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "ss_front": {
+  "title": "Frontispiece by George Hutchinson, A Study in Scarlet (Ward, Lock)",
+  "page": "https://archive.org/details/studyinscarletwi00doyluoft",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "ss_title": {
+  "title": "Title page, A Study in Scarlet, with a note by Dr Joseph Bell (Ward, Lock)",
+  "page": "https://archive.org/details/studyinscarletwi00doyluoft",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "ss_note": {
+  "title": "'Mr Sherlock Holmes' by Dr Joseph Bell, A Study in Scarlet (Ward, Lock)",
+  "page": "https://archive.org/details/studyinscarletwi00doyluoft",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "hambrough": {
+  "title": "File:Windsor Dudley Cecil Hambrough.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Windsor_Dudley_Cecil_Hambrough.jpg",
+  "license": "Public domain",
+  "artist": "Unknown Victorian photographer",
+  "credit": "Wikimedia Commons"
+ },
+ "bell": {
+  "title": "File:Joseph Bell.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg",
+  "license": "CC BY 4.0 / PD-US",
+  "artist": "J. M. E. Saxby (1914); Wellcome Collection",
+  "credit": "Wikimedia Commons"
+ },
+ "littlejohn": {
+  "title": "Sir Henry Duncan Littlejohn. Photograph.",
+  "page": "https://wellcomecollection.org/works/yvuw8gqw",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "house_wide": {
+  "title": "Ardlamont House, frontispiece, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "house_left": {
+  "title": "Ardlamont House, frontispiece, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "house_door": {
+  "title": "Ardlamont House, frontispiece, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "wood_wide": {
+  "title": "Scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "wood_stones": {
+  "title": "Scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "wood_dark": {
+  "title": "Scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "plan_estate_w": {
+  "title": "Plan of Ardlamont House and policies, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "plan_estate_house": {
+  "title": "Plan of Ardlamont House and policies, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "plan_estate_wood": {
+  "title": "Plan of Ardlamont House and policies, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "plan_line_top": {
+  "title": "Enlarged plan of the scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "plan_line_mid": {
+  "title": "Enlarged plan of the scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "plan_line_head": {
+  "title": "Enlarged plan of the scene of Mr Cecil Hambrough's death, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "bell_face": {
+  "title": "File:Joseph Bell.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg",
+  "license": "CC BY 4.0 / PD-US",
+  "artist": "J. M. E. Saxby (1914); Wellcome Collection",
+  "credit": "Wikimedia Commons"
+ },
+ "bell_wide": {
+  "title": "File:Joseph Bell.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg",
+  "license": "CC BY 4.0 / PD-US",
+  "artist": "J. M. E. Saxby (1914); Wellcome Collection",
+  "credit": "Wikimedia Commons"
+ },
+ "bell_paper": {
+  "title": "File:Joseph Bell.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Bell.jpg",
+  "license": "CC BY 4.0 / PD-US",
+  "artist": "J. M. E. Saxby (1914); Wellcome Collection",
+  "credit": "Wikimedia Commons"
+ },
+ "littlejohn_face": {
+  "title": "Sir Henry Duncan Littlejohn. Photograph.",
+  "page": "https://wellcomecollection.org/works/yvuw8gqw",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "littlejohn_wide": {
+  "title": "Sir Henry Duncan Littlejohn. Photograph.",
+  "page": "https://wellcomecollection.org/works/yvuw8gqw",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "hambrough_face": {
+  "title": "File:Windsor Dudley Cecil Hambrough.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Windsor_Dudley_Cecil_Hambrough.jpg",
+  "license": "Public domain",
+  "artist": "Unknown Victorian photographer",
+  "credit": "Wikimedia Commons"
+ },
+ "hambrough_wide": {
+  "title": "File:Windsor Dudley Cecil Hambrough.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Windsor_Dudley_Cecil_Hambrough.jpg",
+  "license": "Public domain",
+  "artist": "Unknown Victorian photographer",
+  "credit": "Wikimedia Commons"
+ },
+ "asher_face": {
+  "title": "The Solicitor-General (Asher), Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "thomson_face": {
+  "title": "Mr Comrie Thomson, Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "judge_face": {
+  "title": "The Lord Justice-Clerk (Macdonald), Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "judge_wide": {
+  "title": "The Lord Justice-Clerk (Macdonald), Trial of A. J. Monson (1908)",
+  "page": "https://archive.org/details/trialofajmonson00mons",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "doyle_young_face": {
+  "title": "Dr. Conan Doyle (1900-01-01)",
+  "page": "https://www.loc.gov/item/2014686258/",
+  "license": "No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "doyle_hat": {
+  "title": "Conan Doyle (1913-01-01)",
+  "page": "https://www.loc.gov/item/2014692316/",
+  "license": "No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "ss_fight": {
+  "title": "Frontispiece by George Hutchinson, A Study in Scarlet (Ward, Lock)",
+  "page": "https://archive.org/details/studyinscarletwi00doyluoft",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "ss_fight2": {
+  "title": "Frontispiece by George Hutchinson, A Study in Scarlet (Ward, Lock)",
+  "page": "https://archive.org/details/studyinscarletwi00doyluoft",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "ss_title_w": {
+  "title": "Title page, A Study in Scarlet, with a note by Dr Joseph Bell (Ward, Lock)",
+  "page": "https://archive.org/details/studyinscarletwi00doyluoft",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "ss_name": {
+  "title": "Title page, A Study in Scarlet, with a note by Dr Joseph Bell (Ward, Lock)",
+  "page": "https://archive.org/details/studyinscarletwi00doyluoft",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "ss_note_w": {
+  "title": "'Mr Sherlock Holmes' by Dr Joseph Bell, A Study in Scarlet (Ward, Lock)",
+  "page": "https://archive.org/details/studyinscarletwi00doyluoft",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "edin_grass_w": {
+  "title": "[Edinburgh Castle and the Grassmarket, Edinburgh, Scotland] (1901-01-01)",
+  "page": "https://www.loc.gov/item/2021642588/",
+  "license": "No known restriction on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "edin_north_w": {
+  "title": "North Bridge, Edinburgh, Scotland (1908-01-01)",
+  "page": "https://www.loc.gov/item/2021642575/",
+  "license": "No known restriction on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "edin_princes_w": {
+  "title": "Princes Street, Edinburgh, Scotland (1901-01-01)",
+  "page": "https://www.loc.gov/item/2021642542/",
+  "license": "No known restriction on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "glasgow_bridge2_w": {
+  "title": "Glasgow Bridge and River Clyde, Glasgow, Scotland (1901)",
+  "page": "https://www.loc.gov/item/2021644234/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "duck_1_w": {
+  "title": "The duck hunters--A day at Long Point, Canada (1890)",
+  "page": "https://www.loc.gov/item/2025162540/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "duck_face": {
+  "title": "The duck hunters--A day at Long Point, Canada (1890)",
+  "page": "https://www.loc.gov/item/2025162540/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "dunoon_bay_w": {
+  "title": "[East Bay, Dunoon, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001705989/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "dunoon_pier_w": {
+  "title": "[The pier, Dunoon, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001705990/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "edin_castle_w": {
+  "title": "[Edinburgh from the castle, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001705991/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "george_square_w": {
+  "title": "[George Square, Glasgow, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706007/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "glasgow_bridge_w": {
+  "title": "Glasgow Bridge, [Glasgow, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706006/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "glasgow_univ_w": {
+  "title": "Glasgow University [Glasgow, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706004/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "greenock_pier_w": {
+  "title": "[Prince's Pier, Greenock, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706009/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "inveraray_w": {
+  "title": "[General view, Inveraray, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706021/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "inveraray_s_w": {
+  "title": "[Inveraray from S. (i.e., South), Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706022/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "rothesay_castle_w": {
+  "title": "[The castle, Rothsay (i.e. Rothesay), Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2002695046/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "rothesay_east_w": {
+  "title": "[East Bay, Rothsay (i.e. Rothesay), Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2002695048/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "rothesay_west_w": {
+  "title": "[West Bay, Rothsay (i.e. Rothesay), Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2002695047/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "greenock_ship": {
+  "title": "[Prince's Pier, Greenock, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706009/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "inveraray_boat": {
+  "title": "[Inveraray from S. (i.e., South), Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001706022/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "rothesay_boats": {
+  "title": "[West Bay, Rothsay (i.e. Rothesay), Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2002695047/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "dunoon_steamer": {
+  "title": "[The pier, Dunoon, Scotland] (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001705990/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "races2": {
+  "title": "Racing at Sheepshead Bay (1897), film, 22-32 s",
+  "page": "https://www.loc.gov/item/00694285/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ }
+}
