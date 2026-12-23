@@ -22,6 +22,17 @@ The Ardlamont mystery, Scotland, 1893: Dr Joseph Bell, the surgeon who inspired 
 Cecil Hambrough was twenty, and his life had been insured for £20,000 less than a week before he was found dead in a wood. His tutor, Alfred John Monson, was tried in Edinburgh, and the Crown called the best medical men in the country, including Bell, Henry Littlejohn and a real Dr Watson. This documentary follows the money, the missing "engineer", the holed boat, the pellet marks in the trees, the shot fired through a wife's hair and the colonel with the same scar, to one of Scotland's most famous verdicts: not proven. Was it murder, or a careless young man with a gun?
 
 CHAPTERS
+0:00 The real Sherlock Holmes takes the stand
+0:49 A tutor with no money
+2:17 Twenty thousand pounds
+3:28 The engineer
+5:07 One shot in the wood
+7:05 Two strangers from Glasgow
+8:28 Sherlock and Watson
+11:09 Ten days in Edinburgh
+12:53 The wife's hair and the colonel's ear
+15:06 Seventy-three minutes
+16:46 Afterwards
 
 SOURCES
 - John W. More (ed.), Trial of A. J. Monson (1908), the full evidence, speeches and charge: https://archive.org/details/trialofajmonson00mons
