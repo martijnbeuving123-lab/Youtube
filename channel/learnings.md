@@ -707,6 +707,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P100 (23 Dec): the first illustration crop showed mostly wallpaper (faces cut off). Caught in the first five clips; restart cost 3 minutes. Look at every crop on a sheet BEFORE the render, not only the sources.
 - P101 (23 Dec): in Shorts the hook band covers the top 26 % of the frame, so a portrait with the face high up is hidden exactly when it matters. Pad the photo's plain backdrop upwards (`bell_tall.jpg`) so the face sits below the band. And `frame:` cards: take the second from the 2-s sheet, minus ~1 s.
 - P102 (23 Dec): the arthur-conan-doyle.com, paperspast.natlib.govt.nz and api.parliament.uk hosts are outside the session's network policy; the Old Bailey record replaced them as the primary source for 1898.
+- P97 confirmed (23 Dec): the Facebook long-video call timed out at 60 s; the post was not listed after 4 minutes and was there after 18. No retry.
 - Time 23 Dec (Amsterdam): 09:51 start → case + script ~10:07 → voiceover 10:10–10:14 (two processes) → render 10:17–12:20 (~2 h, slower than 14–21 Dec: 108 documents) → long uploaded and scheduled 12:27 → Shorts and Reels 12:32.
 - vidIQ credits 23 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 10 (two calls) = 25. Composio: no cost reported.
 ## Audience
