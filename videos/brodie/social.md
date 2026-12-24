@@ -10,3 +10,8 @@ Was Deacon Brodie the real Dr Jekyll?
 Subscribe on YouTube for a new case every day: https://www.youtube.com/@precinctarchive
 
 #truecrime #jekyllandhyde #edinburgh #history #scotland
+
+## Shorts, 25 Dec (YouTube title · TikTok/Facebook text)
+1. 09:00 · 2 Burglars. 1 Christmas Heist… Why Did Only 1 Turn Up? #Shorts
+2. 12:00 · The Real Jekyll and Hyde Sat on a Jury… 7 Months Later He Was in the Dock #Shorts
+3. 17:00 · How Do You Prove a Man's Name… When He Says He's Someone Else? #Shorts

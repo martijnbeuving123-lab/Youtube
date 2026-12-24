@@ -262,6 +262,11 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **H17 now 3 dead Short days of the last 5** (final counts): 18 Dec Wainwright 1/2/0, 21 Dec Thurtell 0/4/3 (41–49 h), 22 Dec Blandy 5/3/0 (17–25 h, interim). 19 and 20 Dec had one live Short each (62, 62). Before 18 Dec no day of three was dead. Hook form cannot explain it: tally, why, how, quote and statement all sat in dead days.
 - **H18 (23 Dec): Short reach per video fell as output rose.** One-a-day Shorts got 126 and 620 on 7–8 Dec, but also 39, 25 and (1–5 Dec) 1–4; since three a day (11 Dec) the daily best ran 92 / 31 / 29 / 636 / 92 / 381 / 63 / 2 / 62 / 62 / 4 / 5. Confounded with topic and date; a test needs days with one Short, which is the owner's decision (see Proposals).
 
+- **24 Dec look-back (vidiq_user_videos 5 cr + vidIQ by video 15–24 Dec 5 cr).** Long videos: Pritchard 34 @111 h (19 yesterday), Lefroy 35 @135 h (31), Blandy 16 @63 h (5 yesterday), Wainwright 19 @159 h, Slater 7 @39 h, Thurtell 7 @87 h, Ardlamont 4 @15 h. Watch time where there are engaged views: Pritchard 647 s / 53 % (10), Wainwright 509 s / 44 % (17), B&H 485 s / 41 % (40), Lefroy 363 s / 31 % (24).
+- **H16 stronger (24 Dec, n=5):** Blandy tripled between 39 and 63 h (5 → 16) and Pritchard nearly doubled between 87 and 111 h (19 → 34). Long videos keep growing in week one; Thurtell is the exception (7 @87 h).
+- **H17: 4 dead Short days of the last 6** (18, 21, 22, 23 Dec). Slater day: how-question 0, quote 2, tally 1 at 17–25 h (interim). Long videos are now growing while Shorts are not: over the last 24 h the listed long videos gained about 50 views, the Shorts of 21–24 Dec about 6.
+- E13 check (24 Dec): the owner rewrote the Ardlamont title to "Sherlock Holmes Was REAL… And This Murder Case Proved It". The famous name stayed, the case name went. E13 is still judgeable on 30 Dec (famous name), H15 (case name) is not.
+
 ## Disproven
 - **R1 (09:00 Short wins regardless of hook)** — disproven 17 Dec by E1: 09:00 won 1 of 3 days (Mahon 636 with a number hook); Maybrick 17:00 tally 92 and Burke & Hare 12:00 best-hook 378 beat their 09:00 Shorts (15, 45).
 - *(none yet)*
@@ -284,6 +289,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **E10 (2026-12-20, needs the owner's OK: live-channel change) — "Notable British Trials" playlist** for all NBT cases; success = playlist + related traffic to long videos within 7 d (only sources where long videos are actually watched: RELATED_VIDEO 354 s, PLAYLIST 1,148 s, 13–20 Dec).
 - **E11 (2026-12-21) — ending-first cold open** (Blandy): judged with E5–E8.
 - **E13 (2026-12-23) — borrowed famous name** (Ardlamont): a household name (Sherlock Holmes) in title, thumbnail and first line, case name kept at the end of the title. Judge at 7 d (30 Dec) on views and AVD vs B&H 57 / 453 s and the week's median.
+- **E14 (2026-12-24) — story date = publication date** (Brodie): the cold open is the Christmas-morning burglary of 1786, published on 24 December, with the borrowed name (Jekyll and Hyde) held as in E13. Judge at 7 d (31 Dec) on views and AVD vs Ardlamont (E13) at the same age.
 - E5–E8 opening experiments judged together on 24–27 Dec (AVD / % viewed at 7 d).
 
 ### Log
@@ -360,6 +366,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-23 | Ardlamont (long) | **E13 borrowed famous name**: Sherlock Holmes in the title, the thumbnail ("SHERLOCK LOST", Dr Bell's real portrait) and the first sentence | a name everybody knows gets an unknown case found | views and AVD at 7 d (30 Dec) vs B&H 57 / 453 s and the week's median | pending |
 | 2026-12-23 | Ardlamont Shorts | E9 day 3: tally 09:00, famous-name statement 12:00, how-question 17:00 | see E9 | views at 48 h (26 Dec) | pending |
 | 2026-12-23 | Blandy Shorts (E9 day 1) | judged early, 17–25 h | — | tally 5, quote 3, how-question 0 | **void: dead day (H17)**, no Short passed 20 views |
+| 2026-12-22 (interim 24 Dec, 17–25 h) | Slater Shorts (E9 day 2) | how-q 09:00 / quote 12:00 / tally 17:00 | tally wins whatever its slot | 48 h (25 Dec) | interim **0 / 2 / 1**: dead day (H17), void unless it moves |
+| 2026-12-24 | Deacon Brodie (long) | **E14 story date = publication date**: opens on Christmas morning 1786, published 24 December | a seasonal date makes a new viewer pick the video | views and AVD at 7 d (31 Dec) vs Ardlamont at the same age | pending |
+| 2026-12-24 | Brodie Shorts ×3 | **seasonal hook** (Christmas) in the 09:00 Short only; famous-name statement 12:00; how-question 17:00 | the Christmas hook wins its day, on Christmas Day | views at 48 h (27 Dec) | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
 - P1 (1 Dec): system Pillow broken (`cannot import name '_imaging'`); every image tool fails.

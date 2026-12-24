@@ -1,0 +1,134 @@
+{
+ "video": "videos/brodie/out/brodie.mp4",
+ "captions": "deliveries/brodie/captions.srt",
+ "end_label": "FULL CASE: THE REAL JEKYLL AND HYDE",
+ "start": 398.7,
+ "end": 431.7,
+ "hook": [
+  "THE REAL JEKYLL",
+  "SAT ON A JURY…"
+ ],
+ "hook_red": [
+  "7 MONTHS LATER:",
+  "THE DOCK."
+ ],
+ "end_card": [
+  "AND THIS TIME",
+  "THE VERDICT",
+  "WAS DEATH."
+ ],
+ "end_at": 30.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 5.6,
+   "src": "videos/brodie/assets/img/brodie_tall.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 5.6,
+   "t1": 11.6,
+   "src": "frame:410.0",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    44
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 11.6,
+   "t1": 17.8,
+   "src": "videos/brodie/assets/img/brodie_face.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 17.8,
+   "t1": 21.4,
+   "src": "videos/brodie/assets/img/braxfield.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 21.4,
+   "t1": 25.2,
+   "src": "videos/brodie/assets/img/campbell.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.35
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 25.2,
+   "t1": 30.0,
+   "src": "videos/brodie/assets/img/smith.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  }
+ ]
+}
