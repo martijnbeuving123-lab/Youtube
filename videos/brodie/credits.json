@@ -1,0 +1,1492 @@
+{
+ "rls": {
+  "title": "Robert Louis Stevenson (1909-01-01)",
+  "page": "https://www.loc.gov/item/2018697258/",
+  "license": "No known restrictions on publication. For information see: \"Popular Graphic Arts,\" https://hdl.loc.gov/loc.pnp/res.248.pga",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "amsterdam_nieuwmarkt": {
+  "title": "Amsterdam, Nieuwmarketen waag (1890-01-01)",
+  "page": "https://www.loc.gov/item/93500979/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "amsterdam_oudeschans": {
+  "title": "Amsterdam, De Oude Sohan (1890-01-01)",
+  "page": "https://www.loc.gov/item/93500982/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "amsterdam_voorburgwal": {
+  "title": "Voorburgwal & Nicolaaskerk, Amsterdam (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001698762/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "edin_castle_grass": {
+  "title": "Edinburgh Castle, from Grassmarket (1890-01-01)",
+  "page": "https://www.loc.gov/item/2017660379/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "edin_view": {
+  "title": "View of the old city of Edinburgh ([no date recorded on shelflist card])",
+  "page": "https://www.loc.gov/item/2003666444/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "jekyll_poster": {
+  "title": "Dr. Jekyll and Mr. Hyde (1880-01-01)",
+  "page": "https://www.loc.gov/item/2014635954/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "storm": {
+  "title": "S.S. \"Coptic\" running against the storm (1898), film, 17-33 s",
+  "page": "https://www.loc.gov/item/2013604959/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "storm2": {
+  "title": "S.S. \"Coptic\" running against the storm (1898), film, 40-57 s",
+  "page": "https://www.loc.gov/item/2013604959/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "smacks": {
+  "title": "Fishing smacks (1897), film, 14-28 s",
+  "page": "https://www.loc.gov/item/00694209/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "sailing": {
+  "title": "S.S. \"Coptic\" sailing away (1897), film, 13-33 s",
+  "page": "https://www.loc.gov/item/00694293/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "horses": {
+  "title": "President McKinley's funeral, 1901. [No. 1] (1901), film, 95-107 s",
+  "page": "https://www.loc.gov/item/mp76000323/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "coach": {
+  "title": "King Edward's funeral, 1910 [2] (1910), film, 72-84 s",
+  "page": "https://www.loc.gov/item/mp76000025/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "amsterdam_nieuwmarkt_w": {
+  "title": "Amsterdam, Nieuwmarketen waag (1890-01-01)",
+  "page": "https://www.loc.gov/item/93500979/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "amsterdam_oudeschans_w": {
+  "title": "Amsterdam, De Oude Sohan (1890-01-01)",
+  "page": "https://www.loc.gov/item/93500982/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "amsterdam_voorburgwal_w": {
+  "title": "Voorburgwal & Nicolaaskerk, Amsterdam (1890-01-01)",
+  "page": "https://www.loc.gov/item/2001698762/",
+  "license": "No known restrictions on reproduction.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "arcade_274": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "arcade_274_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "braxfield": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "braxfield_p": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "brodie": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "brodie_desk": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "brodie_face": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "brodie_hat": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "brodie_p": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "brodie_window": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "burglar_tools": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "campbell": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "campbell_p": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "canongate_362": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "canongate_362_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "castle_night": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "castle_night_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "clerk": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "clerk_p": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "close_130": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_130_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_207": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_207_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_211": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_211_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_258": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_258_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_265": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_265_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_290": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_290_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_309": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_309_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "close_cowgate": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "close_cowgate_low": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "close_cowgate_w": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "close_lawnmarket": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "close_lawnmarket_top": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "close_lawnmarket_w": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "closet": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "closet_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "cockfight": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "cockfight_top": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "cockfight_w": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "college_327": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "college_327_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_144": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_144_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_254": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_254_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_270": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_270_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_289": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_289_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_298": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_298_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_301": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_301_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_310": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_310_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_house": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "court_house_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "cowgate_319": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "cowgate_319_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "dundas": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "dundas_p": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "edin_1779": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "edin_1779_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "edin_castle_grass_w": {
+  "title": "Edinburgh Castle, from Grassmarket (1890-01-01)",
+  "page": "https://www.loc.gov/item/2017660379/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "edin_view_148": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "edin_view_148_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "edin_view_w": {
+  "title": "View of the old city of Edinburgh ([no date recorded on shelflist card])",
+  "page": "https://www.loc.gov/item/2003666444/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "empty_room": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "empty_room_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "erskine": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "erskine_p": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "eskgrove": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "eskgrove_p": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "excise": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "excise_door": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "excise_right": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "excise_w": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "from_castle": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "from_castle_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "giles": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "giles_close": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "giles_close_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "giles_inside": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "giles_inside_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "giles_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "gladstone_land": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "gladstone_land_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "gourlay": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "great_hall": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "great_hall_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "guard_captains": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "guard_captains_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "guardhouse": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "guardhouse_front": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "guardhouse_front_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "guardhouse_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "hailes": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "hailes_p": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "hall_213": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "hall_213_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "hay": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "hay_p": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "heart_midlothian": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "heart_midlothian_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "high_street_240": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "high_street_240_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "house_131": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "house_131_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "house_253": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "house_253_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "hyde_door": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "hyde_door_w": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "hyde_doorway": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "hyde_doorway_w": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jekyll_chair": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jekyll_chair_p": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jekyll_chair_w": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jekyll_poster_w": {
+  "title": "Dr. Jekyll and Mr. Hyde (1880-01-01)",
+  "page": "https://www.loc.gov/item/2014635954/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "jh_bench": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jh_bench_w": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jh_mirror": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jh_mirror_w": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jh_night": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jh_night_w": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jh_reveal": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jh_reveal_w": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jh_street": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jh_street_w": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "jh_title": {
+  "title": "The Strange Case of Dr. Jekyll and Mr. Hyde (1904), illustration",
+  "page": "https://archive.org/details/strangecasedrjek00stevuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "Charles Raymond Macauley",
+  "credit": "Internet Archive"
+ },
+ "keys_close": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "land_317": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "land_317_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "lantern_close": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "lantern_keys": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "lantern_keys_w": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "lantern_old": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "lantern_old_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "lawnmarket_1": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "lawnmarket_1_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "lawnmarket_2": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "lawnmarket_2_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "library": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "library_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "macmorran": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "macmorran_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "meeting": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "meeting_dog": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "meeting_w": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "mercat": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "mercat_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "mons_meg": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "mons_meg_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "night_fire": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "night_fire_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "old_town_crags": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "old_town_crags_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "padlock": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "plan_close": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "plan_close_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "poster_left": {
+  "title": "Dr. Jekyll and Mr. Hyde (1880-01-01)",
+  "page": "https://www.loc.gov/item/2014635954/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "relics": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "relics_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "rls_p": {
+  "title": "Robert Louis Stevenson (1909-01-01)",
+  "page": "https://www.loc.gov/item/2018697258/",
+  "license": "No known restrictions on publication. For information see: \"Popular Graphic Arts,\" https://hdl.loc.gov/loc.pnp/res.248.pga",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "room_249": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "room_249_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "room_250": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "room_250_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "smith": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "smith_hands": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "smith_p": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "stonefield": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "stonefield_p": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "street_245": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "street_245_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "street_331": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "street_331_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "street_354": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "street_354_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "tolbooth": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "tolbooth_dark": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "tolbooth_dark_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "tolbooth_platform": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "tolbooth_w": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "victoria_328": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "victoria_328_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "williamson": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "williamson_p": {
+  "title": "Trial of Deacon Brodie, ed. William Roughead (1906), plate",
+  "page": "https://archive.org/details/trialofdeaconbro00rouguoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "after John Kay, Henry Raeburn and Bruce J. Home",
+  "credit": "Internet Archive"
+ },
+ "wynd_273": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "wynd_273_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "wynd_334": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ },
+ "wynd_334_w": {
+  "title": "Cassell's Old and New Edinburgh, vol. 1 (1881), engraving",
+  "page": "https://archive.org/details/cassellsoldnewed01granuoft",
+  "license": "Public domain (published before 1928)",
+  "artist": "James Grant (ed.)",
+  "credit": "Internet Archive"
+ }
+}
