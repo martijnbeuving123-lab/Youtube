@@ -7,3 +7,5 @@
 - 2026-12-19 (daily run): comment check (vidIQ, 5 cr): still only the Burke & Hare comment Ugw6PHv2IwYX-rxNkF14AaABAg. Retried the reply once (1 cr attempt): **verification_required (YouTube MFA) again — nothing posted.** Owner must allow comment replies once via the vidIQ link (in the 19 Dec report).
 - 2026-12-22 (daily run): comment check (vidIQ, 5 cr): still only the Burke & Hare comment Ugw6PHv2IwYX-rxNkF14AaABAg, unanswered. `vidiq_comment_reply_permission` (free) says **canReply: false**, so no reply attempt was made. The owner must allow comment replies once via vidIQ.
 - 2026-12-23 (daily run): comment check (vidIQ, 5 cr): still only the Burke & Hare comment Ugw6PHv2IwYX-rxNkF14AaABAg, unanswered. `vidiq_comment_reply_permission` (free): **canReply: false**; no attempt made. The owner must allow comment replies once via vidIQ.
+
+- 2026-12-24: 1 comment on the channel (@ThePaperTrail1828, Burke & Hare, 17 Dec), still unanswered: vidiq_comment_reply_permission says canReply false (YouTube verification, owner action). Replies: 0.

@@ -719,11 +719,19 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P97 confirmed (23 Dec): the Facebook long-video call timed out at 60 s; the post was not listed after 4 minutes and was there after 18. No retry.
 - Time 23 Dec (Amsterdam): 09:51 start → case + script ~10:07 → voiceover 10:10–10:14 (two processes) → render 10:17–12:20 (~2 h, slower than 14–21 Dec: 108 documents) → long uploaded and scheduled 12:27 → Shorts and Reels 12:32.
 - vidIQ credits 23 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 10 (two calls) = 25. Composio: no cost reported.
+- P103 (24 Dec): **publish refusal again** (after passes on 13–23 Dec): the auto-mode permission check refused `vidiq_social_post_publish` for Shorts 1 and 2; the long video and Short 3 went through in the same minutes. Not retried (P47). Drafts e7e41911 and 9b774ee6 are ready. Fix stays with the owner: allow the publish tool for the routine.
+- P104 (24 Dec): Cassell's *Old and New Edinburgh* vol. 1 (IA `cassellsoldnewed01granuoft`) gave about 50 town engravings in minutes. For a city case, find the illustrated city history first; the 1904 Macauley *Jekyll and Hyde* gave mood pictures without AI.
+- P105 (24 Dec): `montage` runs out of cache on ~60 full-size pages; a small PIL sheet script (draft-mode decoding) is faster. A `pgrep -f` wait loop matches its own command line: wait on the PID.
+- P106 (24 Dec): U2Net kept only the hat on a tight portrait crop; compute the mask on the wider crop and crop afterwards (`videos/brodie/make_thumbnail.py`).
+- P107 (24 Dec): padding the plain backdrop upwards before the Shorts (P101) worked first time (`brodie_tall.jpg`); no Short had to be rebuilt.
+- Time 24 Dec (Amsterdam): 09:51 start → case, script and voiceover start ~10:03 → voiceover done ~10:12 → render 10:18–12:05 (78 documents, 272 shots) → long uploaded and scheduled ~12:13 → Shorts ~12:14, two refused → Reels ~12:15.
+- vidIQ credits 24 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 5 = 20. Composio: no cost reported.
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (24 Dec) Owner: allow `vidiq_social_post_publish` for the scheduled task (P103); two of three Shorts were stopped today.
 - (23 Dec) **Owner decision: test one Short a day for a week** (H18). Three a day has had 3 dead days out of the last 5; one a day would show whether volume is the cause.
 - (23 Dec) Step 6: cap document cards at ~75 per video; 108 made the render take two hours.
 - (23 Dec) Step 6b: make a tall version of any portrait used under the hook (P101).
