@@ -733,11 +733,22 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P107 (24 Dec): padding the plain backdrop upwards before the Shorts (P101) worked first time (`brodie_tall.jpg`); no Short had to be rebuilt.
 - Time 24 Dec (Amsterdam): 09:51 start → case, script and voiceover start ~10:03 → voiceover done ~10:12 → render 10:18–12:05 (78 documents, 272 shots) → long uploaded and scheduled ~12:13 → Shorts ~12:14, two refused → Reels ~12:15.
 - vidIQ credits 24 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 5 = 20. Composio: no cost reported.
+- P108 (25 Dec): **`tools/setup.sh` leaves a cut-off model file behind**: the Kokoro download broke at 58 of 325 MB, and the next run accepts any non-empty file. Check the sizes (kokoro 325 MB, u2net 176 MB, midas 67 MB) and resume with `curl -C -`.
+- P109 (25 Dec): *Living London* (1902, IA `livinglondonitsw01sims`, `...02sims`) gives about 45 period photographs and drawings (Old Bailey, inquest, pawnbroker, hotel, hospital, Christmas, newspapers) from 140-px contact sheets in ten minutes. Use it for every London case, captioned with its year.
+- P110 (25 Dec): Wellcome's image server answered 502 on and off; 15-second timeouts with many retries at 1600 px got every picture. A search loop with 45 s per query took over two minutes: run searches in parallel.
+- P111 (25 Dec): LoC postcards return the blank back by default; the picture side is the `1b…` file in the item's JSON.
+- P112 (25 Dec): the voiceover in four single-core processes took about 6 minutes (11 with two, 19 with one). An accented vowel ("akónniteen") forces the stress in Kokoro; print the phonemes first.
+- P113 (25 Dec): the 12:00 Brodie Short refused on 24 Dec went through this morning at the first try, before its slot. Check yesterday's drafts first thing.
+- P97 update (25 Dec): the Facebook long-video call returned an id at once this time.
+- Time 25 Dec (Amsterdam): 09:51 start → script and voice from ~09:59 → voice done ~10:07 → render 10:10–11:50 (87 documents, 280 shots) → long uploaded and scheduled 11:57 → Shorts and Reels 12:00.
+- vidIQ credits 25 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 5 = 20. Balance 1,427 → 1,407. Composio: no cost reported.
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (25 Dec) `tools/setup.sh`: check the model file sizes and resume broken downloads (P108). `voiceover.py`: add a `--jobs 4` option (P112).
+- (25 Dec) Step 0: first look for refused drafts from yesterday whose slot is still ahead (P113).
 - (24 Dec) Owner: allow `vidiq_social_post_publish` for the scheduled task (P103); two of three Shorts were stopped today.
 - (23 Dec) **Owner decision: test one Short a day for a week** (H18). Three a day has had 3 dead days out of the last 5; one a day would show whether volume is the cause.
 - (23 Dec) Step 6: cap document cards at ~75 per video; 108 made the render take two hours.

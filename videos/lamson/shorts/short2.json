@@ -1,0 +1,185 @@
+{
+ "video": "videos/lamson/out/lamson.mp4",
+ "captions": "deliveries/lamson/captions.srt",
+ "end_label": "FULL CASE: DR LAMSON, 1881",
+ "start": 1.0,
+ "end": 50.2,
+ "hook": [
+  "1 CAPSULE.",
+  "1 WITNESS. 4 HOURS…"
+ ],
+ "hook_red": [
+  "WHAT DID",
+  "HE MISS?"
+ ],
+ "end_card": [
+  "THE SUGAR",
+  "WAS",
+  "PURE."
+ ],
+ "end_at": 44.8,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 4.6,
+   "src": "videos/lamson/assets/img/midnight.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.75,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 4.6,
+   "t1": 9.4,
+   "src": "frame:8.6",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 9.4,
+   "t1": 13.6,
+   "src": "videos/lamson/assets/img/lamson_tall.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 13.6,
+   "t1": 17.2,
+   "src": "videos/lamson/assets/img/chair.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.72
+   ],
+   "to": [
+    0.5,
+    0.72
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 17.2,
+   "t1": 22.4,
+   "src": "videos/lamson/assets/img/lamson.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.4,
+    0.3
+   ],
+   "to": [
+    0.4,
+    0.3
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 22.4,
+   "t1": 27.6,
+   "src": "frame:27.0",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 27.6,
+   "t1": 34.2,
+   "src": "videos/lamson/assets/img/witnesses.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.42,
+    0.5
+   ],
+   "to": [
+    0.42,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 34.2,
+   "t1": 40.0,
+   "src": "frame:37.0",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 40.0,
+   "t1": 44.8,
+   "src": "videos/lamson/assets/img/bell_window.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.5
+   ],
+   "sepia": true
+  }
+ ]
+}
