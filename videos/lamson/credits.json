@@ -1,0 +1,106 @@
+{
+ "shanklin": {
+  "title": "The Old Village, Shanklin, I.W.; Shanklin Chine, I.W. (1903)",
+  "page": "https://www.loc.gov/item/2025704712/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "landslip": {
+  "title": "Stone Seat in the Landslip, NR. Shanklin, I.W.; Luccombe Chine, Shanklin, I.W. (1903)",
+  "page": "https://www.loc.gov/item/2025704713/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "chine": {
+  "title": "Shanklin Chine. Showing both Falls (1903)",
+  "page": "https://www.loc.gov/item/2025704710/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "paris1": {
+  "title": "Paris. Boulevard des Italiens (1890)",
+  "page": "https://www.loc.gov/item/2025708737/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "paris2": {
+  "title": "Paris. Le Boulevard de la Madeleine (1890)",
+  "page": "https://www.loc.gov/item/2025708711/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "aconite_plate": {
+  "title": "Aconite or monkshood (Aconitum napellus L.): flowering stem with separate labelled floral segments. Engraving by J.Caldwall, c.1804, after P. Henderson. (December 1804)",
+  "page": "https://wellcomecollection.org/works/w2x5d8qn/images?id=eguhfd82",
+  "license": "Public domain",
+  "artist": "Henderson, Peter, active 1799-1829., James Caldwall, Robert John Thornton",
+  "credit": "Wellcome Collection"
+ },
+ "poisons4": {
+  "title": "Four poisonous plants: monk's hood (Aconitum napellus), deadly nightshade (Atropa belladonna), woody nightshade (Solanum dulcamara) and thorn-apple (Datura stramonium) Coloured engraving by J. Johnstone, 1855. ([1855])",
+  "page": "https://wellcomecollection.org/works/jb5k3z2s/images?id=gd7zqmzt",
+  "license": "Public domain",
+  "artist": "Johnstone, John",
+  "credit": "Wellcome Collection"
+ },
+ "chair": {
+  "title": "Royal patent adjustable invalid chair, shown in horizontal and upright positions. Coloured etching, 1810. (Nov 1st 1810)",
+  "page": "https://wellcomecollection.org/works/m7v638f7/images?id=h8vtt7qf",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "train_arrive": {
+  "title": "Overland Express arriving at Helena, Mont (1897), film, 14-28 s",
+  "page": "https://www.loc.gov/item/00694263/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "tunnel": {
+  "title": "Going through the tunnel (1898), film, 18-30 s",
+  "page": "https://www.loc.gov/item/00694216/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "carriage": {
+  "title": "King Edward's funeral, 1910 [2] (1910), film, 72-84 s",
+  "page": "https://www.loc.gov/item/mp76000025/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "crowd": {
+  "title": "King Edward's funeral, 1910 [2] (1910), film, 15-27 s",
+  "page": "https://www.loc.gov/item/mp76000025/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "sea": {
+  "title": "Fishing smacks (1897), film, 14-28 s",
+  "page": "https://www.loc.gov/item/00694209/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "steamer": {
+  "title": "S.S. \"Coptic\" sailing away (1897), film, 13-33 s",
+  "page": "https://www.loc.gov/item/00694293/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ }
+}
