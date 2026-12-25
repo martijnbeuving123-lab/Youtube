@@ -267,6 +267,10 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **H17: 4 dead Short days of the last 6** (18, 21, 22, 23 Dec). Slater day: how-question 0, quote 2, tally 1 at 17–25 h (interim). Long videos are now growing while Shorts are not: over the last 24 h the listed long videos gained about 50 views, the Shorts of 21–24 Dec about 6.
 - E13 check (24 Dec): the owner rewrote the Ardlamont title to "Sherlock Holmes Was REAL… And This Murder Case Proved It". The famous name stayed, the case name went. E13 is still judgeable on 30 Dec (famous name), H15 (case name) is not.
 
+- **25 Dec look-back (vidiq_user_videos 5 cr + vidIQ by video 15–25 Dec 5 cr).** Long videos: B&H 60, Pritchard 36 @135 h (34 yesterday), Lefroy 35 @159 h (flat), **Ardlamont 28 @39 h (4 yesterday)**, Wainwright 21, Blandy 16 @87 h (flat), **Brodie 10 @15 h**, Slater 7 @63 h, Thurtell 7 @111 h, Palmer 4. The last analytics rows (engaged views): Blandy 885 s / 75 % (5), Pritchard 697 s / 57 % (13), Wainwright 540 s / 46 % (16), B&H 485 s / 41 % (40), Thurtell 394 s / 34 % (3), Lefroy 363 s / 31 % (24).
+- **H19 (25 Dec): a borrowed famous name gets a long video found faster.** Ardlamont (Sherlock Holmes, E13) has 28 views at 39 h; the three before it had 7 (Slater), 5 (Blandy) and 1 (Thurtell) at that age. Brodie (Jekyll and Hyde, E14) has 10 at 15 h against 4, 3, 2 for the three before it. n=2, small counts; the owner rewrote both titles (Holmes stayed, Jekyll went). Judge at 7 d on 30 and 31 Dec.
+- **R2 (25 Dec): the tally hook won the Ardlamont day, 36 against 2 and 2** (17–25 h, interim), from the 09:00 slot. H17: Slater's day ended dead (0/3/1 at 41–49 h), so 4 of the last 7 days.
+
 ## Disproven
 - **R1 (09:00 Short wins regardless of hook)** — disproven 17 Dec by E1: 09:00 won 1 of 3 days (Mahon 636 with a number hook); Maybrick 17:00 tally 92 and Burke & Hare 12:00 best-hook 378 beat their 09:00 Shorts (15, 45).
 - *(none yet)*
@@ -290,6 +294,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **E11 (2026-12-21) — ending-first cold open** (Blandy): judged with E5–E8.
 - **E13 (2026-12-23) — borrowed famous name** (Ardlamont): a household name (Sherlock Holmes) in title, thumbnail and first line, case name kept at the end of the title. Judge at 7 d (30 Dec) on views and AVD vs B&H 57 / 453 s and the week's median.
 - **E14 (2026-12-24) — story date = publication date** (Brodie): the cold open is the Christmas-morning burglary of 1786, published on 24 December, with the borrowed name (Jekyll and Hyde) held as in E13. Judge at 7 d (31 Dec) on views and AVD vs Ardlamont (E13) at the same age.
+- **E9 judged (25 Dec; Ardlamont still interim): the tally beats the how-question on all three days** — Blandy 5 against 0, Slater 1 against 0, Ardlamont 36 against 2. Two of the three days were dead, so only Ardlamont carries weight. R2 stays; the how-question's 381 on Burke & Hare looks like the exception.
+- **E5–E7, first reading at 5–7 d (25 Dec):** E5 eyewitness (Wainwright) 540 s / 46 % (16 engaged views), E6 artefact (Lefroy) 363 s / 31 % (24), E7 the killer's own words (Pritchard) 697 s / 57 % (13). The killer's own words hold best so far. Too few views to make a rule. E8 (3 engaged views) and E11 (5) cannot be judged yet.
+- **E15 (2026-12-25) — impossible-crime opening** (Lamson): the crime happens in full view and every object tests clean; no famous name, no date hook. Judge at 7 d (1 Jan) on views and AVD against E13 and E14. Shorts the same day: tally hook at 12:00, how-question 09:00, why-question 17:00 (does the tally still win from the middle slot? 28 Dec).
 - E5–E8 opening experiments judged together on 24–27 Dec (AVD / % viewed at 7 d).
 
 ### Log

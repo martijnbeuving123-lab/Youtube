@@ -1,13 +1,13 @@
 {
  "shanklin": {
-  "title": "The Old Village, Shanklin, I.W.; Shanklin Chine, I.W. (1903)",
+  "title": "The Old Village, Shanklin, and Shanklin Chine (c. 1903)",
   "page": "https://www.loc.gov/item/2025704712/",
   "license": "No known restrictions on publication.",
   "artist": "",
   "credit": "Library of Congress, Prints & Photographs Division"
  },
  "landslip": {
-  "title": "Stone Seat in the Landslip, NR. Shanklin, I.W.; Luccombe Chine, Shanklin, I.W. (1903)",
+  "title": "Stone Seat in the Landslip, and Luccombe Chine, Shanklin (c. 1903)",
   "page": "https://www.loc.gov/item/2025704713/",
   "license": "No known restrictions on publication.",
   "artist": "",
@@ -21,14 +21,14 @@
   "credit": "Library of Congress, Prints & Photographs Division"
  },
  "paris1": {
-  "title": "Paris. Boulevard des Italiens (1890)",
+  "title": "Paris. Boulevard des Italiens (c. 1890)",
   "page": "https://www.loc.gov/item/2025708737/",
   "license": "No known restrictions on publication.",
   "artist": "",
   "credit": "Library of Congress, Prints & Photographs Division"
  },
  "paris2": {
-  "title": "Paris. Le Boulevard de la Madeleine (1890)",
+  "title": "Paris. Le Boulevard de la Madeleine (c. 1890)",
   "page": "https://www.loc.gov/item/2025708711/",
   "license": "No known restrictions on publication.",
   "artist": "",
@@ -102,5 +102,96 @@
   "artist": "",
   "credit": "Library of Congress",
   "kind": "footage"
+ },
+ "stevenson": {
+  "title": "Sir Thomas Stevenson. Colour lithograph by A.G. Witherby [Wag], 1899.",
+  "page": "https://wellcomecollection.org/works/gptyrymp/images?id=szwgz4r2",
+  "license": "Public Domain Mark",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "cartoon": {
+  "title": "An apothecary tells a drug addict to fill in his own prescription. Colour photomechanical reproduction of a lithograph, c. 1900.",
+  "page": "https://wellcomecollection.org/works/e59c5t8t/images?id=rg4ybhkr",
+  "license": "Public Domain Mark",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "oldbailey_18c": {
+  "title": "Court sitting trying prisoners in the Justice Hall of Old Bailey. Engraving with etching.",
+  "page": "https://wellcomecollection.org/works/tqcf4sw5/images?id=sbgracfj",
+  "license": "Public Domain Mark",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "syringe": {
+  "title": "Hypodermic Syringe and injector, emergency case",
+  "page": "https://wellcomecollection.org/works/vanvt4ad/images?id=w29fyky3",
+  "license": "Attribution 4.0 International (CC BY 4.0)",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "westminster": {
+  "title": "The Westminster Hospital, and Westminster Abbey, London. Engraving.",
+  "page": "https://wellcomecollection.org/works/vk29w4d7/images?id=eqk99keh",
+  "license": "Public Domain Mark",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "pharm": {
+  "title": "An unattractive pharmacist in his shop. Coloured wood engraving, c. 1850.",
+  "page": "https://wellcomecollection.org/works/ecnp3zp7/images?id=gayseha3",
+  "license": "Public Domain Mark",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "rx": {
+  "title": "An apothecary making up a prescription using scales, his wife holds a recipe for him and two assistants are working with the bellows and pestle and mortar. Line engraving by F. Baretta after P. Mainoto.",
+  "page": "https://wellcomecollection.org/works/zv64z9aj/images?id=c9zgc9vw",
+  "license": "Public Domain Mark",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "rx2": {
+  "title": "A girl waiting for a pharmacist to make up a prescription. Photogravure, 1912, after J. Jendrassik, 1896.",
+  "page": "https://wellcomecollection.org/works/z2yxh7tx/images?id=r9t5fnj5",
+  "license": "Public Domain Mark",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "guys": {
+  "title": "Guy's Hospital, London. Oil painting.",
+  "page": "https://wellcomecollection.org/works/v3p5e55m/images?id=g2s6zwe4",
+  "license": "Attribution 4.0 International (CC BY 4.0)",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "microscope": {
+  "title": "Swift & Son's new patent microscope.",
+  "page": "https://wellcomecollection.org/works/shz53d52/images?id=y38jn2d2",
+  "license": "Public Domain Mark",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "wheelboy": {
+  "title": "A physically disabled boy sitting in a wheelchair in a garden. Photograph, ca. 1910/1925.",
+  "page": "https://wellcomecollection.org/works/gp3pgq5a/images?id=e53gj32x",
+  "license": "Public Domain Mark",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "aconite_col": {
+  "title": "Monkshood (Aconitum napellus): flowering stem and floral segments. Coloured etching.",
+  "page": "https://wellcomecollection.org/works/k3mywstz/images?id=wcvwrw8b",
+  "license": "Public Domain Mark",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "postcard": {
+  "title": "Reverse of an Isle of Wight postcard (c. 1903)",
+  "page": "https://www.loc.gov/item/2025704710/",
+  "license": "No known restrictions on publication.",
+  "artist": "",
+  "credit": "Library of Congress, Prints & Photographs Division"
  }
 }
