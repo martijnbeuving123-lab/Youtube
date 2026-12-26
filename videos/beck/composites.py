@@ -35,18 +35,19 @@ def strip(p, x0, y0, x1, y1):  # coordinates in the 660-wide preview of the page
     return p.crop((int(.12 * w + x0 / k), int(.10 * h + y0 / k), int(.12 * w + x1 / k), int(.10 * h + y1 / k)))
 R = {"1877": strip(P[0], 40, 32, 412, 112), "1894": strip(P[0], 40, 138, 414, 214), "1904": strip(P[0], 36, 344, 454, 434), "beck": strip(P[0], 58, 790, 414, 860), "tm77": strip(P[1], 32, 76, 392, 138), "tm04": strip(P[1], 24, 360, 392, 412)}
 for k, t in (("1877", "1877 · THE TRIAL OF JOHN SMITH"), ("1894", "1894 · THE NOTE TO FANNY NUTT"), ("1904", "JULY 1904 · THE LETTER TO BEULAH TURNER")):
-    S = base(); put(S, R[k], 960, 480, 1640, 640); lab(S, t, 960, 850, 84); S.save(O + f"hw_{k}.png")
+    S = base(); put(S, R[k], 960, 560, 1640, 640); lab(S, t, 960, 190, 84); S.save(O + f"hw_{k}.png")
 S = base()
 for y, k, t in ((210, "1877", "1877"), (540, "1894", "1894"), (870, "1904", "1904")): put(S, R[k], 1090, y, 1240, 285); lab(S, t, 260, y - 60, 120, (214, 60, 50))
 S.save(O + "hw_three.png")
 S = base()
 for y, k, t in ((210, "beck", "ADOLF BECK"), (540, "tm77", "JOHN SMITH, 1877"), (870, "tm04", "JOHN SMITH, 1904")): put(S, R[k], 1240, y, 1080, 285); lab(S, t, 340, y - 45, 84, (236, 226, 204) if k == "beck" else (214, 60, 50))
 S.save(O + "hw_beck.png")
-S = base(); put(S, Image.open(I + "ticket.jpg"), 960, 500, 1500, 800); lab(S, "\"ADMIT MR GEORGE R. SIMS\"", 960, 930, 76); S.save(O + "ticket.png")
+S = base(); put(S, Image.open(I + "ticket.jpg"), 960, 560, 1300, 720); lab(S, "\"ADMIT MR GEORGE R. SIMS\"", 960, 70, 76); S.save(O + "ticket.png")
 g = Image.open("/tmp/ia/big1/f_246.jpg").convert("RGB"); w, h = g.size
 S = base(); put(S, g.crop((int(.524 * w), int(.2 * h), int(.905 * w), int(.325 * h))), 960, 520, 1560, 900); S.save(O + "griffiths.png")
-def mv(a): n, m, d = a; MO.render(O + n + ".png", O + n + ".mp4", d, "flat", m, (0.5, 0.5), 0.0, seed=len(n))
+def mv(a): n, m, d = a; MO.render(O + n + ".png", O + "tmp_" + n + ".mp4", d, "flat", m, (0.5, 0.5), 0.0, seed=len(n)); os.replace(O + "tmp_" + n + ".mp4", O + n + ".mp4")
 if __name__ == "__main__":
     J = [(f[:-4], m, 11) for f, m in zip(sorted(x for x in os.listdir(O) if x.endswith(".png")), ["in", "out"] * 20)]
+    J = [j for j in J if not sys.argv[1:] or j[0] in sys.argv[1:]]
     with ProcessPoolExecutor(2) as e: list(e.map(mv, J))
     print(len(J))
