@@ -85,6 +85,16 @@ session can resume.
 8. Script and packaging as always, but the opening uses the modern moment (a call, a camera, a phone record). Put
    `modern` in the `case` notes of `channel/pipeline.md`, so the weekly review can compare modern with historical.
 
+## OWNER'S DECISION 2026-12-26: end screen and "Watch next" on every long video
+- `tools/render.py` adds a 20-second closing picture after the last word by itself (YouTube's end screen goes over it).
+  It is no part of the script: do not write narration for it. Check one frame of it in the QA. The film is 20 s longer.
+- **Watch next link:** in every long video's description, directly after the opening paragraph(s) and before CHAPTERS:
+  `▶ Watch next: <title of an earlier long video> https://www.youtube.com/watch?v=<id>`. Choose a long video that is
+  **public now** (check with yt-dlp), closest in theme, and among equals the one with the best retention. Not the same
+  one as in the previous 3 videos. Use it in the Facebook description too only if it fits.
+- The clickable end screen itself can only be set in YouTube Studio: a separate task in the owner's Claude desktop app
+  does that (`channel/endscreen-task.md`). Do not try it from the cloud and do not report it as done.
+
 ## 0. Check (5 min)
 - **vidIQ is used for the upload only** (owner's decision, 2026-11-27). Topic research, script,
   packaging and SEO use the repo skills (`yt-viral`, `yt-script`, `yt-package`, `yt-seo`); voice

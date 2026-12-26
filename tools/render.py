@@ -29,6 +29,7 @@ X = 0.7          # cross-dissolve length
 GAP = 0.45       # pause after every beat
 LEAD = 1.0       # silence before the first word
 TAIL = 4.0       # hold after the last word
+OUTRO = 20.0     # closing picture for YouTube's end screen, after the story (edit.json "outro": false = off)
 SR = 48000
 CAP_FONT = "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf"
 
@@ -138,6 +139,11 @@ def main():
         concat.append(seg)
         timeline.append({"id": b["id"], "start": round(t, 3), "speech": round(z - a, 3), "dur": round(dur, 3)})
         t += dur
+    outro = OUTRO if edit.get("outro", True) and not preview else 0.0
+    if outro:
+        p = f"{work}/silence_outro.wav"
+        sh(["ffmpeg", "-y", "-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", str(outro), p])
+        concat.append(p); t += outro
     # pauses belong to the visual of the beat before them
     for i in range(len(timeline) - 1):
         timeline[i]["vis"] = timeline[i + 1]["start"] - timeline[i]["start"]
@@ -189,7 +195,7 @@ def main():
 
     def clip(i):
         b, tl = beats[i], timeline[i]
-        dur = tl["vis"] + (X if i < len(beats) - 1 else 0)
+        dur = tl["vis"] + (X if i < len(beats) - 1 or outro else 0)
         vs = shots_of(b, dur)
         if len(vs) == 1:
             c = dict(b); c["visual"] = vs[0]
@@ -307,6 +313,15 @@ def main():
 
     with ThreadPoolExecutor(max_workers=3 if live else 2) as ex:
         clips = list(ex.map(clip, range(len(beats))))
+    if outro:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import cards as CA
+        card, oc = f"{work}/outro.png", f"{work}/clip_outro.mp4"
+        # modern cases: no photo here, police pictures are shown whole and never as decoration
+        CA.outro(card, f"{vdir}/{lastimg}" if lastimg and not modern else "")
+        sh(["ffmpeg", "-y", "-loop", "1", "-framerate", str(FPS), "-t", f"{outro:.3f}", "-i", card,
+            "-vf", "format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", oc])
+        clips.append(oc)
 
     # 3. cross-dissolve chain
     inputs, fc, last, off = [], [], "0:v", 0.0
