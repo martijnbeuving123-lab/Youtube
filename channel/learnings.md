@@ -276,7 +276,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **E9 judged finally (26 Dec, 48 h): Ardlamont tally 36, famous-name statement 3, how-question 4.** The tally won all three days (two of them dead). R2 stands.
 - Brodie Shorts (17–22 h, interim): famous-name 24, how-question 1. The Christmas tally Short never went out on its day, so the seasonal-hook test is void.
 - **E7 judged (26 Dec, 6.6 d): Pritchard 37 views, 429 s / 35 % (25 engaged)**, down from 697 s / 57 % at 13 engaged views. The early lead of the killer's-words opening was a small-sample effect: it now sits between Lefroy (357 s / 30 %, 28) and Wainwright (509 s / 44 %, 17). B&H holds 463 s / 39 % (42). **Lesson: below ~25 engaged views, AVD moves by a third in a day; do not rank openings on it.**
-- Lamson's how-question Short had 44 views within its first hour (09:00 today), the fastest start since Mahon.
+- **Record: Lamson's how-question Short cULPhv6iJLw had 1,037 views after 4.6 h** (44 in the first hour), more than any Short before it (636, Mahon). Its noon sibling, the tally pZ044ZXhh30, had 156 after 1.6 h. So 26 Dec is no dead day, and the "How do you prove … when …?" form now holds two of the four best Shorts (B&H 381). It also has three flops (0, 0, 1). **H21: the how-question works when it names a missing test or trace ("no test", "no mark"), not when it is about a person or a parade.** n=2 for, 3 against; judge Lamson at 48 h (28 Dec) and Beck's how-question on 29 Dec.
 
 ## Disproven
 - **R1 (09:00 Short wins regardless of hook)** — disproven 17 Dec by E1: 09:00 won 1 of 3 days (Mahon 636 with a number hook); Maybrick 17:00 tally 92 and Burke & Hare 12:00 best-hook 378 beat their 09:00 Shorts (15, 45).
@@ -750,11 +750,24 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P97 update (25 Dec): the Facebook long-video call returned an id at once this time.
 - Time 25 Dec (Amsterdam): 09:51 start → script and voice from ~09:59 → voice done ~10:07 → render 10:10–11:50 (87 documents, 280 shots) → long uploaded and scheduled 11:57 → Shorts and Reels 12:00.
 - vidIQ credits 25 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 5 = 20. Balance 1,427 → 1,407. Composio: no cost reported.
+- P114 (26 Dec): **the voice and the runbook changed while this run was going** (PR #8, merged 09:35Z: Qwen3-TTS from today). Found through `git pull` before a push; the half-done Kokoro render was thrown away (about 30 minutes). Lesson: read `git log` after every pull, and pull once more before the voiceover and before the render.
+- P115 (26 Dec): Qwen3-TTS needed 65 min for 18.2 min of speech (alone on the machine) and reads about 8 % faster than Kokoro: 3,540 words gave 19:20. Write about 3,600 words for 20 minutes. The Kokoro respellings (Mayssonyay, Avery, Myer) worked here too.
+- P116 (26 Dec): faster-whisper (base.en, on the wav data) transcribed all 68 beats in under two minutes and showed no dropped words. Run it before every render.
+- P117 (26 Dec): **side render**: `render.py` on a temporary folder with only the neighbouring beats gives a clip of exactly the same length; copy it over `assets/build/clip_NN.mp4` before the final join. Two faulty beats were repaired without a restart.
+- P118 (26 Dec): our own plates: keep the bottom left free (captions) and avoid red text, which the sepia grade turns nearly black. Vertical plates for the Shorts: nothing above y = 640 (hook band).
+- P119 (26 Dec): halftone pictures blown up need a light blur first (sigma 2.4 on a 2,400-px page), or the dots shimmer.
+- P120 (26 Dec): *Living London* was edited by George R. Sims, the journalist who fought for Beck: check who made a source, it can be part of the story. Leaf numbers used today are in `videos/beck/crops.py`.
+- P121 (26 Dec): loc.gov answered 503/520 for about 15 minutes; a retry loop in the background fetched four of five clips.
+- P64 again (26 Dec): draft_get shows an empty YouTube time; the read-back after publishing was right on all four.
+- Time 26 Dec (Amsterdam): 09:51 start → case, script and pictures ~10:10 → first render 10:13, stopped 10:45 for the new voice → voice 10:48–11:52 → render 12:00–13:30 → long uploaded and scheduled 13:35 → Shorts and Reels 13:39.
+- vidIQ credits 26 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 5 = 20. Balance 1,407 → 1,387. Composio: no cost reported.
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (26 Dec) Step 5: transcribe the voiceover before the render (P116). Step 3: about 3,600 words with the new voice (P115). Step 6: describe the side render (P117).
+- (26 Dec) The task prompt still names Kokoro and the poster thumbnail; the runbook has replaced both. Owner: align the prompt.
 - (25 Dec) `tools/setup.sh`: check the model file sizes and resume broken downloads (P108). `voiceover.py`: add a `--jobs 4` option (P112).
 - (25 Dec) Step 0: first look for refused drafts from yesterday whose slot is still ahead (P113).
 - (24 Dec) Owner: allow `vidiq_social_post_publish` for the scheduled task (P103); two of three Shorts were stopped today.
