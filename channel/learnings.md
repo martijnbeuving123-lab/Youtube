@@ -760,7 +760,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P121 (26 Dec): loc.gov answered 503/520 for about 15 minutes; a retry loop in the background fetched four of five clips.
 - P64 again (26 Dec): draft_get shows an empty YouTube time; the read-back after publishing was right on all four.
 - Time 26 Dec (Amsterdam): 09:51 start → case, script and pictures ~10:10 → first render 10:13, stopped 10:45 for the new voice → voice 10:48–11:52 → render 12:00–13:30 → long uploaded and scheduled 13:35 → Shorts and Reels 13:39.
-- vidIQ credits 26 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 5 = 20. Balance 1,407 → 1,387. Composio: no cost reported.
+- vidIQ credits 26 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 5 = 20. Balance 1,407 → 1,372: another session used 15 more at 10:20 UTC. Composio: no cost reported.
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
