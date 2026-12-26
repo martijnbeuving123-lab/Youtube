@@ -271,6 +271,13 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **H19 (25 Dec): a borrowed famous name gets a long video found faster.** Ardlamont (Sherlock Holmes, E13) has 28 views at 39 h; the three before it had 7 (Slater), 5 (Blandy) and 1 (Thurtell) at that age. Brodie (Jekyll and Hyde, E14) has 10 at 15 h against 4, 3, 2 for the three before it. n=2, small counts; the owner rewrote both titles (Holmes stayed, Jekyll went). Judge at 7 d on 30 and 31 Dec.
 - **R2 (25 Dec): the tally hook won the Ardlamont day, 36 against 2 and 2** (17–25 h, interim), from the 09:00 slot. H17: Slater's day ended dead (0/3/1 at 41–49 h), so 4 of the last 7 days.
 
+- **26 Dec look-back (vidiq_user_videos 5 cr + vidIQ by video 15–26 Dec 5 cr).** Long videos: **Brodie 137 @39 h (10 yesterday): the most-viewed long video the channel has made**, ahead of B&H's 60 after ten days; Ardlamont 38 @63 h (28), Pritchard 37 @159 h (E7 final), Lefroy 35, Wainwright 21, Blandy 17, Slater 10, Thurtell 7, Lamson 0 @15 h. No analytics row for Brodie yet (2-day lag), so its source and watch time are unknown.
+- **H19 stronger (26 Dec, n=2, both leading their age group):** at 39 h Brodie has 137 and Ardlamont had 28, against 7 (Slater), 5 (Blandy) and 1 (Thurtell). But the live Brodie title no longer names Jekyll and Hyde ("…And Lived a Double Life"), so the lever may be the *double-life story* and the split-face thumbnail rather than the famous name. **H20 (26 Dec): a two-faces story, shown as one split face, gets a long video picked.** n=1; today's Beck video tests it (two men, one face, split-face thumbnail of the two real photographs).
+- **E9 judged finally (26 Dec, 48 h): Ardlamont tally 36, famous-name statement 3, how-question 4.** The tally won all three days (two of them dead). R2 stands.
+- Brodie Shorts (17–22 h, interim): famous-name 24, how-question 1. The Christmas tally Short never went out on its day, so the seasonal-hook test is void.
+- **E7 judged (26 Dec, 6.6 d): Pritchard 37 views, 429 s / 35 % (25 engaged)**, down from 697 s / 57 % at 13 engaged views. The early lead of the killer's-words opening was a small-sample effect: it now sits between Lefroy (357 s / 30 %, 28) and Wainwright (509 s / 44 %, 17). B&H holds 463 s / 39 % (42). **Lesson: below ~25 engaged views, AVD moves by a third in a day; do not rank openings on it.**
+- Lamson's how-question Short had 44 views within its first hour (09:00 today), the fastest start since Mahon.
+
 ## Disproven
 - **R1 (09:00 Short wins regardless of hook)** — disproven 17 Dec by E1: 09:00 won 1 of 3 days (Mahon 636 with a number hook); Maybrick 17:00 tally 92 and Burke & Hare 12:00 best-hook 378 beat their 09:00 Shorts (15, 45).
 - *(none yet)*
@@ -297,6 +304,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **E9 judged (25 Dec; Ardlamont still interim): the tally beats the how-question on all three days** — Blandy 5 against 0, Slater 1 against 0, Ardlamont 36 against 2. Two of the three days were dead, so only Ardlamont carries weight. R2 stays; the how-question's 381 on Burke & Hare looks like the exception.
 - **E5–E7, first reading at 5–7 d (25 Dec):** E5 eyewitness (Wainwright) 540 s / 46 % (16 engaged views), E6 artefact (Lefroy) 363 s / 31 % (24), E7 the killer's own words (Pritchard) 697 s / 57 % (13). The killer's own words hold best so far. Too few views to make a rule. E8 (3 engaged views) and E11 (5) cannot be judged yet.
 - **E15 (2026-12-25) — impossible-crime opening** (Lamson): the crime happens in full view and every object tests clean; no famous name, no date hook. Judge at 7 d (1 Jan) on views and AVD against E13 and E14. Shorts the same day: tally hook at 12:00, how-question 09:00, why-question 17:00 (does the tally still win from the middle slot? 28 Dec).
+- **E16 (2026-12-26) — viewer-as-witness opening** (Beck): two police photographs side by side, "one of them is a thief", and sixteen people who chose wrong. Judge at 7 d (2 Jan) on views and AVD against E13–E15; also the test of H20 (split face). Shorts the same day: tally 09:00, how-question 12:00, irony statement 17:00 (48 h: 29 Dec).
 - E5–E8 opening experiments judged together on 24–27 Dec (AVD / % viewed at 7 d).
 
 ### Log

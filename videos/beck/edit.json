@@ -1,0 +1,2033 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "Two photographs",
+  "05": "I know you",
+  "11": "The Earl of nowhere",
+  "17": "Pick him out",
+  "24": "The question that was stopped",
+  "34": "Convict DW 523",
+  "44": "The man who edited London",
+  "49": "Again",
+  "55": "Please expect me",
+  "62": "What the folder said"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/beck04_eyes.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/comp/pair04.mp4",
+    "assets/img/beck04_eyes.jpg",
+    "assets/img/wyatt04_eyes.jpg",
+    "assets/comp/pair_side.mp4"
+   ],
+   "captions": {
+    "assets/img/beck04_eyes.jpg": "Adolf Beck · police photograph, July 1904",
+    "assets/img/wyatt04_eyes.jpg": "\"John Smith\" · police photograph, 1904",
+    "assets/comp/pair04.mp4": "two police photographs, 1904 · trial volume",
+    "assets/comp/pair_side.mp4": "two police photographs, 1904 · trial volume"
+   }
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/fenchurch_near.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ASKED TO PICK HIM OUT",
+      "lines": [
+       "1896 · eleven women",
+       "1904 · five women"
+      ],
+      "hi": "eleven",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/fenchurch_near.jpg",
+    "assets/img/drawing_ladies.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "16",
+      "sub": "sixteen women, one wrong man"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/fenchurch_near.jpg": "a London crowd · Living London, 1902",
+    "assets/img/drawing_ladies.jpg": "a hotel drawing room · Living London, 1902"
+   }
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/prison_corridor_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/prison_corridor_w.jpg",
+    "assets/img/cell_man.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HOME OFFICE · THE FILE",
+      "lines": [
+       "proof of innocence",
+       "received 1898",
+       "result · nil"
+      ],
+      "hi": "",
+      "circle": "nil",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/river_night_w.jpg"
+   ],
+   "captions": {
+    "assets/img/prison_corridor_w.jpg": "a corridor, Holloway Prison · Living London, 1902",
+    "assets/img/cell_man.jpg": "a remand cell, Holloway Prison · Living London, 1902",
+    "assets/img/river_night_w.jpg": "the Thames at night · Living London, 1902"
+   }
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/beck_hat_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/beck_hat_w.jpg",
+    "assets/img/wyatt_hat_side.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "Adolf Beck · 1895 to 1909"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/beck_hat_w.jpg": "Adolf Beck, signed portrait · trial volume",
+    "assets/img/wyatt_hat_side.jpg": "\"John Smith\" · police photograph, 1904"
+   }
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/midnight_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/midnight_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "VICTORIA STREET",
+      "lines": [
+       "16 December 1895",
+       "about 4.40 p.m."
+      ],
+      "hi": "4.40",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/hansom_night_w.jpg",
+    "assets/img/midnight_lamp.jpg"
+   ],
+   "captions": {
+    "assets/img/midnight_w.jpg": "London at night, drawing · Living London, 1902",
+    "assets/img/hansom_night_w.jpg": "a night cab · Living London, 1902",
+    "assets/img/midnight_lamp.jpg": "London at night, drawing · Living London, 1902"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/beck_top.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/beck_top.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "OTTILIE MEISSONIER",
+      "lines": [
+       "\"Sir, I know you.\"",
+       "\"I want my two watches",
+       "and my rings.\""
+      ],
+      "hi": "I know you",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1896"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/beck_top.jpg": "Adolf Beck, signed portrait · trial volume"
+   }
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/omnibus_near.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/omnibus_near.jpg",
+    "assets/footage/carriage.mp4",
+    "assets/img/strand_near.jpg",
+    "assets/img/policeman_w.jpg"
+   ],
+   "captions": {
+    "assets/img/omnibus_near.jpg": "a City omnibus · Living London, 1902",
+    "assets/img/strand_near.jpg": "the Strand · Living London, 1902",
+    "assets/img/policeman_w.jpg": "London constables · Living London, 1902",
+    "assets/footage/carriage.mp4": "a carriage, London, 1910 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/policeman_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/policeman_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ROCHESTER ROW · THE CHARGE",
+      "lines": [
+       "her complaint · accepted",
+       "his complaint · refused"
+      ],
+      "hi": "",
+      "circle": "refused",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/beck_face.jpg"
+   ],
+   "captions": {
+    "assets/img/policeman_w.jpg": "London constables · Living London, 1902",
+    "assets/img/beck_face.jpg": "Adolf Beck, signed portrait · trial volume"
+   }
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/beck_full.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/beck_full.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ADOLF BECK",
+      "lines": [
+       "born 1841 · Norway",
+       "singer · ship broker's clerk",
+       "South America, 1868 to 1884"
+      ],
+      "hi": "Norway",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/footage/sea.mp4",
+    "assets/img/beck_top.jpg"
+   ],
+   "captions": {
+    "assets/img/beck_full.jpg": "Adolf Beck, signed portrait · trial volume",
+    "assets/img/beck_top.jpg": "Adolf Beck, signed portrait · trial volume",
+    "assets/footage/sea.mp4": "at sea, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/bank_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/bank_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT HE OWED",
+      "lines": [
+       "one hotel · £600",
+       "pawned · an umbrella, a watch"
+      ],
+      "hi": "",
+      "circle": "£600",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/pawnshop2_w.jpg",
+    "assets/img/beck_hat_w.jpg"
+   ],
+   "captions": {
+    "assets/img/bank_w.jpg": "by the Mansion House · Living London, 1902",
+    "assets/img/pawnshop2_w.jpg": "a pawnbroker's warehouse · Living London, 1902",
+    "assets/img/beck_hat_w.jpg": "Adolf Beck, signed portrait · trial volume"
+   }
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/bond_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/bond_w.jpg",
+    "assets/img/gent_hat.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A MISTAKE IN THE STREET",
+      "lines": [
+       "\"Oh, pardon; are you",
+       "Lady Everton?\""
+      ],
+      "hi": "Lady Everton",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1896"
+     }
+    },
+    "assets/img/lobby_hat.jpg"
+   ],
+   "captions": {
+    "assets/img/bond_w.jpg": "Bond Street, four o'clock · Living London, 1902",
+    "assets/img/gent_hat.jpg": "a gentleman, drawing · Living London, 1902",
+    "assets/img/lobby_hat.jpg": "guests at the Hotel Victoria · Living London, 1902"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/smoking_grand_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/smoking_grand_w.jpg",
+    "assets/img/writing_near.jpg",
+    "assets/comp/hw_1894.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GRAND HOTEL · LONDON",
+      "lines": [
+       "\"Please expect me to-morrow,",
+       "Tuesday, between one and",
+       "two o'clock\""
+      ],
+      "hi": "Please expect me",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1896"
+     }
+    },
+    "assets/img/hansom_w.jpg"
+   ],
+   "captions": {
+    "assets/img/smoking_grand_w.jpg": "the smoking room of the Grand Hotel · Living London, 1902",
+    "assets/img/writing_near.jpg": "letter-writers in a hotel · Living London, 1902",
+    "assets/img/hansom_w.jpg": "a hansom cab · Living London, 1902",
+    "assets/comp/hw_1894.mp4": "from the exhibits, 1896 · trial volume"
+   }
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/lobby_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/lobby_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHO HE SAID HE WAS",
+      "lines": [
+       "Lord Wilton · Lord Willoughby",
+       "estates in Lincolnshire",
+       "a yacht for the Riviera"
+      ],
+      "hi": "a yacht",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/arrival_w.jpg",
+    "assets/img/couple_top.jpg"
+   ],
+   "captions": {
+    "assets/img/lobby_w.jpg": "guests at the Hotel Victoria · Living London, 1902",
+    "assets/img/arrival_w.jpg": "an arrival at a grand hotel · Living London, 1902",
+    "assets/img/couple_top.jpg": "a gentleman and two ladies · Living London, 1902"
+   }
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/writing_mail_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/writing_mail_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A LIST OF DRESSES",
+      "lines": [
+       "Redfern · a tailor-made dress",
+       "Cobb, Baker Street · a habit"
+      ],
+      "hi": "Redfern",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A CHEQUE FOR £40",
+      "lines": [
+       "Union Bank",
+       "no such branch"
+      ],
+      "hi": "",
+      "circle": "no such branch",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/bankhall_w.jpg"
+   ],
+   "captions": {
+    "assets/img/writing_mail_w.jpg": "letter-writers in a hotel · Living London, 1902",
+    "assets/img/bankhall_w.jpg": "in the Bank of England · Living London, 1902"
+   }
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/drawingroom_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/drawingroom_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AND ONE RING, FOR THE SIZE",
+      "lines": [
+       "to be returned that evening",
+       "by a messenger with one arm"
+      ],
+      "hi": "",
+      "circle": "one arm",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/smoking_club_w.jpg",
+    "assets/img/gent_hat.jpg"
+   ],
+   "captions": {
+    "assets/img/drawingroom_w.jpg": "a hotel drawing room · Living London, 1902",
+    "assets/img/smoking_club_w.jpg": "a club smoking room · Living London, 1902",
+    "assets/img/gent_hat.jpg": "a gentleman, drawing · Living London, 1902"
+   }
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/bond_cab.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/bond_cab.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FANNY NUTT · AGED 21",
+      "lines": [
+       "\"it was a most heartless",
+       "thing to do\""
+      ],
+      "hi": "heartless",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1896"
+     }
+    },
+    "assets/img/drawing_ladies.jpg",
+    "assets/img/pawn_man.jpg"
+   ],
+   "captions": {
+    "assets/img/bond_cab.jpg": "Bond Street, four o'clock · Living London, 1902",
+    "assets/img/drawing_ladies.jpg": "a hotel drawing room · Living London, 1902",
+    "assets/img/pawn_man.jpg": "a pawnbroker's shop · Living London, 1902"
+   }
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/papers_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/papers_w.jpg",
+    "assets/img/kingscross_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ADOLF BECK · IN THE ROW",
+      "lines": [
+       "\"I am perfectly satisfied.\""
+      ],
+      "hi": "satisfied",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    },
+    "assets/img/witnesses_w.jpg"
+   ],
+   "captions": {
+    "assets/img/papers_w.jpg": "newspapers going out · Living London, 1902",
+    "assets/img/kingscross_w.jpg": "outside King's Cross · Living London, 1902",
+    "assets/img/witnesses_w.jpg": "witnesses waiting, Old Bailey · Living London, 1902"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/beck04_side.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE WOMEN SAID",
+      "lines": [
+       "\"I believe he is the man.\"",
+       "\"I feel almost sure ...\"",
+       "\"I can swear to him.\""
+      ],
+      "hi": "almost sure",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    },
+    "assets/img/beck04_side.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FANNY NUTT",
+      "lines": [
+       "\"I should know him",
+       "among a thousand\""
+      ],
+      "hi": "",
+      "circle": "a thousand",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1896"
+     }
+    },
+    "assets/img/cross_gallery.jpg"
+   ],
+   "captions": {
+    "assets/img/beck04_side.jpg": "Adolf Beck · police photograph, July 1904",
+    "assets/img/cross_gallery.jpg": "a London court, drawing · Living London, 1902"
+   }
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/fenchurch_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what they were asked"
+     }
+    },
+    "assets/img/fenchurch_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BETWEEN CRIME AND PARADE",
+      "lines": [
+       "a year · for most of them",
+       "the arrest · in the newspapers"
+      ],
+      "hi": "a year",
+      "circle": "",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/img/beck04.jpg",
+    "assets/img/subeditors_w.jpg"
+   ],
+   "captions": {
+    "assets/img/fenchurch_w.jpg": "a London crowd · Living London, 1902",
+    "assets/img/beck04.jpg": "Adolf Beck · police photograph, July 1904",
+    "assets/img/subeditors_w.jpg": "the Daily Mail newsroom · Living London, 1902"
+   }
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/van_near.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHO DID NOT PICK HIM",
+      "lines": [
+       "Beck said · twelve",
+       "the police said · five or six"
+      ],
+      "hi": "",
+      "circle": "five or six",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/van_near.jpg",
+    "assets/img/tape_man.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MRS CAWSTON",
+      "lines": [
+       "\"positively\"",
+       "not the man"
+      ],
+      "hi": "not the man",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/van_near.jpg": "the prison van, Old Bailey · Living London, 1902",
+    "assets/img/tape_man.jpg": "a newspaper telegraph room · Living London, 1902"
+   }
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/yard_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/yard_w.jpg",
+    "assets/img/sorting_near.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A LETTER FROM A STRANGER",
+      "lines": [
+       "1877 · John Smith",
+       "the same lord",
+       "the same rings"
+      ],
+      "hi": "",
+      "circle": "John Smith",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/smith77.jpg"
+   ],
+   "captions": {
+    "assets/img/yard_w.jpg": "New Scotland Yard, drawing · Living London, 1902",
+    "assets/img/sorting_near.jpg": "sorting the post · Living London, 1902",
+    "assets/img/smith77.jpg": "\"John Smith\" · police photograph, 1877"
+   }
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/smith77_face.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/smith77_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE RETIRED CONSTABLE",
+      "lines": [
+       "\"There is no doubt whatever.\"",
+       "\"I know quite well what is",
+       "at stake on my answer.\""
+      ],
+      "hi": "no doubt",
+      "circle": "",
+      "foot": "our typed transcription · police court evidence, 1896"
+     }
+    },
+    "assets/img/beck_face.jpg",
+    "assets/img/blackmuseum_w.jpg"
+   ],
+   "captions": {
+    "assets/img/smith77_face.jpg": "\"John Smith\" · police photograph, 1877",
+    "assets/img/beck_face.jpg": "Adolf Beck, signed portrait · trial volume",
+    "assets/img/blackmuseum_w.jpg": "inside Scotland Yard · Living London, 1902"
+   }
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/smith77_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/smith77_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SPRING 1877",
+      "lines": [
+       "John Smith · London, in prison",
+       "Adolf Beck · Lima, Peru"
+      ],
+      "hi": "",
+      "circle": "Lima, Peru",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/footage/steamer.mp4",
+    "assets/img/beck_top.jpg"
+   ],
+   "captions": {
+    "assets/img/smith77_w.jpg": "\"John Smith\" · police photograph, 1877",
+    "assets/img/beck_top.jpg": "Adolf Beck, signed portrait · trial volume",
+    "assets/footage/steamer.mp4": "a steamship, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/bailey_out_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/bailey_out_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE JUDGE · FORREST FULTON",
+      "lines": [
+       "1877 · prosecuted John Smith",
+       "1896 · tried Adolf Beck"
+      ],
+      "hi": "prosecuted",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/judge_w.jpg",
+    "assets/img/bailey_trial_w.jpg"
+   ],
+   "captions": {
+    "assets/img/bailey_out_w.jpg": "outside the Old Bailey · Living London, 1902",
+    "assets/img/judge_w.jpg": "on the bench, drawing · Living London, 1902",
+    "assets/img/bailey_trial_w.jpg": "a trial at the Old Bailey · Living London, 1902"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/cross_witness.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/cross_witness.jpg",
+    "assets/img/cross_gallery.jpg",
+    "assets/img/trial_dock.jpg",
+    "assets/img/witnesses_w.jpg"
+   ],
+   "captions": {
+    "assets/img/cross_witness.jpg": "a London court, drawing · Living London, 1902",
+    "assets/img/cross_gallery.jpg": "a London court, drawing · Living London, 1902",
+    "assets/img/trial_dock.jpg": "a trial at the Old Bailey · Living London, 1902",
+    "assets/img/witnesses_w.jpg": "witnesses waiting, Old Bailey · Living London, 1902"
+   }
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/trial_bench.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/trial_bench.jpg",
+    "assets/comp/hw_1894.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THOMAS GURRIN · HANDWRITING",
+      "lines": [
+       "the notes and the cheques",
+       "Adolf Beck, in disguise"
+      ],
+      "hi": "in disguise",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/coroner_w.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_bench.jpg": "a trial at the Old Bailey · Living London, 1902",
+    "assets/img/coroner_w.jpg": "signing papers · Living London, 1902",
+    "assets/comp/hw_1894.mp4": "from the exhibits, 1896 · trial volume"
+   }
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/trial_dock.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/comp/hw_1877.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALSO IN THE COURTROOM",
+      "lines": [
+       "the papers of 1877",
+       "John Smith's own notes"
+      ],
+      "hi": "",
+      "circle": "1877",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/trial_dock.jpg",
+    "assets/comp/hw_1894.mp4"
+   ],
+   "captions": {
+    "assets/img/trial_dock.jpg": "a trial at the Old Bailey · Living London, 1902",
+    "assets/comp/hw_1877.mp4": "from the exhibits, 1877 · trial volume",
+    "assets/comp/hw_1894.mp4": "from the exhibits, 1896 · trial volume"
+   }
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/beck_top.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "one hand, one man"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IF ONE MAN WROTE BOTH",
+      "lines": [
+       "1877 · he was in London",
+       "1877 · Beck was in Peru",
+       "he was not Beck"
+      ],
+      "hi": "",
+      "circle": "not Beck",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/img/beck_top.jpg",
+    "assets/img/trial_bench.jpg"
+   ],
+   "captions": {
+    "assets/img/beck_top.jpg": "Adolf Beck, signed portrait · trial volume",
+    "assets/img/trial_bench.jpg": "a trial at the Old Bailey · Living London, 1902"
+   }
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/court_cross_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/court_cross_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HORACE AVORY · OBJECTION",
+      "lines": [
+       "no old conviction",
+       "before the verdict"
+      ],
+      "hi": "before the verdict",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/cross_witness.jpg"
+   ],
+   "captions": {
+    "assets/img/court_cross_w.jpg": "a London court, drawing · Living London, 1902",
+    "assets/img/cross_witness.jpg": "a London court, drawing · Living London, 1902"
+   }
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/judge_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/judge_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE RULING",
+      "lines": [
+       "\"another and distinct issue ...",
+       "calculated to mislead",
+       "the jury\""
+      ],
+      "hi": "mislead",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1896"
+     }
+    },
+    "assets/img/corridor_men.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "STOPPED",
+      "sub": ""
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/judge_w.jpg": "on the bench, drawing · Living London, 1902",
+    "assets/img/corridor_men.jpg": "a corridor, Holloway Prison · Living London, 1902"
+   }
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/bailey_trial_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/bailey_trial_w.jpg",
+    "assets/img/beck04_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BECK TO THE JURY",
+      "lines": [
+       "\"I have had nothing to do",
+       "with them. I am absolutely",
+       "innocent.\""
+      ],
+      "hi": "",
+      "circle": "innocent",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/bailey_trial_w.jpg": "a trial at the Old Bailey · Living London, 1902",
+    "assets/img/beck04_face.jpg": "Adolf Beck · police photograph, July 1904"
+   }
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/van_near.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "5 MARCH 1896 · GUILTY",
+      "lines": [
+       "\"absolutely overwhelming\"",
+       "seven years"
+      ],
+      "hi": "",
+      "circle": "seven years",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    },
+    "assets/img/van_near.jpg",
+    "assets/img/papers_near.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MR GILL, TO THE PRESS",
+      "lines": [
+       "\"a grave miscarriage",
+       "of justice\""
+      ],
+      "hi": "miscarriage",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/van_near.jpg": "the prison van, Old Bailey · Living London, 1902",
+    "assets/img/papers_near.jpg": "newspapers going out · Living London, 1902"
+   }
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/tcr_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/tcr_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ROSEBERY AVENUE · 1896",
+      "lines": [
+       "Dr Marsh · jewellery"
+      ],
+      "hi": "",
+      "circle": "Dr Marsh",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/wyatt_hat.jpg",
+    "assets/img/exchange_near.jpg"
+   ],
+   "captions": {
+    "assets/img/tcr_w.jpg": "Tottenham Court Road corner · Living London, 1902",
+    "assets/img/wyatt_hat.jpg": "\"John Smith\" · police photograph, 1904",
+    "assets/img/exchange_near.jpg": "outside the Royal Exchange · Living London, 1902"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/exercise_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/exercise_w.jpg",
+    "assets/img/smith81.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CONVICT NUMBERS",
+      "lines": [
+       "John Smith · D 523",
+       "Adolf Beck · DW 523"
+      ],
+      "hi": "",
+      "circle": "DW 523",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/exercise_near.jpg",
+    "assets/img/smith81_face.jpg"
+   ],
+   "captions": {
+    "assets/img/exercise_w.jpg": "a prison exercise yard · Living London, 1902",
+    "assets/img/smith81.jpg": "\"John Smith\", convict D 523 · 1881",
+    "assets/img/exercise_near.jpg": "a prison exercise yard · Living London, 1902",
+    "assets/img/smith81_face.jpg": "\"John Smith\", convict D 523 · 1881"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/cell_man.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/cell_man.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TEN PETITIONS · 1896 TO 1898",
+      "lines": [
+       "the governor's note ·",
+       "convicted as Smith, 1877"
+      ],
+      "hi": "Smith",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/coroner_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HOME OFFICE · THE FIRST ONE",
+      "lines": [
+       "\"nil\""
+      ],
+      "hi": "",
+      "circle": "nil",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cell_man.jpg": "a remand cell, Holloway Prison · Living London, 1902",
+    "assets/img/coroner_w.jpg": "signing papers · Living London, 1902"
+   }
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/yard_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/yard_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SINCE BECK WAS LOCKED UP",
+      "lines": [
+       "this class of crime",
+       "\"had entirely ceased\""
+      ],
+      "hi": "entirely ceased",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    },
+    "assets/img/wyatt_hat_face.jpg"
+   ],
+   "captions": {
+    "assets/img/yard_w.jpg": "New Scotland Yard, drawing · Living London, 1902",
+    "assets/img/wyatt_hat_face.jpg": "\"John Smith\" · police photograph, 1904"
+   }
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/tubes_near.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/tubes_near.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN SMITH · PRISON RECORD",
+      "lines": [
+       "hair · brown",
+       "eyes: brown"
+      ],
+      "hi": "",
+      "circle": "eyes: brown",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ADOLF BECK · JANUARY 1896",
+      "lines": [
+       "hair · grey",
+       "eyes: blue"
+      ],
+      "hi": "",
+      "circle": "eyes: blue",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/comp/pair_eyes.mp4"
+   ],
+   "captions": {
+    "assets/img/tubes_near.jpg": "the General Post Office · Living London, 1902"
+   }
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/beck04_eyes.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/comp/trio.mp4",
+    "assets/img/beck04_eyes.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE FILE WAS REFUSED",
+      "lines": [
+       "What was confidential in it?",
+       "\"I do not know.\""
+      ],
+      "hi": "",
+      "circle": "do not know",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    },
+    "assets/img/cable_w.jpg"
+   ],
+   "captions": {
+    "assets/img/beck04_eyes.jpg": "Adolf Beck · police photograph, July 1904",
+    "assets/img/cable_w.jpg": "the cable room, G.P.O. · Living London, 1902"
+   }
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/smith81_face.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/smith81_face.jpg",
+    "assets/img/prison_corridor_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PORTLAND · 19 MAY 1898",
+      "lines": [
+       "\"Beck has not been",
+       "circumcised\""
+      ],
+      "hi": "has not",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/smith81_face.jpg": "\"John Smith\", convict D 523 · 1881",
+    "assets/img/prison_corridor_w.jpg": "a corridor, Holloway Prison · Living London, 1902"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/hydepark_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "TWO MEN",
+      "sub": ""
+     }
+    },
+    "assets/comp/pair_names.mp4",
+    "assets/img/hydepark_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE HOME OFFICE NOW KNEW",
+      "lines": [
+       "Smith was not Beck"
+      ],
+      "hi": "",
+      "circle": "not Beck",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/hydepark_w.jpg": "Hyde Park Corner · Living London, 1902"
+   }
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/judge_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/judge_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE JUDGE REPLIES · 1898",
+      "lines": [
+       "on Peru · \"I should be",
+       "inclined to regard it with",
+       "great suspicion\""
+      ],
+      "hi": "suspicion",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    },
+    "assets/img/trial_bench.jpg"
+   ],
+   "captions": {
+    "assets/img/judge_w.jpg": "on the bench, drawing · Living London, 1902",
+    "assets/img/trial_bench.jpg": "a trial at the Old Bailey · Living London, 1902"
+   }
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/sorting_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "read it slowly"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE REASONING",
+      "lines": [
+       "guilty, because he was Smith",
+       "not Smith, and still guilty"
+      ],
+      "hi": "still guilty",
+      "circle": "",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/comp/hw_beck.mp4",
+    "assets/img/sorting_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DID ANYONE COMPARE THEM?",
+      "lines": [
+       "\"No, my lord.\""
+      ],
+      "hi": "",
+      "circle": "No",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/sorting_w.jpg": "sorting the post · Living London, 1902"
+   }
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/corridor_men.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/corridor_men.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT THEY CHANGED",
+      "lines": [
+       "his number"
+      ],
+      "hi": "",
+      "circle": "number",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/exercise_near.jpg",
+    "assets/img/cell_sack_w.jpg"
+   ],
+   "captions": {
+    "assets/img/corridor_men.jpg": "a corridor, Holloway Prison · Living London, 1902",
+    "assets/img/exercise_near.jpg": "a prison exercise yard · Living London, 1902",
+    "assets/img/cell_sack_w.jpg": "a prison cell, Holloway · Living London, 1902"
+   }
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/river_night_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/river_night_w.jpg",
+    "assets/img/beck04.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE OLD CONSTABLE, AGAIN",
+      "lines": [
+       "clean-shaven · a stranger",
+       "with a beard · John Smith"
+      ],
+      "hi": "John Smith",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/hansom_night_w.jpg"
+   ],
+   "captions": {
+    "assets/img/river_night_w.jpg": "the Thames at night · Living London, 1902",
+    "assets/img/beck04.jpg": "Adolf Beck · police photograph, July 1904",
+    "assets/img/hansom_night_w.jpg": "a night cab · Living London, 1902"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/strand_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/strand_w.jpg",
+    "assets/comp/ticket.mp4",
+    "assets/img/oxford_w.jpg",
+    "assets/img/subeditors_near.jpg",
+    "assets/img/bailey_out_w.jpg"
+   ],
+   "captions": {
+    "assets/img/strand_w.jpg": "the Strand · Living London, 1902",
+    "assets/img/oxford_w.jpg": "Oxford Street · Living London, 1902",
+    "assets/img/subeditors_near.jpg": "the Daily Mail newsroom · Living London, 1902",
+    "assets/img/bailey_out_w.jpg": "outside the Old Bailey · Living London, 1902",
+    "assets/comp/ticket.mp4": "his pass to the Old Bailey · Living London, 1902"
+   }
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/prison_corridor_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/prison_corridor_w.jpg",
+    "assets/comp/griffiths.mp4",
+    "assets/img/beck_face.jpg"
+   ],
+   "captions": {
+    "assets/img/prison_corridor_w.jpg": "a corridor, Holloway Prison · Living London, 1902",
+    "assets/img/beck_face.jpg": "Adolf Beck, signed portrait · trial volume",
+    "assets/comp/griffiths.mp4": "Major Arthur Griffiths · Living London, 1902"
+   }
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/press_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/press_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MAY 1903",
+      "lines": [
+       "\"Where is John Smith?\""
+      ],
+      "hi": "John Smith",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    },
+    "assets/img/oxford_w.jpg",
+    "assets/img/lobby_hat.jpg"
+   ],
+   "captions": {
+    "assets/img/press_w.jpg": "printing a newspaper · Living London, 1902",
+    "assets/img/oxford_w.jpg": "Oxford Street · Living London, 1902",
+    "assets/img/lobby_hat.jpg": "guests at the Hotel Victoria · Living London, 1902"
+   }
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/sorting_near.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/sorting_near.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AN UNSIGNED LETTER · 1904",
+      "lines": [
+       "\"the same thing will be",
+       "coming up against you",
+       "again\""
+      ],
+      "hi": "again",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    },
+    "assets/img/coffee_w.jpg"
+   ],
+   "captions": {
+    "assets/img/sorting_near.jpg": "sorting the post · Living London, 1902",
+    "assets/img/coffee_w.jpg": "a coffee stall by night · Living London, 1902"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/tcr_near.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/tcr_near.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PAULINE SCOTT · MARCH 1904",
+      "lines": [
+       "a watch · a ring · £1"
+      ],
+      "hi": "a ring",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/policeman_w.jpg",
+    "assets/img/cafe_w.jpg"
+   ],
+   "captions": {
+    "assets/img/tcr_near.jpg": "Tottenham Court Road corner · Living London, 1902",
+    "assets/img/policeman_w.jpg": "London constables · Living London, 1902",
+    "assets/img/cafe_w.jpg": "a London café, drawing · Living London, 1902"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/cafe_man.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/cafe_man.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DE MARIA'S RESTAURANT",
+      "lines": [
+       "an hour and a half",
+       "she did not recognise him"
+      ],
+      "hi": "",
+      "circle": "did not",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/tcr_w.jpg",
+    "assets/img/beck04_side.jpg"
+   ],
+   "captions": {
+    "assets/img/cafe_man.jpg": "a London café, drawing · Living London, 1902",
+    "assets/img/tcr_w.jpg": "Tottenham Court Road corner · Living London, 1902",
+    "assets/img/beck04_side.jpg": "Adolf Beck · police photograph, July 1904"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/beck04.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/beck04.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "15 APRIL 1904",
+      "lines": [
+       "four more women",
+       "\"out of a thousand\""
+      ],
+      "hi": "four more",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/footage/crowd.mp4",
+    "assets/img/cheapside_near.jpg"
+   ],
+   "captions": {
+    "assets/img/beck04.jpg": "Adolf Beck · police photograph, July 1904",
+    "assets/img/cheapside_near.jpg": "Cheapside · Living London, 1902",
+    "assets/footage/crowd.mp4": "London, 1910 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/policecourt_bench.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/policecourt_bench.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BECK · THE POLICE COURT",
+      "lines": [
+       "\"Before God, my Maker,",
+       "I am absolutely innocent\""
+      ],
+      "hi": "innocent",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1904"
+     }
+    },
+    "assets/img/tape_w.jpg",
+    "assets/img/bailey_van_w.jpg"
+   ],
+   "captions": {
+    "assets/img/policecourt_bench.jpg": "a police court, drawing · Living London, 1902",
+    "assets/img/tape_w.jpg": "a newspaper telegraph room · Living London, 1902",
+    "assets/img/bailey_van_w.jpg": "the prison van, Old Bailey · Living London, 1902"
+   }
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/trial_dock.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/trial_dock.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "27 JUNE 1904 · GUILTY",
+      "lines": [
+       "the judge has doubts",
+       "sentence · postponed"
+      ],
+      "hi": "",
+      "circle": "postponed",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/judge_w.jpg",
+    "assets/img/bailey_out_w.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_dock.jpg": "a trial at the Old Bailey · Living London, 1902",
+    "assets/img/judge_w.jpg": "on the bench, drawing · Living London, 1902",
+    "assets/img/bailey_out_w.jpg": "outside the Old Bailey · Living London, 1902"
+   }
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/cell_sack_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/cell_sack_w.jpg",
+    "assets/img/beck04_eyes.jpg",
+    "assets/img/wyatt_hat.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "TEN DAYS",
+      "sub": ""
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cell_sack_w.jpg": "a prison cell, Holloway · Living London, 1902",
+    "assets/img/beck04_eyes.jpg": "Adolf Beck · police photograph, July 1904",
+    "assets/img/wyatt_hat.jpg": "\"John Smith\" · police photograph, 1904"
+   }
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/kxcorner_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/kxcorner_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "7 JULY 1904",
+      "lines": [
+       "Violet and Beulah Turner",
+       "one ring from each"
+      ],
+      "hi": "one ring",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/wyatt04_side.jpg",
+    "assets/img/lounge_w.jpg"
+   ],
+   "captions": {
+    "assets/img/kxcorner_w.jpg": "King's Cross corner · Living London, 1902",
+    "assets/img/wyatt04_side.jpg": "\"John Smith\" · police photograph, 1904",
+    "assets/img/lounge_w.jpg": "a hotel lounge · Living London, 1902"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/fenchurch_near.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AT THE DOOR",
+      "lines": [
+       "\"will you give the servant",
+       "a half-crown?\""
+      ],
+      "hi": "",
+      "circle": "half-crown",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    },
+    "assets/img/fenchurch_near.jpg",
+    "assets/img/hansom_near.jpg",
+    "assets/img/pawn_w.jpg",
+    "assets/img/pawn_man.jpg"
+   ],
+   "captions": {
+    "assets/img/fenchurch_near.jpg": "a London crowd · Living London, 1902",
+    "assets/img/hansom_near.jpg": "a hansom cab · Living London, 1902",
+    "assets/img/pawn_w.jpg": "a pawnbroker's shop · Living London, 1902",
+    "assets/img/pawn_man.jpg": "a pawnbroker's shop · Living London, 1902"
+   }
+  },
+  {
+   "id": "57",
+   "visual": "assets/img/tcr_near.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/tcr_near.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "INSPECTOR JOHN KANE",
+      "lines": [
+       "both trials · he was there",
+       "7 July · he went to look"
+      ],
+      "hi": "he went to look",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/wyatt04.jpg",
+    "assets/img/wyatt04_eyes.jpg"
+   ],
+   "captions": {
+    "assets/img/tcr_near.jpg": "Tottenham Court Road corner · Living London, 1902",
+    "assets/img/wyatt04.jpg": "\"John Smith\" · police photograph, 1904",
+    "assets/img/wyatt04_eyes.jpg": "\"John Smith\" · police photograph, 1904"
+   }
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/midnight_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/comp/hw_1877.mp4",
+    "assets/comp/hw_1894.mp4",
+    "assets/comp/hw_1904.mp4",
+    "assets/comp/hw_three.mp4"
+   ],
+   "captions": {
+    "assets/comp/hw_1877.mp4": "from the exhibits, 1877 · trial volume",
+    "assets/comp/hw_1894.mp4": "from the exhibits, 1896 · trial volume",
+    "assets/comp/hw_1904.mp4": "from the exhibits, 1904 · trial volume"
+   }
+  },
+  {
+   "id": "59",
+   "visual": "assets/img/beck04_face.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THOMAS GURRIN · 1904",
+      "lines": [
+       "\"beyond any doubt\"",
+       "the same handwriting"
+      ],
+      "hi": "",
+      "circle": "beyond any doubt",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    },
+    "assets/img/beck04_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MRS CAWSTON",
+      "lines": [
+       "1896 · not Beck",
+       "1904 · this man"
+      ],
+      "hi": "this man",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/footage/train_arrive.mp4",
+    "assets/img/exchange_w.jpg"
+   ],
+   "captions": {
+    "assets/img/beck04_face.jpg": "Adolf Beck · police photograph, July 1904",
+    "assets/img/exchange_w.jpg": "outside the Royal Exchange · Living London, 1902",
+    "assets/footage/train_arrive.mp4": "a station, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "60",
+   "visual": "assets/img/wyatt04.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/wyatt04.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN SMITH WAS ALSO",
+      "lines": [
+       "Captain Weiss · Dr Marsh",
+       "Dr Wyatt · Dr Meyer"
+      ],
+      "hi": "Dr Meyer",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/footage/sea.mp4",
+    "assets/img/wyatt04_face.jpg"
+   ],
+   "captions": {
+    "assets/img/wyatt04.jpg": "\"John Smith\" · police photograph, 1904",
+    "assets/img/wyatt04_face.jpg": "\"John Smith\" · police photograph, 1904",
+    "assets/footage/sea.mp4": "at sea, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "61",
+   "visual": "assets/img/trial_dock.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/trial_dock.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "15 SEPTEMBER 1904",
+      "lines": [
+       "\"I am exceedingly sorry.\""
+      ],
+      "hi": "sorry",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE JUDGE",
+      "lines": [
+       "\"allowing an innocent man",
+       "to suffer in your stead\""
+      ],
+      "hi": "",
+      "circle": "innocent man",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    },
+    "assets/img/van_near.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_dock.jpg": "a trial at the Old Bailey · Living London, 1902",
+    "assets/img/van_near.jpg": "the prison van, Old Bailey · Living London, 1902"
+   }
+  },
+  {
+   "id": "62",
+   "visual": "assets/img/press_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/press_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE OFFER",
+      "lines": [
+       "£2,000 · refused",
+       "£5,000 · and an inquiry"
+      ],
+      "hi": "",
+      "circle": "£5,000",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/subeditors_w.jpg",
+    "assets/img/lounge_w.jpg"
+   ],
+   "captions": {
+    "assets/img/press_w.jpg": "printing a newspaper · Living London, 1902",
+    "assets/img/subeditors_w.jpg": "the Daily Mail newsroom · Living London, 1902",
+    "assets/img/lounge_w.jpg": "a hotel lounge · Living London, 1902"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "63",
+   "visual": "assets/img/midnight_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "who was wrong?"
+     }
+    },
+    "assets/comp/pair_hat.mp4",
+    "assets/comp/pair_ears.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE INQUIRY ON EYEWITNESSES",
+      "lines": [
+       "\"perhaps of all classes of",
+       "evidence the least to be",
+       "relied upon\""
+      ],
+      "hi": "the least",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "64",
+   "visual": "assets/img/beck_top.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/beck_top.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CASE AGAINST BECK",
+      "lines": [
+       "white spats · pawn tickets",
+       "debts · and he ran"
+      ],
+      "hi": "he ran",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/pawnshop2_w.jpg",
+    "assets/img/beck_hat_w.jpg"
+   ],
+   "captions": {
+    "assets/img/beck_top.jpg": "Adolf Beck, signed portrait · trial volume",
+    "assets/img/pawnshop2_w.jpg": "a pawnbroker's warehouse · Living London, 1902",
+    "assets/img/beck_hat_w.jpg": "Adolf Beck, signed portrait · trial volume"
+   }
+  },
+  {
+   "id": "65",
+   "visual": "assets/img/tubes_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "THE PAPER",
+      "sub": ""
+     }
+    },
+    "assets/comp/pair_eyes.mp4",
+    "assets/comp/hw_three.mp4",
+    "assets/img/tubes_w.jpg"
+   ],
+   "captions": {
+    "assets/img/tubes_w.jpg": "the General Post Office · Living London, 1902"
+   }
+  },
+  {
+   "id": "66",
+   "visual": "assets/img/bailey_out_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/bailey_out_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CRIMINAL APPEAL ACT 1907",
+      "lines": [
+       "a court to hear appeals",
+       "opened 1908"
+      ],
+      "hi": "",
+      "circle": "1908",
+      "foot": "our card"
+     }
+    },
+    "assets/img/court_cross_w.jpg",
+    "assets/img/bailey_trial_w.jpg"
+   ],
+   "captions": {
+    "assets/img/bailey_out_w.jpg": "outside the Old Bailey · Living London, 1902",
+    "assets/img/court_cross_w.jpg": "a London court, drawing · Living London, 1902",
+    "assets/img/bailey_trial_w.jpg": "a trial at the Old Bailey · Living London, 1902"
+   }
+  },
+  {
+   "id": "67",
+   "visual": "assets/img/hospital_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/hospital_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ADOLF BECK",
+      "lines": [
+       "Middlesex Hospital",
+       "7 December 1909"
+      ],
+      "hi": "7 December",
+      "circle": "",
+      "foot": "our card · from the trial volume, 1924"
+     }
+    },
+    "assets/img/embankment_w.jpg",
+    "assets/img/beck_full.jpg"
+   ],
+   "captions": {
+    "assets/img/hospital_w.jpg": "outside a London hospital · Living London, 1902",
+    "assets/img/embankment_w.jpg": "the Embankment by night · Living London, 1902",
+    "assets/img/beck_full.jpg": "Adolf Beck, signed portrait · trial volume"
+   }
+  },
+  {
+   "id": "68",
+   "visual": "assets/img/beck04_eyes.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/comp/pair_names.mp4",
+    "assets/img/beck04_eyes.jpg",
+    "assets/img/wyatt04_eyes.jpg",
+    "assets/img/beck_top.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "this case file is closed"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/beck04_eyes.jpg": "Adolf Beck · police photograph, July 1904",
+    "assets/img/wyatt04_eyes.jpg": "\"John Smith\" · police photograph, 1904",
+    "assets/img/beck_top.jpg": "Adolf Beck, signed portrait · trial volume"
+   }
+  }
+ ]
+}
