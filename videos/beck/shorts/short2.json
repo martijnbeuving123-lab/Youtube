@@ -1,0 +1,147 @@
+{
+ "video": "videos/beck/out/beck.mp4",
+ "captions": "deliveries/beck/captions.srt",
+ "end_label": "FULL CASE: ADOLF BECK, 1896",
+ "start": 576.4,
+ "end": 609.9,
+ "hook": [
+  "HOW DO YOU PROVE",
+  "YOU ARE NOT"
+ ],
+ "hook_red": [
+  "ANOTHER MAN…",
+  "IN 1896?"
+ ],
+ "end_card": [
+  "BROWN EYES",
+  "DO NOT TURN",
+  "BLUE."
+ ],
+ "end_at": 29.2,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 4.6,
+   "src": "videos/beck/assets/img/tall_smith81.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 4.6,
+   "t1": 8.6,
+   "src": "frame:583.6",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 8.6,
+   "t1": 12.4,
+   "src": "frame:587.4",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 12.4,
+   "t1": 17.2,
+   "src": "videos/beck/assets/img/tall_eyes.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 17.2,
+   "t1": 20.6,
+   "src": "videos/beck/assets/img/smith77.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 20.6,
+   "t1": 24.2,
+   "src": "videos/beck/assets/img/tall_smith.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 24.2,
+   "t1": 29.2,
+   "src": "frame:604.8",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  }
+ ]
+}
