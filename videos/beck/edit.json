@@ -25,10 +25,10 @@
     "assets/comp/pair_side.mp4"
    ],
    "captions": {
-    "assets/img/beck04_eyes.jpg": "Adolf Beck · police photograph, July 1904",
-    "assets/img/wyatt04_eyes.jpg": "\"John Smith\" · police photograph, 1904",
-    "assets/comp/pair04.mp4": "two police photographs, 1904 · trial volume",
-    "assets/comp/pair_side.mp4": "two police photographs, 1904 · trial volume"
+    "assets/img/beck04_eyes.jpg": "a police photograph, 1904",
+    "assets/img/wyatt04_eyes.jpg": "a police photograph, 1904",
+    "assets/comp/pair04.mp4": "a police photograph, 1904",
+    "assets/comp/pair_side.mp4": "a police photograph, 1904"
    }
   },
   {
@@ -63,7 +63,8 @@
    "captions": {
     "assets/img/fenchurch_near.jpg": "a London crowd · Living London, 1902",
     "assets/img/drawing_ladies.jpg": "a hotel drawing room · Living London, 1902"
-   }
+   },
+   "mode": "depth"
   },
   {
    "id": "03",
@@ -571,7 +572,8 @@
     "assets/img/fenchurch_w.jpg": "a London crowd · Living London, 1902",
     "assets/img/beck04.jpg": "Adolf Beck · police photograph, July 1904",
     "assets/img/subeditors_w.jpg": "the Daily Mail newsroom · Living London, 1902"
-   }
+   },
+   "mode": "depth"
   },
   {
    "id": "20",
@@ -1437,7 +1439,7 @@
        "coming up against you",
        "again\""
       ],
-      "hi": "again",
+      "hi": "against you",
       "circle": "",
       "foot": "our typed transcription · Trial of Adolf Beck, NBT, 1924"
      }
@@ -1528,13 +1530,13 @@
       "foot": "our card · from the trial volume, 1924"
      }
     },
-    "assets/footage/crowd.mp4",
+    "assets/footage/platform.mp4",
     "assets/img/cheapside_near.jpg"
    ],
    "captions": {
     "assets/img/beck04.jpg": "Adolf Beck · police photograph, July 1904",
     "assets/img/cheapside_near.jpg": "Cheapside · Living London, 1902",
-    "assets/footage/crowd.mp4": "London, 1910 · illustrative · Library of Congress"
+    "assets/footage/platform.mp4": "a station, 1897 · illustrative · Library of Congress"
    }
   },
   {
@@ -1677,7 +1679,8 @@
     "assets/img/hansom_near.jpg": "a hansom cab · Living London, 1902",
     "assets/img/pawn_w.jpg": "a pawnbroker's shop · Living London, 1902",
     "assets/img/pawn_man.jpg": "a pawnbroker's shop · Living London, 1902"
-   }
+   },
+   "mode": "depth"
   },
   {
    "id": "57",

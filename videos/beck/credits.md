@@ -1,4 +1,104 @@
 # Image credits
 
+- **arrival_w**: an arrival at a grand hotel (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **bailey_out_w**: outside the Old Bailey (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **bailey_trial_w**: a trial at the Old Bailey (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **bailey_van_w**: the prison van, Old Bailey (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **bank_w**: by the Mansion House (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **bankhall_w**: in the Bank of England (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **beck04**: Adolf Beck (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **beck04_eyes**: Adolf Beck (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **beck04_face**: Adolf Beck (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **beck04_side**: Adolf Beck (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **beck_face**: Adolf Beck, signed portrait (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **beck_full**: Adolf Beck, signed portrait (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **beck_hat_w**: Adolf Beck, signed portrait (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **beck_top**: Adolf Beck, signed portrait (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **blackmuseum_w**: inside Scotland Yard (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **bond_cab**: Bond Street, four o'clock (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **bond_w**: Bond Street, four o'clock (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **cable_w**: the cable room, G.P.O. (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **cafe_man**: a London café, drawing (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **cafe_w**: a London café, drawing (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **carriage**: King Edward's funeral, 1910 [2] (1910), film, 72-84 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/mp76000025/
+- **cell_man**: a remand cell, Holloway Prison (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **cell_sack_w**: a prison cell, Holloway (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **cheapside_near**: Cheapside (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **coffee_w**: a coffee stall by night (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **coroner_w**: signing papers (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **corridor_men**: a corridor, Holloway Prison (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **couple_top**: a gentleman and two ladies (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **court_cross_w**: a London court, drawing (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **cross_gallery**: a London court, drawing (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **cross_witness**: a London court, drawing (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **drawing_ladies**: a hotel drawing room (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **drawingroom_w**: a hotel drawing room (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **embankment_w**: the Embankment by night (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **exchange_near**: outside the Royal Exchange (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **exchange_w**: outside the Royal Exchange (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **exercise_near**: a prison exercise yard (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **exercise_w**: a prison exercise yard (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **fenchurch_near**: a London crowd (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **fenchurch_w**: a London crowd (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **gent_hat**: a gentleman, drawing (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **hansom_near**: a hansom cab (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **hansom_night_w**: a night cab (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **hansom_w**: a hansom cab (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **hospital_w**: outside a London hospital (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **hydepark_w**: Hyde Park Corner (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **judge_w**: on the bench, drawing (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **kingscross_w**: outside King's Cross (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **kxcorner_w**: King's Cross corner (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **lobby_hat**: guests at the Hotel Victoria (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **lobby_w**: guests at the Hotel Victoria (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **lounge_w**: a hotel lounge (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **midnight_lamp**: London at night, drawing (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **midnight_w**: London at night, drawing (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **omnibus_near**: a City omnibus (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **oxford_w**: Oxford Street (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **papers_near**: newspapers going out (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **papers_w**: newspapers going out (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **pawn_man**: a pawnbroker's shop (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **pawn_w**: a pawnbroker's shop (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **pawnshop2_w**: a pawnbroker's warehouse (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **policecourt_bench**: a police court, drawing (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **policeman_w**: London constables (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **press_w**: printing a newspaper (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **prison_corridor_w**: a corridor, Holloway Prison (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **river_night_w**: the Thames at night (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
 - **sea**: Fishing smacks (1897), film, 14-28 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00694209/
+- **smith77**: "John Smith" (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **smith77_face**: "John Smith" (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **smith77_w**: "John Smith" (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **smith81**: "John Smith", convict D 523 (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **smith81_face**: "John Smith", convict D 523 (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **smoking_club_w**: a club smoking room (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **smoking_grand_w**: the smoking room of the Grand Hotel (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **sorting_near**: sorting the post (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **sorting_w**: sorting the post (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **steamer**: S.S. "Coptic" sailing away (1897), film, 13-33 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00694293/
+- **strand_near**: the Strand (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **strand_w**: the Strand (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **subeditors_near**: the Daily Mail newsroom (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **subeditors_w**: the Daily Mail newsroom (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **tape_man**: a newspaper telegraph room (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **tape_w**: a newspaper telegraph room (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **tcr_near**: Tottenham Court Road corner (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **tcr_w**: Tottenham Court Road corner (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
 - **train_arrive**: Overland Express arriving at Helena, Mont (1897), film, 14-28 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00694263/
+- **trial_bench**: a trial at the Old Bailey (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **trial_dock**: a trial at the Old Bailey (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **tubes_near**: the General Post Office (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **tubes_w**: the General Post Office (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **van_near**: the prison van, Old Bailey (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **witnesses_w**: witnesses waiting, Old Bailey (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw01sims
+- **writing_mail_w**: letter-writers in a hotel (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **writing_near**: letter-writers in a hotel (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
+- **wyatt04**: "John Smith" (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **wyatt04_eyes**: "John Smith" (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **wyatt04_face**: "John Smith" (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **wyatt04_side**: "John Smith" (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **wyatt_hat**: "John Smith" (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **wyatt_hat_face**: "John Smith" (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **wyatt_hat_side**: "John Smith" (Trial of Adolf Beck, 1924). Internet Archive. Public domain. https://archive.org/details/adolfbeck187719000beck
+- **yard_w**: New Scotland Yard, drawing (Living London, 1902). Internet Archive. Public domain. https://archive.org/details/livinglondonitsw02sims
