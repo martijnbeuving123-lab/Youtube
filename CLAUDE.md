@@ -54,8 +54,12 @@ Full operating brief (CEO role, weekly topic shortlist, research rules, reports)
   Short at upload for **tomorrow 12:00**; the owner does nothing. The daily check only verifies. A scheduled task runs `channel/daily-run.md` every morning.
   No script approval in advance and no manual review: the owner can still stop a video by setting
   it back to private before 19:00.
-- Voice: Kokoro (free, open-source, runs locally) British male voice `bm_george`, made with
-  `tools/voiceover.py`. Music bed made with `tools/music.py`. (Until 2026-11-27: vidIQ voice Daniel.)
+- Voice (owner's choice 2026-12-26, "stem 2"): Qwen3-TTS, free and open-source, runs locally: a designed deep British
+  male narrator (`channel/voice/`), made with `tools/voiceover.py`. No paid voices. Kokoro `bm_george` is only the
+  emergency fallback. Music bed made with `tools/music.py`.
+- **Two modern cases a week, Tuesday and Friday** (owner's decision 2026-12-26), preferably 2020-2023, in colour, with
+  only real photos and video of that case from sources whose licence we can show: no stock, no AI pictures, nothing
+  copied from news sites. Rules: `channel/daily-run.md`, "OWNER'S DECISIONS 2026-12-26".
 - **vidIQ is for uploading and scheduling, plus reading the channel's own numbers for the look-back and weekly review** (owner's decisions 2026-11-27, 2026-12-02). Research, script, packaging and
   SEO use the repo skills; no other vidIQ tools.
 - Voice profile: `.claude/youtube/voice.md`. The yt-* skills read it from

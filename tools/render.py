@@ -154,6 +154,7 @@ def main():
 
     # 2. one clip per beat
     live = edit.get("style", "live") != "classic"
+    modern = edit.get("look") == "modern"  # modern cases (owner 2026-12-26): true colours, case material unaltered
 
     def shots_of(b, dur):
         """The visuals of one beat, each with its share of the beat (v2: a new picture every ~4-7 s)."""
@@ -247,7 +248,7 @@ def main():
             # footage or a pre-rendered animation: trim (slowed a little if short), grade footage, loop if needed
             fd = float(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src]))
             ss = float(b.get("clip_start", 0))
-            foot = "/footage/" in src
+            foot = "/footage/" in src and not modern
             slow = "setpts=1.25*PTS," if foot else ""
             g = (f"{slow}fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
                  + ("format=gray,format=rgb24,colorchannelmixer=.95:0:0:0:0:.88:0:0:0:0:.76,eq=brightness=0.05:contrast=1.08,noise=alls=12:allf=t,vignette=PI/5,"
@@ -261,12 +262,12 @@ def main():
             import motion as MO
             MO.render(src, img, dur, b.get("mode", "auto"), b.get("motion", "in"), tuple(b.get("focus", b.get("_focus", (0.5, 0.4)))),
                       float(b.get("fog", 0)), seed=b.get("_seed", 0) + int(re.sub(r"\D", "", b["id"]) or 0),
-                      side="right" if (b.get("_seed", 0) + int(re.sub(r"\D", "", b["id"]) or 0)) % 2 else "left")
+                      clean=modern, side="right" if (b.get("_seed", 0) + int(re.sub(r"\D", "", b["id"]) or 0)) % 2 else "left")
             cmd = ["ffmpeg", "-y", "-i", img]
             vf = "format=yuv420p"
         else:
             img = f"{work}/img_{tag}.jpg"
-            prep_image(src, img, b.get("grade", not is_card))
+            prep_image(src, img, b.get("grade", not is_card and not modern))
             cmd = ["ffmpeg", "-y", "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", img]
             if live and is_card:
                 bgimg = card_bg.get(re.sub(r"[a-z]$", "", tag))
@@ -275,7 +276,7 @@ def main():
                     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
                     import motion as MO
                     mv = f"{work}/cardbg_{tag}.mp4"
-                    MO.render(f"{vdir}/{bgimg}", mv, dur, "flat", MOVES[len(tag) % 4], (0.5, 0.4), 0.5, W=960, H=540, seed=len(tag))
+                    MO.render(f"{vdir}/{bgimg}", mv, dur, "flat", MOVES[len(tag) % 4], (0.5, 0.4), 0.5, W=960, H=540, seed=len(tag), clean=modern)
                     cmd = ["ffmpeg", "-y", "-i", mv, "-loop", "1", "-framerate", str(FPS), "-t", f"{dur:.3f}", "-i", img]
                     cardv = vf.replace(",format=yuv420p", "")
                     vf = None

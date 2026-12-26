@@ -130,7 +130,10 @@ class Grade:
         return np.clip(f, 0, 255).astype(np.uint8)
 
 
-def render(src, out, dur=6.0, mode="auto", move="in", focus=(0.5, 0.4), fog=0.0, W=1920, H=1080, fps=25, sepia=True, seed=1, side="right"):
+def render(src, out, dur=6.0, mode="auto", move="in", focus=(0.5, 0.4), fog=0.0, W=1920, H=1080, fps=25, sepia=True, seed=1, side="right", clean=False):
+    """clean=True (modern cases): true colours, a plain slow move, no grain, vignette, fog or cut-outs."""
+    if clean:
+        sepia, mode, fog = False, "flat", 0.0
     img = cv2.imread(src)
     if img is None:
         sys.exit(f"cannot read {src}")
@@ -167,7 +170,7 @@ def render(src, out, dur=6.0, mode="auto", move="in", focus=(0.5, 0.4), fog=0.0,
                           "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     for i in range(n):
         t = ease(i / max(1, n - 1))
-        wx = 1.5 * np.sin(i * 0.37) ; wy = 1.0 * np.cos(i * 0.29)  # gate weave
+        wx, wy = (0, 0) if clean else (1.5 * np.sin(i * 0.37), 1.0 * np.cos(i * 0.29))  # gate weave
         if mode == "portrait":
             z = z0 + (z1 - z0) * t
             b = warp(bg, z, sx * 30 * t + wx, sy * 20 * t + wy, W, H)
@@ -183,7 +186,7 @@ def render(src, out, dur=6.0, mode="auto", move="in", focus=(0.5, 0.4), fog=0.0,
             fr = warp(r, z0 + (z1 - z0) * t, wx, wy, W, H)
         else:
             fr = warp(img, z0 + (z1 - z0) * t, sx * 40 * t + wx, sy * 30 * t + wy, W, H)
-        p.stdin.write(grade(fr, i).tobytes())
+        p.stdin.write((fr if clean else grade(fr, i)).tobytes())
     p.stdin.close(); p.wait()
     return mode
 

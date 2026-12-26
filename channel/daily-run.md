@@ -52,11 +52,44 @@ Time: the v2 render takes ~3.5× real time (≈60–75 min for 20 min on 4 cores
 Work on branch `claude/pensive-cerf-dz4nqf` (the branch the scheduled task names), and commit and push after every step so a crashed
 session can resume.
 
+## OWNER'S DECISIONS 2026-12-26: new voice, two modern cases a week (overrides older lines here and in task prompts)
+**Voice.** The narrator is the owner's choice "stem 2": Qwen3-TTS, free, runs here (step 5). No paid voices, no credits.
+
+**Modern cases: every Tuesday and Friday** (Amsterdam date). The other five days stay historical. A modern case:
+1. **Date:** the crime, or the arrest and trial that solved it, lies in 2010 or later; prefer 2020-2023.
+2. **Really closed:** convicted, sentenced and no appeal, retrial or challenge pending. Search the web for the newest
+   status on the day itself and write the source and its date in `research.md`. (Example: Alex Murdaugh, convicted in
+   2023, had the convictions overturned in May 2026: not usable.) No defendants or victims named against a court order,
+   no child victims, no sexual detail.
+3. **Sources:** court documents first (sentencing remarks on `www.judiciary.uk`, `www.cps.gov.uk`, `www.justice.gov`),
+   then at least two serious news reports. State only what the court established. Relatives are alive: name the victims
+   with respect, no private details, no addresses.
+4. **Pictures: only the real material of this case, in its real colours. No stock video, no stock photos, no AI
+   pictures or AI atmosphere, no "illustrative" old film** (the "real footage" and "atmosphere" rules above do not apply).
+   Look for: the police press photos (offender, CCTV stills, evidence, scene), bodycam or CCTV video, court exhibits,
+   photos of the real place, pages of the real court documents, a map of the real place made by us.
+   - `python3 tools/case_media.py --search-police "<name>"` and `--search-commons "<name>"`, then
+     `python3 tools/case_media.py videos/<slug> <name>=<page url>`. It accepts only licences we can show (police
+     "Media Use", public domain, CC0/BY/BY-SA, OGL). US cases are often richest: federal and several states' police
+     and court material is public domain. Met Police videos are behind a bot check: do not work around it.
+   - **Never copy photos or clips from news sites, agencies, social media or other YouTube videos**: they are
+     someone's property and cost the channel claims or strikes. Say what a missing picture showed, or show the
+     court's own words about it.
+   - "Media Use" photos stay unaltered: no cut-out, no recolouring, no drawing on them. Credit "Metropolitan Police".
+5. **Check the pictures before choosing the case:** at least 8 real photos or clips of the case, or take the next
+   candidate. If none of 5 candidates reaches 8, make a historical case that day and say so at the top of the report;
+   move the modern slot to the next day. Never fill the gap with stock.
+6. **edit.json gets `"look": "modern"`**: true colours, plain slow moves, no sepia, grain or cut-outs. Leave out `fog`.
+   Gate: `python3 tools/image_check.py videos/<slug> --min 8 --modern` must say OK before rendering.
+7. **Thumbnail:** `tools/thumbnail_case.py ... --colour`; add `--framed` for a police press photo (shown whole).
+8. Script and packaging as always, but the opening uses the modern moment (a call, a camera, a phone record). Put
+   `modern` in the `case` notes of `channel/pipeline.md`, so the weekly review can compare modern with historical.
+
 ## 0. Check (5 min)
 - **vidIQ is used for the upload only** (owner's decision, 2026-11-27). Topic research, script,
   packaging and SEO use the repo skills (`yt-viral`, `yt-script`, `yt-package`, `yt-seo`); voice
   and music are made locally for free. Do not call other vidIQ tools.
-- Set up the tools: `bash tools/setup.sh` (venv at `~/kvenv` with Kokoro, yt-dlp, soundfile).
+- Set up the tools: `bash tools/setup.sh` (venv `~/kvenv` for the tools, `~/qvenv` with the Qwen3-TTS voice).
 - `TZ=Europe/Amsterdam date`. If the previous run left a half-finished video (see
   `channel/pipeline.md`), finish that one first instead of starting a new case.
 - Are the vidIQ tools (`mcp__vidIQ__*`) available (ToolSearch)? Only step 8 needs them. If they are
@@ -80,7 +113,7 @@ and `channel/niche-leaderboard.md` (this week's outliers in the niche) first.
    Weight demand, outlier evidence and topicality double. Write it to `channel/selection/<date>.md`.
 3. **Pick the highest total** that also passes the hard limits: closed case, strong sources, no
    accusation of anyone not convicted, advertiser-safe enough to monetise, not already Produced.
-   Fit with the channel (historical cases, any country) counts as a criterion, not a ban.
+   Fit with the channel counts as a criterion, not a ban. Tuesday and Friday: modern cases only (see above).
    **A case already on the channel in any form counts as Produced**, also an older public
    version or a short series: check the public video list (TubeAlfred `youtube_channel_videos`)
    as well as the case log. Two public videos of one case look repetitive to a Partner Program
@@ -162,9 +195,12 @@ archive images** per video:
 - Never AI images of real victims or perpetrators. Check every image visually before using it.
 
 ## 5. Audio (20 min) → `audio.json`
-- Voice: `~/kvenv/bin/python tools/voiceover.py videos/<slug> --voice bm_george --speed 0.95`
-  (Kokoro, free, runs here). It speaks every beat of `beats.json` and writes
-  `assets/audio/vo.wav` and `audio.json` with per-beat start times.
+- Voice (owner's choice 2026-12-26): `~/kvenv/bin/python tools/voiceover.py videos/<slug>` (Qwen3-TTS, the house
+  narrator in `channel/voice/`). It speaks every beat of `beats.json` and writes `assets/audio/vo.wav` and `audio.json`
+  with per-beat start times. **It takes about an hour (2.7x real time, measured 26 Dec): start it in the background the moment
+  `beats.json` is final** and collect images meanwhile; do not render at the same time. It resumes if interrupted.
+  Only if it cannot be finished by 14:30: the whole video with `--engine kokoro`, and say so at the top of the report.
+  Never mix two voices in one video.
 - Music: `~/kvenv/bin/python tools/music.py videos/<slug> --minutes 22 --key D --seed <day>`
   (generated low, sombre pad; vary key and seed per video).
 - Listen-check: spot-check a few beats for mispronounced names; fix with phonetic spelling in
