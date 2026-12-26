@@ -13,3 +13,5 @@ defector-files/videos/*/assets/audio/
 defector-files/videos/*/assets/build/
 tools/models/
 !channel/atmos/*.mp4
+!channel/voice/*.wav
+!deliveries/stemtest/*.mp3

@@ -24,9 +24,12 @@ BEBAS = os.path.join(HERE, "fonts", "BebasNeue-Regular.ttf")
 
 
 VIVID = True
+COLOUR = False
 
 
 def tone(img, warm=True, contrast=1.25, lift=18, cool=False):
+    if COLOUR:  # modern cases: the photo's own colours, only a little more contrast
+        return np.clip((img.astype(np.float32) - 128) * (1 + (contrast - 1) * 0.5) + 132, 0, 255).astype(np.uint8)
     g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).astype(np.float32)
     g = np.clip((g - 128) * contrast + 128, 0, 255)
     g = lift + g * (255 - lift) / 255
@@ -57,13 +60,13 @@ def main():
     ap.add_argument("out"); ap.add_argument("--portrait", required=True); ap.add_argument("--scene", required=True)
     ap.add_argument("--text", required=True); ap.add_argument("--label", default="")
     ap.add_argument("--circle", default=""); ap.add_argument("--inset", default="")
-    ap.add_argument("--side", default="right"); ap.add_argument("--scene-focus", default="0.5,0.5"); ap.add_argument("--muted", action="store_true")
+    ap.add_argument("--side", default="right"); ap.add_argument("--scene-focus", default="0.5,0.5"); ap.add_argument("--muted", action="store_true"); ap.add_argument("--framed", action="store_true", help="show the portrait whole and unaltered in a frame (police press photos)"); ap.add_argument("--colour", action="store_true", help="modern cases: keep the real colours")
     ap.add_argument("--face-height", type=float, default=1.05, help="portrait height as a fraction of the frame")
     ap.add_argument("--pcrop", default="", help="crop the portrait first: x0,y0,x1,y1 as fractions (head and shoulders)")
     a = ap.parse_args()
 
-    global VIVID
-    VIVID = not a.muted
+    global VIVID, COLOUR
+    VIVID, COLOUR = not a.muted, a.colour
     fx, fy = map(float, a.scene_focus.split(","))
     scene = cv2.imread(a.scene)
     bg = tone(cover(scene, W, H, fx, fy), contrast=1.15, lift=22, cool=True).astype(np.float32)
@@ -88,24 +91,34 @@ def main():
     if a.pcrop:
         x0, y0, x1, y1 = map(float, a.pcrop.split(","))
         hh, ww = p.shape[:2]; p = p[int(y0 * hh):int(y1 * hh), int(x0 * ww):int(x1 * ww)]
-    m = subject_mask(p)
+    m = np.ones(p.shape[:2], np.float32) if a.framed else subject_mask(p)
     pt = tone(p, contrast=1.3, lift=10)
+    if a.framed:
+        a.face_height, pt = 0.86, p
     ph = int(H * a.face_height); s = ph / p.shape[0]
     pt = cv2.resize(pt, (int(p.shape[1] * s), ph), interpolation=cv2.INTER_LANCZOS4)
     mm = cv2.resize(m, (pt.shape[1], ph), interpolation=cv2.INTER_CUBIC)
     mm = cv2.GaussianBlur(mm, (0, 0), 1.5)
-    face = Image.fromarray(pt[:, :, ::-1]).filter(ImageFilter.UnsharpMask(2, 80, 2))
+    face = Image.fromarray(pt[:, :, ::-1])
+    if not a.framed:
+        face = face.filter(ImageFilter.UnsharpMask(2, 80, 2))
     alpha = Image.fromarray((np.clip(mm, 0, 1) * 255).astype(np.uint8))
     px = W - face.width + int(face.width * 0.06) if a.side == "right" else -int(face.width * 0.06)
     py = H - ph + int(H * 0.03)
+    if a.framed:
+        px, py = (W - face.width - 60 if a.side == "right" else 60), (H - ph) // 2
+        ImageDraw.Draw(canvas).rectangle((px - 8, py - 8, px + face.width + 8, py + ph + 8), fill=CREAM)
+        a_glow = 0.0
+    else:
+        a_glow = 0.45 if VIVID else 0.55
     # soft rim glow behind the subject
     glow = Image.new("L", canvas.size, 0); glow.paste(alpha, (px, py))
     glow = glow.filter(ImageFilter.GaussianBlur(22))
-    canvas = Image.composite(Image.new("RGB", canvas.size, (255, 170, 80) if VIVID else (120, 104, 84)), canvas, glow.point(lambda v: int(v * (0.45 if VIVID else 0.55))))
+    canvas = Image.composite(Image.new("RGB", canvas.size, (255, 170, 80) if VIVID else (120, 104, 84)), canvas, glow.point(lambda v: int(v * a_glow)))
     canvas.paste(face, (px, py), alpha)
 
     if a.inset:
-        o = Image.open(a.inset).convert("L").convert("RGB")
+        o = Image.open(a.inset).convert("RGB" if a.colour else "L").convert("RGB")
         o.thumbnail((300, 220)); ox = 40 if a.side == "right" else W - o.width - 40; oy = H - o.height - 40
         d = ImageDraw.Draw(canvas); d.rectangle((ox - 6, oy - 6, ox + o.width + 6, oy + o.height + 6), fill=CREAM)
         canvas.paste(o, (ox, oy))

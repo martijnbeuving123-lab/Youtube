@@ -5,6 +5,7 @@
 
 Chapter starts come from `chapters` in edit.json: {"beat_id": "Chapter title", ...}.
 """
+import re
 import json, os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -14,9 +15,9 @@ vdir = sys.argv[1].rstrip("/")
 edit = json.load(open(f"{vdir}/edit.json"))
 tl = {b["id"]: b["start"] for b in json.load(open(f"{vdir}/out/timeline.json"))}
 credits = cr.load(vdir)
-used = {v.split("/")[-1].rsplit(".", 1)[0] for b in json.load(open(f"{vdir}/out/used_visuals.json"))
-        for v in (b["visual"], b.get("visual2")) if v} \
-    if __import__("os").path.exists(f"{vdir}/out/used_visuals.json") else set(credits)
+# every picture or clip named anywhere in edit.json (visual, shots, bg, fallback) gets its credit
+used = {f.split("/")[-1].rsplit(".", 1)[0]
+        for f in re.findall(r'"(assets/[^"]+\.(?:jpg|jpeg|png|mp4))"', json.dumps(edit, ensure_ascii=False))} or set(credits)
 
 
 def ts(s):

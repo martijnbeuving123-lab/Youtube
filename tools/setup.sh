@@ -8,6 +8,13 @@ for f in kokoro-v1.0.onnx voices-v1.0.bin; do
   [ -s "$HOME/.cache/kokoro/$f" ] || curl -sSL -o "$HOME/.cache/kokoro/$f" \
     "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"
 done
+# Narrator voice (owner's decision 2026-12-26): Qwen3-TTS in its own venv, model from Hugging Face (~2.5 GB)
+if ! "$HOME/qvenv/bin/python" -c "import qwen_tts" 2>/dev/null; then
+  uv venv -q -p 3.12 --clear "$HOME/qvenv" && uv pip install -q -p "$HOME/qvenv/bin/python" qwen-tts soundfile \
+    || echo "WARNING: Qwen3-TTS not installed; use tools/voiceover.py --engine kokoro and say so in the report"
+fi
+"$HOME/qvenv/bin/python" -c "from huggingface_hub import snapshot_download as s; s('Qwen/Qwen3-TTS-12Hz-0.6B-Base')" >/dev/null 2>&1 \
+  || echo "WARNING: Qwen3-TTS model not downloaded; use tools/voiceover.py --engine kokoro and say so in the report"
 # v2 visuals (owner's decision 2026-12-13): OpenCV + ONNX Runtime for tools/motion.py; models from GitHub releases
 "$HOME/kvenv/bin/pip" install -q opencv-python-headless onnxruntime pillow numpy
 mkdir -p "$(dirname "$0")/models"
