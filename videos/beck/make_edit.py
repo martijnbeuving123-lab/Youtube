@@ -94,6 +94,9 @@ S = {
 "67": [I("hospital_w"), D("ADOLF BECK", ["Middlesex Hospital", "7 December 1909"], hi="7 December"), I("embankment_w"), I("beck_full")],
 "68": [K("pair_names"), I("beck04_eyes"), I("wyatt04_eyes"), I("beck_top"), T("PRECINCT ARCHIVE", "this case file is closed")],
 }
+FB = {F("carriage"): F("train_arrive"), F("crowd"): F("platform"), F("steamer"): F("sea")}  # loc.gov was down on 26 Dec: clips from the two films already cached
+FCAP[F("platform")] = FCAP[F("train_arrive")]
+for k, sh in S.items(): S[k] = [FB[v] if isinstance(v, str) and v in FB and not os.path.exists(f"{os.path.dirname(os.path.abspath(__file__))}/{v}") else v for v in sh]
 CH = {}
 vdir = os.path.dirname(os.path.abspath(__file__))
 sp = importlib.util.spec_from_file_location("ms", f"{vdir}/make_script.py"); ms = importlib.util.module_from_spec(sp); sp.loader.exec_module(ms)
@@ -116,12 +119,14 @@ for b in json.load(open(f"{vdir}/beats.json")):
         elif v["anim"]["kind"] == "big" and len(v["anim"]["text"]) > 12: print("big too long", i)
     caps = {v: cap(os.path.basename(v)[:-4]) for v in shots if isinstance(v, str) and "/img/" in v}
     caps.update({k: v for k, v in FCAP.items() if k in shots})
+    if i == "01": caps = {v: "a police photograph, 1904" for v in caps}  # the opening does not say who is who
     for x in caps.values():
         if len(x) > 66: print("long caption", i, len(x), x)
     first = next((v for v in shots if isinstance(v, str) and "/img/" in v), I("midnight_w"))
     e = {"id": i, "visual": first, "motion": ["in", "left", "out", "right"][int(i) % 4], "fallback": I("midnight_w"), "shots": shots, "captions": caps}
     if i in CH and i != "01": e["pause_before"] = 1.4
     if i in FOG: e["fog"] = 0.5
+    if any(isinstance(v, str) and "fenchurch" in v for v in shots): e["mode"] = "depth"  # the cut-out smears a crowd
     beats.append(e)
 assert len(beats) == len(S), (len(beats), len(S))
 json.dump({"music_db": -23, "chapters": CH, "beats": beats}, open(f"{vdir}/edit.json", "w"), indent=1, ensure_ascii=False)

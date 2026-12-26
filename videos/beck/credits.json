@@ -14,5 +14,707 @@
   "artist": "",
   "credit": "Library of Congress",
   "kind": "footage"
+ },
+ "arrival_w": {
+  "title": "an arrival at a grand hotel (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "bailey_out_w": {
+  "title": "outside the Old Bailey (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "bailey_trial_w": {
+  "title": "a trial at the Old Bailey (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "bailey_van_w": {
+  "title": "the prison van, Old Bailey (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "bank_w": {
+  "title": "by the Mansion House (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "bankhall_w": {
+  "title": "in the Bank of England (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "beck04": {
+  "title": "Adolf Beck (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "beck04_eyes": {
+  "title": "Adolf Beck (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "beck04_face": {
+  "title": "Adolf Beck (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "beck04_side": {
+  "title": "Adolf Beck (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "beck_face": {
+  "title": "Adolf Beck, signed portrait (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "beck_full": {
+  "title": "Adolf Beck, signed portrait (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "beck_hat_w": {
+  "title": "Adolf Beck, signed portrait (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "beck_top": {
+  "title": "Adolf Beck, signed portrait (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "blackmuseum_w": {
+  "title": "inside Scotland Yard (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "bond_cab": {
+  "title": "Bond Street, four o'clock (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "bond_w": {
+  "title": "Bond Street, four o'clock (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "cable_w": {
+  "title": "the cable room, G.P.O. (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "cafe_man": {
+  "title": "a London caf\u00e9, drawing (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "cafe_w": {
+  "title": "a London caf\u00e9, drawing (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "cell_man": {
+  "title": "a remand cell, Holloway Prison (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "cell_sack_w": {
+  "title": "a prison cell, Holloway (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "cheapside_near": {
+  "title": "Cheapside (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "coffee_w": {
+  "title": "a coffee stall by night (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "coroner_w": {
+  "title": "signing papers (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "corridor_men": {
+  "title": "a corridor, Holloway Prison (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "couple_top": {
+  "title": "a gentleman and two ladies (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "court_cross_w": {
+  "title": "a London court, drawing (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "cross_gallery": {
+  "title": "a London court, drawing (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "cross_witness": {
+  "title": "a London court, drawing (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "drawing_ladies": {
+  "title": "a hotel drawing room (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "drawingroom_w": {
+  "title": "a hotel drawing room (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "embankment_w": {
+  "title": "the Embankment by night (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "exchange_near": {
+  "title": "outside the Royal Exchange (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "exchange_w": {
+  "title": "outside the Royal Exchange (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "exercise_near": {
+  "title": "a prison exercise yard (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "exercise_w": {
+  "title": "a prison exercise yard (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "fenchurch_near": {
+  "title": "a London crowd (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "fenchurch_w": {
+  "title": "a London crowd (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "gent_hat": {
+  "title": "a gentleman, drawing (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "hansom_near": {
+  "title": "a hansom cab (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "hansom_night_w": {
+  "title": "a night cab (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "hansom_w": {
+  "title": "a hansom cab (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "hospital_w": {
+  "title": "outside a London hospital (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "hydepark_w": {
+  "title": "Hyde Park Corner (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "judge_w": {
+  "title": "on the bench, drawing (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "kingscross_w": {
+  "title": "outside King's Cross (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "kxcorner_w": {
+  "title": "King's Cross corner (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "lobby_hat": {
+  "title": "guests at the Hotel Victoria (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "lobby_w": {
+  "title": "guests at the Hotel Victoria (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "lounge_w": {
+  "title": "a hotel lounge (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "midnight_lamp": {
+  "title": "London at night, drawing (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "midnight_w": {
+  "title": "London at night, drawing (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "omnibus_near": {
+  "title": "a City omnibus (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "oxford_w": {
+  "title": "Oxford Street (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "papers_near": {
+  "title": "newspapers going out (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "papers_w": {
+  "title": "newspapers going out (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "pawn_man": {
+  "title": "a pawnbroker's shop (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "pawn_w": {
+  "title": "a pawnbroker's shop (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "pawnshop2_w": {
+  "title": "a pawnbroker's warehouse (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "policecourt_bench": {
+  "title": "a police court, drawing (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "policeman_w": {
+  "title": "London constables (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "press_w": {
+  "title": "printing a newspaper (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "prison_corridor_w": {
+  "title": "a corridor, Holloway Prison (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "river_night_w": {
+  "title": "the Thames at night (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "smith77": {
+  "title": "\"John Smith\" (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "smith77_face": {
+  "title": "\"John Smith\" (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "smith77_w": {
+  "title": "\"John Smith\" (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "smith81": {
+  "title": "\"John Smith\", convict D 523 (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "smith81_face": {
+  "title": "\"John Smith\", convict D 523 (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "smoking_club_w": {
+  "title": "a club smoking room (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "smoking_grand_w": {
+  "title": "the smoking room of the Grand Hotel (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "sorting_near": {
+  "title": "sorting the post (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "sorting_w": {
+  "title": "sorting the post (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "strand_near": {
+  "title": "the Strand (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "strand_w": {
+  "title": "the Strand (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "subeditors_near": {
+  "title": "the Daily Mail newsroom (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "subeditors_w": {
+  "title": "the Daily Mail newsroom (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "tape_man": {
+  "title": "a newspaper telegraph room (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "tape_w": {
+  "title": "a newspaper telegraph room (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "tcr_near": {
+  "title": "Tottenham Court Road corner (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "tcr_w": {
+  "title": "Tottenham Court Road corner (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "trial_bench": {
+  "title": "a trial at the Old Bailey (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "trial_dock": {
+  "title": "a trial at the Old Bailey (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "tubes_near": {
+  "title": "the General Post Office (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "tubes_w": {
+  "title": "the General Post Office (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "van_near": {
+  "title": "the prison van, Old Bailey (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "witnesses_w": {
+  "title": "witnesses waiting, Old Bailey (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw01sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "writing_mail_w": {
+  "title": "letter-writers in a hotel (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "writing_near": {
+  "title": "letter-writers in a hotel (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "wyatt04": {
+  "title": "\"John Smith\" (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "wyatt04_eyes": {
+  "title": "\"John Smith\" (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "wyatt04_face": {
+  "title": "\"John Smith\" (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "wyatt04_side": {
+  "title": "\"John Smith\" (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "wyatt_hat": {
+  "title": "\"John Smith\" (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "wyatt_hat_face": {
+  "title": "\"John Smith\" (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "wyatt_hat_side": {
+  "title": "\"John Smith\" (Trial of Adolf Beck, 1924)",
+  "page": "https://archive.org/details/adolfbeck187719000beck",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "yard_w": {
+  "title": "New Scotland Yard, drawing (Living London, 1902)",
+  "page": "https://archive.org/details/livinglondonitsw02sims",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "steamer": {
+  "title": "S.S. \"Coptic\" sailing away (1897), film, 13-33 s",
+  "page": "https://www.loc.gov/item/00694293/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "carriage": {
+  "title": "King Edward's funeral, 1910 [2] (1910), film, 72-84 s",
+  "page": "https://www.loc.gov/item/mp76000025/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
  }
 }
