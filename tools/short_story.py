@@ -4,15 +4,17 @@
     ~/kvenv/bin/python tools/voiceover.py videos/<slug>/shorts/storyN      # speaks beats.json (house narrator)
     ~/kvenv/bin/python tools/short_story.py videos/<slug>/shorts/storyN out/shortN.mp4 [--stills]
 
-storyN/beats.json: [{"id": "1", "text": "one spoken line"}, ...]  the first line IS the why-question, 20-35 s in all.
+storyN/beats.json: [{"id": "1", "text": "one spoken line"}, ...]  the first line IS the why-question, 20-38 s in all.
 storyN/story.json:
 { "speed": 1.08,
   "heads": [{"line": "1", "text": "WHY DID HE|*TASTE* IT?"}, {"line": "7", "text": "THE *ANSWER*"}],
   "shots": {"1": [{"src": "videos/x/assets/img/a.jpg", "c": [0.5, 0.3], "z": [1.6, 1.9], "tag": "illustrative"}, ...]},
+  "cta": "3",
   "hits": ["1", "7"] }
 
 heads: the question stays on screen from the first frame until the line that answers it; "|" = new line, *word* = yellow.
 shots: per line, shown in order for equal time (optional "w": weight). Aim for a new picture every 1-2 seconds.
+cta: the line where the animated LIKE + SUBSCRIBE button appears for 4 s (the line that promises the ending).
 c = centre (0-1), z = zoom from/to (1 = whole height or width fills the frame). "src": "hold" is not allowed: no static shots.
 "tag": small honest label for a picture that is not the case itself. Real pictures only, in their own colours.
 Pure pictures plus voice, word-by-word captions, soft music and hits; no end card, so the last line loops into the first.
@@ -23,7 +25,7 @@ import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageEnhance, ImageFont, ImageOps
 
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE); sys.path.insert(0, HERE)
-import sfx  # noqa: E402
+import cta, sfx  # noqa: E402
 W, H, FPS, SR = 1080, 1920, 30, 48000
 ANTON = f"{HERE}/fonts/Anton-Regular.ttf"
 WHITE, YELLOW, DARK = (255, 255, 255), (255, 221, 45), (10, 10, 12)
@@ -116,7 +118,7 @@ def main():
     longest = max(b - a_ for a_, b, _ in shots)
     print(f"{dur:.1f}s, {len(shots)} shots, average {dur / len(shots):.2f}s, longest {longest:.2f}s")
     if longest > 2.6: print("WARNING: a shot is longer than 2.6 s")
-    if not 18 <= dur <= 38: print("WARNING: aim for 20-35 s")
+    if not 18 <= dur <= 40: print("WARNING: aim for 20-38 s")
 
     bed = np.zeros(len(vo), "float32")
     def add(y, at, g):
@@ -153,6 +155,8 @@ def main():
                 for n, (w, _) in enumerate(g):
                     d.text((x, 1270), w.upper(), font=f, fill=YELLOW if n == now else WHITE, stroke_width=9, stroke_fill=DARK)
                     x += f.getlength(w.upper() + " ")
+        b = cta.button(t - begin[spec["cta"]] - 0.2, 760) if spec.get("cta") else None
+        if b: img.paste(b, ((W - b.width) // 2, 1150 - b.height // 2), b)
         if s.get("tag"):
             d.rectangle((40, 1440, 64 + ft.getlength(s["tag"]), 1502), fill=DARK); d.text((52, 1444), s["tag"], font=ft, fill=WHITE)
         return img

@@ -62,7 +62,8 @@ Archive."
   monster, sick
 - Hype: "you won't believe", "the truth will shock you", "game-changer", "unlock", "dive in",
   "let's get into it", "buckle up"
-- Creator talk: "hey guys", "welcome back", "smash that like", "before we start, subscribe"
+- Creator talk: "hey guys", "welcome back", "smash that like", "before we start, subscribe" (the calm ask
+  in `channel/ceo-standard.md` section 3 is wanted, after the hook)
 - Speculation presented as fact: "clearly", "obviously he", "we all know"
 - Graphic detail beyond what the record needs. "killed by repeated blows to the head" is the
   ceiling.
@@ -112,8 +113,9 @@ Archive."
 - **Visuals:** faceless — archive photos, newspaper front pages, maps, documents, under a
   low music bed. No presenter on camera. **(assumed — confirm)**
 - **Intro:** a cold open of about 60 seconds, then "This is Precinct Archive." No channel
-  intro, no subscribe pitch at the start.
-- **Close:** the fixed sign-off, once, at the end. No call to action anywhere in the middle.
+  intro. After the hook, at 0:25-1:00: the cliffhanger and one calm like + subscribe sentence
+  (owner, 2026-12-27; `channel/ceo-standard.md` section 3).
+- **Close:** the fixed sign-off, once, at the end, after a question for the comments. No second ask in the middle.
 - **No swearing.** Calm, slow, even. The tension comes from facts, not from delivery.
 
 ## Notes for the skills

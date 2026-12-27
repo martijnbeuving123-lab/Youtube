@@ -2,9 +2,9 @@
  "speed": 1.12,
  "hits": [
   "1",
-  "4",
-  "7",
-  "9"
+  "5",
+  "8",
+  "10"
  ],
  "heads": [
   {
@@ -12,11 +12,11 @@
    "text": "WHY DID HE|*TASTE* THE EVIDENCE?"
   },
   {
-   "line": "7",
+   "line": "8",
    "text": "IT WAS|*ACONITINE*"
   },
   {
-   "line": "9",
+   "line": "10",
    "text": "WOULD *YOU*|CONVICT HIM?"
   }
  ],
@@ -112,6 +112,31 @@
   ],
   "3": [
    {
+    "src": "videos/lamson/assets/img/aconite_col.jpg",
+    "c": [
+     0.5,
+     0.42
+    ],
+    "z": [
+     1.3,
+     1.5
+    ]
+   },
+   {
+    "src": "videos/lamson/assets/img/gallows.jpg",
+    "c": [
+     0.25,
+     0.42
+    ],
+    "z": [
+     1.2,
+     1.35
+    ],
+    "tag": "illustrative engraving"
+   }
+  ],
+  "4": [
+   {
     "src": "videos/lamson/assets/img/bottle1.jpg",
     "c": [
      0.58,
@@ -136,7 +161,7 @@
     "tag": "illustrative photo"
    }
   ],
-  "4": [
+  "5": [
    {
     "src": "videos/lamson/assets/img/stevenson.jpg",
     "c": [
@@ -173,7 +198,7 @@
     "tag": "drawing of a diseased tongue, 1892, not from this case"
    }
   ],
-  "5": [
+  "6": [
    {
     "src": "videos/lamson/assets/img/stevenson.jpg",
     "c": [
@@ -198,7 +223,7 @@
     "tag": "drawing of a diseased tongue, 1892, not from this case"
    }
   ],
-  "6": [
+  "7": [
    {
     "src": "videos/lamson/assets/img/shelves.jpg",
     "c": [
@@ -224,7 +249,7 @@
     "tag": "illustrative photo"
    }
   ],
-  "7": [
+  "8": [
    {
     "src": "videos/lamson/assets/img/aconite_col.jpg",
     "c": [
@@ -250,7 +275,7 @@
     "tag": "illustrative photo"
    }
   ],
-  "8": [
+  "9": [
    {
     "src": "videos/lamson/assets/img/episodes.jpg",
     "c": [
@@ -297,7 +322,7 @@
     ]
    }
   ],
-  "9": [
+  "10": [
    {
     "src": "videos/lamson/assets/img/gallows.jpg",
     "c": [
@@ -322,5 +347,6 @@
     ]
    }
   ]
- }
+ },
+ "cta": "3"
 }

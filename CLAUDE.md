@@ -51,6 +51,9 @@ rules and the independent judge, and wins over older lines on those subjects.
   that into Rules, Hypotheses and next week's experiments, and improves the runbooks itself. The
   vidIQ balance is no obstacle for this analysis (within the weekly review's credit cap).
 
+- **Stay, like, subscribe** (owner's decision 2026-12-27): every long video and Short has a true cliffhanger that is answered
+  at the end, and a LIKE + SUBSCRIBE button; the long video also asks for it out loud between 0:25 and 1:00.
+  Rules: `channel/ceo-standard.md` section 3.
 - One case, one video, about 20 minutes (~3,000 words of narration). No multi-part series.
 - Cadence: one new video **every day**, uploaded by 17:00 Amsterdam time. Owner's decision
   2026-12-02: the daily run **schedules it at upload** (private with `publishAt` today 19:00) and the
