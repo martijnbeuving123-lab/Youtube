@@ -1,0 +1,254 @@
+{
+ "date": "2026-11-29",
+ "window": {
+  "week": "2026-11-22..2026-11-29",
+  "prev": "2026-10-25..2026-11-21"
+ },
+ "precinct": {
+  "source": "vidIQ (YouTube Analytics, lags ~2-3 days) + TubeAlfred public counts 2026-11-29",
+  "subscribers_public": 56,
+  "public_long": [
+   {
+    "id": "zfbMUna7tSM",
+    "title_old": "The 1910 Murder Case That Used New Technology to Catch a Killer",
+    "title_new": "Dr Crippen: The Wireless Chase Across the Atlantic (1910)",
+    "published": "2026-11-27",
+    "length": "16:20",
+    "public_views": 3,
+    "analytics_28d": {
+     "views": 2,
+     "engagedViews": 2,
+     "minutes": 0,
+     "avd_s": 17,
+     "avp": 1.81,
+     "subs": 0
+    }
+   },
+   {
+    "id": "e9Aa2dWmvo4",
+    "title": "Brides in the Bath: How a Pathologist Proved Murder (1915)",
+    "published": "2026-11-28",
+    "length": "21:16",
+    "public_views": 0,
+    "analytics": "no rows yet"
+   },
+   {
+    "id": "x_-Mk9eLR3Y",
+    "title": "The Deptford Murders: Caught by One Thumbprint (1905)",
+    "published": "2026-11-28",
+    "length": "18:51",
+    "public_views": 1,
+    "analytics": "no rows yet"
+   }
+  ],
+  "public_shorts": [
+   {
+    "id": "mqsBx6G3Aa8",
+    "public_views": 34
+   },
+   {
+    "id": "Lt6eWgP37zY",
+    "public_views": 39
+   },
+   {
+    "id": "pNbT_5rh3lk",
+    "public_views": 36
+   }
+  ],
+  "private_waiting": [
+   "LBPAjuWjXI8 (Crippen, new version)",
+   "Q0gsB1qvbN0 (Gutteridge)",
+   "45-fUgJWkU8 (Seddon)"
+  ],
+  "day": "see vidIQ rows 2026-10-25..2026-11-26 in report",
+  "traffic_week": [
+   [
+    "NO_LINK_OTHER",
+    1,
+    1,
+    0
+   ],
+   [
+    "SUBSCRIBER",
+    1,
+    1,
+    0
+   ],
+   [
+    "YT_CHANNEL",
+    1,
+    1,
+    0
+   ]
+  ],
+  "content_type_365d": {
+   "shorts": {
+    "views": 25531,
+    "engagedViews": 10781,
+    "minutes": 4087
+   },
+   "videoOnDemand": {
+    "views": 5,
+    "engagedViews": 5,
+    "minutes": 1
+   }
+  },
+  "comments": 0
+ },
+ "defector": {
+  "source": "Hermoso (as returned by YouTube) + TubeAlfred public counts 2026-11-29",
+  "subscribers_public": 559,
+  "public_long": [
+   {
+    "id": "yXKav7hNTro",
+    "title": "8 Nazi Saboteurs Landed in America. One Called the FBI.",
+    "public_views": 1
+   },
+   {
+    "id": "fVR22wZ2I4s",
+    "title": "The FBI's Fake Office That Caught 33 Nazi Spies",
+    "public_views": 0
+   }
+  ],
+  "public_shorts": [
+   {
+    "id": "2uL5uAAYJ5M",
+    "public_views": 1
+   }
+  ],
+  "private_waiting": [
+   "4LnDmApRmXQ (Abel)",
+   "HlfwwNPFhy4 (Abel Short)"
+  ],
+  "topVideos": "no rows",
+  "trafficSource_week": "no rows",
+  "trafficSourceDetail_YT_SEARCH": "no rows",
+  "contentType_365d": {
+   "shorts": {
+    "views": 3463,
+    "engagedViews": 1311,
+    "minutes": 653
+   },
+   "videoOnDemand": {
+    "views": 3498,
+    "engagedViews": 3182,
+    "minutes": 1697
+   },
+   "unspecified_subscribersGained": 614
+  },
+  "contentType_90d": {
+   "videoOnDemand": {
+    "views": 45,
+    "engagedViews": 14,
+    "minutes": 58
+   },
+   "shorts": "no row"
+  },
+  "comments": 0
+ },
+ "competitors_week": {
+  "@DarkHistories": {
+   "subs": 27100,
+   "uploads_long_7d_approx": 0,
+   "best": null
+  },
+  "@RealCrime": {
+   "subs": 2190000,
+   "uploads_long_7d_approx": 5,
+   "best": {
+    "title": "Jack the Ripper Finally Unmasked: The Shocking Truth Behind History's Infamous Killer",
+    "views": 28000,
+    "id": "otgUsR6FNoA"
+   }
+  },
+  "@TimelineChannel": {
+   "subs": 5920000,
+   "uploads_long_7d_approx": 4,
+   "best": {
+    "title": "Killing King Charles I: The Execution That Forever Changed British Politics",
+    "views": 148000,
+    "id": "Kx2wf1Hfd40"
+   }
+  },
+  "@HistoryHit": {
+   "subs": 2030000,
+   "uploads_long_7d_approx": 2,
+   "best": {
+    "title": "WW2 Expert Answers Third Reich Questions",
+    "views": 311000,
+    "id": "C7dSEWgdMTw"
+   }
+  },
+  "@TheHistoryGuyChannel": {
+   "subs": 1650000,
+   "uploads_long_7d_approx": 4,
+   "best": {
+    "title": "The Original Grand Theft Auto",
+    "views": 62000,
+    "id": "T4ut4JbTCkY"
+   }
+  },
+  "@BarelySociable": {
+   "subs": 1380000,
+   "uploads_long_7d_approx": 0,
+   "best": null
+  },
+  "@DarkDocs": {
+   "subs": 1210000,
+   "uploads_long_7d_approx": 1,
+   "best": {
+    "title": "The Most Dangerous Man the US Army Ever Created",
+    "views": 147000,
+    "id": "B3huXX377GA"
+   }
+  },
+  "@MarkFeltonProductions": {
+   "subs": 2440000,
+   "uploads_long_7d_approx": 2,
+   "best": {
+    "title": "Last Battle of WWII - February 1946!",
+    "views": 784000,
+    "id": "tILMuSc4-8o"
+   }
+  },
+  "@ColdWarConversations": {
+   "subs": 15000,
+   "uploads_long_7d_approx": 2,
+   "best": {
+    "title": "Did Cambridge Five Spy Anthony Blunt Secretly Spy for Hitler AND Stalin?",
+    "views": 6300,
+    "id": "DCNi2LXMdYw"
+   }
+  },
+  "@Lemmino": {
+   "subs": 5930000,
+   "uploads_long_7d_approx": 0,
+   "best": null
+  },
+  "@HistoryScope": {
+   "subs": 572000,
+   "uploads_long_7d_approx": 0,
+   "best": null
+  },
+  "@SimpleHistory": {
+   "subs": 5120000,
+   "uploads_long_7d_approx": 3,
+   "best": {
+    "title": "Germany\u2019s Wunderwaffen Submarine - Cross Section",
+    "views": 175000,
+    "id": "Sa1zPCYPqAw"
+   }
+  },
+  "@TheOperationsRoom": {
+   "subs": 1450000,
+   "uploads_long_7d_approx": 0,
+   "best": null
+  },
+  "note": "upload dates from yt-dlp approximate_date (approximate)"
+ },
+ "vidiq_credits": {
+  "start": 596,
+  "used": 25,
+  "end": 571
+ }
+}

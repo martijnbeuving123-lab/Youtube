@@ -1,0 +1,86 @@
+{
+ "video": "videos/dougal/out/dougal.mp4",
+ "captions": "deliveries/dougal/captions.srt",
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "start": 793.7,
+ "end": 832.6,
+ "hook": [
+  "WHAT WAS A MISSING",
+  "WOMAN'S RING"
+ ],
+ "hook_red": [
+  "DOING IN",
+  "HIS POCKET?"
+ ],
+ "end_card": [
+  "FOUR",
+  "YEARS",
+  "LATER."
+ ],
+ "end_at": 33.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 8.0,
+   "src": "frame:800",
+   "mode": "card",
+   "box": [
+    10,
+    15,
+    80,
+    70
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 8.0,
+   "t1": 15.0,
+   "src": "videos/dougal/assets/img/dougal_portrait.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.05,
+    1.15
+   ],
+   "center": [
+    0.5,
+    0.25
+   ]
+  },
+  {
+   "t0": 15.0,
+   "t1": 24.0,
+   "src": "frame:822",
+   "mode": "card",
+   "box": [
+    10,
+    15,
+    80,
+    70
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 24.0,
+   "t1": 33.0,
+   "src": "videos/dougal/assets/img/holland_portrait.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  }
+ ],
+ "_note": "Short 3 (slot 17:00, 11 Dec). Hook form: question about an object (the ring). hookscore 38 (best accurate of 5). Narration beats 40-41."
+}

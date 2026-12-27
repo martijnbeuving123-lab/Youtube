@@ -1,0 +1,20 @@
+{
+ "video": "defector-files/videos/robert-hanssen/out/robert-hanssen.mp4",
+ "captions": "defector-files/videos/robert-hanssen/out/captions.srt",
+ "start": 0.9,
+ "end": 51.4,
+ "hook": ["THE FBI ORDERED HIM", "TO FIND THE MOLE."],
+ "hook_red": ["HE WAS", "THE MOLE."],
+ "end_card": ["THEN THEY", "HUNTED THE", "WRONG MAN..."],
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "end_at": 45.0,
+ "shots": [
+  {"t0": 0, "t1": 7.5, "src": "defector-files/videos/robert-hanssen/assets/img/fbi_hq2.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.45]},
+  {"t0": 7.5, "t1": 15.1, "src": "defector-files/videos/robert-hanssen/assets/img/fbi_bldg.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.08], "center": [0.45, 0.5], "to": [0.6, 0.5]},
+  {"t0": 15.1, "t1": 22.5, "src": "defector-files/videos/robert-hanssen/assets/img/fbi_portrait.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.06], "center": [0.5, 0.4]},
+  {"t0": 22.5, "t1": 30.2, "src": "defector-files/videos/robert-hanssen/assets/img/fbi_portrait.jpg", "mode": "fill", "sepia": true, "zoom": [1.5, 1.65], "center": [0.5, 0.3]},
+  {"t0": 30.2, "t1": 37.6, "src": "defector-files/videos/robert-hanssen/assets/img/mugshot.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.4], "to": [0.5, 0.3]},
+  {"t0": 37.6, "t1": 45.0, "src": "defector-files/videos/robert-hanssen/assets/img/aff_aliases.jpg", "mode": "wide", "zoom": [1.2, 1.4], "pan": [0.2, 0.5]}
+ ],
+ "_note": "Short 1 for the Hanssen video: the opening (beats 01-04). Hook: best of 5 (hookscore.py ties at 35; scorer rewards 'you', which this channel avoids; picked for clarity)."
+}

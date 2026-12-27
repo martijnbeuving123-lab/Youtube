@@ -1,0 +1,1894 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "Cold open",
+  "04": "Mr and Mrs King",
+  "11": "The man called Frieake",
+  "22": "A year under the floor",
+  "26": "Mind those parcels",
+  "38": "A woman unknown",
+  "47": "The Old Bailey and Newgate",
+  "53": "The parcel that was opened"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/whitechapel_road2.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "FIVE MINUTES",
+      "sub": "outside Whitechapel Church \u00b7 Saturday 11 September 1875"
+     }
+    },
+    "assets/img/whitechapel_road2.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALFRED STOKES \u00b7 EVIDENCE",
+      "lines": [
+       "two parcels \u00b7 black American cloth",
+       "\"Oh for God's sake don't drop them\"",
+       "he unties the larger one",
+       "a human hand"
+      ],
+      "hi": "don't drop them",
+      "circle": "a human hand",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription (\"hand\": his evidence)"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/whitechapel_road2.jpg": "across the Whitechapel Road \u00b7 engraving \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/nbt_wainwright_oval_crop.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HARRIET LOUISA LANE",
+      "lines": [
+       "last seen 11 September 1874"
+      ],
+      "hi": "",
+      "circle": "11 September 1874",
+      "foot": "our name card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "1 YEAR TO THE DAY",
+      "sub": "11 Sept 1874 \u2192 11 Sept 1875"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/nbt_wainwright_oval_crop.jpg": "Henry Wainwright \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/trial_waiting_verdict.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/footage/carriage.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHARING CROSS HOTEL",
+      "lines": [
+       "a letter signed \"E. Frieake\""
+      ],
+      "hi": "",
+      "circle": "E. Frieake",
+      "foot": "our card"
+     }
+    },
+    "assets/img/trial_waiting_verdict.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "Whitechapel \u00b7 1874\u20131875"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/trial_waiting_verdict.jpg": "'waiting for the verdict' \u00b7 The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection",
+    "assets/footage/carriage.mp4": "a carriage in a London street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/whitechapel_road.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "MR AND MRS KING",
+      "sub": "Whitechapel Road \u00b7 1872"
+     }
+    },
+    "assets/img/whitechapel_road.jpg",
+    "assets/img/nbt_plan.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE WHITECHAPEL ROAD",
+      "lines": [
+       "no. 84 \u00b7 the shop, by the Pavilion Theatre",
+       "no. 215 \u00b7 the warehouse, across the road"
+      ],
+      "hi": "",
+      "circle": "no. 215",
+      "foot": "our map card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/whitechapel_road.jpg": "the Whitechapel Road by the London Hospital \u00b7 engraving \u00b7 Wellcome Collection",
+    "assets/img/nbt_plan.jpg": "plan of Whitechapel Road, nos. 84 and 215 \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/wentworth_st.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HARRIET LOUISA LANE",
+      "lines": [
+       "youngest of nine daughters",
+       "trained as a milliner and dressmaker",
+       "about 23 in 1874"
+      ],
+      "hi": "milliner and dressmaker",
+      "circle": "",
+      "foot": "our name card \u00b7 trial record"
+     }
+    },
+    "assets/img/wentworth_st.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A NOTICE",
+      "lines": [
+       "\"\u2026Percy King, Esq., of Chelsea,",
+       "to Harriet, ninth daughter of John Lane\u2026\""
+      ],
+      "hi": "",
+      "circle": "Percy King",
+      "foot": "our typed card \u00b7 trial record"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/wentworth_st.jpg": "Wentworth Street, Whitechapel \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MR AND MRS KING",
+      "lines": [
+       "Aug 1872 \u00b7 first daughter born",
+       "Dec 1873 \u00b7 second daughter born",
+       "May 1874 \u00b7 3 Sidney Square, Mile End"
+      ],
+      "hi": "3 Sidney Square",
+      "circle": "",
+      "foot": "our timeline"
+     }
+    },
+    "assets/img/nbt_wainwright_oval_crop.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ELLEN WILMORE",
+      "lines": [
+       "dressmaker",
+       "Harriet's friend since their apprenticeship"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/nbt_wainwright_oval_crop.jpg": "Henry Wainwright \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/nbt_215_whitechapel_crop.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HENRY WAINWRIGHT \u00b7 1874",
+      "lines": [
+       "debts over \u00a33,000",
+       "creditors accept 12s in the pound",
+       "July 1874 \u00b7 tries to pawn a revolver"
+      ],
+      "hi": "debts over \u00a33,000",
+      "circle": "",
+      "foot": "Trial of the Wainwrights (Notable British Trials, 1920) \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BAYLIS \u00b7 EVIDENCE",
+      "lines": [
+       "10 September 1874",
+       "an order for chloride of lime",
+       "half a hundredweight \u00b7 packed in a box",
+       "to 84 \u00b7 it came to 7s. 6d."
+      ],
+      "hi": "chloride of lime",
+      "circle": "half a hundredweight",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/nbt_215_whitechapel_crop.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_215_whitechapel_crop.jpg": "No. 215 Whitechapel Road, Wainwright's warehouse \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/wentworth_st.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/wentworth_st.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "3 SIDNEY SQUARE",
+      "lines": [
+       "landlady: Mrs Jemima Foster",
+       "notice to leave: Wed 9 Sept",
+       "extended to Fri 11 Sept 1874"
+      ],
+      "hi": "",
+      "circle": "Fri 11 Sept 1874",
+      "foot": "our card \u00b7 trial record"
+     }
+    },
+    "assets/img/nbt_wainwright_seated_crop.jpg"
+   ],
+   "captions": {
+    "assets/img/wentworth_st.jpg": "Wentworth Street, Whitechapel \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/nbt_wainwright_seated_crop.jpg": "Henry Wainwright \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/wentworth_st.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ELLEN WILMORE \u00b7 EVIDENCE",
+      "lines": [
+       "a grey dress, a black bonnet,",
+       "and a black cape trimmed with lace and velvet",
+       "black jet buttons down the front",
+       "a large pad at the back\u2026 a great number of hair-pins"
+      ],
+      "hi": "black jet buttons",
+      "circle": "hair-pins",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/wentworth_st.jpg"
+   ],
+   "captions": {
+    "assets/img/wentworth_st.jpg": "Wentworth Street, Whitechapel \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/whitechapel_road2.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "4 O'CLOCK",
+      "sub": "Friday 11 September 1874"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ELLEN WILMORE \u00b7 EVIDENCE",
+      "lines": [
+       "\"she took leave of her children very affectionately\"",
+       "\"she was in very good health and very good spirits\""
+      ],
+      "hi": "very affectionately",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/whitechapel_road2.jpg"
+   ],
+   "captions": {
+    "assets/img/whitechapel_road2.jpg": "across the Whitechapel Road \u00b7 engraving \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/nbt_215_whitechapel_crop.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "THE MAN CALLED FRIEAKE",
+      "sub": "215 Whitechapel Road"
+     }
+    },
+    "assets/img/nbt_215_whitechapel_crop.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NO. 215 \u00b7 THE WAREHOUSE",
+      "lines": [
+       "about 40 yards deep",
+       "a raised paint room at the far end",
+       "a wooden floor",
+       "a back door to Vine Court"
+      ],
+      "hi": "",
+      "circle": "paint room",
+      "foot": "our diagram \u00b7 from the Old Bailey model"
+     }
+    },
+    "assets/img/nbt_plan.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_215_whitechapel_crop.jpg": "No. 215 Whitechapel Road, Wainwright's warehouse \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive",
+    "assets/img/nbt_plan.jpg": "plan of Whitechapel Road, nos. 84 and 215 \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/whitechapel_road.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/whitechapel_road.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JAMES KAY \u00b7 EVIDENCE",
+      "lines": [
+       "\"three loud reports of pistol shots\"",
+       "\"about six seconds between the shots\""
+      ],
+      "hi": "three loud reports",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/nbt_215_whitechapel_crop.jpg"
+   ],
+   "captions": {
+    "assets/img/whitechapel_road.jpg": "the Whitechapel Road by the London Hospital \u00b7 engraving \u00b7 Wellcome Collection",
+    "assets/img/nbt_215_whitechapel_crop.jpg": "No. 215 Whitechapel Road, Wainwright's warehouse \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/trial_witnesses.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "weighing a memory"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SHOTS NEXT DOOR",
+      "lines": [
+       "for: a work book dated 11 Sept",
+       "for: shots matched the bullets later found",
+       "against: recalled a year later",
+       "against: remembered after the newspapers"
+      ],
+      "hi": "",
+      "circle": "recalled a year later",
+      "foot": "our summary"
+     }
+    },
+    "assets/img/trial_witnesses.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_witnesses.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "84 WHITECHAPEL ROAD \u00b7 TUE 15 SEPT 1874",
+      "lines": [
+       "\"Where is Mrs. King?\"",
+       "\"I sent her down to Brighton on Saturday morning\"",
+       "\"Oh, I gave her money to buy new ones\""
+      ],
+      "hi": "Brighton",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription \u00b7 Ellen Wilmore"
+     }
+    },
+    "assets/img/nbt_wainwright_oval_crop.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_wainwright_oval_crop.jpg": "Henry Wainwright \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/whitechapel_road2.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MRS ELIZABETH TAYLOR",
+      "lines": [
+       "Harriet's sister"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ELLEN WILMORE \u00b7 EVIDENCE",
+      "lines": [
+       "\"Oh, is it; how like you look\"",
+       "\"she has gone off with my friend Frieake\""
+      ],
+      "hi": "my friend Frieake",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/whitechapel_road2.jpg"
+   ],
+   "captions": {
+    "assets/img/whitechapel_road2.jpg": "across the Whitechapel Road \u00b7 engraving \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/nbt_wainwright_seated_crop.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LETTER \u00b7 CHARING CROSS HOTEL",
+      "lines": [
+       "\"She is now quite content and has solemnly promised",
+       "not to speak to King or any of his friends",
+       "and family again\u2026 If her promise is kept",
+       "I intend to marry her in a few weeks\u2026",
+       "E. Frieke. We are just off to Dover.\""
+      ],
+      "hi": "solemnly promised",
+      "circle": "E. Frieke",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/footage/carriage.mp4",
+    "assets/img/nbt_wainwright_seated_crop.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_wainwright_seated_crop.jpg": "Henry Wainwright \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive",
+    "assets/footage/carriage.mp4": "a carriage in a London street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/thames_london_bridge.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TELEGRAM \u00b7 17 OCTOBER 1874",
+      "lines": [
+       "From E. Frieake, Dover Pier",
+       "To Miss Wilmore, 6 The Grove, Stratford",
+       "\"We are just off to Paris,",
+       "and mean to have a jolly spree.\""
+      ],
+      "hi": "jolly spree",
+      "circle": "Dover Pier",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/thames_london_bridge.jpg"
+   ],
+   "captions": {
+    "assets/img/thames_london_bridge.jpg": "the Thames by London Bridge \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/whitechapel_road.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "EDWARD WILLIAM FRIEAKE",
+      "lines": [
+       "auctioneer, Whitechapel Road",
+       "friend of Henry Wainwright"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ASKING QUESTIONS",
+      "lines": [
+       "John Lane \u00b7 Harriet's father",
+       "Ernest Eeles \u00b7 Charity Organisation Society"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    "assets/img/whitechapel_road.jpg"
+   ],
+   "captions": {
+    "assets/img/whitechapel_road.jpg": "the Whitechapel Road by the London Hospital \u00b7 engraving \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "E. W. FRIEAKE \u00b7 EVIDENCE",
+      "lines": [
+       "\"Oh, it is not you; it is another Frieake\"",
+       "\"a young fellow about 23 or 24,",
+       "with a slight, black moustache\""
+      ],
+      "hi": "another Frieake",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRIEAKE TO WAINWRIGHT",
+      "lines": [
+       "\"Teddy, old man, this is only a get up",
+       "to extort money from me\""
+      ],
+      "hi": "a get up",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/nbt_wainwright_oval_crop.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_wainwright_oval_crop.jpg": "Henry Wainwright \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/trial_witnesses.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "who wrote the letter?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LETTER E \u00b7 \"FRIEKE\"",
+      "lines": [
+       "compared with Thomas Wainwright's letters, 1874\u201375",
+       "'I am' \u00b7 'Wednesday' \u00b7 the 'r' \u00b7 the final 'y'"
+      ],
+      "hi": "",
+      "circle": "Thomas Wainwright's",
+      "foot": "our summary of the handwriting evidence"
+     }
+    },
+    "assets/img/trial_witnesses.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_witnesses.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/whitechapel_road.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/whitechapel_road.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "27 NOVEMBER 1874",
+      "lines": [
+       "84 Whitechapel Road destroyed by fire",
+       "insurance claim \u00a33,000 \u00b7 disputed"
+      ],
+      "hi": "destroyed by fire",
+      "circle": "",
+      "foot": "our card \u00b7 trial record"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FOR THE CHILDREN",
+      "lines": [
+       "\u00a35 a month \u00b7 paid to Miss Wilmore",
+       "then 5s\u2026 then 3s\u2026"
+      ],
+      "hi": "",
+      "circle": "3s",
+      "foot": "our ledger card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/whitechapel_road.jpg": "the Whitechapel Road by the London Hospital \u00b7 engraving \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/nbt_215_whitechapel_crop.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "A YEAR UNDER THE FLOOR",
+      "sub": "1875"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "1875",
+      "lines": [
+       "June \u00b7 declared bankrupt",
+       "14 July \u00b7 mortgagee takes no. 215",
+       "in the window: \"The lease of these premises to be sold\""
+      ],
+      "hi": "to be sold",
+      "circle": "",
+      "foot": "our timeline \u00b7 Old Bailey evidence"
+     }
+    },
+    "assets/img/nbt_215_whitechapel_crop.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_215_whitechapel_crop.jpg": "No. 215 Whitechapel Road, Wainwright's warehouse \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/nbt_plan.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AT NO. 215",
+      "lines": [
+       "\"a very strong smell\"",
+       "\"\u2026said that the drains were out of order\"",
+       "\"I always put it down to the rubbish\" \u00b7 Stokes"
+      ],
+      "hi": "a very strong smell",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/footage/horse_cab.mp4",
+    "assets/img/nbt_plan.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_plan.jpg": "plan of Whitechapel Road, nos. 84 and 215 \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive",
+    "assets/footage/horse_cab.mp4": "horses and carriages, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/nbt_215_whitechapel_crop.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO KINDS OF LIME",
+      "lines": [
+       "quicklime \u2192 what he expected: destroy",
+       "chloride of lime \u2192 retards decomposition",
+       "preserves the surface"
+      ],
+      "hi": "retards decomposition",
+      "circle": "preserves",
+      "foot": "our diagram"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MR LARKIN \u00b7 SURGEON",
+      "lines": [
+       "\"It retards the decomposition of those parts",
+       "with which it comes in contact\""
+      ],
+      "hi": "retards the decomposition",
+      "circle": "",
+      "foot": "Trial of the Wainwrights (Notable British Trials, 1920) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/nbt_215_whitechapel_crop.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_215_whitechapel_crop.jpg": "No. 215 Whitechapel Road, Wainwright's warehouse \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/nbt_wainwright_seated_crop.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "10 SEPTEMBER 1875",
+      "lines": [
+       "12\u20131 pm \u00b7 Pettigrew, ironmonger",
+       "a spade and an axe \u00b7 3s \u00b7 to Thomas Wainwright",
+       "1\u20132 pm \u00b7 Rowlandson's, upholsterers",
+       "two yards of black American cloth \u00b7 to Henry"
+      ],
+      "hi": "black American cloth",
+      "circle": "a spade and an axe",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/nbt_wainwright_seated_crop.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_wainwright_seated_crop.jpg": "Henry Wainwright \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/whitechapel_road2.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "MIND THOSE PARCELS",
+      "sub": "Saturday 11 September 1875"
+     }
+    },
+    "assets/footage/london_crowd.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALFRED PHILIP STOKES",
+      "lines": [
+       "brushmaker",
+       "worked for the Wainwrights 17\u201318 years",
+       "\"Will you carry a parcel for me, Stokes?\""
+      ],
+      "hi": "carry a parcel",
+      "circle": "",
+      "foot": "our name card \u00b7 Old Bailey evidence"
+     }
+    },
+    "assets/img/whitechapel_road2.jpg"
+   ],
+   "captions": {
+    "assets/img/whitechapel_road2.jpg": "across the Whitechapel Road \u00b7 engraving \u00b7 Wellcome Collection",
+    "assets/footage/london_crowd.mp4": "a London crowd, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/nbt_plan.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NO. 215 \u00b7 THE FLOOR",
+      "lines": [
+       "straw in a corner",
+       "two parcels \u00b7 a spade \u00b7 an axe \u00b7 a hammer"
+      ],
+      "hi": "",
+      "circle": "two parcels",
+      "foot": "our plan \u00b7 from the Old Bailey model"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALFRED STOKES \u00b7 EVIDENCE",
+      "lines": [
+       "\"What is this, sir, it stinks?\"",
+       "\"It is only cat's or dog's dirt\""
+      ],
+      "hi": "it stinks",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/nbt_plan.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_plan.jpg": "plan of Whitechapel Road, nos. 84 and 215 \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/whitechapel_road.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "VINE COURT \u2192 WHITECHAPEL CHURCH",
+      "lines": [
+       "about a quarter of a mile"
+      ],
+      "hi": "",
+      "circle": "a quarter of a mile",
+      "foot": "our map card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALFRED STOKES \u00b7 EVIDENCE",
+      "lines": [
+       "\"I shall have to rest, sir, it is too heavy for me\"",
+       "\"Oh for God's sake don't drop them",
+       "or else you will break them\""
+      ],
+      "hi": "don't drop them",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/whitechapel_road.jpg"
+   ],
+   "captions": {
+    "assets/img/whitechapel_road.jpg": "the Whitechapel Road by the London Hospital \u00b7 engraving \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/whitechapel_road2.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/whitechapel_road2.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALFRED STOKES \u00b7 EVIDENCE",
+      "lines": [
+       "\"Mind those parcels Stokes,",
+       "while I go and fetch a cab\""
+      ],
+      "hi": "Mind those parcels",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "HE OPENS IT",
+      "sub": "the larger parcel"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/whitechapel_road2.jpg": "across the Whitechapel Road \u00b7 engraving \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LATER ACCOUNT \u00b7 NOT SWORN EVIDENCE",
+      "lines": [
+       "a voice, three times: \"Open that parcel\"",
+       "then: \"Follow that cab!\""
+      ],
+      "hi": "Follow that cab",
+      "circle": "",
+      "foot": "as reported in the NBT introduction"
+     }
+    },
+    "assets/footage/horse_cab.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CAB",
+      "lines": [
+       "left into the Commercial Road",
+       "Stokes runs behind"
+      ],
+      "hi": "",
+      "circle": "Stokes runs",
+      "foot": "our map card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/footage/horse_cab.mp4": "horses and carriages, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/whitechapel_road2.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/whitechapel_road2.jpg",
+    "assets/footage/carriage.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALICE DAY",
+      "lines": [
+       "aged 20",
+       "ballet dancer, Pavilion Theatre",
+       "\"Don't speak to me, I am thinking\""
+      ],
+      "hi": "I am thinking",
+      "circle": "",
+      "foot": "our name card \u00b7 Old Bailey evidence"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/whitechapel_road2.jpg": "across the Whitechapel Road \u00b7 engraving \u00b7 Wellcome Collection",
+    "assets/footage/carriage.mp4": "a carriage in a London street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/thames_london_bridge.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE ROUTE \u00b7 ABOUT TWO MILES (OURS)",
+      "lines": [
+       "Commercial Road \u2192 Leadenhall Street",
+       "Fenchurch Street \u2192 London Bridge",
+       "High Street, Borough"
+      ],
+      "hi": "",
+      "circle": "London Bridge",
+      "foot": "our map card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALFRED STOKES \u00b7 EVIDENCE",
+      "lines": [
+       "\"they laughed at me and said",
+       "'Man, you must be mad'\""
+      ],
+      "hi": "you must be mad",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/thames_london_bridge.jpg"
+   ],
+   "captions": {
+    "assets/img/thames_london_bridge.jpg": "the Thames by London Bridge \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/southwark_panorama.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HIGH STREET, BOROUGH \u00b7 5.04 PM",
+      "lines": [
+       "corner of St Thomas Street"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card \u00b7 PC Turner's evidence"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALFRED STOKES \u00b7 EVIDENCE",
+      "lines": [
+       "\"For God's sake run after the man",
+       "with the high hat with the parcels in his hand,",
+       "there is something wrong\""
+      ],
+      "hi": "there is something wrong",
+      "circle": "high hat",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/southwark_panorama.jpg"
+   ],
+   "captions": {
+    "assets/img/southwark_panorama.jpg": "Southwark and London Bridge \u00b7 etching \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/southwark_panorama.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/southwark_panorama.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE HEN AND CHICKENS",
+      "lines": [
+       "Thomas Wainwright's ironmonger's shop",
+       "sold up June 1875 \u00b7 empty"
+      ],
+      "hi": "",
+      "circle": "empty",
+      "foot": "our card \u00b7 trial record"
+     }
+    },
+    "assets/img/trial_dock_police.jpg"
+   ],
+   "captions": {
+    "assets/img/southwark_panorama.jpg": "Southwark and London Bridge \u00b7 etching \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/trial_dock_police.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/trial_dock_police.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PC TURNER AND PC COX \u00b7 EVIDENCE",
+      "lines": [
+       "\"Do you live here?\" \u2014 \"No\"",
+       "\"say nothing and ask no questions",
+       "and there is 50 l. each for you\"",
+       "\"I will give you 100 l., I will give you 200 l.\""
+      ],
+      "hi": "ask no questions",
+      "circle": "200 l.",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PC COX \u00b7 EVIDENCE",
+      "lines": [
+       "\"Don't open it, policeman,",
+       "pray don't look at it\""
+      ],
+      "hi": "pray don't look at it",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/trial_dock_police.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_dock_police.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "STONES END POLICE STATION",
+      "lines": [
+       "Southwark \u00b7 Sat 11 Sept 1875",
+       "\"I do not know what they contain,",
+       "a gentleman gave them to me to carry\""
+      ],
+      "hi": "a gentleman gave them",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription \u00b7 Inspector Fox"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ALICE DAY",
+      "lines": [
+       "charged on the first night",
+       "discharged at the police court",
+       "never tried"
+      ],
+      "hi": "",
+      "circle": "never tried",
+      "foot": "our card"
+     }
+    },
+    "assets/img/nbt_wainwright_oval_crop.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_wainwright_oval_crop.jpg": "Henry Wainwright \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/old_bailey_court.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "A WOMAN UNKNOWN",
+      "sub": "the indictment"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE INDICTMENT",
+      "lines": [
+       "the wilful murder of Harriet Louisa Lane",
+       "third count:",
+       "\"the deceased to be a woman unknown\""
+      ],
+      "hi": "",
+      "circle": "a woman unknown",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/old_bailey_court.jpg"
+   ],
+   "captions": {
+    "assets/img/old_bailey_court.jpg": "a court sitting at the Old Bailey \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/nbt_215_whitechapel_crop.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/nbt_215_whitechapel_crop.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE PAINT ROOM FLOOR",
+      "lines": [
+       "grave \u00b7 5 ft \u00d7 2 ft \u00d7 2 ft",
+       "\"very largely mixed with chloride of lime\"",
+       "\"human hair of a light colour\""
+      ],
+      "hi": "chloride of lime",
+      "circle": "5 ft \u00d7 2 ft \u00d7 2 ft",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription \u00b7 Inspector Fox"
+     }
+    },
+    "assets/img/nbt_plan.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_215_whitechapel_crop.jpg": "No. 215 Whitechapel Road, Wainwright's warehouse \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive",
+    "assets/img/nbt_plan.jpg": "plan of Whitechapel Road, nos. 84 and 215 \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/trial_medical.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/trial_medical.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SURGEONS",
+      "lines": [
+       "Frederick George Larkin \u00b7 Southwark",
+       "Thomas Bond \u00b7 Westminster Hospital",
+       "lecturer on forensic medicine"
+      ],
+      "hi": "forensic medicine",
+      "circle": "",
+      "foot": "our name cards"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE REMAINS",
+      "lines": [
+       "about 5 feet \u00b7 slender",
+       "small hands and feet",
+       "aged 20\u201325 \u00b7 a wisdom tooth still being cut"
+      ],
+      "hi": "",
+      "circle": "20\u201325",
+      "foot": "our card \u00b7 surgeons' evidence"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/trial_medical.jpg": "'some medical evidence' \u00b7 The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/trial_witnesses.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/trial_witnesses.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN LANE \u00b7 EVIDENCE",
+      "lines": [
+       "\"the scar on the leg, that I was certain of\"",
+       "\"I was given to understand",
+       "it was done by a poker\""
+      ],
+      "hi": "the scar on the leg",
+      "circle": "a poker",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/trial_spectators.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_witnesses.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection",
+    "assets/img/trial_spectators.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/trial_medical.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR BOND \u00b7 THE SCAR",
+      "lines": [
+       "about the size of a shilling",
+       "about 3 in. below the knee",
+       "outer side, right leg",
+       "not visible until the surface was scraped clean"
+      ],
+      "hi": "size of a shilling",
+      "circle": "scraped clean",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "A SHILLING",
+      "sub": "the size of the scar"
+     }
+    },
+    "assets/img/trial_medical.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_medical.jpg": "'some medical evidence' \u00b7 The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/trial_witnesses.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ONE TOOTH",
+      "lines": [
+       "decayed \u00b7 upper jaw \u00b7 behind the eye tooth",
+       "\"she only had one decayed,",
+       "and it showed when she laughed and talked\""
+      ],
+      "hi": "when she laughed",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription \u00b7 Larkin, Wilmore"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AND",
+      "lines": [
+       "ear pierced for an earring",
+       "her boots \u00b7 her buttons \u00b7 her hair pad"
+      ],
+      "hi": "",
+      "circle": "hair pad",
+      "foot": "our card"
+     }
+    },
+    "assets/img/trial_witnesses.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_witnesses.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/trial_medical.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HAIR \u00b7 THREE SLIDES",
+      "lines": [
+       "from the spade \u00b7 from the body \u00b7 from the grave"
+      ],
+      "hi": "",
+      "circle": "from the grave",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR BOND \u00b7 EVIDENCE",
+      "lines": [
+       "\"they corresponded in colour and substance",
+       "and in the marking of the medullary substance\""
+      ],
+      "hi": "corresponded",
+      "circle": "",
+      "foot": "Trial of the Wainwrights (Notable British Trials, 1920) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/trial_medical.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_medical.jpg": "'some medical evidence' \u00b7 The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/trial_counsel.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "weighing the identification"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ON THE SCALES",
+      "lines": [
+       "for: the scar, the tooth, the hair",
+       "for: height, hands, age \u00b7 her buttons, her boots",
+       "against: the defence surgeons' doubts"
+      ],
+      "hi": "",
+      "circle": "against",
+      "foot": "our summary"
+     }
+    },
+    "assets/img/trial_counsel.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_counsel.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/old_bailey_court.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what the jury did not hear"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "EXCLUDED",
+      "lines": [
+       "Harriet's words to Ellen Wilmore, 11 Sept 1874",
+       "\"only a statement of intention,",
+       "which might or might not have been carried out\""
+      ],
+      "hi": "statement of intention",
+      "circle": "EXCLUDED",
+      "foot": "Trial of the Wainwrights (Notable British Trials, 1920) \u00b7 our typed transcription \u00b7 ruling of the Lord Chief Justice"
+     }
+    },
+    "assets/img/old_bailey_court.jpg"
+   ],
+   "captions": {
+    "assets/img/old_bailey_court.jpg": "a court sitting at the Old Bailey \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/trial_dock_police.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THOMAS GEORGE WAINWRIGHT",
+      "lines": [
+       "aged 30 \u00b7 arrested 1 October 1875",
+       "charged as accessory"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SERGEANT FORSTER \u00b7 EVIDENCE",
+      "lines": [
+       "\"I bought a spade and wood-chopper,",
+       "on Friday the 10th September for my brother\""
+      ],
+      "hi": "for my brother",
+      "circle": "",
+      "foot": "Old Bailey Proceedings, t18751122-1 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/trial_dock_police.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_dock_police.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/wainwright_trial.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "THE OLD BAILEY",
+      "sub": "22 November \u2013 1 December 1875"
+     }
+    },
+    "assets/img/wainwright_trial.jpg",
+    "assets/img/trial_counsel.jpg",
+    "assets/img/nbt_poland_crop.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE COURT",
+      "lines": [
+       "Lord Chief Justice Sir Alexander Cockburn",
+       "for the Crown: the Attorney-General \u00b7 Mr Poland",
+       "for Henry: Mr Besley \u00b7 for Thomas: Mr Moody"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card \u00b7 trial record"
+     }
+    },
+    "assets/img/trial_spectators.jpg"
+   ],
+   "captions": {
+    "assets/img/wainwright_trial.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection",
+    "assets/img/trial_counsel.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection",
+    "assets/img/nbt_poland_crop.jpg": "Harry Bodkin Poland, for the Crown \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive",
+    "assets/img/trial_spectators.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/trial_waiting_verdict.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/trial_waiting_verdict.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WED 1 DECEMBER 1875",
+      "lines": [
+       "jury out 3.45 pm \u00b7 back 4.38 pm",
+       "\"We do all say he is guilty.\"",
+       "\"Not guilty before, but guilty after.\""
+      ],
+      "hi": "he is guilty",
+      "circle": "",
+      "foot": "Trial of the Wainwrights (Notable British Trials, 1920) \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/trial_waiting_verdict.jpg": "'waiting for the verdict' \u00b7 The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/nbt_wainwright_seated_crop.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/nbt_wainwright_seated_crop.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HENRY WAINWRIGHT \u00b7 FROM THE DOCK",
+      "lines": [
+       "\"standing as I do now upon the brink of eternity\u2026",
+       "I swear that I am not the murderer",
+       "of the remains found in my possession\""
+      ],
+      "hi": "I swear",
+      "circle": "not the murderer",
+      "foot": "Trial of the Wainwrights (Notable British Trials, 1920) \u00b7 our typed transcription, p. 233"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/nbt_wainwright_seated_crop.jpg": "Henry Wainwright \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/trial_books.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LORD CHIEF JUSTICE \u00b7 SENTENCE",
+      "lines": [
+       "\"you should have called God to witness",
+       "the rash assertion which has just issued from your lips\"",
+       "\"who had been the mother of your children\""
+      ],
+      "hi": "rash assertion",
+      "circle": "",
+      "foot": "Trial of the Wainwrights (Notable British Trials, 1920) \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "SEVEN YEARS",
+      "sub": "Thomas Wainwright \u00b7 penal servitude"
+     }
+    },
+    "assets/img/trial_books.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_books.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "two brothers, two stories"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "REPORTED \u00b7 NEVER TESTED IN COURT",
+      "lines": [
+       "Henry (Times, 21 Dec 1875): Thomas killed her",
+       "Thomas (reported): Henry alone was the murderer"
+      ],
+      "hi": "",
+      "circle": "NEVER TESTED",
+      "foot": "our card"
+     }
+    },
+    "assets/img/nbt_wainwright_oval_crop.jpg"
+   ],
+   "captions": {
+    "assets/img/nbt_wainwright_oval_crop.jpg": "Henry Wainwright \u00b7 Trial of the Wainwrights, 1920 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/newgate_gaol.jpg",
+   "motion": "in",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/newgate_gaol.jpg",
+    "assets/footage/crowd.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NEWGATE \u00b7 TUESDAY 21 DECEMBER 1875",
+      "lines": [
+       "spectators: about 60 by invitation (NBT)",
+       "some accounts say about 200"
+      ],
+      "hi": "",
+      "circle": "about 60",
+      "foot": "our card"
+     }
+    },
+    "assets/img/newgate_yard.jpg"
+   ],
+   "captions": {
+    "assets/img/newgate_gaol.jpg": "Newgate Gaol \u00b7 engraving \u00b7 Wellcome Collection",
+    "assets/img/newgate_yard.jpg": "Newgate Prison: the exercise yard \u00b7 wood engraving, 1873 \u00b7 Wellcome Collection",
+    "assets/footage/crowd.mp4": "a crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "motion": "left",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "title",
+      "text": "THE PARCEL THAT WAS OPENED",
+      "sub": "what the case left behind"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE PLAN \u00b7 WHAT HAPPENED",
+      "lines": [
+       "chloride of lime \u2192 no body \u00b7 it preserved her",
+       "Frieake letters \u2192 no questions \u00b7 Ellen kept asking",
+       "the parcels \u2192 no trace \u00b7 Stokes opened one"
+      ],
+      "hi": "Stokes opened one",
+      "circle": "",
+      "foot": "our diagram"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "STOKES",
+      "lines": [
+       "\u00a330, ordered by the judge"
+      ],
+      "hi": "",
+      "circle": "\u00a330",
+      "foot": "Trial of the Wainwrights (Notable British Trials, 1920) \u00b7 our typed transcription"
+     }
+    },
+    "assets/footage/procession.mp4"
+   ],
+   "captions": {
+    "assets/footage/procession.mp4": "a London procession, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/trial_books.jpg",
+   "motion": "out",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IDENTIFICATION WITHOUT A FACE",
+      "lines": [
+       "scar \u00b7 a father's memory",
+       "tooth \u00b7 a friend's description",
+       "hair \u00b7 the microscope",
+       "height \u00b7 age \u00b7 hands \u00b7 buttons \u00b7 boots \u00b7 hair pad"
+      ],
+      "hi": "the microscope",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/trial_books.jpg",
+    "assets/img/trial_medical.jpg"
+   ],
+   "captions": {
+    "assets/img/trial_books.jpg": "The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection",
+    "assets/img/trial_medical.jpg": "'some medical evidence' \u00b7 The Wainwright trial: pen and ink sketches in court, 4 Dec 1875 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/wentworth_st.jpg",
+   "motion": "right",
+   "fallback": "assets/img/nbt_wainwright_oval_crop.jpg",
+   "shots": [
+    "assets/img/wentworth_st.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HARRIET LOUISA LANE",
+      "lines": [
+       "last seen 11 September 1874",
+       "Ellen Wilmore \u00b7 John Lane \u00b7 Alfred Stokes",
+       "PC Henry Turner \u00b7 PC Arthur Cox",
+       "who would not let her disappear"
+      ],
+      "hi": "would not let her disappear",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "CASE CLOSED",
+      "sub": "Whitechapel \u00b7 1875"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/wentworth_st.jpg": "Wentworth Street, Whitechapel \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  }
+ ]
+}

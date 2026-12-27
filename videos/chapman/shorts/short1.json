@@ -1,0 +1,105 @@
+{
+ "video": "videos/chapman/out/chapman.mp4",
+ "captions": "deliveries/chapman/captions.srt",
+ "start": 33.4,
+ "end": 74.6,
+ "hook": [
+  "FIVE YEARS DEAD.",
+  "HER FACE PERFECT."
+ ],
+ "hook_red": [
+  "THE POISON THAT",
+  "KILLED HER KEPT HER."
+ ],
+ "end_card": [
+  "THE THIRD",
+  "DOCTOR",
+  "REFUSED..."
+ ],
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "end_at": 38.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6.5,
+   "src": "frame:40",
+   "mode": "card",
+   "box": [
+    12,
+    10,
+    76,
+    80
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 6.5,
+   "t1": 14.0,
+   "src": "videos/chapman/assets/img/stevenson.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t0": 14.0,
+   "t1": 21.0,
+   "src": "videos/chapman/assets/img/antimony_emetic.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.55,
+    0.6
+   ]
+  },
+  {
+   "t0": 21.0,
+   "t1": 30.0,
+   "src": "frame:62",
+   "mode": "card",
+   "box": [
+    6,
+    20,
+    88,
+    55
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 30.0,
+   "t1": 38.0,
+   "src": "videos/chapman/assets/img/chapman_portrait.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.4
+   ]
+  }
+ ],
+ "_note": "Short 1 for 3 Dec 12:00. Hook form: statement with a cause-consequence contrast (experiment P3, even day; learnings H2 update). Hook scored with hookscore.py: 42, best of 10 (ADDRESS low by design). Narration: beats 03-05."
+}

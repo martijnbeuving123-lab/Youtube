@@ -1,0 +1,147 @@
+{
+ "video": "videos/lamson/out/lamson.mp4",
+ "captions": "deliveries/lamson/captions.srt",
+ "end_label": "FULL CASE: DR LAMSON, 1881",
+ "start": 649.6,
+ "end": 684.7,
+ "hook": [
+  "WHY DID THE DOCTOR",
+  "ASK FOR SUGAR…"
+ ],
+ "hook_red": [
+  "IN HIS",
+  "SHERRY?"
+ ],
+ "end_card": [
+  "DID HE WANT",
+  "A WITNESS,",
+  "NOT SUGAR?"
+ ],
+ "end_at": 31.2,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 4.0,
+   "src": "videos/lamson/assets/img/lamson_tall.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 4.0,
+   "t1": 9.6,
+   "src": "frame:653.4",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    70,
+    52
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 9.6,
+   "t1": 12.8,
+   "src": "videos/lamson/assets/img/paris1_w.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.45,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 12.8,
+   "t1": 16.6,
+   "src": "frame:664.3",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 16.6,
+   "t1": 21.6,
+   "src": "videos/lamson/assets/img/lounge_men.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.7,
+    0.5
+   ],
+   "to": [
+    0.7,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 21.6,
+   "t1": 26.6,
+   "src": "videos/lamson/assets/img/lamson.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.4,
+    0.3
+   ],
+   "to": [
+    0.4,
+    0.3
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 26.6,
+   "t1": 31.2,
+   "src": "frame:684.3",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  }
+ ]
+}

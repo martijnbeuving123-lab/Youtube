@@ -1,0 +1,437 @@
+{
+ "music_db": -23,
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/noevidence.png",
+   "motion": "still",
+   "visual2": "assets/img/harwell_gate.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/fuchs_badge.jpg",
+   "motion": "in",
+   "caption": "Klaus Fuchs, Los Alamos identification photograph (Los Alamos National Laboratory)"
+  },
+  {
+   "id": "03",
+   "visual": "assets/cards/interviewer.png",
+   "motion": "still",
+   "visual2": "assets/img/harwell_1957.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/trinity_16ms.jpg",
+   "motion": "in",
+   "caption": "Trinity test, 16 milliseconds after detonation, July 16, 1945",
+   "visual2": "assets/cards/ninety.png",
+   "motion2": "still"
+  },
+  {
+   "id": "05",
+   "visual": "assets/cards/chain.png",
+   "motion": "in"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/wascase.png",
+   "motion": "still",
+   "visual2": "assets/img/x_badge_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "07",
+   "visual": "assets/cards/title.png",
+   "motion": "still"
+  },
+  {
+   "id": "08",
+   "visual": "assets/cards/map_europe.png",
+   "motion": "in",
+   "caption": "I  ·  The red fox",
+   "pause_before": 1.2,
+   "visual2": "assets/img/fuchs_police.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "09",
+   "visual": "assets/cards/kiel.png",
+   "motion": "still"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/reichstag.png",
+   "motion": "still",
+   "visual2": "assets/cards/map_europe.png",
+   "motion2": "left"
+  },
+  {
+   "id": "11",
+   "visual": "assets/cards/england.png",
+   "motion": "still",
+   "visual2": "assets/img/fuchs_police.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/poynting.jpg",
+   "motion": "left",
+   "caption": "Poynting Physics Building, University of Birmingham (modern view)",
+   "fallback": "assets/cards/map_europe.png"
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/subject.png",
+   "motion": "still",
+   "visual2": "assets/img/fuchs_police.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/report1934.png",
+   "motion": "in",
+   "caption": "II  ·  The 1934 warning",
+   "pause_before": 1.2
+  },
+  {
+   "id": "15",
+   "visual": "assets/cards/reasonable.png",
+   "motion": "still",
+   "visual2": "assets/img/x_badge_face.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/sonya.png",
+   "motion": "still",
+   "visual2": "assets/cards/map_europe.png",
+   "motion2": "in"
+  },
+  {
+   "id": "17",
+   "visual": "assets/cards/why.png",
+   "motion": "still"
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/nyc.png",
+   "motion": "still",
+   "caption": "III  ·  Raymond",
+   "pause_before": 1.2
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/gold_exhibit.jpg",
+   "motion": "in",
+   "caption": "Harry Gold: Government Exhibit 5, US v. Rosenberg (National Archives)",
+   "visual2": "assets/img/x_gold_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/signal.png",
+   "motion": "in"
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/x_badge_face.jpg",
+   "motion": "in",
+   "caption": "IV  ·  Los Alamos",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/map_nm.png",
+   "motion2": "in"
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/gadget_readied.jpg",
+   "motion": "in",
+   "caption": "The Trinity device in its tower, July 1945",
+   "fallback": "assets/img/trinity_tower.jpg",
+   "visual2": "assets/img/greenglass_sketch.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "23",
+   "visual": "assets/cards/bradbury.png",
+   "motion": "still",
+   "visual2": "assets/img/fuchs_badge.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "24",
+   "visual": "assets/cards/santafe.png",
+   "motion": "in",
+   "visual2": "assets/cards/map_nm.png",
+   "motion2": "right"
+  },
+  {
+   "id": "25",
+   "visual": "assets/cards/albuquerque.png",
+   "motion": "still",
+   "visual2": "assets/img/x_jello_top.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/trinity_tower.jpg",
+   "motion": "in",
+   "caption": "The Trinity tower, New Mexico, 1945"
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/trinity_color.jpg",
+   "motion": "in",
+   "caption": "Trinity, July 16, 1945 (photograph by Jack Aeby)",
+   "visual2": "assets/img/trinity_15s.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/fatman_tinian.jpg",
+   "motion": "in",
+   "caption": "A Fat Man bomb, the implosion design, on Tinian, 1945",
+   "fallback": "assets/img/trinity_15s.jpg"
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/harwell_1957.jpg",
+   "motion": "left",
+   "caption": "V  ·  Harwell",
+   "pause_before": 1.2,
+   "visual2": "assets/img/harwell_gate.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "30",
+   "visual": "assets/cards/feklisov.png",
+   "motion": "still"
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/joe1_pred.jpg",
+   "motion": "in",
+   "caption": "US Weather Bureau map of the probable source of the debris, 1949",
+   "visual2": "assets/img/x_joe1_contours.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/years.png",
+   "motion": "still",
+   "visual2": "assets/img/trinity_15s.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/gardner.jpg",
+   "motion": "left",
+   "caption": "VI  ·  Venona: codebreakers at Arlington Hall (NSA)",
+   "pause_before": 1.2
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/charles.png",
+   "motion": "in"
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/problem.png",
+   "motion": "still",
+   "visual2": "assets/img/gardner.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/nothing.png",
+   "motion": "still"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/opening.png",
+   "motion": "still",
+   "visual2": "assets/img/harwell_gate.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "38",
+   "visual": "assets/cards/skardon.png",
+   "motion": "still",
+   "caption": "VII  ·  The interviews",
+   "pause_before": 1.2
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/dec21.png",
+   "motion": "still",
+   "visual2": "assets/img/harwell_1957.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/harwell_gate.jpg",
+   "motion": "in",
+   "caption": "AERE Harwell, main gate (modern view)",
+   "visual2": "assets/img/fuchs_police.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "41",
+   "visual": "assets/cards/jan24.png",
+   "motion": "still"
+  },
+  {
+   "id": "42",
+   "visual": "assets/cards/stay.png",
+   "motion": "still"
+  },
+  {
+   "id": "43",
+   "visual": "assets/cards/promise.png",
+   "motion": "still",
+   "visual2": "assets/img/x_badge_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/untested.png",
+   "motion": "still"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/arrested.png",
+   "motion": "still",
+   "caption": "VIII  ·  Ninety minutes",
+   "pause_before": 1.2,
+   "visual2": "assets/img/fuchs_badge.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/oldbailey.png",
+   "motion": "still"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/ninety.png",
+   "motion": "still",
+   "visual2": "assets/img/gardner.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "48",
+   "visual": "assets/cards/scrubs.png",
+   "motion": "still",
+   "caption": "IX  ·  The chain",
+   "pause_before": 1.2
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/x_gold_face.jpg",
+   "motion": "in",
+   "caption": "Harry Gold (National Archives, trial exhibit)"
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/jello.jpg",
+   "motion": "in",
+   "caption": "The Jell-O box exhibit, US v. Rosenberg (National Archives)",
+   "visual2": "assets/img/x_jello_top.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/greenglass_mug.jpg",
+   "motion": "left",
+   "caption": "David Greenglass, 1950 (US Department of Justice)",
+   "visual2": "assets/img/x_greenglass_front.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/julius_arrest.jpg",
+   "motion": "in",
+   "caption": "Julius Rosenberg, arrest photograph, 1950 (National Archives)",
+   "visual2": "assets/cards/chain.png",
+   "motion2": "still"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/howmuch.png",
+   "motion": "still",
+   "caption": "X  ·  What it cost",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_sketch_core.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/bethe.png",
+   "motion": "still"
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/check.png",
+   "motion": "still",
+   "visual2": "assets/img/trinity_color.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/citizenship.png",
+   "motion": "still",
+   "visual2": "assets/img/fuchs_police.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/eastberlin.png",
+   "motion": "still"
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/grave.jpg",
+   "motion": "in",
+   "caption": "Grave of Klaus Fuchs, Friedrichsfelde Cemetery, Berlin"
+  },
+  {
+   "id": "59",
+   "visual": "assets/cards/verdict.png",
+   "motion": "still",
+   "caption": "XI  ·  The verdict of the file",
+   "pause_before": 1.2,
+   "visual2": "assets/img/harwell_1957.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "60",
+   "visual": "assets/cards/stillclosed.png",
+   "motion": "still"
+  },
+  {
+   "id": "61",
+   "visual": "assets/img/fuchs_badge.jpg",
+   "motion": "out"
+  },
+  {
+   "id": "62",
+   "visual": "assets/cards/signoff.png",
+   "motion": "still"
+  }
+ ],
+ "chapters": {
+  "01": "A spy and no evidence",
+  "08": "The red fox",
+  "14": "The 1934 warning",
+  "18": "Raymond",
+  "21": "Los Alamos",
+  "29": "Harwell",
+  "33": "Venona",
+  "38": "The interviews",
+  "45": "Ninety minutes",
+  "48": "The chain",
+  "53": "What it cost",
+  "59": "The verdict of the file"
+ }
+}

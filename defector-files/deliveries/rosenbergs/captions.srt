@@ -1,0 +1,895 @@
+1
+00:00:01,000 --> 00:00:02,611
+August seventh, 1950.
+
+2
+00:00:02,611 --> 00:00:05,144
+A federal grand jury in New York.
+
+3
+00:00:05,144 --> 00:00:12,971
+A twenty-eight-year-old machinist, under arrest for atomic espionage, is asked about his older sister.
+
+4
+00:00:12,971 --> 00:00:15,427
+His answer goes into the record.
+
+5
+00:00:15,427 --> 00:00:23,408
+I said before, and say it again, honestly, this is a fact: I never spoke to my sister about this at all.
+
+6
+00:00:23,859 --> 00:00:24,738
+March 1951.
+
+7
+00:00:24,738 --> 00:00:30,411
+The same man, in the same federal court in Manhattan, under oath again.
+
+8
+00:00:30,411 --> 00:00:39,761
+Now he tells a jury that his sister sat at a typewriter in her living room and typed up his notes on the atomic bomb.
+
+9
+00:00:40,210 --> 00:00:47,809
+Between those two statements, about seven months apart, the case against Ethel Rosenberg was built.
+
+10
+00:00:47,809 --> 00:00:56,558
+On June nineteenth, 1953, she was put to death at Sing Sing prison in New York, minutes after her husband, Julius.
+
+11
+00:00:56,558 --> 00:00:59,397
+They left two sons, aged ten and six.
+
+12
+00:00:59,847 --> 00:01:06,182
+Nearly fifty years later, her brother said he could not actually remember her typing anything.
+
+13
+00:01:06,182 --> 00:01:17,434
+And the Soviet cables broken by American codebreakers, which the jury never heard, say something more complicated than either her prosecutors or her defenders claimed.
+
+14
+00:01:17,885 --> 00:01:22,769
+This file puts the brother's words and those cables side by side.
+
+15
+00:01:22,769 --> 00:01:26,902
+It does not ask whether there was a Rosenberg spy ring.
+
+16
+00:01:26,902 --> 00:01:27,653
+There was.
+
+17
+00:01:27,653 --> 00:01:33,139
+It asks a narrower question: what did the evidence ever show about Ethel?
+
+18
+00:01:33,139 --> 00:01:34,342
+Hold on to that.
+
+19
+00:01:34,792 --> 00:01:37,040
+This is The Defector Files.
+
+20
+00:01:38,691 --> 00:01:48,080
+Ethel Greenglass was born on September twenty-eighth, 1915, in Manhattan, to a Jewish immigrant family on the Lower East Side.
+
+21
+00:01:48,080 --> 00:01:51,136
+She wanted to be an actress and a singer.
+
+22
+00:01:51,136 --> 00:02:01,419
+She took a secretarial job at a shipping company instead, became involved in a labor dispute there, and joined the Young Communist League.
+
+23
+00:02:01,868 --> 00:02:10,850
+There, in 1936, she met Julius Rosenberg, three years younger, a leader of the League at City College.
+
+24
+00:02:10,850 --> 00:02:14,988
+He graduated in electrical engineering in 1939.
+
+25
+00:02:14,988 --> 00:02:17,365
+They married the same year.
+
+26
+00:02:17,816 --> 00:02:24,691
+Ethel's little brother, David, was born on March second, 1922, the youngest of three.
+
+27
+00:02:24,691 --> 00:02:30,758
+In November 1942 he married Ruth Printz, a girl from the same neighborhood.
+
+28
+00:02:30,758 --> 00:02:32,133
+She was eighteen.
+
+29
+00:02:32,133 --> 00:02:41,355
+Shortly before David was drafted into the Army in 1943, the two of them joined the Young Communist League as well.
+
+30
+00:02:41,805 --> 00:02:44,492
+David looked up to his brother-in-law.
+
+31
+00:02:44,492 --> 00:02:55,739
+Years later, on the witness stand, he put it in his own words: he had a kind of hero worship there with Julius Rosenberg, and he did not want his hero to fail.
+
+32
+00:02:55,739 --> 00:02:57,366
+Hold on to that phrase.
+
+33
+00:02:59,015 --> 00:03:09,656
+In 1940 Julius went to work for the Army Signal Corps engineering laboratories at Fort Monmouth, New Jersey, as an engineer and inspector.
+
+34
+00:03:09,656 --> 00:03:15,516
+The work there was radar, communications and the controls of guided weapons.
+
+35
+00:03:15,516 --> 00:03:22,917
+He stayed until 1945, when the Army discovered his Communist Party membership and dismissed him.
+
+36
+00:03:23,367 --> 00:03:31,719
+According to his later Soviet handler, Alexander Feklisov, Julius was recruited by Soviet intelligence on Labor Day, 1942.
+
+37
+00:03:31,719 --> 00:03:37,264
+That is the handler's own account, published more than half a century afterwards.
+
+38
+00:03:37,264 --> 00:03:38,838
+But it fits the cables.
+
+39
+00:03:38,838 --> 00:03:44,726
+In the Soviet traffic Julius had a codename, Antenna, and later a second one, Liberal.
+
+40
+00:03:44,726 --> 00:03:52,667
+He recruited friends from college and work: Joel Barr, Alfred Sarant, William Perl and Morton Sobell, all engineers.
+
+41
+00:03:53,116 --> 00:03:58,736
+What the ring delivered, by the record, was mostly electronics and aircraft.
+
+42
+00:03:58,736 --> 00:04:02,507
+Thousands of classified reports from Emerson Radio.
+
+43
+00:04:02,507 --> 00:04:04,429
+A complete proximity fuze.
+
+44
+00:04:04,429 --> 00:04:10,640
+Through Perl, a full set of drawings for the first American operational jet fighter.
+
+45
+00:04:10,640 --> 00:04:13,302
+Note what is missing from that list.
+
+46
+00:04:13,302 --> 00:04:16,038
+At first, it was not the atomic bomb.
+
+47
+00:04:16,487 --> 00:04:18,045
+That changed in 1944.
+
+48
+00:04:18,045 --> 00:04:27,317
+In February, Julius recruited an engineer working on plant designs for Oak Ridge, and was paid a hundred dollar bonus for it.
+
+49
+00:04:27,317 --> 00:04:34,438
+And by the summer, his handler learned that Ethel's brother had been sent somewhere very secret.
+
+50
+00:04:36,088 --> 00:04:41,801
+David Greenglass, an Army machinist, reached Los Alamos in August 1944.
+
+51
+00:04:41,801 --> 00:04:47,757
+To get his clearance, by his own later account, he hid his communist ties.
+
+52
+00:04:47,757 --> 00:04:54,677
+He was put in a shop making molds for the high explosive lenses of the implosion bomb.
+
+53
+00:04:55,127 --> 00:05:00,559
+In September 1944 the handler reported to Moscow on the young couple.
+
+54
+00:05:00,559 --> 00:05:09,768
+They are young, intelligent, capable, and politically developed people, strongly believing in the cause of communism.
+
+55
+00:05:09,768 --> 00:05:12,522
+They are undoubtedly devoted to us.
+
+56
+00:05:12,973 --> 00:05:17,255
+One decrypted cable from that month names Ruth in plain text.
+
+57
+00:05:17,255 --> 00:05:24,557
+Liberal, it says, recommended the wife of his wife's brother, Ruth Greenglass, with a safe flat in view.
+
+58
+00:05:24,557 --> 00:05:32,421
+And, according to the decrypt as released, Liberal and his wife recommend her as an intelligent and clever girl.
+
+59
+00:05:32,421 --> 00:05:33,053
+His wife.
+
+60
+00:05:33,053 --> 00:05:34,527
+Hold on to that, too.
+
+61
+00:05:34,978 --> 00:05:43,958
+In November 1944 Ruth traveled to Albuquerque to see her husband and asked him to pass information about the project to Julius.
+
+62
+00:05:43,958 --> 00:05:53,291
+David had already written to her that he would be glad to be part of the community project that Julius and his friends have in mind.
+
+63
+00:05:53,740 --> 00:06:00,546
+In the cables David became Kalibr, Russian for caliber, and Ruth became Osa, the wasp.
+
+64
+00:06:00,546 --> 00:06:06,798
+On leave in New York in January 1945 he handed over sketches of the lens molds.
+
+65
+00:06:06,798 --> 00:06:11,547
+In June the courier Harry Gold came to Albuquerque for more.
+
+66
+00:06:11,547 --> 00:06:15,978
+That part of the chain has its own file on this channel.
+
+67
+00:06:16,428 --> 00:06:29,473
+Then, by the account David gave in court, came September 1945: a cross-section sketch of the bomb and about twelve pages of notes, handed over in the Rosenbergs' apartment.
+
+68
+00:06:29,473 --> 00:06:36,298
+Where those pages were written out, and by whom, is the question this whole case turns on.
+
+69
+00:06:37,949 --> 00:06:41,371
+But first, a cable from November 27, 1944.
+
+70
+00:06:41,371 --> 00:06:47,645
+The Soviet station in New York sent Moscow a short profile of Liberal's wife.
+
+71
+00:06:47,645 --> 00:06:53,267
+Surname that of her husband, first name Ethel, twenty-nine years old.
+
+72
+00:06:53,267 --> 00:06:54,815
+Married five years.
+
+73
+00:06:54,815 --> 00:06:58,075
+Sufficiently well developed politically.
+
+74
+00:06:58,524 --> 00:06:59,934
+Then two sentences.
+
+75
+00:06:59,934 --> 00:07:04,681
+Knows about her husband's work and the role of two other agents.
+
+76
+00:07:04,681 --> 00:07:07,796
+In view of delicate health, does not work.
+
+77
+00:07:07,796 --> 00:07:11,653
+Is characterized positively and as a devoted person.
+
+78
+00:07:12,103 --> 00:07:16,231
+Read it slowly, because everything that follows depends on it.
+
+79
+00:07:16,231 --> 00:07:19,560
+Knows about her husband's work: that is knowledge.
+
+80
+00:07:19,560 --> 00:07:24,554
+Does not work: on its plainest reading, she was not doing the work herself.
+
+81
+00:07:24,554 --> 00:07:25,885
+She had no codename.
+
+82
+00:07:25,885 --> 00:07:26,884
+Julius had two.
+
+83
+00:07:26,884 --> 00:07:28,748
+David and Ruth had one each.
+
+84
+00:07:28,748 --> 00:07:35,472
+This is a reading of one cable, and the people who decrypted it read it the same way, as we will see.
+
+85
+00:07:35,923 --> 00:07:38,558
+None of this reached the courtroom.
+
+86
+00:07:38,558 --> 00:07:46,241
+The decryption program, later known as Venona, was one of the most closely held secrets in Washington.
+
+87
+00:07:46,241 --> 00:07:55,580
+Whatever the codebreakers had read by 1951, the trial relied entirely on the testimony of the Rosenbergs' own collaborators.
+
+88
+00:07:57,228 --> 00:08:01,071
+After the war the families stayed close, for a while.
+
+89
+00:08:01,071 --> 00:08:09,554
+David left the Army in February 1946 and went into business with his brother Bernie and Julius: a small machine shop.
+
+90
+00:08:09,554 --> 00:08:10,496
+It did badly.
+
+91
+00:08:10,496 --> 00:08:17,312
+There were quarrels over money, which the defense would later present as a motive for revenge.
+
+92
+00:08:17,762 --> 00:08:21,286
+Then the chain from Britain reached New York.
+
+93
+00:08:21,286 --> 00:08:24,105
+Klaus Fuchs confessed in early 1950.
+
+94
+00:08:24,105 --> 00:08:28,646
+His courier, Harry Gold, was arrested on May twenty-third.
+
+95
+00:08:28,646 --> 00:08:34,048
+Gold could describe the soldier in Albuquerque he had collected from.
+
+96
+00:08:34,499 --> 00:08:43,389
+According to the evidence at trial, Julius gave the Greenglasses four thousand dollars, wrapped in brown paper, to leave the country.
+
+97
+00:08:43,389 --> 00:08:45,127
+They did not go to Mexico.
+
+98
+00:08:45,127 --> 00:08:49,071
+They went to the Catskills, and the money went to a lawyer.
+
+99
+00:08:49,071 --> 00:08:51,745
+The wrapper became a government exhibit.
+
+100
+00:08:52,195 --> 00:08:55,745
+David was arrested on June fifteenth, 1950.
+
+101
+00:08:55,745 --> 00:08:58,965
+He confessed quickly, and named Julius.
+
+102
+00:08:58,965 --> 00:09:02,268
+Julius was arrested on July seventeenth.
+
+103
+00:09:02,268 --> 00:09:12,342
+Morton Sobell had already fled with his family to Mexico City; in August he was taken to the border and handed to the FBI.
+
+104
+00:09:13,991 --> 00:09:19,257
+Before the grand jury in August, David was clear about his sister.
+
+105
+00:09:19,257 --> 00:09:22,847
+I never spoke to my sister about this at all.
+
+106
+00:09:22,847 --> 00:09:26,117
+That transcript stayed sealed until 2015.
+
+107
+00:09:26,567 --> 00:09:27,987
+Ruth testified too.
+
+108
+00:09:27,987 --> 00:09:40,089
+Asked whether she had written the information down on a piece of paper, she said: Yes, I wrote it down on a piece of paper, and Julius Rosenberg took it with him.
+
+109
+00:09:40,089 --> 00:09:41,284
+In her own hand.
+
+110
+00:09:41,284 --> 00:09:44,048
+That transcript was released in 2008.
+
+111
+00:09:44,499 --> 00:09:49,059
+On August eleventh, Ethel appeared before the same grand jury.
+
+112
+00:09:49,059 --> 00:09:54,208
+To every question she invoked her Fifth Amendment right not to answer.
+
+113
+00:09:54,208 --> 00:09:57,959
+FBI agents arrested her as she left the courthouse.
+
+114
+00:09:57,959 --> 00:10:03,328
+Her lawyer asked for the weekend to arrange care for her two little boys.
+
+115
+00:10:03,328 --> 00:10:05,093
+The request was refused.
+
+116
+00:10:05,543 --> 00:10:07,253
+Why arrest her at all?
+
+117
+00:10:07,253 --> 00:10:09,350
+The director of the FBI, J.
+
+118
+00:10:09,350 --> 00:10:11,526
+Edgar Hoover, wrote it down.
+
+119
+00:10:11,526 --> 00:10:17,819
+Proceeding against the wife, he said, will serve as a lever, to make Julius talk.
+
+120
+00:10:18,269 --> 00:10:25,508
+In early 1951, weeks before the trial, officials discussed the case at a secret meeting in Washington.
+
+121
+00:10:25,508 --> 00:10:38,213
+A member of the prosecution team, Myles Lane, said the case against Ethel was not too strong, but that it was very important that she be convicted too, and given a stiff sentence.
+
+122
+00:10:38,213 --> 00:10:44,176
+The chairman of the Atomic Energy Commission spoke of the shadow of a death penalty.
+
+123
+00:10:44,626 --> 00:10:47,277
+Be careful with what these words prove.
+
+124
+00:10:47,277 --> 00:10:52,443
+They are the record of what officials said, not of what witnesses were told.
+
+125
+00:10:52,443 --> 00:11:06,309
+But they establish one thing beyond argument: before the trial, the people building the case believed the evidence against Ethel was weak, and they wanted her convicted anyway, as pressure on her husband.
+
+126
+00:11:07,960 --> 00:11:13,371
+Then, about ten days before the trial, David and Ruth were interviewed again.
+
+127
+00:11:13,371 --> 00:11:14,917
+David's story changed.
+
+128
+00:11:14,917 --> 00:11:19,836
+He had said he handed his notes to Julius on a New York street corner.
+
+129
+00:11:19,836 --> 00:11:26,443
+Now it happened in the Rosenbergs' living room, and Ethel, at Julius's request, typed them up.
+
+130
+00:11:26,893 --> 00:11:29,579
+Ruth's new statement filled in the scene.
+
+131
+00:11:29,579 --> 00:11:40,261
+Ethel then sat down at the typewriter, which she placed on a bridge table in the living room, and proceeded to type the information that David had given to Julius.
+
+132
+00:11:40,261 --> 00:11:44,389
+Ruth was named as a co-conspirator, but she was never indicted.
+
+133
+00:11:44,389 --> 00:11:47,207
+She stayed at home with their two children.
+
+134
+00:11:47,207 --> 00:11:51,008
+David pleaded guilty and would testify for the government.
+
+135
+00:11:51,458 --> 00:11:53,536
+Set the versions side by side.
+
+136
+00:11:53,536 --> 00:12:00,254
+In August, Ruth wrote the notes down herself and David never spoke to his sister about any of it.
+
+137
+00:12:00,254 --> 00:12:02,331
+In February, Ethel typed them.
+
+138
+00:12:02,331 --> 00:12:04,963
+Her defenders call that a fabrication.
+
+139
+00:12:04,963 --> 00:12:08,564
+The prosecution called it the full truth coming out.
+
+140
+00:12:08,564 --> 00:12:16,320
+What is not in dispute is that the typewriter was the most concrete act the jury would hear Ethel had performed.
+
+141
+00:12:17,971 --> 00:12:24,610
+The trial opened on March sixth, 1951, in the federal courthouse on Foley Square.
+
+142
+00:12:24,610 --> 00:12:27,070
+Judge Irving Kaufman presided.
+
+143
+00:12:27,070 --> 00:12:32,726
+Irving Saypol led the prosecution, with a young Roy Cohn at his side.
+
+144
+00:12:32,726 --> 00:12:35,841
+Emanuel Bloch defended the Rosenbergs.
+
+145
+00:12:35,841 --> 00:12:39,611
+Morton Sobell sat with them as a co-defendant.
+
+146
+00:12:40,061 --> 00:12:41,926
+David was the star witness.
+
+147
+00:12:41,926 --> 00:12:45,587
+He drew his sketches again from memory for the court.
+
+148
+00:12:45,587 --> 00:12:52,151
+When he came to the bomb itself, the courtroom was briefly cleared of spectators and reporters.
+
+149
+00:12:52,151 --> 00:12:58,714
+Scientists who later studied his testimony called it crude, and in places worthless as physics.
+
+150
+00:12:58,714 --> 00:13:01,615
+As evidence of intent, it was devastating.
+
+151
+00:13:02,067 --> 00:13:04,414
+The jury saw other exhibits too.
+
+152
+00:13:04,414 --> 00:13:13,582
+A console table, which the Greenglasses said was a gift from Julius's Soviet friends, fitted out for photographing documents.
+
+153
+00:13:13,582 --> 00:13:17,176
+The Rosenbergs said they had bought it at Macy's.
+
+154
+00:13:17,176 --> 00:13:23,557
+Photographs of the courier Harry Gold, and of a Soviet official named Anatoli Yakovlev.
+
+155
+00:13:24,008 --> 00:13:38,009
+And late in the trial, a surprise witness: a neighborhood photographer who testified that the Rosenbergs had come to his studio in 1950 for a large order of passport photographs.
+
+156
+00:13:38,009 --> 00:13:42,257
+To the prosecution, it was a family preparing to flee.
+
+157
+00:13:42,706 --> 00:13:45,359
+On the stand, Ethel denied everything.
+
+158
+00:13:45,359 --> 00:13:56,389
+The prosecutor then read out the questions she had refused to answer before the grand jury, and invited the jury to draw its own conclusions from her silence.
+
+159
+00:13:56,840 --> 00:14:00,200
+In his closing, Saypol gave the jury an image.
+
+160
+00:14:00,200 --> 00:14:11,526
+As widely quoted, he said that Ethel had sat at that typewriter and struck the keys, blow by blow, against her own country in the interests of the Soviets.
+
+161
+00:14:11,975 --> 00:14:20,576
+On March twenty-ninth, 1951, the jury found Julius, Ethel and Morton Sobell guilty of conspiracy to commit espionage.
+
+162
+00:14:20,576 --> 00:14:25,281
+On April fifth, Judge Kaufman sentenced the Rosenbergs to death.
+
+163
+00:14:25,281 --> 00:14:35,499
+He told them their conduct had, in his opinion, already caused the Communist aggression in Korea, with casualties exceeding fifty thousand.
+
+164
+00:14:35,499 --> 00:14:37,631
+Sobell received thirty years.
+
+165
+00:14:37,631 --> 00:14:39,249
+David, later, fifteen.
+
+166
+00:14:40,899 --> 00:14:47,630
+The government's offer stood until the end: their lives, in exchange for names and a confession.
+
+167
+00:14:47,630 --> 00:14:50,856
+The Rosenbergs answered in a public statement.
+
+168
+00:14:50,856 --> 00:14:55,904
+We will not be coerced, even under pain of death, to bear false witness.
+
+169
+00:14:56,355 --> 00:15:10,892
+Decades later, William Rogers, who had been part of the prosecution and later became Attorney General, reportedly explained the strategy: the death sentence for Ethel was meant to extract a confession from Julius.
+
+170
+00:15:10,892 --> 00:15:14,305
+She called our bluff, he is reported to have said.
+
+171
+00:15:14,305 --> 00:15:15,328
+Nobody blinked.
+
+172
+00:15:15,778 --> 00:15:17,953
+Even her brother tried, late.
+
+173
+00:15:17,953 --> 00:15:27,252
+In March 1953 David wrote a letter for his lawyer to deliver to President Eisenhower, asking that the sentences be commuted.
+
+174
+00:15:27,252 --> 00:15:34,901
+If these two die, he wrote, I shall live the rest of my life with a very dark shadow on my conscience.
+
+175
+00:15:35,351 --> 00:15:40,438
+The President refused clemency in February 1953, and again in June.
+
+176
+00:15:40,438 --> 00:15:46,055
+In a private letter to his son, he explained why he would not spare Ethel.
+
+177
+00:15:46,055 --> 00:15:54,710
+In this instance, he wrote, it is the woman who is the strong and recalcitrant character, the man is the weak one.
+
+178
+00:15:55,159 --> 00:15:58,424
+Set that beside the cable of November 1944.
+
+179
+00:15:58,424 --> 00:16:01,005
+The President saw a woman who led.
+
+180
+00:16:01,005 --> 00:16:08,444
+The Soviet station in New York saw a wife who knew, and, in view of delicate health, did not work.
+
+181
+00:16:08,444 --> 00:16:13,530
+Whether Eisenhower was ever told what that cable said is not known.
+
+182
+00:16:13,530 --> 00:16:18,464
+The record shows only that the two pictures cannot both be right.
+
+183
+00:16:18,914 --> 00:16:24,497
+On June nineteenth, 1953, after a last-minute stay by Justice William O.
+
+184
+00:16:24,497 --> 00:16:34,965
+Douglas was lifted by the full Supreme Court, the execution was moved forward to eight in the evening, before the Jewish Sabbath began.
+
+185
+00:16:34,965 --> 00:16:36,361
+Julius died first.
+
+186
+00:16:36,361 --> 00:16:40,858
+Ethel's execution took longer than the standard procedure.
+
+187
+00:16:40,858 --> 00:16:43,029
+Their sons were ten and six.
+
+188
+00:16:44,679 --> 00:16:48,984
+In 1995 the United States released the Venona decrypts.
+
+189
+00:16:48,984 --> 00:16:52,271
+On Julius, they settled the main question.
+
+190
+00:16:52,271 --> 00:17:04,400
+In the words of the historians John Earl Haynes and Harvey Klehr, the messages clearly display his role as the leader of a productive ring of Soviet spies.
+
+191
+00:17:04,851 --> 00:17:17,670
+On Ethel, the same historians, who have long argued that Julius was guilty, wrote that the cables confirm she was a participant in her husband's espionage and in the recruitment of her brother.
+
+192
+00:17:17,670 --> 00:17:26,172
+But they suggest that she was essentially an accessory, having knowledge of it and assisting him, but not acting as a principal.
+
+193
+00:17:26,621 --> 00:17:30,587
+That is the contested middle, and it is worth being exact.
+
+194
+00:17:30,587 --> 00:17:39,819
+Notes from the KGB archives, published in 2009, describe Ethel as a supporter of Julius's work who took part in recruiting her brother.
+
+195
+00:17:39,819 --> 00:17:50,418
+Morton Sobell, who finally admitted his own spying in 2008, said she was aware of it but took no part, though he later partly retreated from his own words.
+
+196
+00:17:50,418 --> 00:17:54,043
+None of them settles what happened at the typewriter.
+
+197
+00:17:54,492 --> 00:18:03,062
+And in 2024 Ethel's sons were given a handwritten memo by Meredith Gardner, the codebreaker who had read the cables.
+
+198
+00:18:03,062 --> 00:18:11,632
+It says that Ethel knew about her husband's work, but that due to ill health she did not engage in the work herself.
+
+199
+00:18:13,282 --> 00:18:14,418
+And the brother?
+
+200
+00:18:14,418 --> 00:18:25,982
+In interviews with the New York Times reporter Sam Roberts, published in 2001, David Greenglass said: I frankly think my wife did the typing, but I don't remember.
+
+201
+00:18:25,982 --> 00:18:34,069
+He said he had lied about his sister to protect himself and his wife, and that the prosecution had encouraged him.
+
+202
+00:18:34,519 --> 00:18:36,108
+He did not apologize.
+
+203
+00:18:36,108 --> 00:18:45,036
+My wife is more important to me than my sister, he said, and he would not sacrifice his wife and his children for her.
+
+204
+00:18:45,036 --> 00:18:49,954
+Asked whether he would do anything differently, he said one word.
+
+205
+00:18:49,954 --> 00:18:50,408
+Never.
+
+206
+00:18:50,408 --> 00:18:52,602
+Ruth Greenglass died in 2008.
+
+207
+00:18:52,602 --> 00:18:59,185
+David died on July first, 2014, in a nursing home where he lived under an assumed name.
+
+208
+00:18:59,185 --> 00:19:07,204
+His grand jury testimony, the one that said he never spoke to his sister, was released the following year.
+
+209
+00:19:08,855 --> 00:19:10,750
+So what does the file say?
+
+210
+00:19:10,750 --> 00:19:17,531
+On Julius, it says guilty: the cables, his handler's memoir and Sobell's admission all agree.
+
+211
+00:19:17,531 --> 00:19:21,468
+How much his atomic material mattered is still argued.
+
+212
+00:19:21,468 --> 00:19:30,218
+General Leslie Groves privately called it of minor value; Khrushchev's memoir called the couple's help very significant.
+
+213
+00:19:30,669 --> 00:19:37,317
+On Ethel, the record supports knowledge, and probably a part in drawing her brother and his wife in.
+
+214
+00:19:37,317 --> 00:19:40,575
+It does not support the act the jury heard about.
+
+215
+00:19:40,575 --> 00:19:46,559
+Whether knowing and recommending was enough to make her a conspirator is a legal question.
+
+216
+00:19:46,559 --> 00:19:54,271
+Whether it was enough for the electric chair is the question her sons still ask, as they campaign to clear her name.
+
+217
+00:19:54,721 --> 00:19:58,224
+This file began with two sentences from one man.
+
+218
+00:19:58,224 --> 00:20:01,289
+The first was sealed for sixty-five years.
+
+219
+00:20:01,289 --> 00:20:10,776
+The second was spoken in open court, added about ten days before the trial, and repeated by a prosecutor until it became the case.
+
+220
+00:20:10,776 --> 00:20:14,570
+Fifty years later, the man who said it took it back.
+
+221
+00:20:15,020 --> 00:20:17,463
+Ethel Rosenberg was thirty-seven.
+
+222
+00:20:17,463 --> 00:20:27,381
+She left two sons, Michael and Robert, who grew up under another family's name, Meeropol, and spent their lives reading the same file.
+
+223
+00:20:27,830 --> 00:20:29,404
+This file is closed.
+
+224
+00:20:29,404 --> 00:20:34,048
+New files are declassified every day on The Defector Files.

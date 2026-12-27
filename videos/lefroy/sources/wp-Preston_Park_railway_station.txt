@@ -1,0 +1,88 @@
+{{Short description|Railway station in Brighton, England}}
+{{Use dmy dates|date=June 2017}}
+{{Use British English|date=June 2017}}
+{{Infobox station
+| name               = Preston Park
+| symbol_location    = gb
+| symbol             = rail
+| image              = Preston Park railway station MMB 01.jpg
+| caption            = Preston Park in 2015
+| borough            = [[Preston Village, Brighton|Preston Village]], [[Brighton and Hove|City of Brighton and Hove]]
+| country            = England
+| grid_name          = [[Ordnance Survey National Grid|Grid reference]]
+| grid_position      = {{gbmapscaled|TQ299067|25|TQ299067}}
+| manager            = [[Southern (train operating company)|Southern]]
+| platforms          = 3
+| code               = PRP
+| classification     = [[United Kingdom railway station categories|DfT category]] D
+| years              = 1 November 1869
+| events             = Opened (Preston)
+| years1             = 1 July 1879
+| events1            = Renamed (Preston Park)
+| mpassengers        =  <!--{{Rail pass box |pass_year=2020/21 |passengers={{decrease}} 0.222 million}} -->
+{{Rail pass box |pass_year=2021/22 |passengers={{increase}} 0.674 million}}
+{{Rail pass box |pass_year=2022/23 |passengers={{increase}} 0.844 million}}
+{{Rail pass box |pass_year=2023/24 |passengers={{increase}} 0.970 million}}
+{{Rail pass box |pass_year=2024/25 |passengers={{increase}} 1.126 million}}
+{{Rail pass box |pass_year=2025/26 |passengers={{increase}} 1.220 million}}
+
+| footnotes = Passenger statistics from the [[Office of Rail and Road]]<ref name="ORR">{{Cite web |title=Estimates of station usage {{!}} ORR Data Portal |url=https://dataportal.orr.gov.uk/statistics/usage/estimates-of-station-usage |access-date=30 November 2026 |website=dataportal.orr.gov.uk}}</ref>
+}}
+[[File:Preston Park RCTS Rail Tour geograph-2979089-by-Ben-Brooksbank.jpg|thumb|right|RCTS [[railtour]] in 1962.]]
+'''Preston Park railway station''' is on the [[Brighton Main Line]] in England, serving [[Preston Village, Brighton|Preston Village]] and the northern suburban areas of the city of [[Brighton and Hove]], East Sussex. It is {{convert|49|mi|21|chain|km}} from {{stn|London Bridge}} via {{rws|Redhill}}, between {{rws|Hassocks}} and {{rws|Brighton}}.
+
+The station is managed by [[Southern (train operating company)|Southern]], which is one of three companies that serve the station, alongside [[Thameslink and Great Northern|Thameslink]] and [[Gatwick Express]]. [[Gatwick Express]] provides a limited number of services at peak times only.
+
+There are also two spur tracks which run south from Preston Park through Cliftonville Tunnel to {{rws|Hove}}.
+
+==History==
+The [[London Brighton and South Coast Railway]] opened a new station named ''Preston'', on 1 November 1869 to serve the growing parish of Preston, then north of the Brighton boundary. The station was enlarged and remodelled to its present design in 1879 during the construction of the [[Cliftonville Curve]] spur line from the main line to [[Hove railway station|Hove]] and the [[West Coastway Line|West Sussex coast line]].<ref>{{Cite book| last= Turner | first= John Howard | year=1979 | title= The London Brighton and South Coast Railway 3 Completion and Maturity| publisher=[[Batsford]] | isbn= 0-7134-1389-1 | pages = 105–7 }}</ref> The station was then renamed ''Preston Park'' although the nearby [[Preston Park, Brighton|Preston Park]] did not exist until 1883.
+
+In 1881 the railway murderer [[Percy Lefroy Mapleton]] alighted at the station after having killed Isaac Frederick Gold and dumped his body in [[Balcombe tunnel]].
+
+==Facilities==
+The station has a pair of island platforms, linked by a subway; only three platform faces are now in operation. The three tracks through the station reduce to two before traversing [[Patcham Tunnel]], almost two miles (3.2&nbsp;km) further north.
+
+[[Brighton & Hove Albion F.C.|Brighton & Hove Albion Football Club]]'s former home, [[Withdean Stadium]] is located a short walk from the station, and for this reason, during its tenancy of the stadium, the club offered free travel vouchers with its match tickets &mdash; allowing fans to travel from Brighton to Preston Park without there being an apparent surcharge of the train fare.
+
+== Services ==
+Off-peak, services at Preston Park are operated by [[Southern (Govia Thameslink Railway)|Southern]] and [[Govia Thameslink Railway|Thameslink]] using {{brc|377}} and {{brc|700|n}} [[Electric multiple unit|EMUs]].
+
+The typical off-peak service in trains per hour is:<ref>{{NRtimes|May 2022|184, 188}}</ref>
+* 2 tph to {{stnlnk|Bedford}} via {{stn|London Bridge}}
+* 2 tph to {{stn|London Victoria}}
+* 2 tph to {{stnlnk|Brighton}}
+* 2 tph to {{stnlnk|Littlehampton}} via {{stnlnk|Worthing}}
+
+During peak hours, there are also a number of peak hour Thameslink services to {{stnlnk|Cambridge}}, as well one Southern train per day in each direction between Littlehampton and London Bridge.
+
+In addition, the station is served by a number of peak hour [[Gatwick Express]] services which usually pass through Preston Park. These services run non-stop from {{stnlnk|Gatwick Airport}} to London Victoria and are operated using {{brc|387}} EMUs.
+
+{{rail start}}
+{{s-rail-national|rows1=4|rows2=2|previous=Hassocks|next=Brighton|toc=Thameslink|route={{smalldiv|[[Brighton Main Line]]}}}}
+{{s-rail-national|hide1=yes|hide2=yes|previous=Hassocks|next=Brighton|toc=Gatwick Express|route={{smalldiv|[[Gatwick Express]]}}|notemid={{smalldiv|Peak Hours Only}}}}
+{{s-rail-national|hide1=yes|rows2=2|previous=Hassocks|next=Hove|toc=Southern|route={{smalldiv|[[West Coastway Line]]}}}}
+{{end}}
+
+== See also ==
+
+* [[Brighton railway station]]
+* [[Transport in Brighton and Hove]]
+
+==References==
+{{reflist}}
+
+== External links ==
+{{commons category|Preston Park railway station}}
+{{stn art lrnk|PRP|BN16SF}}
+{{coord|50|50|45|N|00|09|18|W|type:railwaystation_region:GB|display=title}}
+{{Brighton and Hove}}
+{{East Sussex railway stations}}
+{{TSGN and SE Stations|Brighton Express=y|Gatwick Express=y|Mainline West=y|CityFlyer=y|SE None=y}}
+
+[[Category:Railway stations in Brighton and Hove]]
+[[Category:Former London, Brighton and South Coast Railway stations]]
+[[Category:DfT Category D stations]]
+[[Category:Railway stations in Great Britain opened in 1869]]
+[[Category:Railway stations served by Greater Thameslink Railway]]
+[[Category:1869 establishments in England]]

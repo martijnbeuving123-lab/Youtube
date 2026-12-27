@@ -36,7 +36,7 @@ initiative and reports like a CEO: recommendations, not just information.
   script, voiceover, edit, thumbnail, SEO, publication, open approvals, next actions.
 
 ## Needs the owner's approval
-Public publication; any spending (including vidIQ credits for voiceover); licences; sponsors and
+Public publication; any spending; licences; sponsors and
 contracts; sensitive personal data; legally risky allegations; irreversible actions.
 Normal reversible preparation does not need approval.
 
@@ -45,6 +45,8 @@ Normal reversible preparation does not need approval.
   it public.
 - **Niche and selection:** on 2026-11-27 the owner chose: every day, the case with the highest
   viral potential, decided on data (see `channel/daily-run.md` step 1). Historical cases from any
-  country; channel fit is a scoring criterion, not a limit. The hard limits stay: closed case,
+  country, and since 2026-12-26 a modern case (2010 or later) every Tuesday and Friday; channel fit is a scoring criterion, not a limit. The hard limits stay: closed case,
   strong sources, nobody unconvicted accused, advertiser-safe.
-- **Format:** one case, one ~20-minute video, Daniel voice, as in CLAUDE.md.
+- **Tools:** on 2026-11-27 the owner chose: repo skills for research, script, packaging and SEO;
+  Qwen3-TTS for the voice (2026-12-26, free); vidIQ only for the upload.
+- **Format:** one case, one ~20-minute video, voice as in CLAUDE.md.

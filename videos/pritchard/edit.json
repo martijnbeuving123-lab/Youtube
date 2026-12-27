@@ -1,0 +1,1754 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "Cold open",
+  "04": "The doctor of Sauchiehall Street",
+  "09": "Two ounces of tartar emetic",
+  "13": "Mrs Taylor",
+  "23": "The certificate",
+  "26": "Why did Paterson stop?",
+  "30": "Mary Jane",
+  "37": "The anonymous letter",
+  "40": "The analysts",
+  "44": "The rabbit experiments",
+  "51": "Edinburgh, July 1865",
+  "56": "Glasgow Green"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/pritchard_seated.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HIS DIARY \u00b7 SATURDAY 18 MARCH 1865",
+      "lines": [
+       "\"Died here at 1 a.m. Mary Jane,",
+       "my own beloved wife, aged 38 years \u2014",
+       "no torment surrounded her bedside \u2014",
+       "but, like a calm, peaceful lamb of God \u2014",
+       "passed Minnie away.\""
+      ],
+      "hi": "my own beloved wife",
+      "circle": "",
+      "foot": "NBT 1906 \u00b7 our typed transcription \u00b7 Appendix IV"
+     }
+    },
+    "assets/img/pritchard_seated.jpg",
+    "assets/img/sauchiehall_house.jpg"
+   ],
+   "captions": {
+    "assets/img/pritchard_seated.jpg": "Dr Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/sauchiehall_house.jpg": "No. 249 (formerly 131) Sauchiehall Street, photographed c. 1906 \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/pritchard.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/pritchard.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR EDWARD WILLIAM PRITCHARD",
+      "lines": [
+       "Sauchiehall Street, Glasgow \u00b7 1865",
+       "her husband \u00b7 her doctor",
+       "certified both deaths himself"
+      ],
+      "hi": "",
+      "circle": "certified both deaths himself",
+      "foot": "our name card"
+     }
+    },
+    "assets/img/mrs_pritchard.jpg"
+   ],
+   "captions": {
+    "assets/img/pritchard.jpg": "Dr Edward William Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/mrs_pritchard.jpg": "Mary Jane Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/lab_four.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BATTLEY'S SEDATIVE SOLUTION",
+      "lines": [
+       "found in Mrs Taylor's pocket"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lab_four.jpg",
+    "assets/img/trial_engraving.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "Glasgow \u00b7 1865"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/lab_four.jpg": "a chemical laboratory \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/trial_engraving.jpg": "the trial of Dr Pritchard, Edinburgh, 1865 \u00b7 wood engraving \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/pritchard_seated.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/pritchard_seated.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PRITCHARD",
+      "lines": [
+       "b. 1825, Southsea (reportedly)",
+       "naval assistant surgeon",
+       "Yorkshire \u2192 Glasgow, 1859"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our map card"
+     }
+    },
+    "assets/img/glasgow_cathedral.jpg"
+   ],
+   "captions": {
+    "assets/img/pritchard_seated.jpg": "Dr Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/glasgow_cathedral.jpg": "Glasgow: the Royal Infirmary and the cathedral \u00b7 line engraving \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/hutchesons.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/footage/street_carriage.mp4",
+    "assets/img/hutchesons.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BERKELEY TERRACE \u00b7 MAY 1863",
+      "lines": [
+       "a fire \u00b7 a servant dies",
+       "\u26a0 never charged \u00b7 nothing proven"
+      ],
+      "hi": "",
+      "circle": "nothing proven",
+      "foot": "our card"
+     }
+    },
+    "assets/img/berkeley_terrace.jpg"
+   ],
+   "captions": {
+    "assets/img/hutchesons.jpg": "Ingram Street, Glasgow \u00b7 aquatint \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/berkeley_terrace.jpg": "No. 11 Berkeley Terrace, Glasgow \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/footage/street_carriage.mp4": "a carriage in the street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/royal_crescent.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/royal_crescent.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MARY McLEOD",
+      "lines": [
+       "housemaid, joined 1863",
+       "under 15 when she joined",
+       "never charged"
+      ],
+      "hi": "",
+      "circle": "never charged",
+      "foot": "our name card \u00b7 no portrait shown"
+     }
+    },
+    "assets/img/st_enoch.jpg"
+   ],
+   "captions": {
+    "assets/img/royal_crescent.jpg": "No. 22 Royal Crescent, Glasgow, Pritchard's home 1863\u201364 \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/st_enoch.jpg": "St Enoch's Square, Glasgow \u00b7 line engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/sauchiehall_house.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/sauchiehall_house.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CLARENCE PLACE, SAUCHIEHALL STREET \u00b7 1864",
+      "lines": [
+       "price \u00a32,000",
+       "Mrs Taylor advanced \u00a3500"
+      ],
+      "hi": "Mrs Taylor advanced \u00a3500",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/mrs_taylor.jpg"
+   ],
+   "captions": {
+    "assets/img/sauchiehall_house.jpg": "No. 249 (formerly 131) Sauchiehall Street, photographed c. 1906 \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/mrs_taylor.jpg": "Jane Taylor \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/mrs_pritchard.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE HOUSEHOLD \u00b7 AUTUMN 1864",
+      "lines": [
+       "Dr and Mrs Pritchard \u00b7 four children",
+       "two medical students \u00b7 the cook",
+       "Mary McLeod"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our diagram"
+     }
+    },
+    "assets/img/mrs_pritchard.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "OCTOBER 1864 \u2192",
+      "lines": [
+       "sickness \u00b7 vomiting",
+       "to Edinburgh, late November \u00b7 recovers",
+       "home again \u2192 ill again"
+      ],
+      "hi": "ill again",
+      "circle": "",
+      "foot": "our timeline"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/mrs_pritchard.jpg": "Mary Jane Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/antimony_barlet.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "APOTHECARIES' COMPANY \u00b7 SAUCHIEHALL STREET",
+      "lines": [
+       "16 Nov 1864 \u00b7 1 oz tartar emetic",
+       "24 Nov \u00b7 1 oz tincture of aconite",
+       "8 Dec \u00b7 1 oz Fleming's tincture of aconite",
+       "7 Feb 1865 \u00b7 1 oz tartar emetic"
+      ],
+      "hi": "",
+      "circle": "tartar emetic",
+      "foot": "John Campbell's evidence \u00b7 NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/antimony_barlet.jpg",
+    "assets/footage/horse_cab.mp4"
+   ],
+   "captions": {
+    "assets/img/antimony_barlet.jpg": "'Antimoine' \u00b7 woodcut \u00b7 Wellcome Collection",
+    "assets/footage/horse_cab.mp4": "a horse and cab, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/antimony_barlet.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/antimony_barlet.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TARTAR EMETIC",
+      "lines": [
+       "usual dose: 2 grains",
+       "1 ounce: over 400 grains",
+       "2 ounces = the shop's trade for a year",
+       "Pritchard: 2 ounces in under 3 months"
+      ],
+      "hi": "",
+      "circle": "under 3 months",
+      "foot": "John Campbell's evidence \u00b7 NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "2 OUNCES",
+      "sub": "in under three months"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/antimony_barlet.jpg": "'Antimoine' \u00b7 woodcut \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/mrs_pritchard.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/mrs_pritchard.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FEBRUARY 1865",
+      "lines": [
+       "1 Feb \u00b7 a violent attack, cramps",
+       "7 Feb \u00b7 Dr Cowan visits",
+       "7 Feb \u00b7 a second ounce of tartar emetic"
+      ],
+      "hi": "",
+      "circle": "a second ounce",
+      "foot": "our timeline"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/mrs_pritchard.jpg": "Mary Jane Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/glasgow_cathedral.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/glasgow_cathedral.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR W. T. GAIRDNER",
+      "lines": [
+       "called 8 February",
+       "stops all stimulants",
+       "writes to her brother, Dr Michael Taylor"
+      ],
+      "hi": "writes to her brother",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/mrs_pritchard.jpg"
+   ],
+   "captions": {
+    "assets/img/glasgow_cathedral.jpg": "Glasgow: the Royal Infirmary and the cathedral \u00b7 line engraving \u00b7 Wellcome Collection",
+    "assets/img/mrs_pritchard.jpg": "Mary Jane Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/mrs_taylor.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/mrs_taylor.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JANE TAYLOR (n\u00e9e COWAN)",
+      "lines": [
+       "aged 70",
+       "arrived 10 February 1865",
+       "nursed her daughter \u00b7 shared her room"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    "assets/img/sauchiehall_house.jpg"
+   ],
+   "captions": {
+    "assets/img/mrs_taylor.jpg": "Jane Taylor \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/sauchiehall_house.jpg": "No. 249 (formerly 131) Sauchiehall Street, photographed c. 1906 \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/mrs_taylor.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MONDAY 13 FEBRUARY \u00b7 TAPIOCA",
+      "lines": [
+       "Mrs Taylor eats some \u00b7 sick at once",
+       "later analysis of the packet:",
+       "antimony, 4.62 grains to the pound"
+      ],
+      "hi": "",
+      "circle": "antimony",
+      "foot": "Penny's report \u00b7 NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/mrs_taylor.jpg",
+    "assets/img/lab_higgins.jpg"
+   ],
+   "captions": {
+    "assets/img/mrs_taylor.jpg": "Jane Taylor \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/lab_higgins.jpg": "laboratory apparatus \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/mrs_taylor.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BATTLEY'S SEDATIVE SOLUTION",
+      "lines": [
+       "a preparation of opium",
+       "Mrs Taylor's own bottle",
+       "\u26a0 how much she took: disputed"
+      ],
+      "hi": "a preparation of opium",
+      "circle": "disputed",
+      "foot": "our card"
+     }
+    },
+    "assets/img/mrs_taylor.jpg",
+    "assets/img/lab_photo.jpg"
+   ],
+   "captions": {
+    "assets/img/mrs_taylor.jpg": "Jane Taylor \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/lab_photo.jpg": "a chemist in his laboratory, 1880s \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/sauchiehall_house.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/sauchiehall_house.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRIDAY 24 FEBRUARY 1865",
+      "lines": [
+       "tea \u00b7 letters \u00b7 upstairs",
+       "the bell rings violently",
+       "Dr Paterson sent for"
+      ],
+      "hi": "the bell rings violently",
+      "circle": "",
+      "foot": "our timeline"
+     }
+    },
+    "assets/footage/street_crowd.mp4"
+   ],
+   "captions": {
+    "assets/img/sauchiehall_house.jpg": "No. 249 (formerly 131) Sauchiehall Street, photographed c. 1906 \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/footage/street_crowd.mp4": "a city crowd, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/st_enoch.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR JAMES PATERSON",
+      "lines": [
+       "practised over 30 years",
+       "lived 195 yards along the street",
+       "never in Pritchard's house before"
+      ],
+      "hi": "",
+      "circle": "195 yards",
+      "foot": "our name card \u00b7 no portrait shown"
+     }
+    },
+    "assets/img/st_enoch.jpg",
+    "assets/img/hutchesons.jpg"
+   ],
+   "captions": {
+    "assets/img/st_enoch.jpg": "St Enoch's Square, Glasgow \u00b7 line engraving \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/hutchesons.jpg": "Ingram Street, Glasgow \u00b7 aquatint \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/mrs_taylor.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/mrs_taylor.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PATERSON'S EVIDENCE",
+      "lines": [
+       "pupils contracted \u00b7 pulse almost gone",
+       "\"under opium or some powerful narcotic\""
+      ],
+      "hi": "pupils contracted",
+      "circle": "",
+      "foot": "NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/sauchiehall_house.jpg"
+   ],
+   "captions": {
+    "assets/img/mrs_taylor.jpg": "Jane Taylor \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/sauchiehall_house.jpg": "No. 249 (formerly 131) Sauchiehall Street, photographed c. 1906 \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/glasgow_cathedral2.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PATERSON'S EVIDENCE",
+      "lines": [
+       "\"a good swig at it\""
+      ],
+      "hi": "a good swig",
+      "circle": "",
+      "foot": "NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/glasgow_cathedral2.jpg",
+    "assets/img/pritchard.jpg"
+   ],
+   "captions": {
+    "assets/img/glasgow_cathedral2.jpg": "Glasgow cathedral \u00b7 line engraving \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/pritchard.jpg": "Dr Edward William Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/mrs_pritchard.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/mrs_pritchard.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PATERSON'S EVIDENCE",
+      "lines": [
+       "\"under the depressing influence",
+       "of antimony\""
+      ],
+      "hi": "",
+      "circle": "antimony",
+      "foot": "NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/mrs_pritchard.jpg"
+   ],
+   "captions": {
+    "assets/img/mrs_pritchard.jpg": "Mary Jane Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/glasgow_bridge.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SATURDAY 25 FEBRUARY",
+      "lines": [
+       "12.55 a.m. \u00b7 Paterson's bell rings",
+       "he does not go",
+       "about 1 a.m. \u00b7 Jane Taylor dies"
+      ],
+      "hi": "",
+      "circle": "he does not go",
+      "foot": "our timeline"
+     }
+    },
+    "assets/img/glasgow_bridge.jpg"
+   ],
+   "captions": {
+    "assets/img/glasgow_bridge.jpg": "Glasgow Bridge, 1890s \u00b7 photochrom \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/pritchard.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IN HER POCKET",
+      "lines": [
+       "her bottle of Battley's"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE COOK'S EVIDENCE",
+      "lines": [
+       "\"Good heavens, has she taken",
+       "all that since Tuesday!\""
+      ],
+      "hi": "all that since Tuesday",
+      "circle": "",
+      "foot": "NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/pritchard.jpg"
+   ],
+   "captions": {
+    "assets/img/pritchard.jpg": "Dr Edward William Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/st_enoch.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FORM OF THE REGISTRAR-GENERAL",
+      "lines": [
+       "cause of death: ______",
+       "duration of disease: ______"
+      ],
+      "hi": "",
+      "circle": "cause of death",
+      "foot": "our card"
+     }
+    },
+    "assets/img/st_enoch.jpg"
+   ],
+   "captions": {
+    "assets/img/st_enoch.jpg": "St Enoch's Square, Glasgow \u00b7 line engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/pritchard.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR PATERSON \u2192 THE REGISTRAR \u00b7 4 MARCH 1865",
+      "lines": [
+       "\"She seemed to be under some narcotic\u2026\"",
+       "\"\u2026may certify the cause.\"",
+       "\"sudden, unexpected,",
+       "and to me mysterious.\""
+      ],
+      "hi": "the cause",
+      "circle": "mysterious",
+      "foot": "as dictated in court \u00b7 NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "\"TO ME MYSTERIOUS\"",
+      "sub": "Dr Paterson \u00b7 4 March 1865"
+     }
+    }
+   ],
+   "captions": {}
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/pritchard_seated.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CERTIFICATE \u00b7 JANE TAYLOR",
+      "lines": [
+       "primary cause: paralysis \u00b7 12 hours",
+       "secondary cause: apoplexy \u00b7 1 hour",
+       "certified by: Dr E. W. Pritchard"
+      ],
+      "hi": "",
+      "circle": "Dr E. W. Pritchard",
+      "foot": "our card"
+     }
+    },
+    "assets/img/pritchard_seated.jpg"
+   ],
+   "captions": {
+    "assets/img/pritchard_seated.jpg": "Dr Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/glasgow_cathedral2.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "why did Paterson stop there?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PATERSON'S REASONS",
+      "lines": [
+       "called only to consult",
+       "\"the etiquette of our profession\"",
+       "\"not a very safe matter\""
+      ],
+      "hi": "not a very safe matter",
+      "circle": "",
+      "foot": "NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/glasgow_cathedral2.jpg"
+   ],
+   "captions": {
+    "assets/img/glasgow_cathedral2.jpg": "Glasgow cathedral \u00b7 line engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/inglis.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CROSS-EXAMINATION",
+      "lines": [
+       "Mrs Pritchard was not mentioned",
+       "in the letter? \u2014 \"No.\""
+      ],
+      "hi": "",
+      "circle": "No.",
+      "foot": "NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/inglis.jpg"
+   ],
+   "captions": {
+    "assets/img/inglis.jpg": "the Lord Justice-Clerk, John Inglis \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/inglis.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/inglis.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LORD JUSTICE-CLERK",
+      "lines": [
+       "\"I care not for professional etiquette\u2026\"",
+       "\"\u2026in that duty I cannot but say",
+       "Dr. Paterson failed.\""
+      ],
+      "hi": "Dr. Paterson failed",
+      "circle": "",
+      "foot": "the judge's charge \u00b7 NBT 1906 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/inglis.jpg": "the Lord Justice-Clerk, John Inglis \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/mrs_pritchard.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR PATERSON \u2192 THE REGISTRAR \u00b7 4 MARCH 1865",
+      "lines": [
+       "\"She seemed to be under some narcotic\u2026\"",
+       "\"\u2026may certify the cause.\"",
+       "\"sudden, unexpected,",
+       "and to me mysterious.\""
+      ],
+      "hi": "the cause",
+      "circle": "mysterious",
+      "foot": "as dictated in court \u00b7 NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "4 MARCH \u2192 18 MARCH",
+      "lines": [
+       "the letter reaches a registrar",
+       "14 days"
+      ],
+      "hi": "",
+      "circle": "14 days",
+      "foot": "our analysis \u00b7 interpretation"
+     }
+    },
+    "assets/img/mrs_pritchard.jpg"
+   ],
+   "captions": {
+    "assets/img/mrs_pritchard.jpg": "Mary Jane Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/necropolis.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/necropolis.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "2 MARCH 1865",
+      "lines": [
+       "Jane Taylor buried, Grange Cemetery",
+       "\"Good God, is it possible?\""
+      ],
+      "hi": "Good God, is it possible?",
+      "circle": "",
+      "foot": "Paterson's evidence \u00b7 NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/mrs_pritchard.jpg"
+   ],
+   "captions": {
+    "assets/img/necropolis.jpg": "the Necropolis, Glasgow \u00b7 photograph \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/mrs_pritchard.jpg": "Mary Jane Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/aconite_plant.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "13\u201314 MARCH",
+      "lines": [
+       "last half-ounce of Fleming's aconite",
+       "cheese sent up for supper",
+       "\u26a0 a piece analysed later: no antimony"
+      ],
+      "hi": "last half-ounce",
+      "circle": "no antimony",
+      "foot": "our card"
+     }
+    },
+    "assets/img/aconite_plant.jpg"
+   ],
+   "captions": {
+    "assets/img/aconite_plant.jpg": "aconite (monkshood) \u00b7 botanical engraving \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/sauchiehall_house.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WEDNESDAY 15 MARCH \u00b7 EGG-FLIP",
+      "lines": [
+       "pantry \u2192 dining room",
+       "\u2192 consulting room \u2192 pantry",
+       "two lumps of sugar"
+      ],
+      "hi": "",
+      "circle": "two lumps of sugar",
+      "foot": "our diagram \u00b7 the cook's evidence"
+     }
+    },
+    "assets/img/sauchiehall_house.jpg"
+   ],
+   "captions": {
+    "assets/img/sauchiehall_house.jpg": "No. 249 (formerly 131) Sauchiehall Street, photographed c. 1906 \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/mrs_pritchard.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/mrs_pritchard.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRIDAY 17 MARCH",
+      "lines": [
+       "light-headed \u00b7 speaks to her dead mother",
+       "8 p.m. \u00b7 Paterson called"
+      ],
+      "hi": "Paterson called",
+      "circle": "",
+      "foot": "our timeline"
+     }
+    },
+    "assets/img/glasgow_cathedral.jpg"
+   ],
+   "captions": {
+    "assets/img/mrs_pritchard.jpg": "Mary Jane Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/glasgow_cathedral.jpg": "Glasgow: the Royal Infirmary and the cathedral \u00b7 line engraving \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/pritchard.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A SLEEPING DRAUGHT",
+      "lines": [
+       "written by Pritchard at Paterson's dictation",
+       "\"no medicines\u2026 but chloroform and Battley\""
+      ],
+      "hi": "chloroform and Battley",
+      "circle": "",
+      "foot": "our card \u00b7 NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/pritchard.jpg",
+    "assets/img/st_enoch.jpg"
+   ],
+   "captions": {
+    "assets/img/pritchard.jpg": "Dr Edward William Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/st_enoch.jpg": "St Enoch's Square, Glasgow \u00b7 line engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/mrs_pritchard.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/mrs_pritchard.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HIS DIARY \u00b7 SATURDAY 18 MARCH 1865",
+      "lines": [
+       "\"Died here at 1 a.m. Mary Jane,",
+       "my own beloved wife, aged 38 years \u2014",
+       "no torment surrounded her bedside \u2014",
+       "but, like a calm, peaceful lamb of God \u2014",
+       "passed Minnie away.\""
+      ],
+      "hi": "my own beloved wife",
+      "circle": "",
+      "foot": "NBT 1906 \u00b7 our typed transcription \u00b7 Appendix IV"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TO THE CLYDESDALE BANK \u00b7 18 MARCH 1865",
+      "lines": [
+       "overdraft \u00a3131 12s 4d"
+      ],
+      "hi": "",
+      "circle": "\u00a3131 12s 4d",
+      "foot": "NBT 1906 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/mrs_pritchard.jpg": "Mary Jane Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/glasgow_cathedral2.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MONDAY 20 MARCH",
+      "lines": [
+       "cause of death: gastric fever",
+       "duration: two months",
+       "certified by Dr E. W. Pritchard"
+      ],
+      "hi": "",
+      "circle": "gastric fever",
+      "foot": "our card"
+     }
+    },
+    "assets/img/glasgow_cathedral2.jpg",
+    "assets/img/pritchard_seated.jpg"
+   ],
+   "captions": {
+    "assets/img/glasgow_cathedral2.jpg": "Glasgow cathedral \u00b7 line engraving \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/pritchard_seated.jpg": "Dr Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/anon_letter.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/anon_letter.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE ANONYMOUS LETTER",
+      "lines": [
+       "to the Procurator-Fiscal",
+       "\u26a0 author unknown"
+      ],
+      "hi": "",
+      "circle": "author unknown",
+      "foot": "our card"
+     }
+    },
+    "assets/img/anon_letter.jpg"
+   ],
+   "captions": {
+    "assets/img/anon_letter.jpg": "the anonymous letter to the Procurator-Fiscal, March 1865 (facsimile) \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/george_square.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/footage/street_carriage.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MONDAY 20 MARCH 1865",
+      "lines": [
+       "Queen Street station, Glasgow",
+       "Superintendent McCall",
+       "arrested on suspicion"
+      ],
+      "hi": "arrested on suspicion",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/george_square.jpg"
+   ],
+   "captions": {
+    "assets/img/george_square.jpg": "George Square, Glasgow, 1890s \u00b7 photochrom \u00b7 illustrative \u00b7 Library of Congress",
+    "assets/footage/street_carriage.mp4": "a carriage in the street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/sauchiehall_house.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SEARCH",
+      "lines": [
+       "diaries \u00b7 seven paper packets",
+       "a locked press \u00b7 key in his pocket",
+       "the Battley's bottle \u00b7 about half full"
+      ],
+      "hi": "",
+      "circle": "the Battley's bottle",
+      "foot": "our card"
+     }
+    },
+    "assets/img/sauchiehall_house.jpg",
+    "assets/img/bridewell.jpg"
+   ],
+   "captions": {
+    "assets/img/sauchiehall_house.jpg": "No. 249 (formerly 131) Sauchiehall Street, photographed c. 1906 \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/bridewell.jpg": "a Scottish prison \u00b7 line engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/maclagan.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/maclagan.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "EDINBURGH \u00b7 THE ANALYSTS",
+      "lines": [
+       "Dr Douglas Maclagan \u00b7 Dr Henry Littlejohn",
+       "Reinsch's test \u00b7 Marsh's test"
+      ],
+      "hi": "Reinsch's test",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    "assets/img/lab_four.jpg"
+   ],
+   "captions": {
+    "assets/img/maclagan.jpg": "Dr Douglas Maclagan \u00b7 photograph \u00b7 Wellcome Collection",
+    "assets/img/lab_four.jpg": "a chemical laboratory \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/lab_higgins.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MRS PRITCHARD \u00b7 ANTIMONY FOUND IN",
+      "lines": [
+       "intestines \u00b7 blood \u00b7 bile \u00b7 urine",
+       "liver \u00b7 heart \u00b7 brain",
+       "liver: almost 4 grains of tartar emetic"
+      ],
+      "hi": "",
+      "circle": "almost 4 grains",
+      "foot": "our card \u00b7 NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/lab_higgins.jpg",
+    "assets/img/mrs_pritchard.jpg"
+   ],
+   "captions": {
+    "assets/img/lab_higgins.jpg": "laboratory apparatus \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/mrs_pritchard.jpg": "Mary Jane Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/necropolis.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/necropolis.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "30 MARCH 1865 \u00b7 EXHUMATION",
+      "lines": [
+       "Jane Taylor",
+       "antimony in every organ examined",
+       "cemetery soil tested: none"
+      ],
+      "hi": "",
+      "circle": "soil tested: none",
+      "foot": "our card"
+     }
+    },
+    "assets/img/mrs_taylor.jpg"
+   ],
+   "captions": {
+    "assets/img/necropolis.jpg": "the Necropolis, Glasgow \u00b7 photograph \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/mrs_taylor.jpg": "Jane Taylor \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/andersons.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/andersons.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FREDERICK PENNY",
+      "lines": [
+       "Professor of Chemistry, Andersonian University",
+       "antimony: both bodies \u2713 \u00b7 tapioca \u2713 \u00b7 bottle \u2713",
+       "aconite: not found by chemistry"
+      ],
+      "hi": "",
+      "circle": "not found by chemistry",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lab_photo.jpg"
+   ],
+   "captions": {
+    "assets/img/andersons.jpg": "Anderson's University, Glasgow \u00b7 lithograph \u00b7 Wellcome Collection",
+    "assets/img/lab_photo.jpg": "a chemist in his laboratory, 1880s \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/penny_title.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/penny_title.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PENNY'S TONGUE",
+      "lines": [
+       "\"a peculiar benumbing",
+       "and tingling sensation\""
+      ],
+      "hi": "benumbing",
+      "circle": "",
+      "foot": "Penny & Adams, On the Detection of Aconite (1865) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/aconite_plant.jpg"
+   ],
+   "captions": {
+    "assets/img/penny_title.jpg": "Penny & Adams, On the Detection of Aconite by its Physiological Action, 1865 \u00b7 Internet Archive",
+    "assets/img/aconite_plant.jpg": "aconite (monkshood) \u00b7 botanical engraving \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/lab_four.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PENNY & ADAMS \u00b7 1865",
+      "lines": [
+       "\"the unreliable and altogether inconclusive",
+       "character of all known processes",
+       "in chemistry\""
+      ],
+      "hi": "altogether inconclusive",
+      "circle": "",
+      "foot": "Penny & Adams, On the Detection of Aconite (1865) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/lab_four.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ONE BOTTLE",
+      "sub": "too precious to waste"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/lab_four.jpg": "a chemical laboratory \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/penny_title.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "35 EXPERIMENTS RECORDED",
+      "lines": [
+       "9 \u00b7 genuine Battley's",
+       "8 \u00b7 Fleming's aconite",
+       "13 \u00b7 mixtures in known proportions",
+       "5 \u00b7 the liquid from her bottle"
+      ],
+      "hi": "",
+      "circle": "5 \u00b7 the liquid from her bottle",
+      "foot": "Penny & Adams, On the Detection of Aconite (1865) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/penny_title.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "35",
+      "sub": "experiments"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/penny_title.jpg": "Penny & Adams, On the Detection of Aconite by its Physiological Action, 1865 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/aconite_plant.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT THEY SAW",
+      "lines": [
+       "genuine Battley's: stillness, drowsiness",
+       "aconite: restlessness, twitching of the lips,",
+       "convulsions, death"
+      ],
+      "hi": "twitching of the lips",
+      "circle": "",
+      "foot": "Penny & Adams, On the Detection of Aconite (1865) \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CONCLUSIONS",
+      "lines": [
+       "1st. \u2026 contained a poisonous substance.",
+       "2nd. \u2026 that poisonous substance was aconite."
+      ],
+      "hi": "",
+      "circle": "aconite",
+      "foot": "Penny & Adams, On the Detection of Aconite (1865) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/aconite_plant.jpg"
+   ],
+   "captions": {
+    "assets/img/aconite_plant.jpg": "aconite (monkshood) \u00b7 botanical engraving \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/maclagan_etching.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/maclagan_etching.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "EDINBURGH \u00b7 THE DEMONSTRATION",
+      "lines": [
+       "Penny, before Christison, Maclagan,",
+       "Littlejohn and Gamgee \u00b7 4 experiments",
+       "\"a very great influence\u2026 on the jury\""
+      ],
+      "hi": "a very great influence",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lab_photo.jpg"
+   ],
+   "captions": {
+    "assets/img/maclagan_etching.jpg": "Sir Douglas Maclagan \u00b7 etching, 1884 \u00b7 Wellcome Collection",
+    "assets/img/lab_photo.jpg": "a chemist in his laboratory, 1880s \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/penny_title.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what did the experiments prove?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT THEY PROVED",
+      "lines": [
+       "proved: the bottle held aconite",
+       "not proved: aconite in either body"
+      ],
+      "hi": "",
+      "circle": "not proved",
+      "foot": "our analysis \u00b7 interpretation"
+     }
+    },
+    "assets/img/penny_title.jpg"
+   ],
+   "captions": {
+    "assets/img/penny_title.jpg": "Penny & Adams, On the Detection of Aconite by its Physiological Action, 1865 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/arsenic_demo.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR MacLEOD \u00b7 11 JULY 1865",
+      "lines": [
+       "\"There is little doubt, from the evidence,",
+       "that Mrs. Taylor died from opium.\""
+      ],
+      "hi": "died from opium",
+      "circle": "",
+      "foot": "as quoted \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT CARRIED THE VERDICT",
+      "lines": [
+       "antimony \u00b7 the purchases \u00b7 the false statements",
+       "the aconite: a narrower proof"
+      ],
+      "hi": "",
+      "circle": "antimony",
+      "foot": "our analysis"
+     }
+    },
+    "assets/img/arsenic_demo.jpg"
+   ],
+   "captions": {
+    "assets/img/arsenic_demo.jpg": "a Victorian chemistry demonstration \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/trial_engraving.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/trial_engraving.jpg",
+    "assets/img/inglis.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HIGH COURT OF JUSTICIARY \u00b7 EDINBURGH",
+      "lines": [
+       "opened 3 July 1865",
+       "plea: not guilty",
+       "no witness saw him give either poison"
+      ],
+      "hi": "not guilty",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/trial_engraving.jpg": "the trial of Dr Pritchard, Edinburgh, 1865 \u00b7 wood engraving \u00b7 Wellcome Collection",
+    "assets/img/inglis.jpg": "the Lord Justice-Clerk, John Inglis \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/solicitor_general.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/solicitor_general.jpg",
+    "assets/img/rutherfurd_clark.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE DEFENCE",
+      "lines": [
+       "called no medical witness",
+       "pointed at Mary McLeod \u2014",
+       "who was never charged"
+      ],
+      "hi": "",
+      "circle": "never charged",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/solicitor_general.jpg": "the Solicitor-General, George Young \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/rutherfurd_clark.jpg": "Andrew Rutherfurd Clark, for the defence \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/trial_engraving.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/trial_engraving.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE VERDICT \u00b7 7 JULY 1865",
+      "lines": [
+       "\"The jury unanimously find the prisoner",
+       "guilty of both charges as libelled.\""
+      ],
+      "hi": "guilty of both charges",
+      "circle": "",
+      "foot": "NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "GUILTY",
+      "sub": "both charges"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/trial_engraving.jpg": "the trial of Dr Pritchard, Edinburgh, 1865 \u00b7 wood engraving \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/pritchard.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/img/pritchard.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CONFESSIONS I & II",
+      "lines": [
+       "I \u00b7 chloroform \u00b7 names Mary McLeod \u00b7 believed false",
+       "II \u00b7 11 July \u00b7 denies killing Mrs Taylor",
+       "aconite added \"after her death\""
+      ],
+      "hi": "",
+      "circle": "believed false",
+      "foot": "our card \u00b7 NBT 1906 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/pritchard.jpg": "Dr Edward William Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/signature.jpg",
+   "motion": "right",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CONFESSION III \u00b7 19 JULY 1865",
+      "lines": [
+       "\"I alone, not Mary M'Leod,",
+       "poisoned my wife in the way brought out",
+       "in the evidence at my trial.\""
+      ],
+      "hi": "I alone, not Mary M'Leod",
+      "circle": "",
+      "foot": "NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/signature.jpg",
+    "assets/img/pritchard_seated.jpg"
+   ],
+   "captions": {
+    "assets/img/signature.jpg": "Pritchard's signature, written in prison four days before his execution (facsimile) \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/pritchard_seated.jpg": "Dr Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/clyde.jpg",
+   "motion": "in",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    "assets/footage/crowd.mp4",
+    "assets/img/clyde.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRIDAY 28 JULY 1865",
+      "lines": [
+       "South Prison, facing Glasgow Green",
+       "crowd \"it is said, of 100,000\" \u26a0",
+       "the last public execution in Glasgow"
+      ],
+      "hi": "",
+      "circle": "the last public execution in Glasgow",
+      "foot": "our card \u00b7 NBT 1906 \u00b7 our typed transcription"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/clyde.jpg": "Glasgow Bridge and the Clyde, c. 1901 \u00b7 illustrative \u00b7 Library of Congress",
+    "assets/footage/crowd.mp4": "a crowd, 1901 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "57",
+   "visual": "assets/img/penny_title.jpg",
+   "motion": "left",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR PATERSON \u2192 THE REGISTRAR \u00b7 4 MARCH 1865",
+      "lines": [
+       "\"She seemed to be under some narcotic\u2026\"",
+       "\"\u2026may certify the cause.\"",
+       "\"sudden, unexpected,",
+       "and to me mysterious.\""
+      ],
+      "hi": "the cause",
+      "circle": "mysterious",
+      "foot": "as dictated in court \u00b7 NBT 1906 \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/penny_title.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO LEGACIES",
+      "lines": [
+       "what a doctor owes a patient he fears is poisoned",
+       "a poison shown by what it does"
+      ],
+      "hi": "by what it does",
+      "circle": "",
+      "foot": "our summary"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/penny_title.jpg": "Penny & Adams, On the Detection of Aconite by its Physiological Action, 1865 \u00b7 Internet Archive"
+   }
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/mrs_taylor.jpg",
+   "motion": "out",
+   "fallback": "assets/img/pritchard.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IN MEMORY",
+      "lines": [
+       "Jane Taylor \u00b7 aged 70 \u00b7 died 25 February 1865",
+       "Mary Jane Pritchard \u00b7 aged 38 \u00b7 died 18 March 1865"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "in memory"
+     }
+    },
+    "assets/img/mrs_taylor.jpg",
+    "assets/img/mrs_pritchard.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "in memory of Jane Taylor and Mary Jane Pritchard"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/mrs_taylor.jpg": "Jane Taylor \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive",
+    "assets/img/mrs_pritchard.jpg": "Mary Jane Pritchard \u00b7 Trial of Dr. Pritchard (Notable Scottish Trials, 1906) \u00b7 Internet Archive"
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+"""Cards, timelines and schematic maps for the Buck Ruxton video (our own graphics).
+
+    python3 videos/ruxton/make_graphics.py
+
+Writes videos/ruxton/assets/cards/*.png (1920x1080). Facts from research.md; maps schematic.
+"""
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gfx_map import *
+import cards as C
+
+AS = "as reported · accounts differ in detail"
+
+big("c01_open.png", "GARDENHOLME LINN · NEAR MOFFAT", [("Sunday, 29 September 1935", INK), ("two women", INK), ("no names", ACCENT)])
+map_card("m03_moffat.png", ["Gardenholme Linn", "Edinburgh", "Carlisle", "Lancaster"], title="DUMFRIESSHIRE · TWO MILES NORTH OF MOFFAT", hi="Gardenholme Linn")
+lines_card("c04_left.png", "WHAT WAS LEFT", ["the wrappings: cloth and newspaper", "insects", "fingers that had been missed", "two photographs from family albums"])
+C.title(P("t05_title.png"), "PRECINCT ARCHIVE", "Case file: Buck Ruxton · Lancaster, 1935")
+big("c06_house.png", "LANCASTER · FROM 1930", [("2 Dalton Square", INK), ("surgery and family home", ACCENT)])
+big("c07_born.png", "BORN BOMBAY · 1899", [("Bukhtyar Rustomji Ratanji Hakim", INK), ("medical officer, Indian Medical Service", ACCENT)])
+big("c08_name.png", "EDINBURGH · 1927–28", [("failed the surgical fellowship", INK), ("deed poll: Buck Ruxton", ACCENT)])
+big("c09_isabella.png", "ISABELLA KERR", [("never married to him", INK), ("took his name · three children", ACCENT)])
+big("c10_mary.png", "MARY JANE ROGERSON", [("nursemaid · from Morecambe", INK), ("with the Ruxtons from 1933", ACCENT)])
+quote("c11_quote.png", "We were the sort of people who could not live with each other, or without each other.", "Buck Ruxton, in evidence, 1936 · as reported")
+timeline("c12_quarrels.png", "1932–1934", [("quarrels", "loud, often"), ("police", "called more than once"), ("Edinburgh", "she leaves, returns")], hi=1)
+big("c13_trip.png", "EARLY SEPTEMBER 1935", [("a trip to Edinburgh", INK), ("separate hotel rooms", ACCENT)], "the hotel records, as reported")
+big("c14_blackpool.png", "SATURDAY 14 SEPTEMBER 1935", [("the Blackpool Illuminations", INK), ("drives home about 11.30 p.m.", ACCENT)], "last seen by her sisters")
+big("c15_night.png", "15 SEPTEMBER 1935", [("what happened in the house that night", INK), ("is not reconstructed here", DIM)])
+timeline("c16_sunday.png", "SUNDAY 15 SEPTEMBER", [("morning", "cleaner told not to come"), ("midday", "children to friends in Morecambe"), ("all day", "hand bandaged: 'a tin of fruit'")], hi=2)
+lines_card("c17_decor.png", "'TO PREPARE FOR THE DECORATORS'", ["stair carpets taken up", "straw on the floors", "a bedroom door locked", "carpets rolled up in the yard"], "Mrs Hampshire, a patient · " + AS)
+map_card("m18_route.png", ["Lancaster", "Kendal", "Penrith", "Carlisle", "Moffat"], route=["Lancaster", "Kendal", "Penrith", "Carlisle", "Gretna", "Moffat"], title="17 SEPTEMBER · THE ROAD NORTH", hi="Kendal")
+lines_card("c19_parents.png", "MORECAMBE · LATE SEPTEMBER", ["Mary's parents ask after her", "'some personal trouble', they were told", "they go to the police"], AS)
+big("c20_moffat.png", "MOFFAT · 1 OCTOBER 1935", [("Prof. John Glaister · Glasgow", INK), ("Dr Gilbert Millar · Edinburgh", INK)], "the first examination")
+tags("c21_team.png", [("GLAISTER", "forensic medicine, Glasgow"), ("BRASH", "anatomy, Edinburgh"), ("SMITH", "forensic medicine, Edinburgh"), ("MILLAR", "pathology, Edinburgh")], "THE EDINBURGH TEAM")
+tags("c22_bodies.png", [("BODY No. 1", "younger · about 18–25"), ("BODY No. 2", "older · about 35–45")], "FROM THE BONES · ranges vary between accounts")
+lines_card("c23_aim.png", "WHAT HAD BEEN DONE", ["aimed at identification itself", "thorough on one woman", "not quite on the other"])
+headline("c24_graphic.png", "SUNDAY GRAPHIC", "15 September 1935 · pages found among the wrappings", "reconstruction of the masthead · not a facsimile")
+map_card("m25_slip.png", ["Lancaster", "Morecambe", "Kendal"], title="THE 'SLIP' EDITION · SOLD AROUND LANCASTER AND MORECAMBE", hi="Morecambe")
+lines_card("c26_weigh.png", "WHAT THE NEWSPAPER PROVED", ["where the paper was sold: yes", "who carried it: no", "where to start looking: yes"], "our reading", tag="ANALYSIS")
+big("c27_mearns.png", "DR ALEXANDER MEARNS · GLASGOW", [("blowfly larvae", INK), ("a clock that starts at death", ACCENT)])
+timeline("c28_cycle.png", "THE BLOWFLY'S CLOCK", [("egg", "hours"), ("larva", "days"), ("oldest found", "about 9–14 days"), ("pupa", "later")], hi=2)
+big("c29_rain.png", "THE STREAM IN SPATE", [("parcels high on the banks", INK), ("last heavy rain: 19 September", ACCENT)], "by the accounts · not a measurement of ours")
+timeline("c30_window.png", "THE WINDOW", [("14 Sept", "last seen"), ("15 Sept", "newspaper date"), ("17 Sept", "the car at Kendal"), ("19 Sept", "last spate"), ("29 Sept", "found")], hi=3)
+contested("c31_first.png", "A British first?", "widely described as the first use of insect evidence", "fairer: one of the earliest")
+lines_card("c32_blouse.png", "MORECAMBE · 9 OCTOBER 1935", ["a blouse, with a patch under one arm", "Mrs Rogerson: 'my daughter's'"], AS)
+big("c33_rompers.png", "GRANGE-OVER-SANDS", [("a child's romper suit", INK), ("bought for a Ruxton child", ACCENT)], "Mrs Holme, a friend")
+doc("c34_movements.png", "'MY MOVEMENTS' · AS REPORTED", [("written by", "Buck Ruxton, 12 October 1935"), ("handed to", "the Lancaster police"), ("weighed against", "the cleaners, the patients, the cyclist")], "our typed summary · not his handwriting")
+lines_card("c35_house.png", "2 DALTON SQUARE · SEARCHED", ["the stairwell", "the bathroom", "the drains"], "traces the cleaning had not removed")
+quote("c37_charge.png", "Most emphatically not! Of course not!", "Buck Ruxton, charged with Mary Rogerson's murder · 7.20 a.m., 13 October 1935")
+lines_card("c39_method.png", "PHOTOGRAPHIC SUPERIMPOSITION", ["the portrait: one known face", "the skull: photographed at the same angle", "both: enlarged to the same scale", "the tiara: a known size, the ruler"], "Glaister & Brash, 1937 · schematic summary")
+lines_card("c41_feet.png", "BRASH · A QUIETER TEST", ["casts of the feet", "tried in the women's own shoes", "each fitted, by the published account"])
+tags("c42_two.png", [("DOES NOT FIT", "rules a person out · strong"), ("DOES FIT", "could be her · weaker")], "ANALYSIS · WHAT AN OVERLAY CAN SAY")
+lines_card("c43_strands.png", "HOW ISABELLA WAS NAMED", ["the household and its wrappings", "the newspaper and the timing", "the casts of the feet", "and, last, the superimposition"], "our reading, not a finding of the court", tag="ANALYSIS")
+big("c44_trial.png", "MANCHESTER ASSIZES · 2 MARCH 1936", [("Mr Justice Singleton", INK), ("one charge: Isabella's murder", ACCENT)], "for the Crown: J. C. Jackson KC, with D. Maxwell Fyfe KC and H. Shawcross")
+big("c45_birkett.png", "FOR THE DEFENCE", [("Norman Birkett KC", INK), ("'the Crown has not proved who they were'", ACCENT)], "with Philip Kershaw KC · the line, in substance")
+contested("c46_objection.png", "'Constructed evidence'", "the defence objection to the superimposition plates", "overruled · as reported")
+tags("c47_witnesses.png", [("FOR THE CROWN", "police · cleaners · patients · scientists"), ("FOR THE DEFENCE", "one witness: Ruxton")], "ELEVEN DAYS")
+big("c48_box.png", "DAY NINE", [("Ruxton gives evidence", INK), ("often in tears", ACCENT)], AS)
+quote("c49_avenue.png", "If there is an avenue, let him walk down it to freedom.", "Mr Justice Singleton, summing up · as reported")
+big("c50_sentence.png", "13 MARCH 1936", [("GUILTY", ACCENT), ("appeal dismissed 27 April", INK)], "a petition for clemency: more than 10,000 signatures")
+big("c50b_hanged.png", "STRANGEWAYS, MANCHESTER", [("hanged", INK), ("Tuesday 12 May 1936", ACCENT)])
+doc("c51_note.png", "NEWS OF THE WORLD · SUNDAY 17 MAY 1936", [("published", "five days after the hanging"), ("written", "14 October 1935, the day after he was charged"), ("left", "sealed, to be opened only if he were executed")], "our typed summary · " + AS)
+quote("c52_note.png", "I killed Mrs Ruxton in a fit of temper because I thought she had been with a man.", "from the note published 17 May 1936 · as reported")
+lines_card("c53_proved.png", "WHAT THE SCIENCE PROVED", ["1 · Mary: her own fingerprints", "2 · Isabella: many strands together", "3 · the superimposition: agreed with them"], "our reading of the record", tag="ANALYSIS")
+lines_card("c54_later.png", "AFTER RUXTON", ["superimposition, then video overlays, then computers", "support or exclusion · rarely sole proof"], "a general assessment of the field")
+tags("c55_first.png", [("NEWSPRINT", "where"), ("INSECTS", "when"), ("PRINTS", "who: Mary"), ("PHOTOS", "who: Isabella")], "THE REAL FIRST: PUTTING THEM TOGETHER")
+big("c57_edinburgh.png", "UNIVERSITY OF EDINBURGH · 2024", [("an appeal to trace their relatives", INK), ("so both women could be returned", ACCENT)], AS)
+C.title(P("t58_end.png"), "PRECINCT ARCHIVE", "Every case file, one at a time")
+print("done")

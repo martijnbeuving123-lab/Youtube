@@ -1,0 +1,943 @@
+1
+00:00:01,000 --> 00:00:10,566
+In the last week of November 1891, only one person in London knew that Matilda Clover had been murdered.
+
+2
+00:00:11,016 --> 00:00:12,579
+Her doctor did not know.
+
+3
+00:00:12,579 --> 00:00:18,441
+He had signed her death certificate a month before: delirium tremens, and a failing heart.
+
+4
+00:00:18,441 --> 00:00:24,564
+She was twenty-seven, he had been treating her for drink, and nobody asked any more questions.
+
+5
+00:00:24,564 --> 00:00:27,429
+She was buried in a parish grave at Tooting.
+
+6
+00:00:27,879 --> 00:00:35,700
+Then, at the end of November, a letter arrived for one of the most eminent physicians in London, Dr William Broadbent.
+
+7
+00:00:35,700 --> 00:00:41,930
+It said that Miss Clover, of 27 Lambeth Road, had died "through being poisoned by strychnine".
+
+8
+00:00:41,930 --> 00:00:44,250
+It said that Broadbent had done it.
+
+9
+00:00:44,250 --> 00:00:48,625
+And it offered to keep quiet for two thousand five hundred pounds.
+
+10
+00:00:49,075 --> 00:00:52,033
+Broadbent had never heard of Matilda Clover.
+
+11
+00:00:52,033 --> 00:00:56,270
+He did the sensible thing, and handed the letter to the police.
+
+12
+00:00:56,270 --> 00:01:01,179
+Whoever wrote it was the only person alive who knew what was in her body.
+
+13
+00:01:01,179 --> 00:01:04,272
+He had put a murder in writing, and posted it.
+
+14
+00:01:04,722 --> 00:01:07,607
+And for about six months, nothing came of it.
+
+15
+00:01:07,607 --> 00:01:16,195
+The inspector in charge of the Lambeth poisonings would tell the Old Bailey that he never heard of that letter until after the arrest.
+
+16
+00:01:16,195 --> 00:01:18,310
+By then two more women were dead.
+
+17
+00:01:18,310 --> 00:01:22,989
+And the writer had named, among his victims, a woman who was still alive.
+
+18
+00:01:22,989 --> 00:01:25,169
+She would come to court to say so.
+
+19
+00:01:25,618 --> 00:01:27,934
+This is Precinct Archive.
+
+20
+00:01:27,934 --> 00:01:32,381
+Case file: Dr Thomas Neill Cream, Lambeth, 1892.
+
+21
+00:01:32,381 --> 00:01:36,828
+The poisoner who could not stop writing it down.
+
+22
+00:01:38,677 --> 00:01:45,751
+Lambeth in 1891 sat on the south bank of the Thames, facing the Houses of Parliament across the water.
+
+23
+00:01:45,751 --> 00:01:53,311
+Along the river stood the long blocks of St Thomas's Hospital, one of the great teaching hospitals of London.
+
+24
+00:01:53,311 --> 00:02:02,259
+Behind them ran streets of lodging houses, pubs and music halls: the Westminster Bridge Road, the Waterloo Road, Stamford Street.
+
+25
+00:02:02,709 --> 00:02:05,217
+This was the poorer side of the river.
+
+26
+00:02:05,217 --> 00:02:11,687
+Many of the young women in its rented rooms earned their living on the streets around the bridges.
+
+27
+00:02:11,687 --> 00:02:14,393
+The newspapers had harder words for them.
+
+28
+00:02:14,393 --> 00:02:18,354
+The record calls them by their names, and so will this file.
+
+29
+00:02:18,805 --> 00:02:28,222
+On the 7th of October 1891, a new lodger took the second-floor front room at 103 Lambeth Palace Road, a few minutes from the hospital.
+
+30
+00:02:28,222 --> 00:02:30,119
+He called himself Dr Neill.
+
+31
+00:02:30,119 --> 00:02:35,461
+He was in his early forties, balding, with a heavy moustache and spectacles.
+
+32
+00:02:35,461 --> 00:02:43,262
+His optician noted that month that his left eye "turned inwards towards the nose, giving him a decided squint".
+
+33
+00:02:43,711 --> 00:02:46,302
+His full name was Thomas Neill Cream.
+
+34
+00:02:46,302 --> 00:02:58,272
+Born in Glasgow in 1850, raised in Canada, he had qualified in medicine at McGill University in Montreal and studied for a time at St Thomas's, the hospital down the road.
+
+35
+00:02:58,272 --> 00:03:01,212
+He had landed at Liverpool a week earlier.
+
+36
+00:03:01,212 --> 00:03:07,443
+Three months before that, he had walked out of the Illinois State Penitentiary at Joliet.
+
+37
+00:03:07,893 --> 00:03:16,578
+In 1881 an Illinois court had convicted him of murdering a man named Daniel Stott with strychnine, sent as a medicine for epilepsy.
+
+38
+00:03:16,578 --> 00:03:17,771
+He was given life.
+
+39
+00:03:17,771 --> 00:03:22,014
+After ten years, the governor of Illinois commuted the sentence.
+
+40
+00:03:22,014 --> 00:03:32,754
+There had been other deaths around his practices in Canada and Chicago, but those are suspicions that were never tested in court, and this file leaves them there.
+
+41
+00:03:33,205 --> 00:03:38,154
+There was one more thing about that Illinois case that matters to this story.
+
+42
+00:03:38,154 --> 00:03:42,204
+Daniel Stott's death had first been put down to natural causes.
+
+43
+00:03:42,204 --> 00:03:48,633
+It was Cream himself who wrote to the authorities, blaming the chemist who had made up the medicine.
+
+44
+00:03:48,633 --> 00:03:53,390
+By his own letters, he drew attention to a death no one was investigating.
+
+45
+00:03:53,390 --> 00:03:54,419
+Hold on to that.
+
+46
+00:03:54,868 --> 00:03:58,499
+Within days of arriving, the new lodger was out at night.
+
+47
+00:03:58,499 --> 00:04:06,143
+Witnesses would place him at the King Lud on Ludgate Circus, at Gatti's music hall, at the Alhambra in Leicester Square.
+
+48
+00:04:06,143 --> 00:04:15,443
+He told the women he met that he was a doctor from America, that he had studied at St Thomas's, that he had come to London to claim some property.
+
+49
+00:04:15,893 --> 00:04:27,102
+On the night of Tuesday the 13th of October, Ellen Donworth, who was nineteen and lived at 8 Duke Street, off the Westminster Bridge Road, was taken ill with violent fits.
+
+50
+00:04:27,102 --> 00:04:29,921
+She died before she could tell anyone much.
+
+51
+00:04:29,921 --> 00:04:34,248
+The coroner's inquest heard she had been poisoned with strychnine.
+
+52
+00:04:34,699 --> 00:04:36,058
+Then the letters began.
+
+53
+00:04:36,058 --> 00:04:40,019
+On the 19th of October the Donworth coroner received one signed "A.
+
+54
+00:04:40,019 --> 00:04:41,201
+O'Brien, Detective".
+
+55
+00:04:41,201 --> 00:04:50,720
+If the coroner and his "satellites" failed to find the murderer, the writer would do it for them, provided the government paid him three hundred thousand pounds.
+
+56
+00:04:50,720 --> 00:04:52,316
+"No pay unless successful."
+
+57
+00:04:52,316 --> 00:04:55,035
+On the 5th of November, Frederick Smith, of W.
+
+58
+00:04:55,035 --> 00:04:55,153
+H.
+
+59
+00:04:55,153 --> 00:05:01,716
+Smith and Son on the Strand, opened a letter accusing him of the murder, and offering to sell him the evidence.
+
+60
+00:05:02,165 --> 00:05:04,682
+Read now, these letters look ridiculous.
+
+61
+00:05:04,682 --> 00:05:06,445
+But look at what they share.
+
+62
+00:05:06,445 --> 00:05:08,648
+Every one of them names the poison.
+
+63
+00:05:08,648 --> 00:05:13,747
+Every one of them knows things about the death that had not been widely reported.
+
+64
+00:05:13,747 --> 00:05:22,056
+That is an inference, not a fact from the file, but it is exactly the pattern the prosecution would build its case on, a year later.
+
+65
+00:05:23,906 --> 00:05:31,643
+Matilda Clover lived in two rooms on the top floor of 27 Lambeth Road with her little boy, who was about two.
+
+66
+00:05:31,643 --> 00:05:37,889
+The house was kept by a Mrs Phillips, and the servant was a young woman named Lucy Rose.
+
+67
+00:05:38,338 --> 00:05:43,514
+On the evening of Tuesday the 20th of October, Lucy Rose let Matilda in with a man.
+
+68
+00:05:43,514 --> 00:05:52,557
+In the light of a small paraffin lamp in the hall, she saw that he was "tall and broad", with "a heavy moustache", a cape, and "a high silk hat".
+
+69
+00:05:52,557 --> 00:05:57,421
+In court she looked at the man in the dock and said she did not recognise him.
+
+70
+00:05:57,421 --> 00:05:59,915
+The defence would make the most of that.
+
+71
+00:06:00,365 --> 00:06:05,643
+At about three in the morning, Lucy Rose was woken by screams from the room above.
+
+72
+00:06:05,643 --> 00:06:12,145
+She found Matilda lying across the foot of the bed, her head fixed between the bedstead and the wall.
+
+73
+00:06:12,145 --> 00:06:13,626
+The fits came and went.
+
+74
+00:06:13,626 --> 00:06:16,459
+Between them, she was calm, and quite clear.
+
+75
+00:06:16,908 --> 00:06:23,573
+In one of those calm moments she said: "I think I am going to die, and I should like to see my baby."
+
+76
+00:06:23,573 --> 00:06:26,410
+She died at a quarter to nine that morning.
+
+77
+00:06:26,860 --> 00:06:30,466
+Her doctor, Robert Graham, had been treating her for drink.
+
+78
+00:06:30,466 --> 00:06:34,316
+He was at a confinement that morning and did not see her alive.
+
+79
+00:06:34,316 --> 00:06:40,427
+He came afterwards, looked at the body, and wrote: "primarily, delirium tremens, secondly, syncope".
+
+80
+00:06:40,427 --> 00:06:45,316
+The judge asked him about the form, which said he had attended her last illness.
+
+81
+00:06:45,316 --> 00:06:45,988
+He had not.
+
+82
+00:06:45,988 --> 00:06:49,227
+In his own words: "I only saw her when she was dead."
+
+83
+00:06:49,677 --> 00:06:51,443
+It is easy to blame Graham.
+
+84
+00:06:51,443 --> 00:07:01,844
+But look at what was in front of him: a young woman he had been treating for drink, a night of fits and sweating, and a household that told him the same story.
+
+85
+00:07:01,844 --> 00:07:06,031
+Strychnine was not in his mind, because nobody had put it there.
+
+86
+00:07:06,031 --> 00:07:07,798
+Only one person could have.
+
+87
+00:07:08,247 --> 00:07:10,313
+Five weeks later, that person did.
+
+88
+00:07:10,313 --> 00:07:19,547
+"Miss Clover, who until a short time ago lived at 27, Lambeth Road, died at the above address on the 20th October, through being poisoned by strychnine.
+
+89
+00:07:19,547 --> 00:07:32,426
+After her death a search of her effects was made, and evidence was found which showed that you not only gave her the medicine which caused her death, but that you had been hired for the purpose of poisoning her."
+
+90
+00:07:32,877 --> 00:07:35,567
+There is one more detail in that letter.
+
+91
+00:07:35,567 --> 00:07:38,929
+It gives the date of death as the 20th of October.
+
+92
+00:07:38,929 --> 00:07:42,090
+Matilda Clover died on the morning of the 21st.
+
+93
+00:07:42,090 --> 00:07:48,816
+The writer seems to have counted from the evening she was given something, not the morning she died.
+
+94
+00:07:48,816 --> 00:07:52,448
+Again, that is an inference, not a fact from the file.
+
+95
+00:07:52,899 --> 00:07:57,551
+Broadbent gave the letter to Scotland Yard on the 30th of November.
+
+96
+00:07:57,551 --> 00:08:03,522
+By later accounts, detectives watched the place where the money was to be handed over.
+
+97
+00:08:03,522 --> 00:08:04,356
+Nobody came.
+
+98
+00:08:04,356 --> 00:08:06,091
+And the letter was filed.
+
+99
+00:08:06,540 --> 00:08:13,845
+Meanwhile, at 103 Lambeth Palace Road, the lodger had asked his landlady's daughter, Emily Sleaper, for a favour.
+
+100
+00:08:13,845 --> 00:08:17,789
+Would she take a letter round to a house in the Lambeth Road?
+
+101
+00:08:17,789 --> 00:08:25,675
+He knew a young lady there, he said, and "he thought she had been poisoned; he wanted to find out if she was dead or not".
+
+102
+00:08:25,675 --> 00:08:26,710
+She had a child.
+
+103
+00:08:27,160 --> 00:08:31,441
+Emily Sleaper agreed, then thought better of it, and did not go.
+
+104
+00:08:31,441 --> 00:08:35,321
+Later he told her he knew who had poisoned the young lady.
+
+105
+00:08:35,321 --> 00:08:40,673
+It was Lord Russell, he said, whose divorce case was then in all the newspapers.
+
+106
+00:08:42,523 --> 00:08:50,130
+In those same days, in late October, a young woman named Louisa Harris, who went by Loo Harvey, met a doctor at the Alhambra.
+
+107
+00:08:50,130 --> 00:08:55,181
+He spent the night with her, and in the morning noticed some spots on her forehead.
+
+108
+00:08:55,181 --> 00:08:58,103
+He would bring her some pills for them, he said.
+
+109
+00:08:58,103 --> 00:09:03,033
+They arranged to meet that evening on the Embankment, near Charing Cross station.
+
+110
+00:09:03,482 --> 00:09:07,575
+Her partner, Charles Harvey, followed on the other side of the road.
+
+111
+00:09:07,575 --> 00:09:16,964
+The doctor took two long, pale pills out of his waistcoat pocket, wrapped in tissue paper, and told her to swallow them there and then, without biting them.
+
+112
+00:09:16,964 --> 00:09:17,987
+She pretended to.
+
+113
+00:09:17,987 --> 00:09:20,214
+She slipped them into her other hand.
+
+114
+00:09:20,214 --> 00:09:22,982
+He asked to see her right hand, then her left.
+
+115
+00:09:22,982 --> 00:09:26,232
+By then, she said, "I threw the pills away behind me".
+
+116
+00:09:26,682 --> 00:09:34,604
+He gave her five shillings for the music hall, promised to meet her at eleven, and walked off towards St Thomas's and Westminster Bridge.
+
+117
+00:09:34,604 --> 00:09:35,413
+He never came.
+
+118
+00:09:35,413 --> 00:09:39,923
+About a month later she saw him at the corner of Piccadilly and Regent Street.
+
+119
+00:09:39,923 --> 00:09:41,542
+He did not seem to know her.
+
+120
+00:09:41,542 --> 00:09:46,515
+When she told him her name, Loo Harvey, he said nothing more, and walked sharply away.
+
+121
+00:09:46,515 --> 00:09:50,158
+Could a man who had forgotten her face still remember her name?
+
+122
+00:09:52,008 --> 00:09:54,861
+In January 1892 he sailed for Canada.
+
+123
+00:09:54,861 --> 00:10:04,038
+Before leaving he had become engaged to a young woman from Berkhamsted, Laura Sabbatini, and made a will in her favour.
+
+124
+00:10:04,038 --> 00:10:11,750
+At Blanchard's Hotel in Quebec, a travelling salesman named John McCulloch had the room next to his.
+
+125
+00:10:12,200 --> 00:10:22,058
+McCulloch told the Old Bailey that the doctor opened a tin trunk, took out a cash box, and from it a small, wide-mouthed bottle of white crystals.
+
+126
+00:10:22,058 --> 00:10:23,813
+"That is poison," he said.
+
+127
+00:10:23,813 --> 00:10:29,957
+He showed him a box of capsules, and a pair of false whiskers, "to prevent identification".
+
+128
+00:10:30,408 --> 00:10:35,237
+On the 2nd of April he was back in the same room in Lambeth Palace Road.
+
+129
+00:10:35,237 --> 00:10:45,768
+Nine days later, two young women who shared rooms at 118 Stamford Street had a visitor: Alice Marsh, who was twenty-one, and Emma Shrivell, who was eighteen.
+
+130
+00:10:45,768 --> 00:10:55,227
+At about a quarter to two in the morning, Police Constable George Cumley, walking his beat, saw a man let out of number 118 by Emma Shrivell.
+
+131
+00:10:55,677 --> 00:11:02,407
+By the street lamp opposite the door, Cumley saw a dark overcoat, a high silk hat, and glasses.
+
+132
+00:11:02,407 --> 00:11:04,815
+"He had a moustache, no whiskers."
+
+133
+00:11:04,815 --> 00:11:06,799
+The man walked away briskly.
+
+134
+00:11:06,799 --> 00:11:08,358
+It was a cold morning.
+
+135
+00:11:08,807 --> 00:11:11,587
+Within the hour both women were in agony.
+
+136
+00:11:11,587 --> 00:11:14,096
+Constables carried them out to a cab.
+
+137
+00:11:14,096 --> 00:11:18,841
+Alice Marsh died on the way to hospital, and Emma Shrivell soon after.
+
+138
+00:11:18,841 --> 00:11:22,028
+At first the inquest thought of food poisoning.
+
+139
+00:11:22,028 --> 00:11:23,790
+Then strychnine was named.
+
+140
+00:11:23,790 --> 00:11:28,400
+Now the papers had a story, and a name for it: the Lambeth poisoner.
+
+141
+00:11:28,850 --> 00:11:30,682
+And the letters began again.
+
+142
+00:11:30,682 --> 00:11:42,650
+On the 25th of April, a doctor in Barnstaple, Joseph Harper, received one accusing his son Walter, a medical student, of the Stamford Street murders, with newspaper cuttings enclosed.
+
+143
+00:11:42,650 --> 00:11:45,201
+On the 2nd of May, a letter signed "Wm.
+
+144
+00:11:45,201 --> 00:11:45,331
+H.
+
+145
+00:11:45,331 --> 00:11:54,161
+Murray" reached the coroner, for the jury: "one of my operators has positive proof that Walter Harper" was "responsible for the death".
+
+146
+00:11:54,610 --> 00:11:58,497
+Walter Harper had lodged at 103 Lambeth Palace Road too.
+
+147
+00:11:58,497 --> 00:12:02,314
+He told the court: "I had never spoken to the prisoner.
+
+148
+00:12:02,314 --> 00:12:03,771
+I knew him by sight."
+
+149
+00:12:03,771 --> 00:12:09,254
+The poisoner had picked, as his scapegoat, a young man from under his own roof.
+
+150
+00:12:11,104 --> 00:12:16,894
+Inspector George Harvey of L Division, the Lambeth police, had charge of all four deaths.
+
+151
+00:12:16,894 --> 00:12:18,975
+What he did next was not clever.
+
+152
+00:12:18,975 --> 00:12:20,016
+It was thorough.
+
+153
+00:12:20,016 --> 00:12:26,197
+He sent his officers "to all parts of London to make inquiries" among the women of the streets.
+
+154
+00:12:26,197 --> 00:12:32,312
+On the 28th of April, one of those reports gave him a name he had never heard: Matilda Clover.
+
+155
+00:12:32,312 --> 00:12:33,938
+He went to see Lucy Rose.
+
+156
+00:12:34,389 --> 00:12:35,637
+Pause on those dates.
+
+157
+00:12:35,637 --> 00:12:42,239
+The Broadbent letter, naming Clover and naming strychnine, had been with the police since the 30th of November.
+
+158
+00:12:42,239 --> 00:12:46,640
+Inspector Harvey told the court plainly that it "was not forwarded to me".
+
+159
+00:12:46,640 --> 00:12:49,792
+He first heard of it at Bow Street, after the arrest.
+
+160
+00:12:49,792 --> 00:12:53,004
+Why it lay unconnected is not explained in the record.
+
+161
+00:12:53,004 --> 00:12:57,822
+What the record does show is the gap: about half a year, and two more women dead.
+
+162
+00:12:58,272 --> 00:13:00,496
+Harvey went to the Home Office.
+
+163
+00:13:00,496 --> 00:13:03,796
+On the 5th of May, a coffin with the plate "M.
+
+164
+00:13:03,796 --> 00:13:09,536
+Clover, 27 years" was lifted from a dry grave in the parish cemetery at Tooting.
+
+165
+00:13:09,536 --> 00:13:16,926
+The next day it was opened for Dr Thomas Stevenson of Guy's Hospital, one of the government's analysts.
+
+166
+00:13:17,375 --> 00:13:23,730
+Stevenson found the body, in his words, "for the most part in a very good state of preservation".
+
+167
+00:13:23,730 --> 00:13:30,674
+He could find no disease in the brain, the heart, the stomach or the kidneys that would explain her death.
+
+168
+00:13:30,674 --> 00:13:37,224
+He took the organs back to his laboratory, looking for alkaloid poisons, of which strychnine is one.
+
+169
+00:13:37,674 --> 00:13:41,266
+Chemistry could pull the alkaloid out of the tissue.
+
+170
+00:13:41,266 --> 00:13:43,960
+The final check was still a living one.
+
+171
+00:13:43,960 --> 00:13:48,311
+Stevenson injected his extract under the skin of a frog's back.
+
+172
+00:13:48,311 --> 00:13:54,044
+It went rigid, with "tetanic convulsions", its forelegs "clasped across the chest".
+
+173
+00:13:54,044 --> 00:13:56,393
+The classic picture of strychnine.
+
+174
+00:13:56,842 --> 00:13:58,138
+Then he weighed it.
+
+175
+00:13:58,138 --> 00:14:02,231
+From about two pounds of material, one sixteenth of a grain.
+
+176
+00:14:02,231 --> 00:14:05,369
+On its own, that is close to a medicinal dose.
+
+177
+00:14:05,369 --> 00:14:09,666
+But she had vomited again and again, and her stomach was empty.
+
+178
+00:14:09,666 --> 00:14:13,145
+A fatal dose, he said, was usually about one grain.
+
+179
+00:14:13,145 --> 00:14:16,692
+Everything he found pointed "to a much larger dose".
+
+180
+00:14:17,140 --> 00:14:19,852
+Stevenson also answered the certificate.
+
+181
+00:14:19,852 --> 00:14:27,580
+In delirium tremens, he said, "there is no real intermission"; the patient stays confused and agitated throughout.
+
+182
+00:14:27,580 --> 00:14:34,089
+In strychnine poisoning the spasms pass, and the patient is "perfectly sensible" until the next.
+
+183
+00:14:34,089 --> 00:14:40,936
+Lucy Rose had described exactly that: the fits, the calm, and in the calm, a request to see her baby.
+
+184
+00:14:42,787 --> 00:14:49,746
+By May, Dr Neill had two new friends, both met through a photographer on the Westminster Bridge Road.
+
+185
+00:14:49,746 --> 00:14:56,912
+One was John Haynes, an engineer out of work, who by later accounts had done detective work in his time.
+
+186
+00:14:56,912 --> 00:15:02,700
+The other was Patrick McIntyre, a sergeant in the Criminal Investigation Department.
+
+187
+00:15:03,149 --> 00:15:05,492
+He told Haynes he was being followed.
+
+188
+00:15:05,492 --> 00:15:13,281
+Not because of anything he had done, he said, but because the police were watching another man in his house: Walter Harper.
+
+189
+00:15:13,281 --> 00:15:20,247
+Then, over dinner at a café on Ludgate Hill, he set out a whole case against Harper, and Haynes wrote it down.
+
+190
+00:15:20,247 --> 00:15:24,490
+He was, he told the court, "always provided with pencil and paper".
+
+191
+00:15:24,941 --> 00:15:29,316
+On the 24th of May, ill in bed, he told Sergeant McIntyre a story.
+
+192
+00:15:29,316 --> 00:15:37,205
+A detective named Murray had stopped him in the street and shown him a letter sent to the two girls in Stamford Street.
+
+193
+00:15:37,205 --> 00:15:44,298
+It warned them to beware of Dr Harper, "as he would serve them as he had done the girls Clover and Harvey".
+
+194
+00:15:44,749 --> 00:15:48,338
+McIntyre had never heard of a detective called Murray.
+
+195
+00:15:48,338 --> 00:15:49,867
+But he heard the names.
+
+196
+00:15:49,867 --> 00:15:53,522
+Clover: the woman almost nobody knew had been poisoned.
+
+197
+00:15:53,522 --> 00:15:54,254
+And Harvey.
+
+198
+00:15:54,254 --> 00:15:59,903
+Loo Harvey, who had thrown the pills away on the Embankment, and was very much alive.
+
+199
+00:16:00,355 --> 00:16:03,491
+McIntyre asked for a sample of his handwriting.
+
+200
+00:16:03,491 --> 00:16:14,771
+A manuscripts expert from the British Museum, Walter de Grey Birch, would compare it with the letter to Broadbent and judge them "in the handwriting of the same person".
+
+201
+00:16:14,771 --> 00:16:19,710
+In early June 1892, Dr Neill was arrested, first on a charge of blackmail.
+
+202
+00:16:19,710 --> 00:16:26,518
+In July, the inquest on Matilda Clover found that she had died of strychnine, given by "Thomas Neill".
+
+203
+00:16:28,368 --> 00:16:35,891
+The trial opened at the Old Bailey on the 17th of October 1892, before Mr Justice Hawkins.
+
+204
+00:16:35,891 --> 00:16:41,658
+The Attorney-General himself, Sir Charles Russell, led for the Crown.
+
+205
+00:16:41,658 --> 00:16:45,336
+The charge was one murder: Matilda Clover's.
+
+206
+00:16:45,787 --> 00:16:47,897
+Two things were kept from the jury.
+
+207
+00:16:47,897 --> 00:16:55,374
+A letter Lucy Rose had read on Matilda's table the day before, which then vanished, because nothing tied it to the prisoner.
+
+208
+00:16:55,374 --> 00:16:59,053
+And Matilda's own words, that she had been poisoned by pills.
+
+209
+00:16:59,053 --> 00:17:04,721
+The judge was not satisfied that she believed she was dying, the test for a dying declaration.
+
+210
+00:17:04,721 --> 00:17:12,077
+But the Crown was allowed to bring in the other deaths, and the attempt on Loo Harvey, to show who had done this, and how.
+
+211
+00:17:12,528 --> 00:17:24,597
+So Louisa Harris stood in the witness box and described him: the cross-eyed doctor with a moustache and spectacles, an old-fashioned gold watch, and pills for the spots on her forehead.
+
+212
+00:17:24,597 --> 00:17:27,597
+She was alive because she had not trusted him.
+
+213
+00:17:28,048 --> 00:17:33,578
+On the 21st of October the jury was out, reportedly, for about twelve minutes.
+
+214
+00:17:33,578 --> 00:17:34,074
+Guilty.
+
+215
+00:17:34,074 --> 00:17:35,705
+The sentence was death.
+
+216
+00:17:35,705 --> 00:17:46,765
+The court and the grand jury commended the officers by name: Inspectors Tunbridge, Harvey and McIntyre, Sergeant Ward, and Constables Cumley and Eversfield.
+
+217
+00:17:47,215 --> 00:17:55,309
+Thomas Neill Cream was hanged at Newgate on the 15th of November 1892.
+
+218
+00:17:57,160 --> 00:17:58,589
+Then came the legend.
+
+219
+00:17:58,589 --> 00:18:05,330
+The hangman, James Billington, later claimed that as the trap opened, Cream said, "I am Jack the…".
+
+220
+00:18:05,330 --> 00:18:08,122
+No one else at the execution recorded it.
+
+221
+00:18:08,122 --> 00:18:13,773
+And the Whitechapel murders happened in 1888, when Cream was in prison in Illinois.
+
+222
+00:18:13,773 --> 00:18:18,131
+The story survives because it is a neater ending than the truth.
+
+223
+00:18:18,131 --> 00:18:20,038
+The record does not need it.
+
+224
+00:18:20,488 --> 00:18:22,551
+So what caught the Lambeth poisoner?
+
+225
+00:18:22,551 --> 00:18:25,645
+Not new science; Stevenson's methods were decades old.
+
+226
+00:18:25,645 --> 00:18:30,516
+Not a flash of deduction, either; the most important letter lay in a file for months.
+
+227
+00:18:30,516 --> 00:18:37,794
+He was caught by what he could not stop doing: writing, and talking, about deaths that only the killer could know were murders.
+
+228
+00:18:37,794 --> 00:18:47,078
+And police work turned that into proof: an inspector's door-to-door inquiries, a constable who remembered a silk hat under a street lamp, a sergeant who listened.
+
+229
+00:18:47,528 --> 00:18:49,441
+Remember them with respect.
+
+230
+00:18:49,441 --> 00:18:51,213
+Ellen Donworth, nineteen.
+
+231
+00:18:51,213 --> 00:18:53,268
+Matilda Clover, twenty-seven.
+
+232
+00:18:53,268 --> 00:18:54,969
+Alice Marsh, twenty-one.
+
+233
+00:18:54,969 --> 00:18:56,670
+Emma Shrivell, eighteen.
+
+234
+00:18:56,670 --> 00:19:01,915
+And Louisa Harris, who threw the pills away, and lived to say so in court.
+
+235
+00:19:02,365 --> 00:19:04,390
+This case file is closed.
+
+236
+00:19:04,390 --> 00:19:08,603
+New case files arrive every day on Precinct Archive.

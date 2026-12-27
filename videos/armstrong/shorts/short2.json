@@ -1,0 +1,86 @@
+{
+ "video": "videos/armstrong/out/armstrong.mp4",
+ "captions": "deliveries/armstrong/captions.srt",
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "start": 532.7,
+ "end": 577.0,
+ "hook": [
+  "1/33 OF",
+  "A GRAIN."
+ ],
+ "hook_red": [
+  "A WHOLE CASE",
+  "RESTED ON IT."
+ ],
+ "end_card": [
+  "THEN THEY",
+  "OPENED",
+  "HER GRAVE."
+ ],
+ "end_at": 39.5,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 11.3,
+   "src": "videos/armstrong/assets/img/chemist_shop.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t0": 11.3,
+   "t1": 22.6,
+   "src": "frame:546",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 22.6,
+   "t1": 33.7,
+   "src": "frame:560",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 33.7,
+   "t1": 39.5,
+   "src": "videos/armstrong/assets/img/marsh_apparatus.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "_note": "Short 2 (slot 12:00, 13 Dec). Beats 27-28. Hook form: number-led statement, hookscore 42."
+}

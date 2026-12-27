@@ -1,0 +1,10 @@
+Short hooks (question style, experiment week of 3-9 Dec), scored with .claude/skills/yt-script/hookscore.py:
+1. Why did his wife get 21 years when the Navy engineer who stole the secrets got 19? — 47 (The Question) — KEPT
+2. Who was really buying the Navy's nuclear submarine secrets for $100,000? — 42 (The Statistic)
+3. What happens when the country a spy chose hands his letter to the FBI? — 38 (The Question)
+4. Why would a Navy engineer hide nuclear secrets in a peanut butter sandwich? — 38 (The Question)
+5. How did a nuclear engineer prove his secret buyer was real? — 34 (The Question)
+
+Planned clip: beats 52-55 (the two sentences, the letters from jail, "Your client put this country in
+great danger"), about 45-55 s; start/end to be set from the rendered timings.
+On-screen hook: "WHY DID HIS WIFE / GET 21 YEARS" (cream) + "WHEN THE ENGINEER / GOT 19?" (red).

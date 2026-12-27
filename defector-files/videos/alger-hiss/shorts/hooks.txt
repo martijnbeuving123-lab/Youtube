@@ -1,0 +1,7 @@
+Short hooks (question style, experiment week of 3-9 Dec), scored with .claude/skills/yt-script/hookscore.py:
+1. How did a bird expose a State Department lawyer in 1948? — 45 (The Question) — KEPT (Short from beats 20-23: the prothonotary warbler and the hotel room)
+2. What did the FBI never tell the jury about the Hiss typewriter? — 44 (The Question)
+3. What was really inside the pumpkin that sent Alger Hiss to prison? — 39 (The Question)
+4. Why did a Soviet courier hide five rolls of film in a pumpkin? — 38 (The Question)
+5. Was Alger Hiss convicted by a pumpkin, or by a typewriter? — 37 (The Question)
+On-screen: "HOW DID A BIRD / EXPOSE" (cream) + "A STATE DEPARTMENT / LAWYER IN 1948?" (red).

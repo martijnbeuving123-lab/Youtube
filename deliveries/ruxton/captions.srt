@@ -1,0 +1,875 @@
+1
+00:00:01,000 --> 00:00:10,282
+Two women in a Scottish ravine in nineteen thirty-five, with no names and nothing left to recognise them by: how do you prove who someone was?
+
+2
+00:00:10,282 --> 00:00:18,714
+That was the question handed to a few doctors and scientists that autumn, and at first they had almost nothing to answer it with.
+
+3
+00:00:19,164 --> 00:00:31,763
+On the morning of Sunday, the twenty-ninth of September, a young woman crossing an old stone bridge on the Edinburgh road, about two miles north of the town of Moffat, looked over the parapet.
+
+4
+00:00:31,763 --> 00:00:37,143
+Below, in a stream called Garden-holm Linn, a bundle had caught against a boulder.
+
+5
+00:00:37,143 --> 00:00:38,586
+It held human remains.
+
+6
+00:00:39,036 --> 00:00:45,111
+The county police searched the stream, the ravine and the river below it, and found more parcels.
+
+7
+00:00:45,111 --> 00:00:52,689
+Whoever had left them had worked for hours, and with skill, to make sure nobody could ever say who these people had been.
+
+8
+00:00:52,689 --> 00:00:55,256
+There was no handbag, no ring, no letter.
+
+9
+00:00:55,256 --> 00:00:58,074
+There was nothing a relative could recognise.
+
+10
+00:00:58,524 --> 00:01:00,860
+What there was, was everything else.
+
+11
+00:01:00,860 --> 00:01:03,974
+The cloth and paper the remains were wrapped in.
+
+12
+00:01:03,974 --> 00:01:04,492
+Insects.
+
+13
+00:01:04,492 --> 00:01:06,763
+A few fingers that had been missed.
+
+14
+00:01:06,763 --> 00:01:12,212
+And two photographs from family albums, which would one day be laid over two skulls.
+
+15
+00:01:12,212 --> 00:01:13,834
+Hold on to that last one.
+
+16
+00:01:13,834 --> 00:01:19,867
+It became the most famous image of the case, and it may have proved less than its reputation.
+
+17
+00:01:20,316 --> 00:01:23,209
+This file is not about how two women died.
+
+18
+00:01:23,209 --> 00:01:31,404
+It is about how they were given back their names, and what each piece of science could, and could not, prove to a jury.
+
+19
+00:01:31,404 --> 00:01:33,125
+This is Precinct Archive.
+
+20
+00:01:34,975 --> 00:01:44,748
+More than a hundred miles to the south, in the county town of Lancaster, a doctor's house stands on Dalton Square, a few steps from the Town Hall.
+
+21
+00:01:44,748 --> 00:01:53,651
+Since nineteen thirty it had been both a family home and a busy surgery, and the doctor who ran it was, by most accounts, well liked.
+
+22
+00:01:54,100 --> 00:01:55,838
+His name was Buck Ruxton.
+
+23
+00:01:55,838 --> 00:02:04,319
+He had been born in Bombay in March, eighteen ninety-nine, as Bukh-tyar Rustom-jee Ratan-jee Hakeem, into a Parsee family.
+
+24
+00:02:04,319 --> 00:02:15,719
+He qualified in medicine at the University of Bombay, served as a medical officer in the Indian Medical Service in Iraq, and came to Britain in nineteen twenty-six.
+
+25
+00:02:16,170 --> 00:02:21,359
+He studied in London and then Edinburgh, aiming for a surgical fellowship.
+
+26
+00:02:21,359 --> 00:02:29,563
+He failed the examination, but his Indian degrees allowed him to practise here, and he changed his name by deed poll.
+
+27
+00:02:29,563 --> 00:02:33,699
+In Edinburgh he met a woman who managed a café in the city.
+
+28
+00:02:33,699 --> 00:02:35,592
+Her name was Isabella Kerr.
+
+29
+00:02:36,043 --> 00:02:41,465
+Isabella had married young, to a Dutchman, and the marriage had lasted only weeks.
+
+30
+00:02:41,465 --> 00:02:47,285
+She and Ruxton never married, but she took his name, and they lived as husband and wife.
+
+31
+00:02:47,285 --> 00:02:51,518
+Their first child, a daughter, was born in nineteen twenty-nine.
+
+32
+00:02:51,518 --> 00:02:54,825
+A second daughter and a son followed in Lancaster.
+
+33
+00:02:55,275 --> 00:03:02,194
+In nineteen thirty-three the household took on a young nursemaid from Morecambe, a few miles along the coast.
+
+34
+00:03:02,194 --> 00:03:05,939
+Mary Jane Rogerson was still in her teens when she started.
+
+35
+00:03:05,939 --> 00:03:11,716
+She looked after the three children, lived in, and went home to her parents when she could.
+
+36
+00:03:11,716 --> 00:03:15,080
+By September, nineteen thirty-five, she was nineteen.
+
+37
+00:03:15,531 --> 00:03:19,320
+Behind the surgery door, the marriage was not a happy one.
+
+38
+00:03:19,320 --> 00:03:23,567
+Ruxton was jealous, convinced that Isabella was seeing other men.
+
+39
+00:03:23,567 --> 00:03:26,377
+No evidence was ever produced that she was.
+
+40
+00:03:26,377 --> 00:03:35,721
+Years later, in the witness box, he described the two of them in a single sentence: they could not live with each other, or without each other.
+
+41
+00:03:36,170 --> 00:03:41,491
+The quarrels were loud enough for the police to be called to the house more than once.
+
+42
+00:03:41,491 --> 00:03:46,750
+Isabella left for her family in Edinburgh several times, and each time she came back.
+
+43
+00:03:46,750 --> 00:03:56,340
+In April, nineteen thirty-four, by the later accounts, Ruxton told a police sergeant who had been called to the house that he felt like killing two people.
+
+44
+00:03:56,788 --> 00:04:07,555
+In early September, nineteen thirty-five, Isabella travelled to Edinburgh with a family the Ruxtons knew well, which included a young man who worked at the Town Hall.
+
+45
+00:04:07,555 --> 00:04:10,019
+Ruxton was certain this was an affair.
+
+46
+00:04:10,019 --> 00:04:14,884
+The hotel records would later show that everyone had booked separate rooms.
+
+47
+00:04:14,884 --> 00:04:16,829
+Hold on to how little it took.
+
+48
+00:04:17,279 --> 00:04:24,649
+On Saturday, the fourteenth of September, Isabella went to Blackpool to see the Illuminations with her sisters.
+
+49
+00:04:24,649 --> 00:04:29,894
+At about half past eleven that night, she left them to drive home to Lancaster.
+
+50
+00:04:29,894 --> 00:04:35,870
+Her sisters were the last people, apart from Ruxton himself, known to have seen her alive.
+
+51
+00:04:37,720 --> 00:04:50,019
+What happened at Dalton Square in the early hours of Sunday, the fifteenth, is known only from the evidence the house kept, and, much later, from a few lines in Ruxton's own hand.
+
+52
+00:04:50,019 --> 00:04:52,355
+This file will not reconstruct it.
+
+53
+00:04:52,355 --> 00:04:56,203
+Neither Isabella nor Mary Rogerson was seen alive again.
+
+54
+00:04:56,653 --> 00:05:06,386
+That Sunday morning, Ruxton told one of the family's cleaners not to come in until Monday, because, he said, his wife and the maid had gone to Edinburgh.
+
+55
+00:05:06,386 --> 00:05:09,312
+He drove the children to friends in Morecambe.
+
+56
+00:05:09,312 --> 00:05:11,221
+His hand was heavily bandaged.
+
+57
+00:05:11,221 --> 00:05:16,374
+He had cut it, he explained, opening a tin of fruit for the children's breakfast.
+
+58
+00:05:16,824 --> 00:05:24,050
+In the afternoon he called on a patient, a Mrs Hampshire, and asked her to help him get the house ready for decorators.
+
+59
+00:05:24,050 --> 00:05:31,581
+She found the stair carpets taken up, straw on the floors, a bedroom door locked, and carpets rolled up in the waiting room.
+
+60
+00:05:31,581 --> 00:05:36,865
+He gave her some of the carpets and one of his suits, to keep, if she would clean them.
+
+61
+00:05:37,314 --> 00:05:47,325
+Two days later, on Tuesday, the seventeenth, a car knocked a young cyclist off his bicycle in Kendal, on the main road between Lancaster and the Scottish border.
+
+62
+00:05:47,325 --> 00:05:48,817
+The driver did not stop.
+
+63
+00:05:48,817 --> 00:05:55,656
+The cyclist wrote down the registration number, and a policeman stopped the car soon afterwards at Milnthorpe.
+
+64
+00:05:55,656 --> 00:05:56,962
+The car was Ruxton's.
+
+65
+00:05:56,962 --> 00:06:03,180
+Hold on to that number, because he would later tell detectives he had not been to Scotland in years.
+
+66
+00:06:03,629 --> 00:06:06,681
+In Morecambe, Mary Rogerson's parents were worried.
+
+67
+00:06:06,681 --> 00:06:17,513
+By their account, Ruxton told them Mary had got into some personal trouble and that Isabella had taken her away to deal with it quietly, and he asked them not to involve the police.
+
+68
+00:06:17,513 --> 00:06:23,437
+Later he told them another story: that the two women had taken thirty pounds and gone off together.
+
+69
+00:06:23,437 --> 00:06:25,232
+Two stories were one too many.
+
+70
+00:06:25,232 --> 00:06:28,703
+At the start of October, the Rogersons went to the police.
+
+71
+00:06:30,555 --> 00:06:42,121
+On the first of October, the remains were examined at Moffat by John Glaster, Regius Professor of Forensic Medicine at Glasgow, and a pathologist from Edinburgh, Gilbert Millar.
+
+72
+00:06:42,121 --> 00:06:44,865
+Their first conclusions were careful ones.
+
+73
+00:06:44,865 --> 00:06:49,636
+There were two people, both women, of clearly different heights and ages.
+
+74
+00:06:50,084 --> 00:07:08,635
+The remains were taken to the Anatomy Department of the University of Edinburgh, and a team formed around them: Glaster; James Couper Brash, Professor of Anatomy at Edinburgh; Sydney Smith, Edinburgh's professor of forensic medicine; and a senior dental surgeon, Arthur Hutchinson.
+
+75
+00:07:08,635 --> 00:07:11,011
+Their task was not to find a killer.
+
+76
+00:07:11,011 --> 00:07:12,727
+It was to find two people.
+
+77
+00:07:13,178 --> 00:07:22,404
+Working from the bones, they gave the younger woman an age of roughly eighteen to twenty-five, and the older roughly thirty-five to forty-five.
+
+78
+00:07:22,404 --> 00:07:25,372
+Accounts give the ranges a little differently.
+
+79
+00:07:25,372 --> 00:07:30,405
+They also concluded that whoever had made the parcels knew human anatomy well.
+
+80
+00:07:30,405 --> 00:07:33,824
+That was the experts' inference, not proof of a name.
+
+81
+00:07:33,824 --> 00:07:35,501
+But it narrowed the world.
+
+82
+00:07:35,951 --> 00:07:44,633
+It was clear that the work had been aimed at identification itself: at anything a family, a dentist or a fingerprint officer might use.
+
+83
+00:07:44,633 --> 00:07:48,492
+On one of the two women, even that had been done thoroughly.
+
+84
+00:07:48,492 --> 00:07:51,385
+On the other, it had not quite been finished.
+
+85
+00:07:51,385 --> 00:07:55,566
+That small gap would matter more than anything else in this file.
+
+86
+00:07:56,016 --> 00:07:57,647
+The wrappings came next.
+
+87
+00:07:57,647 --> 00:08:12,666
+Among them were bedsheets, a pillow-case, a blouse, a child's romper suit and newspapers: two copies of the Daily Herald from August, and pages of the Sunday Graphic dated the fifteenth of September, nineteen thirty-five.
+
+88
+00:08:12,666 --> 00:08:15,929
+That was the same Sunday Isabella was last seen.
+
+89
+00:08:16,379 --> 00:08:18,523
+And it was not an ordinary copy.
+
+90
+00:08:18,523 --> 00:08:25,492
+Newspapers then printed local versions, called slip editions, with a few pages changed for one district.
+
+91
+00:08:25,492 --> 00:08:31,858
+The pages in the ravine came from a slip edition sold only in the Lancaster and Morecambe area.
+
+92
+00:08:31,858 --> 00:08:37,956
+A sheet of newsprint had just pointed a hundred miles south, to one small stretch of coast.
+
+93
+00:08:38,404 --> 00:08:41,972
+It is worth being exact about what that newspaper proved.
+
+94
+00:08:41,972 --> 00:08:47,668
+It showed that someone with access to a Lancaster or Morecambe paper had done the wrapping.
+
+95
+00:08:47,668 --> 00:08:48,920
+It did not show who.
+
+96
+00:08:48,920 --> 00:08:51,862
+Thousands of people could have owned that page.
+
+97
+00:08:51,862 --> 00:08:56,995
+What it gave the police was a place to look, and a list of people missing from it.
+
+98
+00:08:57,445 --> 00:08:59,796
+The next witness was smaller still.
+
+99
+00:08:59,796 --> 00:09:03,221
+The remains carried the larvae of a common blowfly.
+
+100
+00:09:03,221 --> 00:09:08,259
+The police asked a Glasgow entomologist, Dr Alexander Mairns, to read them.
+
+101
+00:09:08,259 --> 00:09:18,403
+Insects grow at a known pace for a given temperature, and a larva's stage of growth can tell you roughly how long it has been since the eggs were laid.
+
+102
+00:09:18,852 --> 00:09:23,799
+Mairns identified the species and estimated the age of the oldest larvae.
+
+103
+00:09:23,799 --> 00:09:26,238
+Accounts of his exact figure differ.
+
+104
+00:09:26,238 --> 00:09:30,439
+Some give about twelve to fourteen days, others a little less.
+
+105
+00:09:30,439 --> 00:09:38,231
+But they agree on what it meant: the remains had been left in the ravine around the middle of September, not later.
+
+106
+00:09:38,682 --> 00:09:40,644
+The weather added a third clue.
+
+107
+00:09:40,644 --> 00:09:47,413
+Some of the parcels had been found high on the banks, where only a stream in spate could have carried them.
+
+108
+00:09:47,413 --> 00:09:52,791
+By the accounts, the last heavy rain in the area fell on the nineteenth of September.
+
+109
+00:09:52,791 --> 00:09:56,397
+That suggested the parcels were in the water before then.
+
+110
+00:09:56,847 --> 00:10:05,299
+Laid together, the newspaper date, the insects and the rain made a narrow window: between the fifteenth and the nineteenth of September.
+
+111
+00:10:05,299 --> 00:10:10,456
+That is our reading of how the evidence fitted, not a single finding from the file.
+
+112
+00:10:10,456 --> 00:10:12,072
+Each clue alone was loose.
+
+113
+00:10:12,072 --> 00:10:17,229
+Together they pointed at one week, and the car stopped at Milnthorpe sat inside it.
+
+114
+00:10:17,679 --> 00:10:26,126
+The insect evidence in this case is widely described as the first use of forensic entomology in a British murder inquiry.
+
+115
+00:10:26,126 --> 00:10:34,853
+That claim is repeated often and is hard to check against every earlier case, so it is fairer to call it one of the earliest.
+
+116
+00:10:34,853 --> 00:10:38,552
+Either way, a fly had become a witness for the Crown.
+
+117
+00:10:40,403 --> 00:10:47,650
+On the ninth of October, Scottish detectives went to Morecambe and showed the wrappings to Mary Rogerson's mother.
+
+118
+00:10:47,650 --> 00:10:51,910
+She recognised a blouse at once, by a patch she knew under one arm.
+
+119
+00:10:51,910 --> 00:10:53,309
+It was her daughter's.
+
+120
+00:10:53,309 --> 00:10:58,267
+The child's romper suit she did not know, but she suggested someone who might.
+
+121
+00:10:58,716 --> 00:11:07,082
+That was a friend in Grange-over-Sands, a Mrs Holme, with whom Isabella, Mary and the children had stayed earlier that year.
+
+122
+00:11:07,082 --> 00:11:12,748
+She recognised the romper suit as one she had bought for one of the Ruxton children.
+
+123
+00:11:12,748 --> 00:11:17,605
+A blouse and a child's garment had now tied the ravine to Dalton Square.
+
+124
+00:11:18,056 --> 00:11:25,853
+On the evening of the twelfth of October, Ruxton was taken in for questioning at Lancaster and kept there through the night.
+
+125
+00:11:25,853 --> 00:11:30,632
+He handed the police a document he had written himself, headed My Movements.
+
+126
+00:11:30,632 --> 00:11:34,845
+In it, and in what he said, he denied going anywhere near Scotland.
+
+127
+00:11:34,845 --> 00:11:37,990
+The detectives already had the number from Kendal.
+
+128
+00:11:38,440 --> 00:11:40,816
+By then the house had been searched.
+
+129
+00:11:40,816 --> 00:11:50,982
+Despite the cleaning and fresh decorating, the experts found traces in the stairwell, in the bathroom and in the drains that the cleaning had not removed.
+
+130
+00:11:50,982 --> 00:11:56,198
+Pieces of carpet, wallpaper and woodwork went north to Glasgow for examination.
+
+131
+00:11:56,648 --> 00:11:59,681
+Then there were the fingers that had been missed.
+
+132
+00:11:59,681 --> 00:12:02,714
+On one of the two women, the prints had survived.
+
+133
+00:12:02,714 --> 00:12:11,009
+They were compared with prints lifted from objects in the house, among them, by the Glasgow archive's account, a plate from a cabinet.
+
+134
+00:12:11,009 --> 00:12:11,814
+They matched.
+
+135
+00:12:11,814 --> 00:12:14,043
+The younger woman was Mary Rogerson.
+
+136
+00:12:14,493 --> 00:12:24,595
+At twenty past seven on the morning of the thirteenth of October, the Chief Constable of Lancaster charged Ruxton with the murder of Mary Jane Rogerson.
+
+137
+00:12:24,595 --> 00:12:26,256
+His reply was taken down.
+
+138
+00:12:26,256 --> 00:12:28,317
+Most emphatically not, he said.
+
+139
+00:12:28,317 --> 00:12:29,247
+Of course not.
+
+140
+00:12:29,247 --> 00:12:30,643
+What motive, and why?
+
+141
+00:12:30,643 --> 00:12:36,027
+Accounts differ on how much of the fingerprint work was finished by that morning.
+
+142
+00:12:37,876 --> 00:12:40,197
+Isabella's prints could not be taken.
+
+143
+00:12:40,197 --> 00:12:48,098
+But the police had a family album, and Glaster and Brash chose from it a studio portrait of Isabella, taken some years before.
+
+144
+00:12:48,098 --> 00:12:49,603
+In it she wears a tiara.
+
+145
+00:12:49,603 --> 00:13:01,330
+By the usual account, that tiara mattered, because it could be found and measured, and it gave them the scale of the picture: how large, in real life, the head in the photograph had been.
+
+146
+00:13:01,780 --> 00:13:10,334
+Then they photographed the older skull from the same angle as the portrait, and enlarged the negative to exactly the same scale.
+
+147
+00:13:10,334 --> 00:13:19,020
+Printed as a transparency, the skull could be laid over the living face, outline over outline: brow, eye sockets, cheekbones, jaw.
+
+148
+00:13:19,020 --> 00:13:22,695
+It was slow, exacting work, done by hand in a darkroom.
+
+149
+00:13:23,147 --> 00:13:24,359
+The fit was close.
+
+150
+00:13:24,359 --> 00:13:30,020
+The outline of the skull sat inside the outline of the face as if it belonged there.
+
+151
+00:13:30,020 --> 00:13:32,648
+Just as important was the reverse test.
+
+152
+00:13:32,648 --> 00:13:37,096
+Laid over the same portrait, the younger skull did not fit at all.
+
+153
+00:13:37,096 --> 00:13:43,700
+By the published account, the same test with a photograph of Mary Rogerson gave the mirror result.
+
+154
+00:13:44,149 --> 00:13:46,439
+Brash added a second, quieter test.
+
+155
+00:13:46,439 --> 00:13:51,805
+He made flexible casts of the feet and tried them in shoes the two women had worn.
+
+156
+00:13:51,805 --> 00:13:58,611
+According to the published account, each fitted the shoes of the woman the scientists believed it to be.
+
+157
+00:13:58,611 --> 00:14:03,912
+On the fifth of November, Ruxton was charged with the murder of Isabella as well.
+
+158
+00:14:04,363 --> 00:14:06,842
+Here the case needs a careful reading.
+
+159
+00:14:06,842 --> 00:14:12,846
+A skull that does not fit a face rules a person out, and that part of the method was strong.
+
+160
+00:14:12,846 --> 00:14:18,653
+A skull that does fit says only that this could be her, not that it could be nobody else.
+
+161
+00:14:18,653 --> 00:14:22,569
+That is the difference between exclusion and identification.
+
+162
+00:14:23,019 --> 00:14:30,549
+So it is our reading, not a finding of the court, that the superimposition was never the keystone it is often called.
+
+163
+00:14:30,549 --> 00:14:33,638
+Mary Rogerson was named by her own fingerprints.
+
+164
+00:14:33,638 --> 00:14:43,614
+Isabella was named by everything around her: the household, the wrappings, the timing, the feet, and only then the photograph, which agreed with all of it.
+
+165
+00:14:45,464 --> 00:14:53,569
+The trial opened at the Manchester Assizes on the second of March, nineteen thirty-six, before Mr Justice Singleton.
+
+166
+00:14:53,569 --> 00:14:56,993
+Ruxton was tried for one murder only: Isabella's.
+
+167
+00:14:56,993 --> 00:15:07,894
+The Crown was led by Joseph Cooksey Jackson, King's Counsel, with David Maxwell Fyfe and Hartley Shawcross, both men who would later prosecute at Nuremberg.
+
+168
+00:15:08,344 --> 00:15:14,947
+For the defence was Norman Birkett, King's Counsel, perhaps the most celebrated advocate of the day.
+
+169
+00:15:14,947 --> 00:15:23,136
+His line was simple and the only one open to him: these were two murdered women, but the Crown had not proved who they were.
+
+170
+00:15:23,136 --> 00:15:27,297
+If the remains were not Isabella and Mary, the whole case fell.
+
+171
+00:15:27,746 --> 00:15:37,668
+By several accounts, the defence objected to the superimposition plates going before the jury at all, as constructed evidence, open to human error.
+
+172
+00:15:37,668 --> 00:15:39,557
+The objection was overruled.
+
+173
+00:15:39,557 --> 00:15:41,515
+It is a fair point to notice.
+
+174
+00:15:41,515 --> 00:15:48,534
+The jury was being shown a picture made for the purpose, and the method was barely tested anywhere else.
+
+175
+00:15:48,984 --> 00:15:56,222
+Over eleven days, the Crown called the cleaners, Mrs Hampshire, the police, the Rogersons and the scientists.
+
+176
+00:15:56,222 --> 00:16:03,925
+Birkett's cross-examination drew concessions here and there, such as innocent explanations for some of the staining.
+
+177
+00:16:03,925 --> 00:16:06,979
+But the experts held to their identifications.
+
+178
+00:16:06,979 --> 00:16:10,432
+The only witness for the defence was Ruxton himself.
+
+179
+00:16:10,883 --> 00:16:17,221
+By the reports of the trial, he was an emotional witness, often in tears, and his answers wandered.
+
+180
+00:16:17,221 --> 00:16:19,910
+He admitted the quarrels and his jealousy.
+
+181
+00:16:19,910 --> 00:16:24,328
+He maintained that both women had gone away and would be found alive.
+
+182
+00:16:24,328 --> 00:16:31,308
+He could not explain a car on the road north, a newspaper from his town, or a blouse that Mary's mother knew.
+
+183
+00:16:31,756 --> 00:16:38,475
+The judge summed up for hours, and reminded the jury that the burden lay on the Crown, not the accused.
+
+184
+00:16:38,475 --> 00:16:44,867
+If there was an avenue, he told them, as the words were reported, let him walk down it to freedom.
+
+185
+00:16:44,867 --> 00:16:50,999
+On the thirteenth of March, after, by most accounts, a little over an hour, the jury returned.
+
+186
+00:16:50,999 --> 00:16:51,456
+Guilty.
+
+187
+00:16:51,907 --> 00:16:57,502
+Ruxton was sentenced to death, and his appeal was dismissed on the twenty-seventh of April.
+
+188
+00:16:57,502 --> 00:17:06,109
+In Lancaster, where many patients remembered a kind and generous doctor, a petition for clemency gathered more than ten thousand signatures.
+
+189
+00:17:06,109 --> 00:17:07,278
+It changed nothing.
+
+190
+00:17:07,278 --> 00:17:15,025
+Buck Ruxton was hanged at Strangeways Prison in Manchester on the morning of Tuesday, the twelfth of May, nineteen thirty-six.
+
+191
+00:17:15,025 --> 00:17:18,283
+To the end, he told his lawyers that he was innocent.
+
+192
+00:17:18,732 --> 00:17:26,109
+Five days later, on Sunday, the seventeenth of May, the News of the World printed a note in his handwriting.
+
+193
+00:17:26,109 --> 00:17:35,056
+He had written it the day after he was charged, sealed it, and left instructions that it was to be opened only if he were executed.
+
+194
+00:17:35,056 --> 00:17:37,514
+In it he confessed to both killings.
+
+195
+00:17:37,964 --> 00:17:48,657
+He wrote that he had killed his wife in a fit of temper, because he thought she had been with a man, and that Mary Rogerson had been present, and so he had killed her too.
+
+196
+00:17:48,657 --> 00:17:49,783
+Mary was nineteen.
+
+197
+00:17:49,783 --> 00:17:53,910
+As far as the record shows, she died because she was in the house.
+
+198
+00:17:55,759 --> 00:17:58,647
+So how much did the famous photograph prove?
+
+199
+00:17:58,647 --> 00:18:00,878
+Our reading of the record is this.
+
+200
+00:18:00,878 --> 00:18:05,997
+The surest single identification in the case was Mary Rogerson's fingerprints.
+
+201
+00:18:05,997 --> 00:18:09,344
+Isabella's identity rested on many strands at once.
+
+202
+00:18:09,344 --> 00:18:18,467
+The superimposition was the strand people remembered, because it was the one you could see, and the confession only came after the verdict.
+
+203
+00:18:18,916 --> 00:18:24,950
+Later forensic scientists took up superimposition, then video overlays and computer methods.
+
+204
+00:18:24,950 --> 00:18:30,065
+Most now treat it as supporting evidence, strongest when it rules someone out.
+
+205
+00:18:30,065 --> 00:18:34,590
+That is a general assessment of the field, not a ruling on this case.
+
+206
+00:18:34,590 --> 00:18:41,410
+The Ruxton plates were a beginning, and their authors published them with care in nineteen thirty-seven.
+
+207
+00:18:41,861 --> 00:18:58,687
+If this case marked a first, it was perhaps less any one technique than the method of putting them together: anatomy, insects, newsprint, fingerprints, photographs and textiles, each weak alone, examined by a team and offered to a jury as one argument.
+
+208
+00:18:58,687 --> 00:19:02,626
+That was the model many later identifications would follow.
+
+209
+00:19:03,076 --> 00:19:12,878
+Isabella Ruxton was in her mid-thirties, a mother of three who, by the accounts, liked company, and who went to see the lights at Blackpool with her sisters.
+
+210
+00:19:12,878 --> 00:19:18,933
+Mary Jane Rogerson was nineteen, a nursemaid from Morecambe who looked after the Ruxton children.
+
+211
+00:19:18,933 --> 00:19:23,928
+The Ruxtons' three children grew up far from Dalton Square, and from this story.
+
+212
+00:19:24,378 --> 00:19:29,761
+For decades, some of the two women's remains were kept by the University of Edinburgh.
+
+213
+00:19:29,761 --> 00:19:40,087
+In twenty twenty-four the university appealed publicly to trace their relatives, so that, if relatives could be found, both women could be returned and laid to rest.
+
+214
+00:19:40,087 --> 00:19:44,906
+Their names had been taken from them for a few weeks in nineteen thirty-five.
+
+215
+00:19:44,906 --> 00:19:46,595
+The science gave them back.
+
+216
+00:19:47,045 --> 00:19:53,124
+Two women in a ravine, and a question nobody had answered before in quite this way.
+
+217
+00:19:53,124 --> 00:19:57,885
+The answer took a newspaper, a fly, a fingertip and a photograph.
+
+218
+00:19:57,885 --> 00:20:00,521
+The file on Dalton Square is closed.
+
+219
+00:20:00,521 --> 00:20:04,183
+Every day, another file opens on Precinct Archive.

@@ -1,0 +1,188 @@
+{
+ "video": "videos/parkman/out/parkman.mp4",
+ "captions": "deliveries/parkman/captions.srt",
+ "end_label": "FULL CASE: THE PARKMAN MURDER",
+ "start": 1.0,
+ "end": 45.4,
+ "hook": [
+  "HE GAVE HARVARD",
+  "THE LAND…"
+ ],
+ "hook_red": [
+  "HIS TEETH WERE",
+  "IN ITS FURNACE."
+ ],
+ "end_card": [
+  "THE TEETH",
+  "NAMED HIM",
+  "IN COURT."
+ ],
+ "end_at": 40.4,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 4.8,
+   "src": "videos/parkman/assets/img/tall_blocks.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 4.8,
+   "t1": 9.4,
+   "src": "videos/parkman/assets/img/tall_oven.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 9.4,
+   "t1": 13.2,
+   "src": "videos/parkman/assets/img/tall_jaw2.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 13.2,
+   "t1": 17.0,
+   "src": "frame:17.7",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 17.0,
+   "t1": 21.6,
+   "src": "videos/parkman/assets/img/tall_college.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 21.6,
+   "t1": 26.0,
+   "src": "videos/parkman/assets/img/tall_parkwalk.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 26.0,
+   "t1": 30.6,
+   "src": "frame:29.0",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 30.6,
+   "t1": 35.4,
+   "src": "videos/parkman/assets/img/tall_jaw.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 35.4,
+   "t1": 40.4,
+   "src": "videos/parkman/assets/img/tall_lab.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  }
+ ]
+}
