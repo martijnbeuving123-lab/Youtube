@@ -570,11 +570,11 @@
   },
   {
    "id": "19",
-   "visual": "assets/img/church.jpg",
+   "visual": "assets/img/statehouse_w.jpg",
    "motion": "right",
    "fallback": "assets/img/dusk_w.jpg",
    "shots": [
-    "assets/img/church.jpg",
+    "assets/img/statehouse_w.jpg",
     "assets/img/web_d_f.jpg",
     {
      "anim": {
@@ -593,7 +593,7 @@
     "assets/img/plan3_low.jpg"
    ],
    "captions": {
-    "assets/img/church.jpg": "Park Street Church · Boston Illustrated, 1890",
+    "assets/img/statehouse_w.jpg": "the State House · Boston Illustrated, 1890",
     "assets/img/web_d_f.jpg": "John W. Webster · Awful Disclosures, 1849",
     "assets/img/plan3_low.jpg": "plan of the lecture rooms · Bemis, 1850"
    }
@@ -1380,7 +1380,7 @@
    "fallback": "assets/img/dusk_w.jpg",
    "shots": [
     "assets/img/courthouse_w.jpg",
-    "assets/footage/crowd.mp4",
+    "assets/img/faneuil2_w.jpg",
     "assets/img/court_backs.jpg",
     {
      "anim": {
@@ -1398,8 +1398,8 @@
    ],
    "captions": {
     "assets/img/courthouse_w.jpg": "the Court House, Boston · Gleason's Pictorial, 1851",
-    "assets/img/court_backs.jpg": "the trial · Daily Mail report, 1850",
-    "assets/footage/crowd.mp4": "a crowd, 1901 · illustrative · Library of Congress"
+    "assets/img/faneuil2_w.jpg": "Faneuil Hall · Gleason's Pictorial, 1851",
+    "assets/img/court_backs.jpg": "the trial · Daily Mail report, 1850"
    },
    "pause_before": 1.4
   },

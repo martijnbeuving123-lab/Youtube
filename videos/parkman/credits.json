@@ -15,22 +15,6 @@
   "credit": "Library of Congress",
   "kind": "footage"
  },
- "ice": {
-  "title": "Cutting and canaling ice (1902), film, 64-76 s",
-  "page": "https://www.loc.gov/item/00564559/",
-  "license": "No known restrictions on publication (Library of Congress)",
-  "artist": "",
-  "credit": "Library of Congress",
-  "kind": "footage"
- },
- "crowd": {
-  "title": "President McKinley's funeral, 1901. [No. 1] (1901), film, 10-22 s",
-  "page": "https://www.loc.gov/item/mp76000323/",
-  "license": "No known restrictions on publication (Library of Congress)",
-  "artist": "",
-  "credit": "Library of Congress",
-  "kind": "footage"
- },
  "train": {
   "title": "Overland Express arriving at Helena, Mont (1897), film, 14-26 s",
   "page": "https://www.loc.gov/item/00694263/",
@@ -158,13 +142,6 @@
   "license": "Public domain",
   "artist": "",
   "credit": "Wellcome Collection"
- },
- "church": {
-  "title": "Park Street Church \u00b7 Boston Illustrated, 1890",
-  "page": "https://archive.org/details/bostonillustrate00stan",
-  "license": "Public domain",
-  "artist": "",
-  "credit": "Internet Archive"
  },
  "city_w": {
   "title": "Boston from the harbour \u00b7 Gleason's Pictorial, 1851",
@@ -337,6 +314,13 @@
  "ether_w": {
   "title": "the first ether operation, painting \u00b7 Harvard Medical School, 1905",
   "page": "https://archive.org/details/harvardmedicalsc02harr",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Internet Archive"
+ },
+ "faneuil2_w": {
+  "title": "Faneuil Hall \u00b7 Gleason's Pictorial, 1851",
+  "page": "https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-08-23_1_17",
   "license": "Public domain",
   "artist": "",
   "credit": "Internet Archive"

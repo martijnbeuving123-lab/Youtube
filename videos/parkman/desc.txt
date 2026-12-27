@@ -17,7 +17,7 @@ Contested: who wrote the anonymous letters, and whether the killing was planned 
 IMAGES AND FILM
 - Wellcome Collection, public domain: portraits, plans, the jaw plate, the laboratory and the courtroom, from the 1849-50 trial reports
 - Internet Archive, public domain: Boston Illustrated (1890), King's Handbook of Boston (1881), The Memorial History of Boston (1881), The Harvard Medical School (1905), Gleason's Pictorial (1851), mostly later or general views
-- Library of Congress films, 1897-1902 (illustrative, not of the case): {FILMS}
+- Library of Congress films, 1897 (illustrative, not of the case): {FILMS}
 Document, quote, diagram and ANALYSIS cards are ours; quotations are typed from the sources above.
 Music: original instrumental score.
 Narration is AI-generated.

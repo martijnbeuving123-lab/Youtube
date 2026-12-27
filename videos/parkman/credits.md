@@ -16,7 +16,6 @@
 - **chest_box**: the tea chest · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=51
 - **chest_knife**: the knives · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=51
 - **chest_w**: the tea chest and the knife · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=51
-- **church**: Park Street Church · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
 - **city_w**: Boston from the harbour · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-05-03_1_1
 - **college2**: the Medical College, Boston · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
 - **college_door**: the Medical College, Boston · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=4
@@ -35,7 +34,6 @@
 - **court_w**: the trial · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=9
 - **courthouse_w**: the Court House, Boston · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-05-03_1_1
 - **courtst_w**: above Court Street · Memorial History, 1881. Internet Archive. Public domain. https://archive.org/details/memorialhistoryo41wins
-- **crowd**: President McKinley's funeral, 1901. [No. 1] (1901), film, 10-22 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/mp76000323/
 - **crowd_w**: a crowd on Boston Common · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-05-03_1_1
 - **dusk_sky**: Massachusetts by night · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-08-23_1_17
 - **dusk_w**: Massachusetts by night · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-08-23_1_17
@@ -43,6 +41,7 @@
 - **elm_c_w**: Cambridge · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
 - **ether_men**: the first ether operation, painting · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
 - **ether_w**: the first ether operation, painting · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
+- **faneuil2_w**: Faneuil Hall · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-08-23_1_17
 - **faneuil_market**: Faneuil Hall and the market · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
 - **franklin_far**: Franklin Street · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
 - **franklin_w**: Franklin Street · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
@@ -52,7 +51,6 @@
 - **holmes_f**: Oliver Wendell Holmes, later · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
 - **horse_cab**: Single harness horses (1897), film, 21-33 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/2016600201/
 - **hospital_w**: the Massachusetts General Hospital · King's Handbook, 1881. Internet Archive. Public domain. https://archive.org/details/kingshandbookofb1881king
-- **ice**: Cutting and canaling ice (1902), film, 64-76 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00564559/
 - **jaw_bit**: fragments from the furnace · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=105
 - **jaw_block**: the block from the furnace · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=105
 - **jaw_burnt_w**: fragments from the furnace · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=105
