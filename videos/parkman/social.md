@@ -11,7 +11,7 @@ Subscribe on YouTube for a new case every day: https://www.youtube.com/@precinct
 
 #truecrime #harvard #boston #forensics #history
 
-## Shorts, 28 Dec
+## Shorts, 28 Dec (long video: https://www.youtube.com/watch?v=kd4mpuv8ZvU)
 1. 09:00 4 Knocks. 5 Layers of Brick… What Did the Janitor Find? #Shorts (number/tally)
 2. 12:00 How Do You Name a Dead Man in 1849… When There Is No Face? #Shorts (how-question)
 3. 17:00 He Gave Harvard the Land… His Teeth Were in Its Furnace. #Shorts (statement/irony)

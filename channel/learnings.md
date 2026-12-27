@@ -771,11 +771,23 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P64 again (26 Dec): draft_get shows an empty YouTube time; the read-back after publishing was right on all four.
 - Time 26 Dec (Amsterdam): 09:51 start → case, script and pictures ~10:10 → first render 10:13, stopped 10:45 for the new voice → voice 10:48–11:52 → render 12:00–13:30 → long uploaded and scheduled 13:35 → Shorts and Reels 13:39.
 - vidIQ credits 26 Dec: L1 user_videos 5 + analytics 5; comments 5; read-back 5 = 20. Balance 1,407 → 1,372: another session used 15 more at 10:20 UTC. Composio: no cost reported.
+- P122 (27 Dec): **a LoC film clip opened on its own title card** ("President McKinley's Funeral") in the middle of the trial scene. Cause: a time range chosen without looking. Fix: make a 1-frame-per-second strip of every footage clip BEFORE the render. The repair cost about 40 minutes.
+- P123 (27 Dec): repair without a full render: a temporary copy of `render.py` whose `clip()` returns the finished `clip_NN.mp4` for all beats except the faulty ones, then only the join runs; the old sound track is copied over. Works as long as the number of shots per beat stays the same.
+- P124 (27 Dec): the closing picture takes the last picture of the edit; a full-length portrait is cropped to a torso there. End the last beat on a 16:9 face crop.
+- P125 (27 Dec): engravings do not need U2Net: `videos/parkman/make_thumbnail.py` cuts the figure out along its own ink outline (threshold, close, flood fill from the edge). Clean at the first try.
+- P126 (27 Dec): image source found in one search: Wellcome holds ten 1850 trial pamphlets of this case. For any case before 1900, try `wellcome_get.py --books "<victim> <accused>"` first.
+- P127 (27 Dec): an upload script that greps for "HTTP 200" sees the proxy's own "200 Connection established" and reports success with nothing sent. Read the last status line only.
+- P128 (27 Dec): the voice slowed down whenever other work ran on the machine: 3,929 words took about 54 minutes, 19.8 minutes of speech.
+- P97 again (27 Dec): the Facebook long-video call timed out at 60 s; checked later, not retried.
+- Time 27 Dec (Amsterdam): 09:51 start → case and script 09:57 → voice 09:57–10:51 → render 10:53–12:35 → repair 12:38–13:19 → long uploaded and scheduled 13:24 → Shorts and Reels 13:26. Weekly review written during the voiceover.
+- vidIQ credits 27 Dec: L1 user_videos 5 + analytics 5; weekly review 15; comments 5; read-back 5 = 35. Composio: no cost reported.
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (27 Dec) Step 6: look at a strip of every film clip before the render (P122). Step 6b: judge Shorts at 96 h, not 48 h (E9 reopened).
+- (27 Dec) The task prompt still says "ALWAYS the poster style"; runs follow the runbook's later v2 decision (13 Dec, `thumbnail_case.py`). Owner: align.
 - (26 Dec) Step 5: transcribe the voiceover before the render (P116). Step 3: about 3,600 words with the new voice (P115). Step 6: describe the side render (P117).
 - (26 Dec) The task prompt still names Kokoro and the poster thumbnail; the runbook has replaced both. Owner: align the prompt.
 - (25 Dec) `tools/setup.sh`: check the model file sizes and resume broken downloads (P108). `voiceover.py`: add a `--jobs 4` option (P112).
