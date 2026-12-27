@@ -18,8 +18,8 @@ Subscribe on YouTube for a new case every day: https://www.youtube.com/@precinct
 
 ## Shorts remade in the new style (evening of 27 Dec, owner's request)
 
-These replace the three Shorts described above. The old YouTube Shorts (SValSoGcSQg, yIq-79rdE8E, cgcjpbQ7O0M) stay private without a
-publish time and the old Facebook Reels were deleted from the schedule.
+These replace the three Shorts described above. The old YouTube Shorts (SValSoGcSQg, yIq-79rdE8E, cgcjpbQ7O0M) lost their
+publish time and were later no longer in the channel list; the old Facebook Reels were deleted from the schedule.
 
 | Time (28 Dec, Amsterdam) | Title | YouTube | TikTok (vidIQ post) | Facebook Reel |
 |---|---|---|---|---|
