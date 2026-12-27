@@ -172,7 +172,8 @@ Packaging and scripts also use the repo skills: `/yt-script` (hookscore.py), `/y
 - **v2 story rules (2026-12-13, research):**
   - **Cold open, done by 40 s:** 0–8 s the most striking concrete moment told as a scene (the bag opened, the body
     found, the arrest), 8–25 s the stakes and the central question, 25–40 s the promise of the payoff; then
-    "This is Precinct Archive." at ~0:40–0:50. No date-time-place throat-clearing first.
+    the cliffhanger and the like + subscribe ask with the button (`ceo-standard.md` section 3, "Stay, like, subscribe";
+    0:25–1:00), then "This is Precinct Archive." at ~0:50–1:00. No date-time-place throat-clearing first.
   - **Lead with the human hook** (killer next door, wrongful conviction, poisoner, got away with it); the forensic
     "first" is the CLIMAX, not the intro lecture (research: forensic-first framing alone gets <100 views).
   - **Re-hook every 60–120 s**; every chapter ends on an open question; one protagonist per act with a want.
@@ -269,8 +270,8 @@ Every day **three** Shorts about today's case, each its own 20-35 s story, publi
 Rules and scoring: `channel/ceo-standard.md` section 6. `tools/short.py` (cutting) is retired; worked example:
 `videos/lamson/shorts/story1/`.
 1. **Pick** three moments of the case that each give a different, strong "Why ___?". They need no other knowledge of the case.
-2. **Write** each as `videos/<slug>/shorts/storyN/beats.json`: 6-9 spoken lines, 60-90 words, 20-35 seconds. Line 1 is the
-   why-question. Check every sentence against `research.md`: shorter never means less true.
+2. **Write** each as `videos/<slug>/shorts/storyN/beats.json`: 7-10 spoken lines, 65-95 words, 20-38 seconds. Line 1 is the
+   why-question, line 3 the cliffhanger with the LIKE + SUBSCRIBE button (`"cta": "3"` in `story.json`). Check every sentence against `research.md`: shorter never means less true.
 3. **Voice** all three with `~/kvenv/bin/python tools/voiceover.py videos/<slug>/shorts/storyN` (about 4-6 minutes each),
    straight after the long video's voice and not during a render.
 4. **Build** with `story.json` (its format is in the tool) and `~/kvenv/bin/python tools/short_story.py videos/<slug>/shorts/storyN

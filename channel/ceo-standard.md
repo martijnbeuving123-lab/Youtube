@@ -72,6 +72,26 @@ Then make title and thumbnail concepts for the winner. The script is written to 
 - The picture shows what the voice says at that moment. No filler image, no repeat within 3 minutes.
 - Answer the why late, then stop quickly; the last line leads to the "Watch next" video.
 
+### Stay, like, subscribe (owner's decision 2026-12-27; replaces every older "no call to action" line)
+Every long video and every Short asks for it, because the owner wants viewers to stay, like and subscribe.
+- **Order: hook first, then the ask.** Never ask in the first 15 seconds of a long video or the first line of a Short.
+- **Long video, between 0:25 and 1:00**, in the beat after the central question, at most 30 words in all:
+  1. a **cliffhanger**: name one concrete, true thing that is only answered near the end ("Stay to the end, because one
+     line in a cash book decides this case."). Never "you won't believe". Note in `script.md` which beat answers it.
+  2. the **ask**, in one sentence with a reason: "If you want a new true case every day, like this video and subscribe."
+     Vary the words daily. Then "This is Precinct Archive."
+  - The animated button runs over the ask: `"cta": [{"beat": "04", "at": 3.0}]` in `edit.json` (`tools/cta.py`).
+- **Halfway:** one spoken line that reopens the cliffhanger. No second ask, no button.
+- **End:** answer the cliffhanger in the last fifth, then one real question with two defensible answers for the
+  comments, then one short subscribe line in the sign-off, then "Watch next".
+- **Short:** line 3 is the cliffhanger ("Stay to the end, because one part was never solved."), with the silent button over
+  it (`"cta": "3"` in `story.json`). No spoken like or subscribe: it costs 3 of the 35 seconds. The last lines answer
+  the cliffhanger and ask the question.
+- **Not allowed:** asking for a like as a vote ("like if he is guilty": Facebook ranks that lower), promising something
+  that does not come, asking over a victim's death, and giving anything in return for likes or subscriptions.
+- **Measure:** likes and subscribers per 1,000 views against the videos before 28 December, and whether more viewers leave
+  at the moment of the ask. If they do: make it shorter or move it later, but keep it.
+
 ## 4. The independent judge
 The maker does not grade its own work. Start a fresh subagent (Agent tool, general-purpose; the owner asked for
 this) that gets only the material and this file, not your reasoning. It scores 1-10 with one concrete fix each
@@ -110,10 +130,11 @@ Those who stayed often watched more than half: **the opening is the problem.**
 - **Search a picture for the question itself**, not only for the case: for "why did he taste the evidence?" that was a
   tongue (Wellcome medical drawing), not another portrait. Never the same picture twice in a row, at most a quarter of
   the shots from one source, and no face hidden behind the banner.
+- **Line 3 is the cliffhanger** (section 3), true and answered at the end.
 - **Line 2 says why we care:** who died, and how the suspect was close to them ("his own brother-in-law, a doctor").
 - **The answer** comes in the last third. The last line asks the viewer for a real judgement ("Would you have
   convicted him?"), after one true fact that speaks for the other side, and flows back into the first line. No end card, no "full case on the channel" in the picture or voice.
-- **Reply bait must be honest:** a question with two defensible answers. Never "like and subscribe".
+- **Reply bait must be honest:** a question with two defensible answers. Like and subscribe: see section 3, "Stay, like, subscribe".
 - **Three different why-questions a day.** This replaces the experiment with hook forms: vary the subject, first picture or
   length instead, one thing at a time.
 - **Judge:** a fresh subagent sees only the 0-3 s stills and line 1, and must say what the Short is about and why it would

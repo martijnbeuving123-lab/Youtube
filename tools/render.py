@@ -5,7 +5,8 @@
 
 edit.json: {"beats": [{"id": "01", "visual": "assets/img/x.jpg" | "assets/cards/x.png",
              "motion": "in|out|left|right|still", "caption": "optional text",
-             "pause_before": 1.8, "grade": true}], "music_db": -24}
+             "pause_before": 1.8, "grade": true}], "music_db": -24,
+             "cta": [{"beat": "04", "at": 3.0}]}   # animated LIKE + SUBSCRIBE button, `at` seconds into that beat (tools/cta.py)
 audio.json: voiceover parts with per-line start times (from vidIQ), plus music.
 Output: <video_dir>/out/<slug>.mp4, narration.wav, timeline.json, captions.srt
 
@@ -332,6 +333,16 @@ def main():
         fc.append(f"[{last}][{i}:v]xfade=transition=fade:duration={X}:offset={off:.3f}[x{i}]")
         last = f"x{i}"
     video = f"{work}/video.mp4"
+    ctas = [c for c in edit.get("cta", []) if any(tl["id"] == c["beat"] for tl in timeline)]
+    if fc and ctas:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import cta as CT
+        btn = f"{work}/cta.mov"; CT.mov(btn, W, H, FPS)
+        for k, c in enumerate(ctas):
+            at = next(tl["start"] for tl in timeline if tl["id"] == c["beat"]) + float(c.get("at", 0))
+            inputs += ["-itsoffset", f"{at:.3f}", "-i", btn]
+            fc.append(f"[{last}][{len(clips) + k}:v]overlay=0:0:eof_action=pass[c{k}]")
+            last = f"c{k}"
     if fc:
         fc[-1] = fc[-1].rsplit("[", 1)[0] + "[vout]"
         sh(["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(fc), "-map", "[vout]",
