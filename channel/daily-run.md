@@ -13,7 +13,8 @@ The owner decided on 2026-11-27:
 - Claude uploads as private only. Never public or unlisted. (Since 2026-12-02 the upload itself
   carries the publish time: long video today 19:00, Short tomorrow 12:00; no other times.)
 
-Read `CLAUDE.md`, `.claude/youtube/ceo-brief.md` and `.claude/youtube/voice.md` first.
+**Read `channel/ceo-standard.md` first (owner's decision 2026-12-27): it wins on role, case choice, titles,
+thumbnails, descriptions and the two judge gates.** Read `CLAUDE.md`, `.claude/youtube/ceo-brief.md` and `.claude/youtube/voice.md` first.
 
 ## PRODUCTION STANDARD v2 — owner's decision 2026-12-13 (overrides older lines below and in older task prompts)
 Why: research 13 Dec (`reports/strategy/2026-12-13-*.md`) — the "AI voice + static archive stills + text cards" format is
@@ -130,6 +131,24 @@ and `channel/niche-leaderboard.md` (this week's outliers in the niche) first.
    reviewer (weekly review 2026-11-29: Crippen exists twice, public zfbMUna7tSM and private
    LBPAjuWjXI8).
 4. Add new candidates to the case log so they are not researched twice.
+5. **YouTube check (owner's rule, 3 Dec): never make a video that already exists in this form.**
+   Before any research or script, search YouTube for the chosen case (its common name plus 2-3
+   variants, e.g. the victim's or killer's name and "case"/"murder"). Use
+   `yt-dlp --flat-playlist -J "ytsearch20:<query>"` (`pip install yt-dlp` if missing), the
+   tubealfred `youtube_search_query` tool, or WebSearch. Not the vidIQ research tools.
+   For the long-form videos that are really about this case, note the title, channel, views,
+   upload date and **angle** (what the video is built around). Then decide:
+   - **Little or nothing on YouTube** → make it.
+   - **Good views, but no video tells it from our angle** (the forensic or policing first) → make it:
+     the demand is proven and ours is new.
+   - **A strong video with the same angle already exists** (built around the same forensic or
+     policing first, at least 100k views, uploaded in the last 3 years) → skip it and run this
+     check on the next-highest candidate.
+   - **Many videos, but the best one has under 10k views** → skip it: too little demand.
+   Write the results (links, views, dates, angles and the decision) under a "YouTube check"
+   heading in `channel/selection/<date>.md`, and mark a skipped case "Skipped: YouTube check"
+   in the case log. If no candidate passes, take the best one that has a clearly different angle
+   and say so in the report.
 
 Packaging and scripts also use the repo skills: `/yt-script` (hookscore.py), `/yt-package`
 (title.py), `/yt-seo`, `/yt-chapters`.
@@ -204,6 +223,8 @@ archive images** per video:
   (needs `pip install basemap basemap-data-hires` in a venv).
 - Never AI images of real victims or perpetrators. Check every image visually before using it.
 
+## 4b. Gate A: the independent judge (`ceo-standard.md` section 4), before the voice
+
 ## 5. Audio (20 min) → `audio.json`
 - Voice (owner's choice 2026-12-26): `~/kvenv/bin/python tools/voiceover.py videos/<slug>` (Qwen3-TTS, the house
   narrator in `channel/voice/`). It speaks every beat of `beats.json` and writes `assets/audio/vo.wav` and `audio.json`
@@ -230,6 +251,7 @@ archive images** per video:
   Captions attach to the shot of their own picture; animations are rendered to the shot's exact length;
   `{"anim": {"kind": "big", "text": "E. B. K."}}` for a one-line reveal; `"mode": "portrait"|"depth"` forces the
   motion type; `"no_bg": true` keeps a card on plain dark.
+- **Gate B: the independent judge** on a `--preview` render, before the full render (`ceo-standard.md` section 4).
 - **Originality gate first:** check `channel/originality-rules.md` rules 1–6 and record the result
   in `metadata.md`. Fix before rendering; never skip it for the deadline.
 - `edit.json` (beats with visual, motion, caption, pause_before 1.4 at act changes, fallback;
@@ -273,7 +295,7 @@ Every day **three** Shorts from today's long video, each its own self-contained 
    Record each in the pipeline's Shorts table: slot, hook, hook form, YouTube id, TikTok status.
 
 ## 7. Package → `metadata.md` and `out/thumbnail.jpg`
-**v2 (owner's decision 2026-12-13, replaces the poster style below for new videos):**
+**v2 (owner's decision 2026-12-13, extended by `ceo-standard.md`, 2026-12-27):**
 - **Thumbnail:** `~/kvenv/bin/python tools/thumbnail_case.py out.jpg --portrait <face> --pcrop 0,0,1,0.62 --scene <place>
   --text "WORD|*RED WORD*" [--label "SHORT TAG · YEAR"]` — one big real face cut out in front of the real scene, 1–3
   words (the name, or a 2-word hook that does NOT repeat the title), bright split-tone, one red word. Make 3 variants
@@ -281,12 +303,11 @@ Every day **three** Shorts from today's long video, each its own self-contained 
   that reads instantly. No portrait? one real evidence object or place, big, with a red circle (`--circle`).
 - **Title:** hook in the first ~45 characters, case name after it when it fits (search is a small channel's first
   traffic source): formulas that win in the niche — "The [Adjective] Case of [Name]", "[Name]: How [small thing]
-  Caught a Killer", "The Murder That [famous link]", "He [did X]… [twist]". Avoid question-ending titles except for
-  famous mysteries (vidIQ 2026: 0.82× baseline). ≤ 60 characters visible.
+  Caught a Killer", "The Murder That [famous link]", "He [did X]… [twist]". 15 options including at least 5 why/how
+  questions; see `ceo-standard.md` section 3. ≤ 60 characters visible.
 - **Description:** line 1–2 = name, year, place and the hook in plain words (what shows above the fold); line 3 =
   the promise; chapters with keywords; sources; image/footage credits (one line per source); 3 hashtags.
-The older "poster style" rules below remain only as the fallback.
-- 3 titles and 3 thumbnail concepts (scored with `yt-package`'s `title.py`), the winner used.
+- 15 titles and 5 thumbnail concepts, made **before** the script (`ceo-standard.md` section 3).
 - **First look at the previous 7 videos' thumbnails** (owner's decision 2026-12-03, every run, before
   designing): take the 7 most recent long videos from the case log in `channel/pipeline.md`, download
   their live thumbnails from YouTube (`curl -s -o prev/<id>.jpg https://i.ytimg.com/vi/<id>/maxresdefault.jpg`,
@@ -298,21 +319,7 @@ The older "poster style" rules below remain only as the fallback.
   (c) lean towards the word and image choices of the best performers among them. After making it,
   view it next to those 7 in one contact sheet before uploading, and write one line in `metadata.md`:
   "Thumbnail vs previous 7: <how it fits, how it differs, which performer it leans on>".
-- **Thumbnail: the "poster" style** (owner's decision 2026-12-02, replaces the "case file" style for
-  Precinct Archive; layout reference `channel/style/thumbnail-reference-poster.png`, examples
-  `deliveries/*/thumbnail.jpg`). Make it with
-  `python3 tools/thumbnail_poster.py <out.jpg> "LINE ONE." "LINE TWO." --bg <scene> [--portrait <photo>[:x,y,w,h]] (1-3x) [--object <evidence>[:x,y,w,h]]`:
-  - a full-bleed real archive scene (place, court, street, object), dark and cold, heavy vignette;
-  - 1-3 real archive portraits across the top (suspect, victim, investigator), feathered into the dark;
-  - optional real evidence object low in the middle (the bath, the revolver, the poison);
-  - headline: line one large cream capitals, line two black italic capitals on a red brush band.
-  **The words say what the video is about and make it tense**, 2-6 words, two short sentences with a
-  contrast, e.g. "THREE BRIDES. / ONE KILLER.", "TWO MURDERS. / ONE THUMBPRINT.". They may overlap
-  with the title's subject but should not copy the title.
-  Only real archive images: the owner's reference uses AI-looking faces and an AI scene; **we copy its
-  layout, never that** — never an AI-generated face, "likeness" or scene of a real case (channel ethics
-  and originality rules). No hate symbols anywhere. Look at the result before uploading.
-  P1 thumbnail experiment (object vs face) continues inside this style.
+- No hate symbols anywhere; never an AI-generated face, likeness or scene of a real case.
 - Description, chapters, sources, image credits, tags, pinned comment.
 
 ## 8. Upload and schedule for 19:00 (by 17:00)
@@ -359,10 +366,13 @@ link), and set tomorrow's case as "Next up". Never produce a case that is alread
 Then end with a short report in Dutch:
 - the YouTube link;
 - the title and the case;
+- the YouTube check in one line (what already exists on the case, and why ours is different);
 - whether AI disclosure **Yes**, not made for kids and the captions were set at upload (write
   this in `channel/pipeline.md` too, so the daily check knows); the daily check schedules the
   video for 19:00;
 - how many real archive images were used, and from which sources;
+- the judge's scores for case, title, thumbnail, opening and script, and what was redone;
+- the title form, the viewer's why and the search terms used;
 - anything that went wrong or is uncertain;
 - tomorrow's case.
 

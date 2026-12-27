@@ -37,6 +37,9 @@ their credit caps (owner's requests 2026-11-27; awaiting the owner's explicit co
 Full operating brief (CEO role, weekly topic shortlist, research rules, reports):
 `.claude/youtube/ceo-brief.md`. Production board and case log: `channel/pipeline.md`.
 
+**Quality bar (owner, 2026-12-27): top 1% of YouTube.** `channel/ceo-standard.md` defines the CEO role, packaging
+rules and the independent judge, and wins over older lines on those subjects.
+
 ## Standing decisions
 
 - **The owner does nothing by hand** (owner's decision 2026-12-02). Claude produces, uploads,

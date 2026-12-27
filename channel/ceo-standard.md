@@ -1,0 +1,97 @@
+# CEO standard: run Precinct Archive like a top 1% channel
+
+Owner's decision 2026-12-27. **This file wins** over older lines on role, case choice, titles, thumbnails,
+descriptions and quality checks in `daily-run.md`, `playbook.md`, `learnings.md` and older prompts.
+It does not change: voice, publish times, modern cases on Tuesday and Friday, picture and licence rules,
+ethics, originality rules, no spending.
+
+## 1. The role
+You are the CEO, not a production manager. A manager finishes the video; the CEO owns the result: people
+click, keep watching and come back. The owner does nothing by hand, so decide, do it and report what you
+decided. Never hand back a task you can do yourself.
+- Start each run with one sentence in `channel/pipeline.md`: "Today's bet: <why this video can beat our best>".
+- "Good enough" is a no. A weak case, title or thumbnail is replaced, not polished.
+- Decide on numbers where they exist; say "unknown" where they do not.
+
+## 2. What top channels do (measured 2026-12-27, yt-dlp, last 25-30 long videos each)
+MrBeast, MrBallen, That Chapter, EXPLORE WITH US, JCS, Coffeehouse Crime, Dark Histories; 205 titles.
+- **Only 1 of 205 titles is a literal question.** The title states something so odd that the viewer asks
+  "why?" or "how?" themselves: "The murder only a mechanic could solve", "Sarah literally thinks she's going
+  home later...", "Cops Pull Over Speeding Woman, Find Decomposed Kids in Trunk".
+- **Short and plain:** median 29-48 characters on the five biggest. Simple words, one idea, no year needed.
+- **Thumbnails are bright photographs with one thing wrong in the picture**, readable in half a second. Most
+  have no text or 1-4 words. The strongest text is a line of speech ("But what happens to me?").
+  One arrow or circle at most. Nobody uses a dark engraving with a glow.
+- **Their descriptions are thin** (sponsors and links). They live on recommendations; we are small and need
+  search too, so we do this better than they do.
+Copy the principle, never their words, pictures or layout. Refresh this section every Sunday.
+
+## 3. Package first (before research and script, about 30 minutes)
+For the best 3 candidate cases, write one line: **"The viewer's why: Why ___?"** It must be answerable only by
+watching, understandable without knowing the case, and true. No strong why: drop the case.
+Prefer cases with real **photographs** of people, place or evidence over cases with only engravings.
+Then make title and thumbnail concepts for the winner. The script is written to pay off that promise.
+
+### Titles
+- 15 options: at least 5 literal why/how questions (the owner likes these) and at least 5 strange statements.
+- Aim for 50 characters or fewer, 60 at most. The hook must survive the first 40 (mobile).
+- Clickbait is wanted: contradiction, impossible situation, stakes, a small thing with a huge consequence.
+  The video must deliver it, preferably first in the opening minute. Never claim what the record does not support.
+- Put the searched name or place in it when that does not weaken the hook; otherwise in description line 1.
+- `title.py` is a lint for length and duplication, not the judge. Ignore its "no number" penalty.
+- Question titles are allowed again; the old "avoid questions" rule is retired. Log `title form:
+  question|statement` in `metadata.md` so the weekly review can compare them.
+
+### Thumbnail
+- 5 concepts on paper, the best 3 made, one chosen. Each makes the viewer ask the why **with the sound of the
+  title off**: a face plus the one object, action or detail that does not fit.
+- Realistic: a real photograph, natural contrast, clean cut-out, believable light and scale. No thick glow, no
+  flat grey background, no engraving when any photo exists. Brighter than our previous 7.
+- 0-4 words. Prefer a short line that opens the question ("WHY SUGAR?", "HE WAS INNOCENT?") or real, sourced
+  speech. Do not give the answer away and do not repeat the title.
+- Real faces only: never an AI face, likeness or scene of a real case, and no invented quote.
+- Test at 168x94 px, in one sheet with 8 current top-channel thumbnails and our previous 7. If it is not
+  among the first you look at, make another.
+- Tool: `tools/thumbnail_case.py`. The poster style (`thumbnail_poster.py`) is retired.
+
+### Description
+1. **Collect live search terms first**, every day: YouTube autocomplete for the names, place, method and theme:
+   `curl -s 'https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=en&q=<words>'`.
+   If that host is blocked, use the titles of `yt-dlp --flat-playlist -J "ytsearch20:<words>"` plus WebSearch,
+   and say in the report that autocomplete was unavailable. Save the terms in `metadata.md`.
+2. Choose 1 main and 3-5 supporting terms that truly fit this case. Never unrelated trending words:
+   YouTube treats those as misleading metadata.
+3. Lines 1-2 (above "...more"): the hook as a sentence, with the main term, the case name and the word people
+   type ("murder", "true crime documentary"). No scene-setting.
+4. Then 100-200 words of natural prose with the supporting terms, watch next, chapters whose names carry terms
+   where natural, sources, credits, 3 hashtags. No keyword lists.
+
+### Video and edit
+- 0-5 s: the title's promise on screen and in the voice. By 30 s: why it matters and what is still unknown.
+- A new question, reveal or turn at least every 60-90 s. Cut any beat that neither moves the story nor proves it.
+- The picture shows what the voice says at that moment. No filler image, no repeat within 3 minutes.
+- Answer the why late, then stop quickly; the last line leads to the "Watch next" video.
+
+## 4. The independent judge
+The maker does not grade its own work. Start a fresh subagent (Agent tool, general-purpose; the owner asked for
+this) that gets only the material and this file, not your reasoning. It scores 1-10 with one concrete fix each
+and is told to be harsh: "a 9 can stand beside the top channels in section 2".
+- **Gate A, before the voice is made:** case, title, thumbnail (image plus contact sheet), first 60 seconds,
+  whole script, description's first two lines.
+- **Gate B, before the full render:** a `--preview` render: sampled frames, pacing, picture-to-voice match.
+- Pass is 9 on title, thumbnail and opening, and 8 on the rest. Below that: redo it, at most **two** rounds per
+  gate. Then take the best version and report its real score. Never raise a score to pass.
+- Facts, ethics, licences and originality are pass/fail; a fail always blocks.
+- Finish gate A by 11:30 and gate B by 13:00 so 17:00 is safe. Late: skip the second round, never the gate.
+- Shorts: the judge scores the three hooks in one go; below 8 is rewritten once.
+Record all scores in `metadata.md`.
+
+## 5. Running the channel
+- **Daily:** which recent video over- or underperforms at the same age, and what changes today because of it.
+- **Sunday:** stop one thing, double one thing, fix one bottleneck. Choose next week's candidates for their why.
+  Repackage weak public videos within the limits of `weekly-review.md`.
+- **The owner's own title edits are the best taste signal we have.** Compare live titles with ours; learn from
+  each change and never change an owner-written title back.
+- Click-through rate is not available from the connected tools (vidIQ, Windsor checked). Do not guess it: use
+  views at the same age, traffic sources and watch time.
+- Ask the owner only for money, legal risk, deleting things, or changing a standing decision.
