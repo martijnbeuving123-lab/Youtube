@@ -1,0 +1,393 @@
+{
+ "speed": 1.15,
+ "cta": "3",
+ "hits": [
+  "1",
+  "6",
+  "7",
+  "8"
+ ],
+ "heads": [
+  {
+   "line": "1",
+   "text": "WHY DID HE DIG|INTO THE *WALL*?"
+  },
+  {
+   "line": "6",
+   "text": "HE FOUND *PART*|OF A MAN"
+  },
+  {
+   "line": "7",
+   "text": "WHY STOP TO|GO *DANCING*?"
+  },
+  {
+   "line": "8",
+   "text": "WOULD *YOU*|TRUST HIM?"
+  }
+ ],
+ "shots": {
+  "1": [
+   {
+    "src": "videos/parkman/assets/img/p_litt.jpg",
+    "c": [
+     0.46,
+     0.468
+    ],
+    "z": [
+     2.27,
+     2.73
+    ],
+    "w": 1.1
+   },
+   {
+    "src": "videos/parkman/assets/img/alch.jpg",
+    "c": [
+     0.71,
+     0.93
+    ],
+    "z": [
+     2.4,
+     3.0
+    ],
+    "w": 1,
+    "tag": "painted bricks, not from this case"
+   },
+   {
+    "src": "videos/parkman/assets/img/s_vault.jpg",
+    "c": [
+     0.5,
+     0.6
+    ],
+    "z": [
+     1.15,
+     1.31
+    ],
+    "w": 0.9
+   }
+  ],
+  "2": [
+   {
+    "src": "videos/parkman/assets/img/mall.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.08,
+     1.23
+    ],
+    "w": 1,
+    "tag": "Boston, about 1899"
+   },
+   {
+    "src": "videos/parkman/assets/img/p_park.jpg",
+    "c": [
+     0.5,
+     0.445
+    ],
+    "z": [
+     1.16,
+     1.32
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/s_yellow.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.2
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/p_litt.jpg",
+    "c": [
+     0.46,
+     0.475
+    ],
+    "z": [
+     2.73,
+     3.11
+    ],
+    "w": 0.9
+   }
+  ],
+  "3": [
+   {
+    "src": "videos/parkman/assets/img/s_colst.jpg",
+    "c": [
+     0.3,
+     0.55
+    ],
+    "z": [
+     1.2,
+     1.37
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/turkey2.jpg",
+    "c": [
+     0.25,
+     0.55
+    ],
+    "z": [
+     1.1,
+     1.3
+    ],
+    "w": 1,
+    "tag": "17th-century print, not from this case"
+   }
+  ],
+  "4": [
+   {
+    "src": "videos/parkman/assets/img/p_web.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.89,
+     2.15
+    ],
+    "w": 1.1
+   },
+   {
+    "src": "videos/parkman/assets/img/p_park.jpg",
+    "c": [
+     0.5,
+     0.344
+    ],
+    "z": [
+     2.2,
+     2.51
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/jaildoor.jpg",
+    "c": [
+     0.55,
+     0.45
+    ],
+    "z": [
+     1.15,
+     1.31
+    ],
+    "w": 1,
+    "tag": "an old door, not from this case"
+   },
+   {
+    "src": "videos/parkman/assets/img/s_lab.jpg",
+    "c": [
+     0.7,
+     0.5
+    ],
+    "z": [
+     1.1,
+     1.25
+    ],
+    "w": 0.9
+   },
+   {
+    "src": "videos/parkman/assets/img/alch.jpg",
+    "c": [
+     0.75,
+     0.5
+    ],
+    "z": [
+     1.7,
+     1.94
+    ],
+    "w": 1,
+    "tag": "illustrative painting"
+   }
+  ],
+  "5": [
+   {
+    "src": "videos/parkman/assets/img/p_litt.jpg",
+    "c": [
+     0.5,
+     0.531
+    ],
+    "z": [
+     1.95,
+     2.22
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/s_plan.jpg",
+    "c": [
+     0.4,
+     0.5
+    ],
+    "z": [
+     1.1,
+     1.25
+    ],
+    "w": 0.8
+   },
+   {
+    "src": "videos/parkman/assets/img/s_vault.jpg",
+    "c": [
+     0.6,
+     0.35
+    ],
+    "z": [
+     1.7,
+     1.94
+    ],
+    "w": 1
+   }
+  ],
+  "6": [
+   {
+    "src": "videos/parkman/assets/img/s_vault.jpg",
+    "c": [
+     0.35,
+     0.75
+    ],
+    "z": [
+     1.5,
+     1.7
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/alch.jpg",
+    "c": [
+     0.71,
+     0.93
+    ],
+    "z": [
+     2.4,
+     3.0
+    ],
+    "w": 0.8,
+    "tag": "painted bricks, not from this case"
+   },
+   {
+    "src": "videos/parkman/assets/img/s_plan.jpg",
+    "c": [
+     0.4,
+     0.5
+    ],
+    "z": [
+     1.3,
+     1.6
+    ],
+    "w": 1
+   }
+  ],
+  "7": [
+   {
+    "src": "videos/parkman/assets/img/ball.jpg",
+    "c": [
+     0.7,
+     0.5
+    ],
+    "z": [
+     1.2,
+     1.35
+    ],
+    "w": 0.8,
+    "tag": "illustrative print"
+   },
+   {
+    "src": "videos/parkman/assets/img/ball2.jpg",
+    "c": [
+     0.5,
+     0.55
+    ],
+    "z": [
+     1.05,
+     1.2
+    ],
+    "w": 1.1,
+    "tag": "illustrative engraving"
+   },
+   {
+    "src": "videos/parkman/assets/img/ball.jpg",
+    "c": [
+     0.38,
+     0.5
+    ],
+    "z": [
+     1.15,
+     1.31
+    ],
+    "w": 1.1,
+    "tag": "illustrative print"
+   },
+   {
+    "src": "videos/parkman/assets/img/ball2.jpg",
+    "c": [
+     0.62,
+     0.68
+    ],
+    "z": [
+     1.8,
+     2.05
+    ],
+    "w": 0.8,
+    "tag": "illustrative engraving"
+   }
+  ],
+  "8": [
+   {
+    "src": "videos/parkman/assets/img/p_webb.jpg",
+    "c": [
+     0.5,
+     0.451
+    ],
+    "z": [
+     1.82,
+     2.08
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/gallows.jpg",
+    "c": [
+     0.25,
+     0.42
+    ],
+    "z": [
+     1.3,
+     1.48
+    ],
+    "w": 1,
+    "tag": "illustrative engraving"
+   },
+   {
+    "src": "videos/parkman/assets/img/p_litt.jpg",
+    "c": [
+     0.5,
+     0.485
+    ],
+    "z": [
+     1.69,
+     1.92
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/p_litt.jpg",
+    "c": [
+     0.46,
+     0.456
+    ],
+    "z": [
+     3.12,
+     3.56
+    ],
+    "w": 0.9
+   }
+  ]
+ }
+}

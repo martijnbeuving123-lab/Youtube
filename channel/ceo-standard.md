@@ -130,6 +130,10 @@ Those who stayed often watched more than half: **the opening is the problem.**
 - **Search a picture for the question itself**, not only for the case: for "why did he taste the evidence?" that was a
   tongue (Wellcome medical drawing), not another portrait. Never the same picture twice in a row, at most a quarter of
   the shots from one source, and no face hidden behind the banner.
+- **The first picture must be recognisable in half a second** (27 Dec: burnt jaw fragments read as rocks; the drawing of the whole set
+  worked). For engravings: extend the page upwards, so the face or skull sits below the banner, and show a wide object whole.
+- **Not three yellow Shorts:** vary paper, colour and photograph; no portrait in more than a fifth of the shots.
+- `wellcome_get.py` and `loc_get.py` overwrite each other's credits when run at the same time for one video: run them one after another.
 - **Line 3 is the cliffhanger** (section 3), true and answered at the end.
 - **Line 2 says why we care:** who died, and how the suspect was close to them ("his own brother-in-law, a doctor").
 - **The answer** comes in the last third. The last line asks the viewer for a real judgement ("Would you have

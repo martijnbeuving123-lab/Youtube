@@ -23,3 +23,16 @@ Twelve jurors had to choose between honest people who saw his face in the street
 
 ## Description
 See description.txt
+
+## Shorts remade in the new style (evening of 27 Dec, owner's request)
+
+These replace the three Shorts described above. The old YouTube Shorts (SValSoGcSQg, yIq-79rdE8E, cgcjpbQ7O0M) lost their
+publish time and were later no longer in the channel list; the old Facebook Reels were deleted from the schedule.
+
+| Time (28 Dec, Amsterdam) | Title | YouTube | TikTok (vidIQ post) | Facebook Reel |
+|---|---|---|---|---|
+| 09:00 | Why Did a Janitor Dig Into a Wall on Thanksgiving Day? #Shorts | O2_a9LYGjOs | 23e3302e | 1650246056416616 |
+| 12:00 | Why Did a Dentist Break Down in Court Over These Teeth? #Shorts | x7rphdk41Fc | 9bfd7a45 | 1203805865504029 |
+| 17:00 | Why Did He Ask if They Had Found the WHOLE Body? #Shorts | TNhmpXHdS7U | 40827013 | 1610441344137108 |
+
+Sources: `shorts/story1/`, `shorts/story2/`, `shorts/story3/`.

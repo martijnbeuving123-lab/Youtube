@@ -1,0 +1,390 @@
+{
+ "speed": 1.15,
+ "cta": "3",
+ "hits": [
+  "1",
+  "5",
+  "7",
+  "8"
+ ],
+ "heads": [
+  {
+   "line": "1",
+   "text": "WHY DID HE *BREAK*|*DOWN* IN COURT?"
+  },
+  {
+   "line": "5",
+   "text": "HE KNEW THESE|*TEETH*"
+  },
+  {
+   "line": "6",
+   "text": "BUT DO THEY|FIT *ANYONE*?"
+  },
+  {
+   "line": "8",
+   "text": "WOULD *YOU*|BE CONVINCED?"
+  }
+ ],
+ "shots": {
+  "1": [
+   {
+    "src": "videos/parkman/assets/img/t_teeth.jpg",
+    "c": [
+     0.5,
+     0.45
+    ],
+    "z": [
+     1.12,
+     1.25
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/s_court.jpg",
+    "c": [
+     0.5,
+     0.62
+    ],
+    "z": [
+     1.1,
+     1.25
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/t_block.jpg",
+    "c": [
+     0.5,
+     0.42
+    ],
+    "z": [
+     1.3,
+     1.5
+    ],
+    "w": 1
+   }
+  ],
+  "2": [
+   {
+    "src": "videos/parkman/assets/img/s_college.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.0,
+     1.15
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/p_web.jpg",
+    "c": [
+     0.5,
+     0.458
+    ],
+    "z": [
+     1.82,
+     2.08
+    ],
+    "w": 1.1
+   },
+   {
+    "src": "videos/parkman/assets/img/p_skel.jpg",
+    "c": [
+     0.45,
+     0.363
+    ],
+    "z": [
+     1.5,
+     1.71
+    ],
+    "w": 0.9
+   },
+   {
+    "src": "videos/parkman/assets/img/p_skel.jpg",
+    "c": [
+     0.4,
+     0.301
+    ],
+    "z": [
+     3.0,
+     3.42
+    ],
+    "w": 0.9
+   }
+  ],
+  "3": [
+   {
+    "src": "videos/parkman/assets/img/dent2.jpg",
+    "c": [
+     0.5,
+     0.45
+    ],
+    "z": [
+     1.05,
+     1.2
+    ],
+    "w": 1,
+    "tag": "ivory dentures, not from this case"
+   },
+   {
+    "src": "videos/parkman/assets/img/jury.jpg",
+    "c": [
+     0.5,
+     0.62
+    ],
+    "z": [
+     1.2,
+     1.37
+    ],
+    "w": 1,
+    "tag": "illustrative engraving"
+   }
+  ],
+  "4": [
+   {
+    "src": "videos/parkman/assets/img/alch.jpg",
+    "c": [
+     0.75,
+     0.55
+    ],
+    "z": [
+     1.4,
+     1.6
+    ],
+    "w": 1,
+    "tag": "illustrative painting"
+   },
+   {
+    "src": "videos/parkman/assets/img/t_teeth.jpg",
+    "c": [
+     0.5,
+     0.47
+    ],
+    "z": [
+     1.1,
+     1.3
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/dent3.jpg",
+    "c": [
+     0.5,
+     0.55
+    ],
+    "z": [
+     1.1,
+     1.25
+    ],
+    "w": 0.9,
+    "tag": "old dental plate, not from this case"
+   },
+   {
+    "src": "videos/parkman/assets/img/t_cast.jpg",
+    "c": [
+     0.5,
+     0.47
+    ],
+    "z": [
+     1.0,
+     1.12
+    ],
+    "w": 1
+   }
+  ],
+  "5": [
+   {
+    "src": "videos/parkman/assets/img/t_block.jpg",
+    "c": [
+     0.45,
+     0.4
+    ],
+    "z": [
+     1.25,
+     1.4
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/t_block.jpg",
+    "c": [
+     0.5,
+     0.47
+    ],
+    "z": [
+     1.0,
+     1.1
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/p_parkface.jpg",
+    "c": [
+     0.42,
+     0.501
+    ],
+    "z": [
+     1.69,
+     1.92
+    ],
+    "w": 1.1
+   },
+   {
+    "src": "videos/parkman/assets/img/p_park.jpg",
+    "c": [
+     0.5,
+     0.534
+    ],
+    "z": [
+     1.1,
+     1.25
+    ],
+    "w": 0.8
+   },
+   {
+    "src": "videos/parkman/assets/img/s_court.jpg",
+    "c": [
+     0.6,
+     0.72
+    ],
+    "z": [
+     1.8,
+     2.05
+    ],
+    "w": 1
+   }
+  ],
+  "6": [
+   {
+    "src": "videos/parkman/assets/img/dent1.jpg",
+    "c": [
+     0.3,
+     0.4
+    ],
+    "z": [
+     1.3,
+     1.48
+    ],
+    "w": 1,
+    "tag": "old dental plate, not from this case"
+   },
+   {
+    "src": "videos/parkman/assets/img/dent2.jpg",
+    "c": [
+     0.55,
+     0.5
+    ],
+    "z": [
+     1.3,
+     1.48
+    ],
+    "w": 0.9,
+    "tag": "ivory dentures, not from this case"
+   },
+   {
+    "src": "videos/parkman/assets/img/dent1.jpg",
+    "c": [
+     0.72,
+     0.35
+    ],
+    "z": [
+     1.4,
+     1.6
+    ],
+    "w": 1,
+    "tag": "old dental plate, not from this case"
+   }
+  ],
+  "7": [
+   {
+    "src": "videos/parkman/assets/img/dent3.jpg",
+    "c": [
+     0.5,
+     0.8
+    ],
+    "z": [
+     1.5,
+     1.71
+    ],
+    "w": 1,
+    "tag": "old dental plate, not from this case"
+   },
+   {
+    "src": "videos/parkman/assets/img/s_court.jpg",
+    "c": [
+     0.6,
+     0.72
+    ],
+    "z": [
+     1.6,
+     1.8
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/t_teeth.jpg",
+    "c": [
+     0.5,
+     0.47
+    ],
+    "z": [
+     1.05,
+     1.2
+    ],
+    "w": 1
+   }
+  ],
+  "8": [
+   {
+    "src": "videos/parkman/assets/img/s_verdict.jpg",
+    "c": [
+     0.52,
+     0.25
+    ],
+    "z": [
+     1.0,
+     1.14
+    ],
+    "w": 0.8
+   },
+   {
+    "src": "videos/parkman/assets/img/p_webb.jpg",
+    "c": [
+     0.5,
+     0.438
+    ],
+    "z": [
+     1.95,
+     2.22
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/parkman/assets/img/s_cell.jpg",
+    "c": [
+     0.55,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.2
+    ],
+    "w": 0.8
+   },
+   {
+    "src": "videos/parkman/assets/img/t_block.jpg",
+    "c": [
+     0.5,
+     0.45
+    ],
+    "z": [
+     1.1,
+     1.25
+    ],
+    "w": 1
+   }
+  ]
+ }
+}
