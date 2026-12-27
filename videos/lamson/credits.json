@@ -104,10 +104,10 @@
   "kind": "footage"
  },
  "stevenson": {
-  "title": "Sir Thomas Stevenson. Colour lithograph by A.G. Witherby [Wag], 1899.",
+  "title": "Sir Thomas Stevenson. Colour lithograph by A.G. Witherby [Wag], 1899. (1899)",
   "page": "https://wellcomecollection.org/works/gptyrymp/images?id=szwgz4r2",
-  "license": "Public Domain Mark",
-  "artist": "",
+  "license": "Public domain",
+  "artist": "Witherby, A. G.",
   "credit": "Wellcome Collection"
  },
  "cartoon": {
@@ -141,7 +141,7 @@
  "pharm": {
   "title": "An unattractive pharmacist in his shop. Coloured wood engraving, c. 1850.",
   "page": "https://wellcomecollection.org/works/ecnp3zp7/images?id=gayseha3",
-  "license": "Public Domain Mark",
+  "license": "Public domain",
   "artist": "",
   "credit": "Wellcome Collection"
  },
@@ -169,21 +169,21 @@
  "microscope": {
   "title": "Swift & Son's new patent microscope.",
   "page": "https://wellcomecollection.org/works/shz53d52/images?id=y38jn2d2",
-  "license": "Public Domain Mark",
+  "license": "Public domain",
   "artist": "",
   "credit": "Wellcome Collection"
  },
  "wheelboy": {
-  "title": "A physically disabled boy sitting in a wheelchair in a garden. Photograph, ca. 1910/1925.",
+  "title": "A physically disabled boy sitting in a wheelchair in a garden. Photograph, ca. 1910/1925. ([1910/1925?])",
   "page": "https://wellcomecollection.org/works/gp3pgq5a/images?id=e53gj32x",
-  "license": "Public Domain Mark",
+  "license": "Public domain",
   "artist": "",
   "credit": "Wellcome Collection"
  },
  "aconite_col": {
   "title": "Monkshood (Aconitum napellus): flowering stem and floral segments. Coloured etching.",
   "page": "https://wellcomecollection.org/works/k3mywstz/images?id=wcvwrw8b",
-  "license": "Public Domain Mark",
+  "license": "Public domain",
   "artist": "",
   "credit": "Wellcome Collection"
  },
@@ -193,5 +193,89 @@
   "license": "No known restrictions on publication.",
   "artist": "",
   "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "episodes": {
+  "title": "Episodes in the trial of Dr. G. H. Lamson (the Wimbledon poisoner) at the Central Criminal Court in 1882. Wood engraving.",
+  "page": "https://wellcomecollection.org/works/aa2hj45d/images?id=tpcwz5xx",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "bottle1": {
+  "title": "Green glass poison bottle",
+  "page": "https://wellcomecollection.org/works/nqh7jrjk/images?id=uspmqt23",
+  "license": "CC BY 4.0",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "bottle2": {
+  "title": "Green Glass poison bottle",
+  "page": "https://wellcomecollection.org/works/r9gkeby5/images?id=wtvcsfmq",
+  "license": "CC BY 4.0",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "chemist": {
+  "title": "A French chemist in his laboratory. Photograph, 1880/1890. (1880-1890)",
+  "page": "https://wellcomecollection.org/works/qn5vr8ht/images?id=bef6hu9b",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "gallows": {
+  "title": "The temporary gallows in the Old Bailey, north of Newgate. Engraving with etching.",
+  "page": "https://wellcomecollection.org/works/butha6qw/images?id=gr486m93",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "lab_man": {
+  "title": "A young man conducting an experiment in a chemical laboratory. Photograph. ([between 1800 and 1899])",
+  "page": "https://wellcomecollection.org/works/xurg3x34/images?id=dq3mz8fv",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wellcome Collection"
+ },
+ "shelves": {
+  "title": "Savory & Moore Ltd, London: the interior of the pharmacy; wooden shelves with labelled bottles and jars holding drugs. Photograph.",
+  "page": "https://wellcomecollection.org/works/q576zgm5/images?id=w4cjps42",
+  "license": "Public domain",
+  "artist": "Savory & Moore Ltd. (London, England)",
+  "credit": "Wellcome Collection"
+ },
+ "bench": {
+  "title": "Savory & Moore Ltd, London: interior of the pharmacy with a long wooden bench and shelves of labelled bottles and jars holding drugs. Photograph.",
+  "page": "https://wellcomecollection.org/works/m73n6r49/images?id=kcavcjpb",
+  "license": "Public domain",
+  "artist": "Savory & Moore Ltd. (London, England)",
+  "credit": "Wellcome Collection"
+ },
+ "tongue": {
+  "title": "Tongue, mouth, and moustache of a man with skin disease: two figures. Watercolour, 1892. ([February 1892])",
+  "page": "https://wellcomecollection.org/works/u3febake/images?id=kkmvxjur",
+  "license": "Public domain",
+  "artist": "Jonathan Hutchinson",
+  "credit": "Wellcome Collection"
+ },
+ "mouse": {
+  "title": "Domestic pet. Fancy mouse",
+  "page": "https://wellcomecollection.org/works/g33cjjet/images?id=nud76rzw",
+  "license": "CC BY 4.0",
+  "artist": "Caroline Gunn",
+  "credit": "Wellcome Collection"
+ },
+ "pmroom": {
+  "title": "Royal Free Hospital, London: the interior of the post-mortem room in the pathological block. Process print, 1913.",
+  "page": "https://wellcomecollection.org/works/zxrxacz6/images?id=bjunhv9x",
+  "license": "Public domain",
+  "artist": "Ashley & Winton Newman.",
+  "credit": "Wellcome Collection"
+ },
+ "shroud": {
+  "title": "A covered corpse lying on a bed. Etching by Ch. Chaplin, 1852, after A.G. Decamps. ([1873])",
+  "page": "https://wellcomecollection.org/works/t87sb4jr/images?id=d6tdsyue",
+  "license": "Public domain",
+  "artist": "Alexandre-Gabriel Decamps, Charles Joshua Chaplin",
+  "credit": "Wellcome Collection"
  }
 }

@@ -83,7 +83,7 @@ and is told to be harsh: "a 9 can stand beside the top channels in section 2".
   gate. Then take the best version and report its real score. Never raise a score to pass.
 - Facts, ethics, licences and originality are pass/fail; a fail always blocks.
 - Finish gate A by 11:30 and gate B by 13:00 so 17:00 is safe. Late: skip the second round, never the gate.
-- Shorts: the judge scores the three hooks in one go; below 8 is rewritten once.
+- Shorts: see section 6.
 Record all scores in `metadata.md`.
 
 ## 5. Running the channel
@@ -95,3 +95,31 @@ Record all scores in `metadata.md`.
 - Click-through rate is not available from the connected tools (vidIQ, Windsor checked). Do not guess it: use
   views at the same age, traffic sources and watch time.
 - Ask the owner only for money, legal risk, deleting things, or changing a standing decision.
+
+## 6. Shorts: three mini films a day (owner's decision 2026-12-27)
+Why: until 27 Dec a Short was a piece of the long video's audio with a question pasted on top. The voice started in the
+middle ("He purified extracts from the samples..."), and the question vanished after 3 seconds. Measured 27 Nov-27 Dec:
+3,205 views but 1,516 engaged views, so more than half left in the first moments; 65 logged Shorts, 38 likes, 0 comments.
+Those who stayed often watched more than half: **the opening is the problem.**
+- **0-2 s:** voice, screen text and picture ask the same why-question. No date, place or name first, no fade-in.
+  A stranger must understand it at once. The first picture shows the odd thing itself.
+- **The question stays on screen** until the line that answers it.
+- **Every line** adds a fact or a turn; name each person by role ("the scientist"). Cut everything else.
+- **Pictures:** a new picture or framing every 1-2 seconds, bright, in natural colour, always moving. Prefer real photographs and
+  colour objects to dark engravings. Label a picture that is not from the case. No AI faces, no invented scenes.
+- **Search a picture for the question itself**, not only for the case: for "why did he taste the evidence?" that was a
+  tongue (Wellcome medical drawing), not another portrait. Never the same picture twice in a row, at most a quarter of
+  the shots from one source, and no face hidden behind the banner.
+- **Line 2 says why we care:** who died, and how the suspect was close to them ("his own brother-in-law, a doctor").
+- **The answer** comes in the last third. The last line asks the viewer for a real judgement ("Would you have
+  convicted him?"), after one true fact that speaks for the other side, and flows back into the first line. No end card, no "full case on the channel" in the picture or voice.
+- **Reply bait must be honest:** a question with two defensible answers. Never "like and subscribe".
+- **Three different why-questions a day.** This replaces the experiment with hook forms: vary the subject, first picture or
+  length instead, one thing at a time.
+- **Judge:** a fresh subagent sees only the 0-3 s stills and line 1, and must say what the Short is about and why it would
+  stay. Then it scores the whole: 9 for the opening, 8 for the rest. Below that: rewrite, at most two rounds. A wrong
+  fact or misleading picture always blocks; a Short below 7 is dropped.
+- **Leave nothing out that changes the answer** (a confession, a second test): put it in the Short, or else in the
+  first line of the description.
+- **Measure at 48 h:** engaged views divided by views (did they stay?), average % viewed, likes and comments per 1,000 views.
+  Compare with the old cut Shorts (47% engaged). Small numbers: say so.

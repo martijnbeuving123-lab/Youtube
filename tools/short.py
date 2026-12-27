@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Make a vertical YouTube Short (1080x1920) from a finished long video, in the house style.
+"""RETIRED 2026-12-27 (cuts from the long video): use tools/short_story.py. Kept to rebuild older Shorts.
+
+Make a vertical YouTube Short (1080x1920) from a finished long video, in the house style.
 
     python3 tools/short.py spec.json out.mp4
 
