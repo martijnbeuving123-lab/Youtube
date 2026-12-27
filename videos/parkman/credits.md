@@ -1,0 +1,129 @@
+# Image credits
+
+- **ball_floor**: a grand entertainment · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-08-23_1_17
+- **ball_w**: a grand entertainment · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-08-23_1_17
+- **beacon_near**: Beacon Street · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **beacon_w**: Beacon Street · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **blocks2_w**: the false teeth · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=26
+- **blocks_right**: the false teeth · Awful Disclosures, 1849. Wellcome Collection. Public domain. https://wellcomecollection.org/works/uqan79p9/items?canvas=21
+- **blocks_w**: the false teeth · Awful Disclosures, 1849. Wellcome Collection. Public domain. https://wellcomecollection.org/works/uqan79p9/items?canvas=21
+- **cambridge_door**: a house in Cambridge · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **cambridge_house_w**: a house in Cambridge · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **carriage_w**: a carriage · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-05-03_1_1
+- **cell_table**: Webster's cell · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=79
+- **cell_w**: Webster's cell · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=79
+- **cell_wall**: Webster's cell · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=79
+- **chest_box**: the tea chest · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=51
+- **chest_knife**: the knives · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=51
+- **chest_w**: the tea chest and the knife · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=51
+- **church**: Park Street Church · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **city_w**: Boston from the harbour · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-05-03_1_1
+- **college2**: the Medical College, Boston · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
+- **college_door**: the Medical College, Boston · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=4
+- **college_w**: the Medical College, Boston · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=4
+- **college_wing**: the Medical College, Boston · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=4
+- **colstreet_man**: the college from the street · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=72
+- **colstreet_smoke**: the college from the street · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=72
+- **colstreet_w**: the college from the street · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=72
+- **colyellow_door**: the Medical College · Awful Disclosures, 1849. Wellcome Collection. Public domain. https://wellcomecollection.org/works/uqan79p9/items?canvas=7
+- **colyellow_w**: the Medical College · Awful Disclosures, 1849. Wellcome Collection. Public domain. https://wellcomecollection.org/works/uqan79p9/items?canvas=7
+- **commonwinter_w**: Boston Common · Memorial History, 1881. Internet Archive. Public domain. https://archive.org/details/memorialhistoryo41wins
+- **copps_w**: Copp's Hill Burying Ground · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **copps_wall**: Copp's Hill Burying Ground · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **court_backs**: the trial · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=9
+- **court_bench**: the trial · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=9
+- **court_w**: the trial · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=9
+- **courthouse_w**: the Court House, Boston · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-05-03_1_1
+- **courtst_w**: above Court Street · Memorial History, 1881. Internet Archive. Public domain. https://archive.org/details/memorialhistoryo41wins
+- **crowd**: President McKinley's funeral, 1901. [No. 1] (1901), film, 10-22 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/mp76000323/
+- **crowd_w**: a crowd on Boston Common · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-05-03_1_1
+- **dusk_sky**: Massachusetts by night · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-08-23_1_17
+- **dusk_w**: Massachusetts by night · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-08-23_1_17
+- **eastboston**: Boston from the water · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **elm_c_w**: Cambridge · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **ether_men**: the first ether operation, painting · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
+- **ether_w**: the first ether operation, painting · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
+- **faneuil_market**: Faneuil Hall and the market · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **franklin_far**: Franklin Street · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **franklin_w**: Franklin Street · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **harbour_ship**: Boston Harbour · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **harvard_w**: Harvard College · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **hbigelow_f**: Henry J. Bigelow, later · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
+- **holmes_f**: Oliver Wendell Holmes, later · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
+- **horse_cab**: Single harness horses (1897), film, 21-33 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/2016600201/
+- **hospital_w**: the Massachusetts General Hospital · King's Handbook, 1881. Internet Archive. Public domain. https://archive.org/details/kingshandbookofb1881king
+- **ice**: Cutting and canaling ice (1902), film, 64-76 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00564559/
+- **jaw_bit**: fragments from the furnace · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=105
+- **jaw_block**: the block from the furnace · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=105
+- **jaw_burnt_w**: fragments from the furnace · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=105
+- **jaw_cast2_w**: the trial plate, and Keep's cast · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=105
+- **jaw_cast_w**: a block of teeth, and Keep's cast · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=105
+- **lab2_bench**: behind the lecture room · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=33
+- **lab2_shelves**: behind the lecture room · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=33
+- **lab2_steps**: behind the lecture room · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=33
+- **lab2_w**: behind the lecture room · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=33
+- **labplan_furnace**: plan of the laboratory · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=18
+- **labplan_w**: plan of the laboratory · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=18
+- **litt_eyes**: Ephraim Littlefield · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=42
+- **litt_f**: Ephraim Littlefield · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=42
+- **litt_face_f**: Ephraim Littlefield · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=42
+- **mall_men**: Boston Common · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **mall_w**: Boston Common · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **map_mid**: a plan of old Boston · Memorial History, 1881. Internet Archive. Public domain. https://archive.org/details/memorialhistoryo41wins
+- **mgh_w**: the Massachusetts General Hospital · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
+- **morton_eyes**: William T. G. Morton · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
+- **morton_f**: William T. G. Morton · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
+- **oldstate_w**: the Old State House · Memorial History, 1881. Internet Archive. Public domain. https://archive.org/details/memorialhistoryo41wins
+- **panorama_far**: Boston · Memorial History, 1881. Internet Archive. Public domain. https://archive.org/details/memorialhistoryo41wins
+- **park**: George Parkman · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=100
+- **park_chin**: George Parkman · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=100
+- **park_face_f**: George Parkman · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=100
+- **park_hat**: George Parkman · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=100
+- **park_legs**: George Parkman · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=100
+- **park_mid**: George Parkman · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=100
+- **park_top_w**: George Parkman · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=100
+- **parkst_near**: Park Street · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **parkst_w**: Park Street · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **plan1_low**: plan of the basement · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=53
+- **plan1_top**: plan of the basement · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=53
+- **plan2_lab**: plan of the lower floor · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=55
+- **plan2_low**: plan of the lower floor · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=55
+- **plan3_low**: plan of the lecture rooms · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=58
+- **plan3_top**: plan of the lecture rooms · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=58
+- **police_men**: a Boston crowd · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-05-03_1_1
+- **police_w**: a Boston crowd · Gleason's Pictorial, 1851. Internet Archive. Public domain. https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1851-05-03_1_1
+- **pond_w**: Boston Common · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **river_road**: by the river, Boston · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **river_w**: by the river, Boston · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **river_walk**: by the river, Boston · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **sea**: Fishing smacks (1897), film, 14-28 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00694209/
+- **sitemap_col**: plan of the streets · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=73
+- **sitemap_w**: plan of the streets · Bemis, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/knwn3pmg/items?canvas=73
+- **skel_low**: Wyman's diagram · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=29
+- **skel_top**: Wyman's diagram · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=29
+- **skel_w**: Wyman's diagram · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=29
+- **statehouse2_w**: the State House · King's Handbook, 1881. Internet Archive. Public domain. https://archive.org/details/kingshandbookofb1881king
+- **statehouse_w**: the State House · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **statest_cart**: State Street · Memorial History, 1881. Internet Archive. Public domain. https://archive.org/details/memorialhistoryo41wins
+- **statest_w**: State Street · Memorial History, 1881. Internet Archive. Public domain. https://archive.org/details/memorialhistoryo41wins
+- **steamer**: S.S. "Coptic" sailing away (1897), film, 13-33 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00694293/
+- **title_j_w**: Boston Journal report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/aufk6pmd/items?canvas=5
+- **title_k_w**: Stone's report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/kz5bm277/items?canvas=7
+- **train**: Overland Express arriving at Helena, Mont (1897), film, 14-26 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00694263/
+- **tremont_cabs**: Tremont Street · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **tremont_w**: Tremont Street · Boston Illustrated, 1890. Internet Archive. Public domain. https://archive.org/details/bostonillustrate00stan
+- **vault_box**: the lower laboratory · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=32
+- **vault_steps**: the lower laboratory · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=32
+- **vault_stove**: the lower laboratory · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=32
+- **vault_w**: the lower laboratory · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=32
+- **verdict_w**: the verdict · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=92
+- **water_near**: Boston · Memorial History, 1881. Internet Archive. Public domain. https://archive.org/details/memorialhistoryo41wins
+- **web_a_eyes**: John W. Webster · London report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/exeawysf/items?canvas=6
+- **web_a_f**: John W. Webster · London report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/exeawysf/items?canvas=6
+- **web_a_face_f**: John W. Webster · London report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/exeawysf/items?canvas=6
+- **web_b_eyes**: John W. Webster · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=5
+- **web_b_f**: John W. Webster · Boston Herald report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/nyxcy84v/items?canvas=5
+- **web_c_f**: John W. Webster · Daily Mail report, 1850. Wellcome Collection. Public domain. https://wellcomecollection.org/works/z4guub7v/items?canvas=48
+- **web_d_f**: John W. Webster · Awful Disclosures, 1849. Wellcome Collection. Public domain. https://wellcomecollection.org/works/uqan79p9/items?canvas=9
+- **wyman_eyes**: Jeffries Wyman · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr
+- **wyman_f**: Jeffries Wyman · Harvard Medical School, 1905. Internet Archive. Public domain. https://archive.org/details/harvardmedicalsc02harr

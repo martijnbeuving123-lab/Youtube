@@ -1,0 +1,2271 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "Teeth before midnight",
+  "05": "The man who walked",
+  "10": "Twelve hundred dollars a year",
+  "17": "A cheerful evening",
+  "23": "The janitor",
+  "29": "Thanksgiving",
+  "37": "The whole of the body",
+  "44": "The dentist's mould",
+  "50": "The man who gave the world ether",
+  "56": "Reasonable doubt",
+  "61": "A stick of grape vine",
+  "67": "The ground he gave"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/dusk_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/dusk_w.jpg",
+    "assets/img/blocks_w.jpg",
+    "assets/img/jaw_cast_w.jpg",
+    "assets/img/jaw_block.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NOVEMBER 1846",
+      "lines": [
+       "one block has cracked",
+       "begin again"
+      ],
+      "hi": "cracked",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/dusk_w.jpg": "Massachusetts by night · Gleason's Pictorial, 1851",
+    "assets/img/blocks_w.jpg": "the false teeth · Awful Disclosures, 1849",
+    "assets/img/jaw_cast_w.jpg": "a block of teeth, and Keep's cast · Bemis, 1850",
+    "assets/img/jaw_block.jpg": "the block from the furnace · Bemis, 1850"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/college_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/college_w.jpg",
+    "assets/img/colyellow_door.jpg",
+    "assets/img/park_top_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CUSTOMER'S TERMS",
+      "lines": [
+       "ready for the ceremony",
+       "\"or not at all\""
+      ],
+      "hi": "",
+      "circle": "not at all",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/college_door.jpg"
+   ],
+   "captions": {
+    "assets/img/college_w.jpg": "the Medical College, Boston · Bemis, 1850",
+    "assets/img/colyellow_door.jpg": "the Medical College · Awful Disclosures, 1849",
+    "assets/img/park_top_w.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/college_door.jpg": "the Medical College, Boston · Bemis, 1850"
+   }
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/jaw_bit.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/jaw_bit.jpg",
+    "assets/img/jaw_burnt_w.jpg",
+    "assets/img/vault_stove.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THREE YEARS LATER",
+      "lines": [
+       "the same teeth",
+       "the same building"
+      ],
+      "hi": "the same building",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/colstreet_smoke.jpg"
+   ],
+   "captions": {
+    "assets/img/jaw_bit.jpg": "fragments from the furnace · Bemis, 1850",
+    "assets/img/jaw_burnt_w.jpg": "fragments from the furnace · Bemis, 1850",
+    "assets/img/vault_stove.jpg": "the lower laboratory · Daily Mail report, 1850",
+    "assets/img/colstreet_smoke.jpg": "the college from the street · Daily Mail report, 1850"
+   }
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/park.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/park.jpg",
+    "assets/img/web_a_eyes.jpg",
+    "assets/img/litt_eyes.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "BY HIS TEETH",
+      "sub": ""
+     }
+    },
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "the Parkman murder · Boston, 1849"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/park.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/web_a_eyes.jpg": "John W. Webster · London report, 1850",
+    "assets/img/litt_eyes.jpg": "Ephraim Littlefield · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/park.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/park.jpg",
+    "assets/img/park_hat.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR GEORGE PARKMAN",
+      "lines": [
+       "landlord · money-lender",
+       "about half a million dollars"
+      ],
+      "hi": "half a million",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/beacon_w.jpg",
+    "assets/img/park_legs.jpg"
+   ],
+   "captions": {
+    "assets/img/park.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/park_hat.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/beacon_w.jpg": "Beacon Street · Boston Illustrated, 1890",
+    "assets/img/park_legs.jpg": "George Parkman · Boston Herald report, 1850"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/park_chin.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/park_chin.jpg",
+    "assets/img/tremont_cabs.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MRS HATCH, ON OATH",
+      "lines": [
+       "\"I told my sister that I",
+       "had met Chin, in the street\""
+      ],
+      "hi": "",
+      "circle": "Chin",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/parkst_near.jpg"
+   ],
+   "captions": {
+    "assets/img/park_chin.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/tremont_cabs.jpg": "Tremont Street · Boston Illustrated, 1890",
+    "assets/img/parkst_near.jpg": "Park Street · Boston Illustrated, 1890"
+   }
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/map_mid.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/map_mid.jpg",
+    "assets/img/franklin_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A CREDITOR",
+      "lines": [
+       "patient with the honest",
+       "exact with everybody"
+      ],
+      "hi": "exact",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/park_face_f.jpg"
+   ],
+   "captions": {
+    "assets/img/map_mid.jpg": "a plan of old Boston · Memorial History, 1881",
+    "assets/img/franklin_w.jpg": "Franklin Street · Boston Illustrated, 1890",
+    "assets/img/park_face_f.jpg": "George Parkman · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/sitemap_col.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/sitemap_col.jpg",
+    "assets/img/faneuil_market.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PAUL HOLLAND'S SHOP · 23 NOV",
+      "lines": [
+       "sugar · six pounds of butter",
+       "one lettuce"
+      ],
+      "hi": "",
+      "circle": "one lettuce",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/statest_cart.jpg"
+   ],
+   "captions": {
+    "assets/img/sitemap_col.jpg": "plan of the streets · Bemis, 1850",
+    "assets/img/faneuil_market.jpg": "Faneuil Hall and the market · Boston Illustrated, 1890",
+    "assets/img/statest_cart.jpg": "State Street · Memorial History, 1881"
+   }
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/franklin_far.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/franklin_far.jpg",
+    "assets/img/park_mid.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LAST ORDINARY WORDS",
+      "lines": [
+       "\"We cannot find fault with",
+       "such weather as this\""
+      ],
+      "hi": "such weather",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/river_road.jpg",
+    "assets/img/college_wing.jpg"
+   ],
+   "captions": {
+    "assets/img/franklin_far.jpg": "Franklin Street · Boston Illustrated, 1890",
+    "assets/img/park_mid.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/river_road.jpg": "by the river, Boston · Boston Illustrated, 1890",
+    "assets/img/college_wing.jpg": "the Medical College, Boston · Bemis, 1850"
+   }
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/web_a_f.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/web_a_f.jpg",
+    "assets/img/harvard_w.jpg",
+    "assets/footage/horse_cab.mp4",
+    "assets/img/cambridge_door.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PROFESSOR WEBSTER",
+      "lines": [
+       "Harvard · $1,200 a year"
+      ],
+      "hi": "",
+      "circle": "$1,200",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/web_a_f.jpg": "John W. Webster · London report, 1850",
+    "assets/img/harvard_w.jpg": "Harvard College · Boston Illustrated, 1890",
+    "assets/img/cambridge_door.jpg": "a house in Cambridge · Boston Illustrated, 1890",
+    "assets/footage/horse_cab.mp4": "a horse and carriage, 1897 · illustrative · Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/web_b_f.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/web_b_f.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "OWED TO DR PARKMAN",
+      "lines": [
+       "1842 · $400",
+       "1847 · $2,432"
+      ],
+      "hi": "",
+      "circle": "$2,432",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/cambridge_house_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SECURITY",
+      "lines": [
+       "all his property,",
+       "down to the furniture"
+      ],
+      "hi": "all his property",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/web_b_f.jpg": "John W. Webster · Boston Herald report, 1850",
+    "assets/img/cambridge_house_w.jpg": "a house in Cambridge · Boston Illustrated, 1890"
+   }
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/lab2_shelves.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/lab2_shelves.jpg",
+    "assets/img/beacon_near.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FOR SALE",
+      "lines": [
+       "one cabinet of minerals",
+       "already mortgaged"
+      ],
+      "hi": "already mortgaged",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/web_c_f.jpg"
+   ],
+   "captions": {
+    "assets/img/lab2_shelves.jpg": "behind the lecture room · Daily Mail report, 1850",
+    "assets/img/beacon_near.jpg": "Beacon Street · Boston Illustrated, 1890",
+    "assets/img/web_c_f.jpg": "John W. Webster · Daily Mail report, 1850"
+   }
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/parkst_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/parkst_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ROBERT G. SHAW",
+      "lines": [
+       "paid $1,200 for the stones",
+       "Parkman's brother-in-law"
+      ],
+      "hi": "brother-in-law",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/comp/pair.mp4",
+    "assets/img/mall_men.jpg"
+   ],
+   "captions": {
+    "assets/img/parkst_w.jpg": "Park Street · Boston Illustrated, 1890",
+    "assets/img/mall_men.jpg": "Boston Common · Boston Illustrated, 1890"
+   }
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/park_chin.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/park_chin.jpg",
+    "assets/img/plan3_top.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A MESSAGE FOR DR WEBSTER",
+      "lines": [
+       "\"a dishonorable",
+       "and dishonest man\""
+      ],
+      "hi": "dishonest",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/statest_w.jpg"
+   ],
+   "captions": {
+    "assets/img/park_chin.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/plan3_top.jpg": "plan of the lecture rooms · Bemis, 1850",
+    "assets/img/statest_w.jpg": "State Street · Memorial History, 1881"
+   }
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/lab2_bench.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/lab2_bench.jpg",
+    "assets/img/park_top_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MONDAY 19 NOVEMBER",
+      "lines": [
+       "\"Something must be",
+       "accomplished to-morrow.\""
+      ],
+      "hi": "must be",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/web_a_eyes.jpg",
+    "assets/img/lab2_steps.jpg"
+   ],
+   "captions": {
+    "assets/img/lab2_bench.jpg": "behind the lecture room · Daily Mail report, 1850",
+    "assets/img/park_top_w.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/web_a_eyes.jpg": "John W. Webster · London report, 1850",
+    "assets/img/lab2_steps.jpg": "behind the lecture room · Daily Mail report, 1850"
+   }
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/elm_c_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/elm_c_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRIDAY 23 NOVEMBER 1849",
+      "lines": [
+       "the appointment",
+       "half past one"
+      ],
+      "hi": "",
+      "circle": "half past one",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/comp/route.mp4",
+    "assets/img/park_legs.jpg",
+    "assets/img/colstreet_man.jpg"
+   ],
+   "captions": {
+    "assets/img/elm_c_w.jpg": "Cambridge · Boston Illustrated, 1890",
+    "assets/img/park_legs.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/colstreet_man.jpg": "the college from the street · Daily Mail report, 1850"
+   }
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/dusk_sky.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/dusk_sky.jpg",
+    "assets/img/cambridge_house_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE NEIGHBOURS, ON OATH",
+      "lines": [
+       "\"cheerful, and perfectly",
+       "self-possessed\""
+      ],
+      "hi": "cheerful",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/web_b_eyes.jpg"
+   ],
+   "captions": {
+    "assets/img/dusk_sky.jpg": "Massachusetts by night · Gleason's Pictorial, 1851",
+    "assets/img/cambridge_house_w.jpg": "a house in Cambridge · Boston Illustrated, 1890",
+    "assets/img/web_b_eyes.jpg": "John W. Webster · Boston Herald report, 1850"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/oldstate_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/oldstate_w.jpg",
+    "assets/footage/sea.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "REWARD",
+      "lines": [
+       "$3,000"
+      ],
+      "hi": "",
+      "circle": "$3,000",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/harbour_ship.jpg",
+    "assets/img/courtst_w.jpg"
+   ],
+   "captions": {
+    "assets/img/oldstate_w.jpg": "the Old State House · Memorial History, 1881",
+    "assets/img/harbour_ship.jpg": "Boston Harbour · Boston Illustrated, 1890",
+    "assets/img/courtst_w.jpg": "above Court Street · Memorial History, 1881",
+    "assets/footage/sea.mp4": "on the water, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/church.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/church.jpg",
+    "assets/img/web_d_f.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WEBSTER'S STORY",
+      "lines": [
+       "he paid Parkman $483.64",
+       "who ran up the steps",
+       "two at a time"
+      ],
+      "hi": "$483.64",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/plan3_low.jpg"
+   ],
+   "captions": {
+    "assets/img/church.jpg": "Park Street Church · Boston Illustrated, 1890",
+    "assets/img/web_d_f.jpg": "John W. Webster · Awful Disclosures, 1849",
+    "assets/img/plan3_low.jpg": "plan of the lecture rooms · Bemis, 1850"
+   }
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/water_near.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "a clever story"
+     }
+    },
+    "assets/img/water_near.jpg",
+    "assets/img/web_c_f.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT THE FAMILY NOTICED",
+      "lines": [
+       "he was quick · and stiff",
+       "he did not ask for hope"
+      ],
+      "hi": "did not ask",
+      "circle": "",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/img/panorama_far.jpg"
+   ],
+   "captions": {
+    "assets/img/water_near.jpg": "Boston · Memorial History, 1881",
+    "assets/img/web_c_f.jpg": "John W. Webster · Daily Mail report, 1850",
+    "assets/img/panorama_far.jpg": "Boston · Memorial History, 1881"
+   }
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/police_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/police_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TO THE CITY MARSHAL",
+      "lines": [
+       "\"You will find Dr. Parkman",
+       "Murdered on brooklyn heights\""
+      ],
+      "hi": "Murdered",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/footage/steamer.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SECOND LETTER",
+      "lines": [
+       "\"Probably, his body was cut",
+       "up ... CIVIS\""
+      ],
+      "hi": "",
+      "circle": "CIVIS",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/eastboston.jpg"
+   ],
+   "captions": {
+    "assets/img/police_w.jpg": "a Boston crowd · Gleason's Pictorial, 1851",
+    "assets/img/eastboston.jpg": "Boston from the water · Boston Illustrated, 1890",
+    "assets/footage/steamer.mp4": "a steamship, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/police_men.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/police_men.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHO WROTE THEM?",
+      "lines": [
+       "the expert · Webster, all",
+       "Webster · only one of them"
+      ],
+      "hi": "only one",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/web_b_f.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CIVIS LETTER",
+      "lines": [
+       "postmarked 30 November"
+      ],
+      "hi": "",
+      "circle": "30 November",
+      "foot": "our analysis · interpretation"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/police_men.jpg": "a Boston crowd · Gleason's Pictorial, 1851",
+    "assets/img/web_b_f.jpg": "John W. Webster · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/litt_f.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/litt_f.jpg",
+    "assets/img/plan2_low.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "EPHRAIM LITTLEFIELD",
+      "lines": [
+       "janitor · seven years",
+       "he lived in the building"
+      ],
+      "hi": "lived in",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/college2.jpg"
+   ],
+   "captions": {
+    "assets/img/litt_f.jpg": "Ephraim Littlefield · Boston Herald report, 1850",
+    "assets/img/plan2_low.jpg": "plan of the lower floor · Bemis, 1850",
+    "assets/img/college2.jpg": "the Medical College, Boston · Harvard Medical School, 1905"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/colstreet_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/colstreet_w.jpg",
+    "assets/img/tremont_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT PEOPLE SAID",
+      "lines": [
+       "\"He will be found there, if",
+       "ever found anywhere.\""
+      ],
+      "hi": "found there",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/litt_eyes.jpg"
+   ],
+   "captions": {
+    "assets/img/colstreet_w.jpg": "the college from the street · Daily Mail report, 1850",
+    "assets/img/tremont_w.jpg": "Tremont Street · Boston Illustrated, 1890",
+    "assets/img/litt_eyes.jpg": "Ephraim Littlefield · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/lab2_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/lab2_w.jpg",
+    "assets/img/plan2_lab.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THANKSGIVING",
+      "lines": [
+       "one turkey",
+       "his first gift in 7 years"
+      ],
+      "hi": "",
+      "circle": "first gift",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/web_a_face_f.jpg"
+   ],
+   "captions": {
+    "assets/img/lab2_w.jpg": "behind the lecture room · Daily Mail report, 1850",
+    "assets/img/plan2_lab.jpg": "plan of the lower floor · Bemis, 1850",
+    "assets/img/web_a_face_f.jpg": "John W. Webster · London report, 1850"
+   }
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/labplan_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/labplan_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "UNDER THE DOOR",
+      "lines": [
+       "\"I could see him as high",
+       "up as his knees\""
+      ],
+      "hi": "his knees",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/labplan_furnace.jpg",
+    "assets/img/litt_face_f.jpg"
+   ],
+   "captions": {
+    "assets/img/labplan_w.jpg": "plan of the laboratory · Boston Herald report, 1850",
+    "assets/img/labplan_furnace.jpg": "plan of the laboratory · Boston Herald report, 1850",
+    "assets/img/litt_face_f.jpg": "Ephraim Littlefield · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/vault_stove.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/vault_stove.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE WALL BY THE STAIRS",
+      "lines": [
+       "\"so hot, that I could hardly",
+       "bear it there\""
+      ],
+      "hi": "so hot",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/college_wing.jpg",
+    "assets/img/vault_steps.jpg"
+   ],
+   "captions": {
+    "assets/img/vault_stove.jpg": "the lower laboratory · Daily Mail report, 1850",
+    "assets/img/college_wing.jpg": "the Medical College, Boston · Bemis, 1850",
+    "assets/img/vault_steps.jpg": "the lower laboratory · Daily Mail report, 1850"
+   }
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/vault_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/vault_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BEHIND THE LOCKED DOORS",
+      "lines": [
+       "water · two thirds gone",
+       "kindling · nearly gone",
+       "wet spots · acid"
+      ],
+      "hi": "",
+      "circle": "acid",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/lab2_shelves.jpg",
+    "assets/img/litt_f.jpg"
+   ],
+   "captions": {
+    "assets/img/vault_w.jpg": "the lower laboratory · Daily Mail report, 1850",
+    "assets/img/lab2_shelves.jpg": "behind the lecture room · Daily Mail report, 1850",
+    "assets/img/litt_f.jpg": "Ephraim Littlefield · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/plan1_top.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/plan1_top.jpg",
+    "assets/img/vault_box.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NOT SEARCHED",
+      "lines": [
+       "the vault below",
+       "Webster had the only key"
+      ],
+      "hi": "",
+      "circle": "only key",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/web_d_f.jpg"
+   ],
+   "captions": {
+    "assets/img/plan1_top.jpg": "plan of the basement · Bemis, 1850",
+    "assets/img/vault_box.jpg": "the lower laboratory · Daily Mail report, 1850",
+    "assets/img/web_d_f.jpg": "John W. Webster · Awful Disclosures, 1849"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/commonwinter_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/commonwinter_w.jpg",
+    "assets/img/litt_eyes.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THANKSGIVING DAY",
+      "lines": [
+       "a hatchet · a chisel",
+       "two layers of brick · of five"
+      ],
+      "hi": "of five",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/plan1_low.jpg"
+   ],
+   "captions": {
+    "assets/img/commonwinter_w.jpg": "Boston Common · Memorial History, 1881",
+    "assets/img/litt_eyes.jpg": "Ephraim Littlefield · Boston Herald report, 1850",
+    "assets/img/plan1_low.jpg": "plan of the basement · Bemis, 1850"
+   }
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/ball_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/ball_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LITTLEFIELD, ON OATH",
+      "lines": [
+       "twenty dances",
+       "\"I danced eighteen\""
+      ],
+      "hi": "",
+      "circle": "eighteen",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/ball_floor.jpg",
+    "assets/img/litt_f.jpg"
+   ],
+   "captions": {
+    "assets/img/ball_w.jpg": "a grand entertainment · Gleason's Pictorial, 1851",
+    "assets/img/ball_floor.jpg": "a grand entertainment · Gleason's Pictorial, 1851",
+    "assets/img/litt_f.jpg": "Ephraim Littlefield · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/web_c_f.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/web_c_f.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRIDAY, AT BREAKFAST",
+      "lines": [
+       "\"Is there any more news?\""
+      ],
+      "hi": "more news",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/footage/horse_cab.mp4",
+    "assets/img/litt_face_f.jpg"
+   ],
+   "captions": {
+    "assets/img/web_c_f.jpg": "John W. Webster · Daily Mail report, 1850",
+    "assets/img/litt_face_f.jpg": "Ephraim Littlefield · Boston Herald report, 1850",
+    "assets/footage/horse_cab.mp4": "a horse and carriage, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/hbigelow_f.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/hbigelow_f.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR HENRY BIGELOW",
+      "lines": [
+       "\"Go ahead with it.\""
+      ],
+      "hi": "Go ahead",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/college_door.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR J. B. S. JACKSON",
+      "lines": [
+       "\"go through that wall,",
+       "before you sleep\""
+      ],
+      "hi": "before you sleep",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/hbigelow_f.jpg": "Henry J. Bigelow, later · Harvard Medical School, 1905",
+    "assets/img/college_door.jpg": "the Medical College, Boston · Bemis, 1850"
+   }
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/sitemap_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/sitemap_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AT THE FOUNDRY",
+      "lines": [
+       "a crowbar, for a water pipe",
+       "\"I guess you do.\""
+      ],
+      "hi": "",
+      "circle": "I guess you do",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/plan2_low.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SIGNAL",
+      "lines": [
+       "four knocks",
+       "Webster is coming"
+      ],
+      "hi": "four knocks",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/sitemap_w.jpg": "plan of the streets · Bemis, 1850",
+    "assets/img/plan2_low.jpg": "plan of the lower floor · Bemis, 1850"
+   }
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/colyellow_door.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "FOUR KNOCKS",
+      "sub": ""
+     }
+    },
+    "assets/img/colyellow_door.jpg",
+    "assets/img/vault_steps.jpg",
+    "assets/img/web_a_eyes.jpg",
+    "assets/img/colstreet_man.jpg"
+   ],
+   "captions": {
+    "assets/img/colyellow_door.jpg": "the Medical College · Awful Disclosures, 1849",
+    "assets/img/vault_steps.jpg": "the lower laboratory · Daily Mail report, 1850",
+    "assets/img/web_a_eyes.jpg": "John W. Webster · London report, 1850",
+    "assets/img/colstreet_man.jpg": "the college from the street · Daily Mail report, 1850"
+   }
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/plan1_low.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/plan1_low.jpg",
+    "assets/img/vault_w.jpg",
+    "assets/img/litt_eyes.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT HE TOLD THE COURT",
+      "lines": [
+       "\"I knew that it was no",
+       "place for these things.\""
+      ],
+      "hi": "no",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/plan1_top.jpg"
+   ],
+   "captions": {
+    "assets/img/plan1_low.jpg": "plan of the basement · Bemis, 1850",
+    "assets/img/vault_w.jpg": "the lower laboratory · Daily Mail report, 1850",
+    "assets/img/litt_eyes.jpg": "Ephraim Littlefield · Boston Herald report, 1850",
+    "assets/img/plan1_top.jpg": "plan of the basement · Bemis, 1850"
+   }
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/carriage_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/carriage_w.jpg",
+    "assets/img/river_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRIDAY EVENING",
+      "lines": [
+       "\"once more to search",
+       "your rooms\""
+      ],
+      "hi": "once more",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/web_b_f.jpg",
+    "assets/img/cell_wall.jpg"
+   ],
+   "captions": {
+    "assets/img/carriage_w.jpg": "a carriage · Gleason's Pictorial, 1851",
+    "assets/img/river_w.jpg": "by the river, Boston · Boston Illustrated, 1890",
+    "assets/img/web_b_f.jpg": "John W. Webster · Boston Herald report, 1850",
+    "assets/img/cell_wall.jpg": "Webster's cell · Boston Herald report, 1850"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/web_a_face_f.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/web_a_face_f.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WEBSTER TO THE OFFICER",
+      "lines": [
+       "\"Did they find the whole",
+       "of the body?\""
+      ],
+      "hi": "the whole",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/cell_w.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "THE WHOLE",
+      "sub": ""
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/web_a_face_f.jpg": "John W. Webster · London report, 1850",
+    "assets/img/cell_w.jpg": "Webster's cell · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/cell_table.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/cell_table.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AFTER A SILENCE",
+      "lines": [
+       "\"That villain!",
+       "I am a ruined man!\""
+      ],
+      "hi": "ruined man",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/web_c_f.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FROM HIS CONFESSION",
+      "lines": [
+       "\"a dose of strychnine\""
+      ],
+      "hi": "",
+      "circle": "strychnine",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cell_table.jpg": "Webster's cell · Boston Herald report, 1850",
+    "assets/img/web_c_f.jpg": "John W. Webster · Daily Mail report, 1850"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/chest_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/chest_w.jpg",
+    "assets/img/chest_box.jpg",
+    "assets/img/vault_box.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NOT FOUND",
+      "lines": [
+       "the head · the hands"
+      ],
+      "hi": "the head",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/chest_knife.jpg"
+   ],
+   "captions": {
+    "assets/img/chest_w.jpg": "the tea chest and the knife · Boston Herald report, 1850",
+    "assets/img/chest_box.jpg": "the tea chest · Boston Herald report, 1850",
+    "assets/img/vault_box.jpg": "the lower laboratory · Daily Mail report, 1850",
+    "assets/img/chest_knife.jpg": "the knives · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/college_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "where they were"
+     }
+    },
+    "assets/img/college_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A MEDICAL COLLEGE",
+      "lines": [
+       "bodies were part of the work",
+       "whose was this one?"
+      ],
+      "hi": "whose",
+      "circle": "",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/img/plan2_lab.jpg"
+   ],
+   "captions": {
+    "assets/img/college_w.jpg": "the Medical College, Boston · Bemis, 1850",
+    "assets/img/plan2_lab.jpg": "plan of the lower floor · Bemis, 1850"
+   }
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/wyman_f.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/wyman_f.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE BLOOD VESSELS",
+      "lines": [
+       "preserving fluid · none"
+      ],
+      "hi": "",
+      "circle": "none",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/skel_w.jpg",
+    "assets/img/wyman_eyes.jpg",
+    "assets/img/skel_low.jpg"
+   ],
+   "captions": {
+    "assets/img/wyman_f.jpg": "Jeffries Wyman · Harvard Medical School, 1905",
+    "assets/img/skel_w.jpg": "Wyman's diagram · Boston Herald report, 1850",
+    "assets/img/wyman_eyes.jpg": "Jeffries Wyman · Harvard Medical School, 1905",
+    "assets/img/skel_low.jpg": "Wyman's diagram · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/skel_top.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/skel_top.jpg",
+    "assets/img/jaw_burnt_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IN THE CINDERS",
+      "lines": [
+       "porcelain",
+       "with a trace of gold"
+      ],
+      "hi": "porcelain",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/jaw_bit.jpg",
+    "assets/img/blocks2_w.jpg"
+   ],
+   "captions": {
+    "assets/img/skel_top.jpg": "Wyman's diagram · Boston Herald report, 1850",
+    "assets/img/jaw_burnt_w.jpg": "fragments from the furnace · Bemis, 1850",
+    "assets/img/jaw_bit.jpg": "fragments from the furnace · Bemis, 1850",
+    "assets/img/blocks2_w.jpg": "the false teeth · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/courthouse_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/courthouse_w.jpg",
+    "assets/footage/crowd.mp4",
+    "assets/img/court_backs.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "COMMONWEALTH v. WEBSTER",
+      "lines": [
+       "19 March 1850",
+       "witness · Dr Nathan Keep"
+      ],
+      "hi": "Nathan Keep",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/courthouse_w.jpg": "the Court House, Boston · Gleason's Pictorial, 1851",
+    "assets/img/court_backs.jpg": "the trial · Daily Mail report, 1850",
+    "assets/footage/crowd.mp4": "a crowd, 1901 · illustrative · Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/jaw_cast_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/jaw_cast_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WRITTEN ON THE PLASTER",
+      "lines": [
+       "\"Dr. Parkman, Oct., 1846\""
+      ],
+      "hi": "",
+      "circle": "Oct., 1846",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/park_chin.jpg",
+    "assets/img/jaw_cast2_w.jpg"
+   ],
+   "captions": {
+    "assets/img/jaw_cast_w.jpg": "a block of teeth, and Keep's cast · Bemis, 1850",
+    "assets/img/park_chin.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/jaw_cast2_w.jpg": "the trial plate, and Keep's cast · Bemis, 1850"
+   }
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/blocks_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/blocks_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "\"NOT ROOM FOR HIS TONGUE\"",
+      "lines": [
+       "ground away on the inside",
+       "with a wheel the size",
+       "of a cent"
+      ],
+      "hi": "ground away",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/jaw_block.jpg",
+    "assets/img/court_bench.jpg"
+   ],
+   "captions": {
+    "assets/img/blocks_w.jpg": "the false teeth · Awful Disclosures, 1849",
+    "assets/img/jaw_block.jpg": "the block from the furnace · Bemis, 1850",
+    "assets/img/court_bench.jpg": "the trial · Daily Mail report, 1850"
+   }
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/jaw_cast_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/comp/match.mp4",
+    "assets/img/jaw_cast_w.jpg",
+    "assets/img/court_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO WEEKS BEFORE",
+      "lines": [
+       "ten at night",
+       "a broken spring"
+      ],
+      "hi": "broken spring",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/park_face_f.jpg"
+   ],
+   "captions": {
+    "assets/img/jaw_cast_w.jpg": "a block of teeth, and Keep's cast · Bemis, 1850",
+    "assets/img/court_w.jpg": "the trial · Daily Mail report, 1850",
+    "assets/img/park_face_f.jpg": "George Parkman · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/court_backs.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/court_backs.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR KEEP",
+      "lines": [
+       "\"Dr. Parkman is gone: we",
+       "shall see him no more.\""
+      ],
+      "hi": "no more",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/park.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE REPORTER'S NOTE",
+      "lines": [
+       "\"The prisoner exhibited no",
+       "signs of emotion.\""
+      ],
+      "hi": "no",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/court_backs.jpg": "the trial · Daily Mail report, 1850",
+    "assets/img/park.jpg": "George Parkman · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/blocks2_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what fire does"
+     }
+    },
+    "assets/img/blocks2_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WORN PORCELAIN, IN A FIRE",
+      "lines": [
+       "heated fast · it bursts",
+       "warmed slowly · it lasts"
+      ],
+      "hi": "warmed slowly",
+      "circle": "",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/img/vault_stove.jpg",
+    "assets/img/jaw_block.jpg"
+   ],
+   "captions": {
+    "assets/img/blocks2_w.jpg": "the false teeth · Boston Herald report, 1850",
+    "assets/img/vault_stove.jpg": "the lower laboratory · Daily Mail report, 1850",
+    "assets/img/jaw_block.jpg": "the block from the furnace · Bemis, 1850"
+   }
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/morton_f.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/morton_f.jpg",
+    "assets/img/ether_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "OCTOBER 1846",
+      "lines": [
+       "ether · a painless operation",
+       "and a mould for Dr Parkman"
+      ],
+      "hi": "ether",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/mgh_w.jpg",
+    "assets/img/ether_men.jpg"
+   ],
+   "captions": {
+    "assets/img/morton_f.jpg": "William T. G. Morton · Harvard Medical School, 1905",
+    "assets/img/ether_w.jpg": "the first ether operation, painting · Harvard Medical School, 1905",
+    "assets/img/mgh_w.jpg": "the Massachusetts General Hospital · Harvard Medical School, 1905",
+    "assets/img/ether_men.jpg": "the first ether operation, painting · Harvard Medical School, 1905"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/morton_eyes.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/morton_eyes.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR MORTON",
+      "lines": [
+       "\"I see no particular marks",
+       "about these teeth\""
+      ],
+      "hi": "no",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/jaw_cast2_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A REJECT OF HIS OWN",
+      "lines": [
+       "\"fits as perfectly as",
+       "I could make it\""
+      ],
+      "hi": "perfectly",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/morton_eyes.jpg": "William T. G. Morton · Harvard Medical School, 1905",
+    "assets/img/jaw_cast2_w.jpg": "the trial plate, and Keep's cast · Bemis, 1850"
+   }
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/court_bench.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/court_bench.jpg",
+    "assets/img/morton_f.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE NEXT QUESTION",
+      "lines": [
+       "a complete set, for another?",
+       "\"once, in a thousand times\""
+      ],
+      "hi": "a thousand",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/comp/ladder.mp4"
+   ],
+   "captions": {
+    "assets/img/court_bench.jpg": "the trial · Daily Mail report, 1850",
+    "assets/img/morton_f.jpg": "William T. G. Morton · Harvard Medical School, 1905"
+   }
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/blocks_right.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "how many points agree?"
+     }
+    },
+    "assets/comp/ladder.mp4",
+    "assets/img/blocks_right.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THREE MORE DENTISTS",
+      "lines": [
+       "a man knows his own work"
+      ],
+      "hi": "his own work",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/jaw_cast_w.jpg"
+   ],
+   "captions": {
+    "assets/img/blocks_right.jpg": "the false teeth · Awful Disclosures, 1849",
+    "assets/img/jaw_cast_w.jpg": "a block of teeth, and Keep's cast · Bemis, 1850"
+   }
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/tremont_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/tremont_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SEEN ALIVE, THEY SAID",
+      "lines": [
+       "1.50 · Cambridge Street",
+       "3.00 · Court Street",
+       "3.20 · Washington Street"
+      ],
+      "hi": "3.20",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/park_top_w.jpg",
+    "assets/img/courtst_w.jpg",
+    "assets/img/statest_cart.jpg"
+   ],
+   "captions": {
+    "assets/img/tremont_w.jpg": "Tremont Street · Boston Illustrated, 1890",
+    "assets/img/park_top_w.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/courtst_w.jpg": "above Court Street · Memorial History, 1881",
+    "assets/img/statest_cart.jpg": "State Street · Memorial History, 1881"
+   }
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/park_mid.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "a face, or a jaw?"
+     }
+    },
+    "assets/img/park_mid.jpg",
+    "assets/img/crowd_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A MAN WHO LOOKED LIKE HIM",
+      "lines": [
+       "the judges · \"too remote\""
+      ],
+      "hi": "",
+      "circle": "too remote",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/img/blocks_w.jpg"
+   ],
+   "captions": {
+    "assets/img/park_mid.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/crowd_w.jpg": "a crowd on Boston Common · Gleason's Pictorial, 1851",
+    "assets/img/blocks_w.jpg": "the false teeth · Awful Disclosures, 1849"
+   }
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/courthouse_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/courthouse_w.jpg",
+    "assets/img/court_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHIEF JUSTICE SHAW",
+      "lines": [
+       "not absolute certainty"
+      ],
+      "hi": "absolute",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "REASONABLE",
+      "sub": "doubt"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/courthouse_w.jpg": "the Court House, Boston · Gleason's Pictorial, 1851",
+    "assets/img/court_w.jpg": "the trial · Daily Mail report, 1850"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "57",
+   "visual": "assets/img/title_k_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/title_k_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CHARGE TO THE JURY",
+      "lines": [
+       "\"It is not mere possible",
+       "doubt\""
+      ],
+      "hi": "possible",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/court_bench.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE TEST",
+      "lines": [
+       "\"an abiding conviction, to",
+       "a moral certainty\""
+      ],
+      "hi": "abiding conviction",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/statehouse2_w.jpg"
+   ],
+   "captions": {
+    "assets/img/title_k_w.jpg": "Stone's report, 1850",
+    "assets/img/court_bench.jpg": "the trial · Daily Mail report, 1850",
+    "assets/img/statehouse2_w.jpg": "the State House · King's Handbook, 1881"
+   }
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/web_b_f.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/web_b_f.jpg",
+    "assets/comp/four.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TO THE WRITER OF ONE LETTER",
+      "lines": [
+       "\"Civis\" · come forward"
+      ],
+      "hi": "",
+      "circle": "Civis",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/court_backs.jpg"
+   ],
+   "captions": {
+    "assets/img/web_b_f.jpg": "John W. Webster · Boston Herald report, 1850",
+    "assets/img/court_backs.jpg": "the trial · Daily Mail report, 1850"
+   }
+  },
+  {
+   "id": "59",
+   "visual": "assets/img/title_j_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/title_j_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SATURDAY NIGHT",
+      "lines": [
+       "Parkman's body? 12 hands",
+       "by Webster's hand? 12 hands"
+      ],
+      "hi": "by Webster's hand",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/court_w.jpg",
+    "assets/img/web_a_eyes.jpg"
+   ],
+   "captions": {
+    "assets/img/title_j_w.jpg": "Boston Journal report, 1850",
+    "assets/img/court_w.jpg": "the trial · Daily Mail report, 1850",
+    "assets/img/web_a_eyes.jpg": "John W. Webster · London report, 1850"
+   }
+  },
+  {
+   "id": "60",
+   "visual": "assets/img/court_bench.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A JUROR, WHO KNEW HIM",
+      "lines": [
+       "\"Can't we stop here?\""
+      ],
+      "hi": "stop here",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/court_bench.jpg",
+    "assets/img/verdict_w.jpg",
+    "assets/img/web_c_f.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "GUILTY",
+      "sub": ""
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/court_bench.jpg": "the trial · Daily Mail report, 1850",
+    "assets/img/verdict_w.jpg": "the verdict · Boston Herald report, 1850",
+    "assets/img/web_c_f.jpg": "John W. Webster · Daily Mail report, 1850"
+   }
+  },
+  {
+   "id": "61",
+   "visual": "assets/img/cell_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/cell_w.jpg",
+    "assets/img/statehouse_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THREE PAPERS",
+      "lines": [
+       "April · \"entire innocence\"",
+       "July · a confession"
+      ],
+      "hi": "a confession",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/cell_table.jpg"
+   ],
+   "captions": {
+    "assets/img/cell_w.jpg": "Webster's cell · Boston Herald report, 1850",
+    "assets/img/statehouse_w.jpg": "the State House · Boston Illustrated, 1890",
+    "assets/img/cell_table.jpg": "Webster's cell · Boston Herald report, 1850"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "62",
+   "visual": "assets/img/plan3_top.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/plan3_top.jpg",
+    "assets/img/park_chin.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT PARKMAN SAID",
+      "lines": [
+       "\"I got you into your office,",
+       "now I will get you out of it\""
+      ],
+      "hi": "get you out",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/web_a_face_f.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ONE BLOW",
+      "sub": ""
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/plan3_top.jpg": "plan of the lecture rooms · Bemis, 1850",
+    "assets/img/park_chin.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/web_a_face_f.jpg": "John W. Webster · London report, 1850"
+   }
+  },
+  {
+   "id": "63",
+   "visual": "assets/img/lab2_steps.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE WEAPON",
+      "lines": [
+       "a stump of grape vine",
+       "two feet long"
+      ],
+      "hi": "",
+      "circle": "grape vine",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/lab2_steps.jpg",
+    "assets/img/vault_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WEBSTER",
+      "lines": [
+       "\"It never occurred to me to",
+       "go out and declare what",
+       "had been done\""
+      ],
+      "hi": "never occurred",
+      "circle": "",
+      "foot": "our typed transcription · Bemis, Report of the Case, 1850"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/lab2_steps.jpg": "behind the lecture room · Daily Mail report, 1850",
+    "assets/img/vault_w.jpg": "the lower laboratory · Daily Mail report, 1850"
+   }
+  },
+  {
+   "id": "64",
+   "visual": "assets/img/web_d_f.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "is it true?"
+     }
+    },
+    "assets/img/web_d_f.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CAN BE CHECKED",
+      "lines": [
+       "the fire · the knife · the keys"
+      ],
+      "hi": "the knife",
+      "circle": "",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "RESTS ON HIS WORD",
+      "lines": [
+       "the quarrel · one blow",
+       "no plan"
+      ],
+      "hi": "no plan",
+      "circle": "",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/img/cell_wall.jpg"
+   ],
+   "captions": {
+    "assets/img/web_d_f.jpg": "John W. Webster · Awful Disclosures, 1849",
+    "assets/img/cell_wall.jpg": "Webster's cell · Boston Herald report, 1850"
+   }
+  },
+  {
+   "id": "65",
+   "visual": "assets/img/beacon_near.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/beacon_near.jpg",
+    "assets/img/web_b_eyes.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GOVERNOR BRIGGS",
+      "lines": [
+       "no provocation with words",
+       "will justify a mortal blow"
+      ],
+      "hi": "mortal blow",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/statehouse2_w.jpg"
+   ],
+   "captions": {
+    "assets/img/beacon_near.jpg": "Beacon Street · Boston Illustrated, 1890",
+    "assets/img/web_b_eyes.jpg": "John W. Webster · Boston Herald report, 1850",
+    "assets/img/statehouse2_w.jpg": "the State House · King's Handbook, 1881"
+   }
+  },
+  {
+   "id": "66",
+   "visual": "assets/img/cell_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/cell_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SHERIFF'S RETURN",
+      "lines": [
+       "30 August 1850",
+       "twenty minutes to ten"
+      ],
+      "hi": "30 August",
+      "circle": "",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/copps_w.jpg",
+    "assets/img/mall_w.jpg",
+    "assets/img/copps_wall.jpg"
+   ],
+   "captions": {
+    "assets/img/cell_w.jpg": "Webster's cell · Boston Herald report, 1850",
+    "assets/img/copps_w.jpg": "Copp's Hill Burying Ground · Boston Illustrated, 1890",
+    "assets/img/mall_w.jpg": "Boston Common · Boston Illustrated, 1890",
+    "assets/img/copps_wall.jpg": "Copp's Hill Burying Ground · Boston Illustrated, 1890"
+   }
+  },
+  {
+   "id": "67",
+   "visual": "assets/img/city_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/footage/train.mp4",
+    "assets/img/city_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHARLES DICKENS IN BOSTON",
+      "lines": [
+       "reportedly asked to see",
+       "the room"
+      ],
+      "hi": "",
+      "circle": "the room",
+      "foot": "our card · as later accounts tell it"
+     }
+    },
+    "assets/img/colyellow_w.jpg"
+   ],
+   "captions": {
+    "assets/img/city_w.jpg": "Boston from the harbour · Gleason's Pictorial, 1851",
+    "assets/img/colyellow_w.jpg": "the Medical College · Awful Disclosures, 1849",
+    "assets/footage/train.mp4": "a railway, 1897 · illustrative · Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "68",
+   "visual": "assets/img/jaw_cast2_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/jaw_cast2_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A NAME, GIVEN BACK",
+      "lines": [
+       "a record somebody kept",
+       "a shape that fits no other"
+      ],
+      "hi": "a record",
+      "circle": "",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/img/blocks2_w.jpg",
+    "assets/footage/sea.mp4",
+    "assets/img/jaw_cast_w.jpg"
+   ],
+   "captions": {
+    "assets/img/jaw_cast2_w.jpg": "the trial plate, and Keep's cast · Bemis, 1850",
+    "assets/img/blocks2_w.jpg": "the false teeth · Boston Herald report, 1850",
+    "assets/img/jaw_cast_w.jpg": "a block of teeth, and Keep's cast · Bemis, 1850",
+    "assets/footage/sea.mp4": "on the water, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "69",
+   "visual": "assets/img/college2.jpg",
+   "motion": "left",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/college2.jpg",
+    "assets/img/holmes_f.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE OPENING, NOVEMBER 1846",
+      "lines": [
+       "he did not make a speech",
+       "he bowed"
+      ],
+      "hi": "",
+      "circle": "he bowed",
+      "foot": "our card · from Bemis, Report of the Case, 1850"
+     }
+    },
+    "assets/img/plan3_low.jpg",
+    "assets/img/college_w.jpg"
+   ],
+   "captions": {
+    "assets/img/college2.jpg": "the Medical College, Boston · Harvard Medical School, 1905",
+    "assets/img/holmes_f.jpg": "Oliver Wendell Holmes, later · Harvard Medical School, 1905",
+    "assets/img/plan3_low.jpg": "plan of the lecture rooms · Bemis, 1850",
+    "assets/img/college_w.jpg": "the Medical College, Boston · Bemis, 1850"
+   }
+  },
+  {
+   "id": "70",
+   "visual": "assets/img/park_top_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/dusk_w.jpg",
+   "shots": [
+    "assets/img/park_top_w.jpg",
+    "assets/img/hospital_w.jpg",
+    "assets/img/pond_w.jpg",
+    "assets/img/river_walk.jpg",
+    "assets/img/park.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "this case file is closed"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/park_top_w.jpg": "George Parkman · Boston Herald report, 1850",
+    "assets/img/hospital_w.jpg": "the Massachusetts General Hospital · King's Handbook, 1881",
+    "assets/img/pond_w.jpg": "Boston Common · Boston Illustrated, 1890",
+    "assets/img/river_walk.jpg": "by the river, Boston · Boston Illustrated, 1890",
+    "assets/img/park.jpg": "George Parkman · Boston Herald report, 1850"
+   }
+  }
+ ]
+}
