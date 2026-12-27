@@ -98,7 +98,9 @@ rules and the independent judge, and wins over older lines on those subjects.
   2026-12-10), each scheduled at upload for **tomorrow 09:00, 12:00 and 17:00** Amsterdam, on YouTube
   (vidIQ, private + publishAt) **and on TikTok** account **fortyn-clips** (vidIQ, same times). TikTok
   settings are the owner's standing choice (2026-12-10): visible to everyone, comments on, music usage
-  confirmed, AI-generated label on. Made with `tools/short.py` (`channel/daily-run.md` step 6b).
+  confirmed, AI-generated label on. Since 2026-12-27 each Short is its own 20-35 s
+  mini film around one why-question, never a cut from the long video: `tools/short_story.py`
+  (`channel/daily-run.md` step 6b, `channel/ceo-standard.md` section 6).
 - Budget: no paid services or credits beyond the vidIQ upload; anything that costs money is the
   owner's call.
 

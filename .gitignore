@@ -15,3 +15,4 @@ tools/models/
 !channel/atmos/*.mp4
 !channel/voice/*.wav
 !deliveries/stemtest/*.mp3
+videos/*/shorts/*/assets/

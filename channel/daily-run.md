@@ -261,23 +261,23 @@ archive images** per video:
 
 
 ## 6b. Three Shorts for tomorrow 09:00, 12:00 and 17:00 — YouTube and TikTok (owner's decision 2026-12-10)
-Every day **three** Shorts from today's long video, each its own self-contained 30-55 s moment, published
+Every day **three** Shorts about today's case, each its own 20-35 s story, published
 **tomorrow at 09:00, 12:00 and 17:00 Amsterdam**, on YouTube (Precinct Archive) **and** on TikTok (account
 **fortyn-clips**). The long video always comes first: if it is not uploaded with less than 90 minutes to the
 17:00 deadline, make one Short (12:00) and say so; the other two are made the next morning first.
-1. **Pick** three different 30-55 s passages that stand on their own (`/yt-shorts`): e.g. the cold open,
-   the key turn/evidence moment, and the verdict or the twist. No overlap between them.
-2. **Hooks:** for each Short write 5 on-screen hooks (two lines cream + two lines red, different words from
-   the narration), score them with `.claude/skills/yt-script/hookscore.py`, keep the best. Use the three
-   Shorts as the day's Short experiment (P3): give them different hook forms (e.g. an identity/delayed-truth
-   question, a statement, a number), log the form of each, and compare them at 48 h. Drop a Short whose best
-   hook is not gripping (fewer than three is allowed; say so).
-3. **Build** each with `python3 tools/short.py videos/<slug>/shorts/shortN.json out/shortN.mp4`
-   (`mkdir -p out` first): real archive images only, shots that change every 5-10 s, house fonts and colours.
-4. **Check** 6 sampled frames per Short (hook readable, captions inside the frame, no AI faces) and the length
-   (under 60 s). Copy them to `deliveries/<slug>/shortN.mp4`.
+**Owner's decision 2026-12-27: a Short is its own mini film around one why-question, never a cut from the long video.**
+Rules and scoring: `channel/ceo-standard.md` section 6. `tools/short.py` (cutting) is retired; worked example:
+`videos/lamson/shorts/story1/`.
+1. **Pick** three moments of the case that each give a different, strong "Why ___?". They need no other knowledge of the case.
+2. **Write** each as `videos/<slug>/shorts/storyN/beats.json`: 6-9 spoken lines, 60-90 words, 20-35 seconds. Line 1 is the
+   why-question. Check every sentence against `research.md`: shorter never means less true.
+3. **Voice** all three with `~/kvenv/bin/python tools/voiceover.py videos/<slug>/shorts/storyN` (about 4-6 minutes each),
+   straight after the long video's voice and not during a render.
+4. **Build** with `story.json` (its format is in the tool) and `~/kvenv/bin/python tools/short_story.py videos/<slug>/shorts/storyN
+   out/shortN.mp4 --stills`. Look at the contact sheet: the first four pictures are 0.05, 1, 2 and 3 seconds. Then the
+   judge. Copy to `deliveries/<slug>/shortN.mp4`.
 5. **Upload** each once with `vidiq_video_upload` (localFile), then ONE draft per Short with two destinations:
-   - YouTube: title = the hook as a sentence + " #Shorts" (under 100 characters); description = one line of
+   - YouTube: title = the why-question + " #Shorts" (under 100 characters); description = one line of
      context, "Watch the full case:" + the long video's link, image credits, "Narration is AI-generated.";
      category 27; `privacyStatus: "private"`; `publishAt` = tomorrow 09:00 / 12:00 / 17:00 Europe/Amsterdam
      (`date -u -d 'TZ="Europe/Amsterdam" 09:00 tomorrow' +%Y-%m-%dT%H:%M:%SZ`, same for 12:00 and 17:00).
@@ -386,6 +386,4 @@ Then end with a short report in Dutch:
   Orange bathtub death, 1909, Dark Histories 3.8×; Mary Pearcey, Hampstead 1890, 2.1×), if it
   passes the hard limits and the image check. Compare its first-7-day views with the week's
   other videos.
-- **EXPERIMENT 2026-11-29 P3 — Short hook form.** Alternate Short hooks: odd days a question
-  ("Why did…?"), even days a flat statement of the twist. Log the form in the pipeline's Shorts
-  table; compare engaged views per Short after 7 days.
+- **P3 (Short hook form) ended 2026-12-27:** every Short now opens on a spoken why-question (step 6b).
