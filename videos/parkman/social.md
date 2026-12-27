@@ -15,3 +15,16 @@ Subscribe on YouTube for a new case every day: https://www.youtube.com/@precinct
 1. 09:00 4 Knocks. 5 Layers of Brick… What Did the Janitor Find? #Shorts (number/tally)
 2. 12:00 How Do You Name a Dead Man in 1849… When There Is No Face? #Shorts (how-question)
 3. 17:00 He Gave Harvard the Land… His Teeth Were in Its Furnace. #Shorts (statement/irony)
+
+## Shorts remade in the new style (evening of 27 Dec, owner's request)
+
+These replace the three Shorts described above. The old YouTube Shorts (SValSoGcSQg, yIq-79rdE8E, cgcjpbQ7O0M) stay private without a
+publish time and the old Facebook Reels were deleted from the schedule.
+
+| Time (28 Dec, Amsterdam) | Title | YouTube | TikTok (vidIQ post) | Facebook Reel |
+|---|---|---|---|---|
+| 09:00 | Why Did a Janitor Dig Into a Wall on Thanksgiving Day? #Shorts | O2_a9LYGjOs | 23e3302e | 1650246056416616 |
+| 12:00 | Why Did a Dentist Break Down in Court Over These Teeth? #Shorts | x7rphdk41Fc | 9bfd7a45 | 1203805865504029 |
+| 17:00 | Why Did He Ask if They Had Found the WHOLE Body? #Shorts | TNhmpXHdS7U | 40827013 | 1610441344137108 |
+
+Sources: `shorts/story1/`, `shorts/story2/`, `shorts/story3/`.
