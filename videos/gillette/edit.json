@@ -25,22 +25,27 @@
  "beats": [
   {
    "id": "01",
-   "visual": "assets/img/lake_hill.jpg",
+   "visual": "assets/comp/boat_up.mp4",
    "motion": "in",
    "fallback": "assets/img/lake_hill.jpg",
    "shots": [
-    "assets/img/lake_hill.jpg",
     "assets/comp/boat_up.mp4",
     "assets/img/grace_f.jpg",
+    "assets/img/case_real.jpg",
     "assets/img/chester_f.jpg",
-    "assets/img/case_real.jpg"
+    {
+     "anim": {
+      "kind": "big",
+      "text": "DRY",
+      "sub": ""
+     }
+    }
    ],
    "captions": {
-    "assets/img/lake_hill.jpg": "Big Moose Lake, 1911 · Library of Congress",
     "assets/comp/boat_up.mp4": "the boat, as drawn in The Evening World, 1 December 1906",
     "assets/img/grace_f.jpg": "Grace Brown · Wikimedia Commons",
-    "assets/img/chester_f.jpg": "Chester Gillette · Wikimedia Commons",
-    "assets/img/case_real.jpg": "a suitcase, 1909 · illustrative · Library of Congress"
+    "assets/img/case_real.jpg": "a suitcase, 1909 · illustrative · Library of Congress",
+    "assets/img/chester_f.jpg": "Chester Gillette · Wikimedia Commons"
    },
    "fog": 0.5
   },
@@ -53,7 +58,7 @@
     {
      "anim": {
       "kind": "doc",
-      "head": "INSIDE THE SUITCASE",
+      "head": "WHAT STAYED DRY",
       "lines": [
        "collars · dry",
        "white socks · dry",
@@ -68,7 +73,7 @@
     "assets/comp/racket_paper.mp4"
    ],
    "captions": {
-    "assets/comp/d_object.mp4": "a suitcase and racket of the period, photographs combined · illustrative · Library of Congress",
+    "assets/comp/d_object.mp4": "period suitcase and racket, cover not shown · combined photos · illustrative · Library of Congress",
     "assets/comp/racket_paper.mp4": "the racket, as drawn in The Evening World, 1 December 1906"
    }
   },
@@ -114,8 +119,7 @@
    ],
    "captions": {
     "assets/img/lake_dock.jpg": "Big Moose Lake, 1911 · Library of Congress",
-    "assets/img/chester_eyes.jpg": "Chester Gillette · Wikimedia Commons",
-    "assets/img/steamer_dock.jpg": "Big Moose Lake, 1911 · Library of Congress"
+    "assets/img/chester_eyes.jpg": "Chester Gillette · Wikimedia Commons"
    }
   },
   {
@@ -132,7 +136,7 @@
    "captions": {
     "assets/footage/factory.mp4": "factory girls, 1904 · illustrative · Library of Congress",
     "assets/img/grace_eyes.jpg": "Grace Brown · Wikimedia Commons",
-    "assets/img/herkmill_w.jpg": "Herkimer, New York, 1905 · Library of Congress",
+    "assets/img/herkmill_w.jpg": "Herkimer, New York, 1905 · illustrative · Library of Congress",
     "assets/comp/n_billy.mp4": "The Sun, New York, 1906"
    },
    "pause_before": 1.4
@@ -163,7 +167,7 @@
    ],
    "captions": {
     "assets/img/chester_full.jpg": "Chester Gillette · Wikimedia Commons",
-    "assets/img/oberlin_w.jpg": "Oberlin College, 1906 · Library of Congress",
+    "assets/img/oberlin_w.jpg": "Oberlin College, 1906 · illustrative · Library of Congress",
     "assets/img/train_eng.jpg": "an Adirondack railway, 1911 · illustrative · Library of Congress"
    }
   },
@@ -188,12 +192,12 @@
      }
     },
     "assets/img/salina_w.jpg",
-    "assets/img/grace_lace.jpg"
+    "assets/comp/grace_ew.mp4"
    ],
    "captions": {
     "assets/footage/factory2.mp4": "factory girls, 1904 · illustrative · Library of Congress",
     "assets/img/salina_w.jpg": "Syracuse, New York, 1905 · illustrative · Library of Congress",
-    "assets/img/grace_lace.jpg": "Grace Brown · Wikimedia Commons"
+    "assets/comp/grace_ew.mp4": "Grace Brown · The Evening World, 1906"
    }
   },
   {
@@ -203,7 +207,7 @@
    "fallback": "assets/img/lake_hill.jpg",
    "shots": [
     "assets/img/oberlin_crowd.jpg",
-    "assets/img/syr_w.jpg",
+    "assets/img/lobby_w.jpg",
     {
      "anim": {
       "kind": "doc",
@@ -220,18 +224,18 @@
     "assets/comp/court_crowd.mp4"
    ],
    "captions": {
-    "assets/img/oberlin_crowd.jpg": "Oberlin College, 1906 · Library of Congress",
-    "assets/img/syr_w.jpg": "a New York Central train, 1905 · illustrative · Library of Congress",
+    "assets/img/oberlin_crowd.jpg": "Oberlin College, 1906 · illustrative · Library of Congress",
+    "assets/img/lobby_w.jpg": "a hotel lobby in Utica, later · illustrative · Library of Congress",
     "assets/comp/court_crowd.mp4": "sketched in court, November 1906 · The Evening World"
    }
   },
   {
    "id": "09",
-   "visual": "assets/comp/grace_ew.mp4",
+   "visual": "assets/img/grace_f.jpg",
    "motion": "in",
    "fallback": "assets/img/lake_hill.jpg",
    "shots": [
-    "assets/comp/grace_ew.mp4",
+    "assets/img/grace_f.jpg",
     "assets/img/raq_w.jpg",
     {
      "anim": {
@@ -249,7 +253,7 @@
     "assets/img/train3_w.jpg"
    ],
    "captions": {
-    "assets/comp/grace_ew.mp4": "Grace Brown · The Evening World, 1906",
+    "assets/img/grace_f.jpg": "Grace Brown · Wikimedia Commons",
     "assets/img/raq_w.jpg": "Raquette Lake, Adirondacks · illustrative · Library of Congress",
     "assets/img/train3_w.jpg": "an Adirondack railway, 1911 · illustrative · Library of Congress"
    }
@@ -377,12 +381,12 @@
       "foot": "our typed transcription · letters read to the jury, 1906"
      }
     },
-    "assets/comp/n_dead.mp4"
+    "assets/comp/letters_page.mp4"
    ],
    "captions": {
-    "assets/comp/n_goodby.mp4": "her last letter, 5 July 1906 · newspaper printing",
+    "assets/comp/n_goodby.mp4": "her last letter, Thursday 5 July 1906 · this paper prints July 6",
     "assets/img/raq3_w.jpg": "Raquette Lake, Adirondacks · illustrative · Library of Congress",
-    "assets/comp/n_dead.mp4": "her last letter, 5 July 1906 · newspaper printing"
+    "assets/comp/letters_page.mp4": "the letters, printed across America, December 1906"
    }
   },
   {
@@ -399,7 +403,7 @@
       "head": "SHE PACKED",
       "lines": [
        "one small iron trunk",
-       "for a wedding"
+       "for a wedding, said Ward"
       ],
       "hi": "",
       "circle": "for a wedding",
@@ -518,11 +522,11 @@
   },
   {
    "id": "20",
-   "visual": "assets/comp/d_route.mp4",
+   "visual": "assets/img/train3_w.jpg",
    "motion": "right",
    "fallback": "assets/img/lake_hill.jpg",
    "shots": [
-    "assets/comp/d_route.mp4",
+    "assets/img/train3_w.jpg",
     {
      "anim": {
       "kind": "doc",
@@ -536,10 +540,11 @@
       "foot": "our card · from The Sun, New York, 1906"
      }
     },
-    "assets/img/train3_w.jpg"
+    "assets/img/train2_w.jpg"
    ],
    "captions": {
-    "assets/img/train3_w.jpg": "an Adirondack railway, 1911 · illustrative · Library of Congress"
+    "assets/img/train3_w.jpg": "an Adirondack railway, 1911 · illustrative · Library of Congress",
+    "assets/img/train2_w.jpg": "an Adirondack railway, 1911 · illustrative · Library of Congress"
    }
   },
   {
@@ -587,8 +592,8 @@
    "fallback": "assets/img/lake_hill.jpg",
    "shots": [
     "assets/img/hotel_w.jpg",
-    "assets/img/launch.jpg",
     "assets/comp/n_register.mp4",
+    "assets/comp/d_route.mp4",
     {
      "anim": {
       "kind": "doc",
@@ -604,7 +609,6 @@
    ],
    "captions": {
     "assets/img/hotel_w.jpg": "the Glenmore, Big Moose Lake, 1911 · Library of Congress",
-    "assets/img/launch.jpg": "Big Moose Lake, 1911 · Library of Congress",
     "assets/comp/n_register.mp4": "The Sun, New York, 1906"
    }
   },
@@ -652,7 +656,7 @@
    ],
    "captions": {
     "assets/comp/n_racket.mp4": "The Sun, New York, 1906",
-    "assets/comp/d_object.mp4": "a suitcase and racket of the period, photographs combined · illustrative · Library of Congress"
+    "assets/comp/d_object.mp4": "period suitcase and racket, cover not shown · combined photos · illustrative · Library of Congress"
    }
   },
   {
@@ -838,12 +842,12 @@
       "foot": "our card · from The Sun, New York, 1906"
      }
     },
-    "assets/img/island_w.jpg"
+    "assets/img/woods_lake.jpg"
    ],
    "captions": {
     "assets/img/steamer_dock.jpg": "Big Moose Lake, 1911 · Library of Congress",
     "assets/comp/boat_up.mp4": "the boat, as drawn in The Evening World, 1 December 1906",
-    "assets/img/island_w.jpg": "Fourth Lake, about 1906 · Library of Congress"
+    "assets/img/woods_lake.jpg": "Big Moose Lake, 1911 · Library of Congress"
    },
    "pause_before": 1.4
   },
@@ -930,10 +934,25 @@
    "fallback": "assets/img/lake_hill.jpg",
    "shots": [
     "assets/img/chester_f.jpg",
-    "assets/comp/d_answers.mp4"
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HOW DID IT TURN OVER?",
+      "lines": [
+       "1 · to fix my hat",
+       "2 · to reach a pond lily",
+       "3 · to go and talk to her"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card · from The Sun, New York, 1906"
+     }
+    },
+    "assets/img/lilies_oars.jpg"
    ],
    "captions": {
-    "assets/img/chester_f.jpg": "Chester Gillette · Wikimedia Commons"
+    "assets/img/chester_f.jpg": "Chester Gillette · Wikimedia Commons",
+    "assets/img/lilies_oars.jpg": "water lilies, 1886 · illustrative · P. H. Emerson"
    }
   },
   {
@@ -1121,10 +1140,10 @@
     "assets/img/herkbr_w.jpg"
    ],
    "captions": {
-    "assets/img/herk_w.jpg": "Herkimer, New York, 1905 · Library of Congress",
+    "assets/img/herk_w.jpg": "Herkimer, New York, 1905 · illustrative · Library of Congress",
     "assets/comp/court_w.mp4": "sketched in court, November 1906 · The Evening World",
     "assets/comp/court_boat.mp4": "sketched in court, November 1906 · The Evening World",
-    "assets/img/herkbr_w.jpg": "Herkimer, New York, 1905 · Library of Congress"
+    "assets/img/herkbr_w.jpg": "Herkimer, New York, 1905 · illustrative · Library of Congress"
    },
    "pause_before": 1.4
   },
@@ -1166,12 +1185,12 @@
       "foot": "our card · from The Sun, New York, 1906"
      }
     },
-    "assets/comp/ew_fate.mp4",
+    "assets/comp/court_boat.mp4",
     "assets/comp/court_crowd.mp4"
    ],
    "captions": {
     "assets/comp/court_judge.mp4": "sketched in court, November 1906 · The Evening World",
-    "assets/comp/ew_fate.mp4": "The Evening World, New York, 1906",
+    "assets/comp/court_boat.mp4": "sketched in court, November 1906 · The Evening World",
     "assets/comp/court_crowd.mp4": "sketched in court, November 1906 · The Evening World"
    }
   },
@@ -1200,16 +1219,16 @@
    ],
    "captions": {
     "assets/comp/court_gill.mp4": "sketched in court, November 1906 · The Evening World",
-    "assets/img/herkmill_w.jpg": "Herkimer, New York, 1905 · Library of Congress"
+    "assets/img/herkmill_w.jpg": "Herkimer, New York, 1905 · illustrative · Library of Congress"
    }
   },
   {
    "id": "48",
-   "visual": "assets/comp/ew_jury.mp4",
+   "visual": "assets/comp/court_w.mp4",
    "motion": "right",
    "fallback": "assets/img/lake_hill.jpg",
    "shots": [
-    "assets/comp/ew_jury.mp4",
+    "assets/comp/court_w.mp4",
     {
      "anim": {
       "kind": "doc",
@@ -1226,7 +1245,7 @@
     "assets/img/lake_dock.jpg"
    ],
    "captions": {
-    "assets/comp/ew_jury.mp4": "The Evening World, New York, 1906",
+    "assets/comp/court_w.mp4": "sketched in court, November 1906 · The Evening World",
     "assets/img/case_near.jpg": "a suitcase, 1909 · illustrative · Library of Congress",
     "assets/img/lake_dock.jpg": "Big Moose Lake, 1911 · Library of Congress"
    }
@@ -1487,12 +1506,12 @@
      }
     },
     "assets/img/chester_f.jpg",
-    "assets/comp/ew_confess.mp4"
+    "assets/comp/n_boys.mp4"
    ],
    "captions": {
     "assets/comp/court_judge.mp4": "sketched in court, November 1906 · The Evening World",
     "assets/img/chester_f.jpg": "Chester Gillette · Wikimedia Commons",
-    "assets/comp/ew_confess.mp4": "The Evening World, New York, 1906"
+    "assets/comp/n_boys.mp4": "The Sun, New York, 1906"
    }
   },
   {
@@ -1594,7 +1613,7 @@
     "assets/img/hotel_road.jpg"
    ],
    "captions": {
-    "assets/comp/d_object.mp4": "a suitcase and racket of the period, photographs combined · illustrative · Library of Congress",
+    "assets/comp/d_object.mp4": "period suitcase and racket, cover not shown · combined photos · illustrative · Library of Congress",
     "assets/comp/n_racket.mp4": "The Sun, New York, 1906",
     "assets/img/hotel_road.jpg": "the Glenmore, Big Moose Lake, 1911 · Library of Congress"
    }
@@ -1630,13 +1649,13 @@
   },
   {
    "id": "66",
-   "visual": "assets/comp/d_ballots.mp4",
+   "visual": "assets/comp/n_eleven.mp4",
    "motion": "left",
    "fallback": "assets/img/lake_hill.jpg",
    "shots": [
-    "assets/comp/d_ballots.mp4",
     "assets/comp/n_eleven.mp4",
-    "assets/img/jail_door.jpg"
+    "assets/img/jail_door.jpg",
+    "assets/comp/d_ballots.mp4"
    ],
    "captions": {
     "assets/comp/n_eleven.mp4": "The Sun, New York, 1906",
@@ -1768,12 +1787,12 @@
      }
     },
     "assets/img/fourthlake_w.jpg",
-    "assets/comp/ew_breaks.mp4",
+    "assets/comp/boat_up.mp4",
     "assets/footage/canoes.mp4"
    ],
    "captions": {
     "assets/img/fourthlake_w.jpg": "Fourth Lake, Fulton Chain, about 1904 · Library of Congress",
-    "assets/comp/ew_breaks.mp4": "The Evening World, New York, 1906",
+    "assets/comp/boat_up.mp4": "the boat, as drawn in The Evening World, 1 December 1906",
     "assets/footage/canoes.mp4": "on the water, 1904 · illustrative · Library of Congress"
    },
    "pause_before": 1.4
@@ -1792,7 +1811,7 @@
    "captions": {
     "assets/img/grace_f.jpg": "Grace Brown · Wikimedia Commons",
     "assets/img/raq3_w.jpg": "Raquette Lake, Adirondacks · illustrative · Library of Congress",
-    "assets/comp/n_goodby.mp4": "her last letter, 5 July 1906 · newspaper printing",
+    "assets/comp/n_goodby.mp4": "her last letter, Thursday 5 July 1906 · this paper prints July 6",
     "assets/img/hotel_w.jpg": "the Glenmore, Big Moose Lake, 1911 · Library of Congress"
    }
   },

@@ -70,7 +70,6 @@ def luggage():
             if t > .4+i*.55: d.text((150, 330+i*100), l, font=F("S", 62), fill=INK); d.text((760, 330+i*100), "taken", font=F("i", 48), fill=BLUE)
         if t > 4.2: d.text((1080, 330), "her hat", font=F("S", 62), fill=INK)
         if t > 5.0: d.text((1420, 336), "left on the rack", font=F("i", 48), fill=RED)
-        if t > 6.0: d.text((1080, 430), "her trunk", font=F("S", 62), fill=INK); d.text((1420, 436), "sent on by rail", font=F("i", 48), fill=RED)
         return np.asarray(im)
     out("d_luggage", fr)
 def timeline(name="d_time"):

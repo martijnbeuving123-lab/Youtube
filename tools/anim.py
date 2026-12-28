@@ -67,6 +67,10 @@ def doc(out, dur, head, lines, hi="", circle="", foot=""):
     fh, fb, ff = ImageFont.truetype(MONO_B, 44), ImageFont.truetype(MONO, 50), ImageFont.truetype(SERIF_I, 30)
     import textwrap  # 14 Dec: lines over ~44 mono characters ran off the card (7 of 83 cards in Maybrick); wrap them
     lines = [w for l in lines for w in (textwrap.wrap(l, 44) or [""])]
+    # 28 Dec: short cards were small print on an empty sheet; grow the type to fill it (long cards keep size 50)
+    bs = int(min(84, max(50, min((pw - 170) / (0.602 * max([len(l) for l in lines] + [1])), 400 / max(1, len(lines))))))
+    step = int(bs * 1.48); fb = ImageFont.truetype(MONO, bs); q = bs / 50
+    fh = ImageFont.truetype(MONO_B, int(min(60, (pw - 170) / (0.602 * max(1, len(head)))))); ff = ImageFont.truetype(SERIF_I, 36)
     full = [(head, fh, 70)] + [(l, fb, 0) for l in lines]
     total = sum(len(t) for t, _, _ in full)
     t_type = min(dur * 0.55, 0.045 * total + 0.5)
@@ -84,8 +88,8 @@ def doc(out, dur, head, lines, hi="", circle="", foot=""):
             d.text((x, y), vis, font=f, fill=INK)
             positions[j] = (x, y, f, txt)
             if j == 0:
-                d.line((80, y + 66, pw - 80, y + 66), fill=(120, 95, 70), width=3)
-            y += 96 if j == 0 else 74
+                d.line((80, y + 78, pw - 80, y + 78), fill=(120, 95, 70), width=3)
+            y += 100 if j == 0 else step
             y += gap
         after = t - t_type
         for phrase, kind in ((hi, "hi"), (circle, "circle")):
@@ -97,14 +101,14 @@ def doc(out, dur, head, lines, hi="", circle="", foot=""):
                     prog = min(1, max(0, (after - (0 if kind == "hi" else 0.8)) / 0.7))
                     if kind == "hi" and prog > 0:
                         ov = Image.new("RGBA", page.size, (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
-                        od.rectangle((x0 - 6, yy + 4, x0 - 6 + (x1 - x0 + 12) * prog, yy + 60), fill=(205, 40, 40, 90))
+                        od.rectangle((x0 - 6, yy + 4 * q, x0 - 6 + (x1 - x0 + 12) * prog, yy + 60 * q), fill=(205, 40, 40, 90))
                         page = Image.alpha_composite(page.convert("RGBA"), ov).convert("RGB"); d = ImageDraw.Draw(page)
                     if kind == "circle" and prog > 0:
-                        cx, cy, rx, ry = (x0 + x1) / 2, yy + 30, (x1 - x0) / 2 + 28, 48
+                        cx, cy, rx, ry = (x0 + x1) / 2, yy + 30 * q, (x1 - x0) / 2 + 28, 48 * q
                         pts = [(cx + rx * math.cos(a) + 3 * math.sin(a * 3), cy + ry * math.sin(a)) for a in np.linspace(-2.6, -2.6 + 2 * math.pi * 1.08 * prog, 80)]
                         d.line(pts, fill=RED, width=7, joint="curve")
         if foot:
-            d.text((80, ph - 70), foot, font=ff, fill=(110, 90, 70))
+            d.text((80, ph - 76), foot, font=ff, fill=(110, 90, 70))
         if k < total and i % 2 == 0 and (not clicks or t - clicks[-1] > 0.07):
             clicks.append(round(t, 3))
         z = 1.0 + 0.06 * (t / dur)
