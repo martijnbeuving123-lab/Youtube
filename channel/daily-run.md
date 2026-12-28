@@ -271,7 +271,7 @@ Rules and scoring: `channel/ceo-standard.md` section 6. `tools/short.py` (cuttin
 `videos/lamson/shorts/story1/`.
 1. **Pick** three moments of the case that each give a different, strong "Why ___?". They need no other knowledge of the case.
 2. **Write** each as `videos/<slug>/shorts/storyN/beats.json`: 7-10 spoken lines, 65-95 words, 20-38 seconds. Line 1 is the
-   why-question, line 3 the cliffhanger with the LIKE + SUBSCRIBE button (`"cta": "3"` in `story.json`). Check every sentence against `research.md`: shorter never means less true.
+   why-question, line 3 "Like and subscribe, and stay to the end, because ..." with the logo bar and mouse click (`"cta": "3"` in `story.json`). Check every sentence against `research.md`: shorter never means less true.
 3. **Voice** all three with `~/kvenv/bin/python tools/voiceover.py videos/<slug>/shorts/storyN` (about 4-6 minutes each),
    straight after the long video's voice and not during a render.
 4. **Build** with `story.json` (its format is in the tool) and `~/kvenv/bin/python tools/short_story.py videos/<slug>/shorts/storyN

@@ -80,13 +80,16 @@ Every long video and every Short asks for it, because the owner wants viewers to
      line in a cash book decides this case."). Never "you won't believe". Note in `script.md` which beat answers it.
   2. the **ask**, in one sentence with a reason: "If you want a new true case every day, like this video and subscribe."
      Vary the words daily. Then "This is Precinct Archive."
-  - The animated button runs over the ask: `"cta": [{"beat": "04", "at": 3.0}]` in `edit.json` (`tools/cta.py`).
+  - **The bar (owner, 28 Dec 2026: the old button looked childish and AI-made):** the channel's real logo, name and handle, and a
+    mouse pointer that clicks Like and then Subscribe (`tools/cta.py`). In `edit.json`: `"cta": [{"beat": "04"}]`, without a
+    time: it finds the words itself. So that beat must contain the spoken words "like" and then "subscribe". Never go back
+    to a cartoon button.
 - **Halfway:** one spoken line that reopens the cliffhanger. No second ask, no button.
 - **End:** answer the cliffhanger in the last fifth, then one real question with two defensible answers for the
   comments, then one short subscribe line in the sign-off, then "Watch next".
-- **Short:** line 3 is the cliffhanger ("Stay to the end, because one part was never solved."), with the silent button over
-  it (`"cta": "3"` in `story.json`). No spoken like or subscribe: it costs 3 of the 35 seconds. The last lines answer
-  the cliffhanger and ask the question.
+- **Short:** line 3 says it out loud and is the cliffhanger in one sentence: "Like and subscribe, and stay to the end, because
+  he later wrote down what he did." (`"cta": "3"` in `story.json`; the pointer clicks on those words). The spoken ask is the
+  owner's decision of 28 Dec 2026; keep it to these three words. The last lines answer the cliffhanger and ask the question.
 - **Not allowed:** asking for a like as a vote ("like if he is guilty": Facebook ranks that lower), promising something
   that does not come, asking over a victim's death, and giving anything in return for likes or subscriptions.
 - **Measure:** likes and subscribers per 1,000 views against the videos before 28 December, and whether more viewers leave

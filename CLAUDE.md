@@ -52,7 +52,8 @@ rules and the independent judge, and wins over older lines on those subjects.
   vidIQ balance is no obstacle for this analysis (within the weekly review's credit cap).
 
 - **Stay, like, subscribe** (owner's decision 2026-12-27): every long video and Short has a true cliffhanger that is answered
-  at the end, and a LIKE + SUBSCRIBE button; the long video also asks for it out loud between 0:25 and 1:00.
+  at the end, and asks out loud to like and subscribe (long video between 0:25 and 1:00, Short in line 3), with the logo bar and
+  mouse click of `tools/cta.py` (owner, 2026-12-28).
   Rules: `channel/ceo-standard.md` section 3.
 - One case, one video, about 20 minutes (~3,000 words of narration). No multi-part series.
 - Cadence: one new video **every day**, uploaded by 17:00 Amsterdam time. Owner's decision
