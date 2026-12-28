@@ -785,11 +785,22 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P97 again (27 Dec): the Facebook long-video call timed out at 60 s; checked later, not retried.
 - Time 27 Dec (Amsterdam): 09:51 start → case and script 09:57 → voice 09:57–10:51 → render 10:53–12:35 → repair 12:38–13:19 → long uploaded and scheduled 13:24 → Shorts and Reels 13:26. Weekly review written during the voiceover.
 - vidIQ credits 27 Dec: L1 user_videos 5 + analytics 5; weekly review 15; comments 5; read-back 5 = 35. Composio: no cost reported.
+- P129 (28 Dec): Commons answered 429 all morning and the Pexels key was invalid (401). The Library of Congress gave 81 of the 88 pictures. For any American case: `loc_get.py` first, Commons only for the two portraits (Special:FilePath, one call each).
+- P130 (28 Dec): newspaper OCR reads times wrongly (5:20 became 620 and 645). Every time, date and number in a quote is checked on the page image before it goes into the script.
+- P131 (28 Dec): the ALTO file of a Chronicling America page gives word coordinates, so the exact quoted line can be highlighted on the real page (`videos/gillette/comps.py`, `news`). The judge called these clippings the best pictures of the video.
+- P132 (28 Dec): a clipping shows more than the quoted line: neighbouring headlines and wrong dates stay readable. The Gate B judge found six that said something else than the voice. Read every plate next to its narration line in the edit plan.
+- P133 (28 Dec): two printings of the same letter differ in wording and date. Show the printing whose words the voice speaks.
+- P134 (28 Dec): `render.py` runs the Python drawing in 3 threads that wait for each other. `tools/render_cached.py` uses 4 processes and reuses unchanged beats, so the render can start while the Gate B judge is still looking.
+- P135 (28 Dec): text cards were small print at the top of an empty sheet; `tools/anim.py` now grows the type to fill the card.
+- P136 (28 Dec): captions longer than about 1,650 pixels run off the frame without a warning. Measure them in `make_edit.py`.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (28 Dec) Step 6: use `tools/render_cached.py` as the standard render (P134), after one more clean day.
+- (28 Dec) Gate B: give the judge the edit plan of all beats next to the preview, not only the preview. Four of today's five blocking points were outside the preview (P132).
 - (27 Dec) Step 6: look at a strip of every film clip before the render (P122). Step 6b: judge Shorts at 96 h, not 48 h (E9 reopened).
 - (27 Dec) The task prompt still says "ALWAYS the poster style"; runs follow the runbook's later v2 decision (13 Dec, `thumbnail_case.py`). Owner: align.
 - (26 Dec) Step 5: transcribe the voiceover before the render (P116). Step 3: about 3,600 words with the new voice (P115). Step 6: describe the side render (P117).
