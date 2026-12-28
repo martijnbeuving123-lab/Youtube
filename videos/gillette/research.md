@@ -15,7 +15,7 @@ Secondary: Wikipedia (Chester Gillette; Murder of Grace Brown); Brandon, *Murder
 | Waitress at Tupper Lake; "Eat enough" | Sun 22 Nov (Clara Greenwood) |
 | Register: Carl Graham, Albany / Grace Brown, South Otselic | Sun 22 Nov, 1 Dec |
 | Sightings: Foster about 5.40; Mrs Carey's cry within five minutes of 6 | Sun 22 Nov |
-| Barrett: suit case in the boat, 5.20 pm; Foster's boat 5.45 | Sun 23 Nov, 1 Dec. ⚠ OCR prints "620/645"; 5.20/5.45 follows from "At 5 oclock ... I had taken the two boys", Mrs Carey's cry at 6 and the paper's own headline "two hours after he said he had taken it ashore" (3 pm) |
+| Barrett: suit case in the boat, 5.20 pm; Foster's boat 5.45 | Sun 23 Nov, 1 Dec. Read on the page image itself (LoC, full size): "At just 5:20 o'clock", "At 5:45 o'clock", lunch "at 3 o'clock"; the OCR misreads them |
 | Lunch ashore at three (to Klock); in court an earlier lunch | Sun 23 and 29 Nov; Evening World 28 Nov |
 | Lunch spot swampy, infested with punkies | Sun 1 Dec (Robert Morrison) |
 | Three answers to Klock | Sun 23 Nov |
@@ -29,6 +29,7 @@ Secondary: Wikipedia (Chester Gillette; Murder of Grace Brown); Brandon, *Murder
 | Ward: meant only to throw her overboard, she fought | Sun 5 Dec |
 | Out 4 h 55; five ballots 11-1, the sixth 12 | Sun 5 Dec |
 | Mother wrote for two newspapers to pay the journey | Sun 11 Dec |
+| Appeal affirmed 18 Feb 1908, unanimously | Governor Hughes's memorandum, Kennebec 30 Mar 1908 |
 | Hughes refused clemency and a reprieve | Kennebec 30 Mar 1908 |
 | "No legal mistake was made in his electrocution"; mother: "he did not strike Grace Brown" | Kennebec, Birmingham Age-Herald 31 Mar 1908 |
 

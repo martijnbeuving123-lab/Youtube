@@ -1,7 +1,7 @@
 # Gillette / Grace Brown, Big Moose Lake 1906 — metadata
 
 ## Title (title form: question)
-**The Boat Capsized. Why Was His Suitcase Dry?** (44 characters) <- used
+**She Drowned. Why Was His Suitcase Dry?** (38 characters) <- used (judge's rewrite; first choice was "The Boat Capsized. Why Was His Suitcase Dry?")
 Options, questions: Why Was His Suitcase Dry When She Drowned? / Why Did He Pack a Suitcase for a Boat Ride? / Why Did Only One of Them Pack for the Lake? / Why Bury a Tennis Racket in the Woods? / How Did a Bag of Laundry Catch a Killer? / Why Take a Tennis Racket in a Rowing Boat?
 Options, statements: She Drowned. His Suitcase Was Dry. / He Rented a Boat, and Packed for Friday / She Hung Up Her Hat. He Took His Coat. / He Buried His Tennis Racket and Kept His Camera / His Laundry Told the Police Where He Was / The Lake Was Wet. His Socks Were Dry. / Three Questions, Three Answers, One Dry Suitcase / Any Old Hotel Will Do, If It Has Boats
 

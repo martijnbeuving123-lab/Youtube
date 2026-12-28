@@ -1,9 +1,9 @@
-# The Boat Capsized. Why Was His Suitcase Dry? — Chester Gillette and Grace Brown, Big Moose Lake 1906
+# She Drowned. Why Was His Suitcase Dry? — Chester Gillette and Grace Brown, Big Moose Lake 1906
 
 **The viewer's why:** Why was his suitcase dry when the boat turned over and she drowned? (second why: why take a tennis racket in a rowing boat?)
 **Our own angle:** the case told as an inventory of luggage. Other videos tell the love story, the letters or the ghost; this one follows the suitcase, the racket, the hat on the rack and the laundry parcel, and tests each of them the way the 1906 reports allow.
-**Cliffhanger (beat 04):** one man on the lake was watching the clock. **Reopened** beat 45, **answered** beats 54-60 (Thomas Barrett, 5.20 pm).
-**Analysis passages (interpretation):** beats 40, 58, 59, 60-63.
+**Cliffhanger (beat 04):** one man on the lake was watching the clock. **Reopened** beat 48, **answered** beats 55-61 (Thomas Barrett, 5.20 pm).
+**Analysis passages (interpretation):** beats 42, 59, 60, 61-64.
 **Opening type (E19):** object inventory, the title's contradiction in the first 15 seconds; no date or place first.
 
 ## The dry suitcase
@@ -15,10 +15,10 @@ A rowing boat is found upside down on a mountain lake. The young woman who sat i
 His collars are dry. His white socks are dry. His camera is dry. And there is one thing more that he took into that boat, strapped to the outside of the case. A tennis racket. He was only going rowing.
 
 **03** [ON SCREEN: grace; her hat]
-Her name was Grace Brown. She was twenty years old, and she was expecting his child. She had left her own hat hanging in the hotel. She went out on the water with almost nothing. He took everything he had brought. So why was she the only one who thought that they were coming back?
+Her name was Grace Brown. She was twenty years old, and she was expecting his child. She had left her hat hanging in the hotel, because she thought that they were coming back. He had left nothing. So if the boat went over by accident, why was his suitcase dry?
 
 **04** [ON SCREEN: chester; cta]
-Stay to the end, because one man on that lake was watching the clock, and what he saw answers it. If you want a new true case every day, like this video and subscribe. This is Precinct Archive.
+Stay to the end, because one man on that lake was watching the clock, and he saw where that suitcase was. If you want a new true case every day, like this video and subscribe. This is Precinct Archive.
 
 
 ## The girl they called Billy
@@ -54,16 +54,16 @@ A few nights later, her little sister came in with her hands full of daisies, an
 He did answer. She called one of his letters businesslike. She told him that on the Fourth of July she would be all alone, all day. On the Fourth of July he was at a lake near Cortland, with another young woman. It was one outing, that young woman told the court, and no more than that. She knew nothing about Grace.
 
 **14** [ON SCREEN: last letter; farewell]
-Grace Brown's last letter is dated the fifth of July. She had been walking round the farm, saying goodbye to places. The spring house, with its great masses of green moss. The apple tree, where they had their playhouse. The neighbours, who had mended her dresses when she was small, to save her a thrashing.
+Grace Brown's last letter is dated the fifth of July. She had been walking round the farm, saying goodbye to places. The spring house. The apple tree, where they had their playhouse. And her mother. Sometimes I think, she wrote, if I could tell mamma. But I can't. If I come back dead, perhaps, if she doesn't know, she won't be angry with me.
 
 **15** [ON SCREEN: last letter; mamma]
-And her mother. I don't know what I will do without her, she wrote. Sometimes I think, if I could tell mamma. But I can't. If I come back dead, perhaps, if she doesn't know, she won't be angry with me. She believed, the prosecutor said, that she was leaving to be married. She had six days to live.
+She believed, the prosecutor said, that she was leaving to be married. She packed her clothes for it, in a small iron trunk. She had six days to live.
 
 
 ## Two trains, three names
 
 **16** [ON SCREEN: train; departure]
-Her father drove her into town, with a small iron trunk. She caught the train on Monday, the ninth of July. Gillette was waiting further down the line. He had spent the night there, in a hotel, under a false name. When she came through, he jumped on the train as it was already moving. But he did not sit with her.
+Her father drove her into town, with the trunk. She caught the train on Monday, the ninth of July. Gillette was waiting further down the line. He had spent the night there, in a hotel, under a false name. When she came through, he jumped on the train as it was already moving. But he did not sit with her.
 
 **17** [ON SCREEN: train; two girls]
 In the carriage he had met two young women he knew. They were on their way to the same mountains, for a holiday. He sat with them. He agreed to come and see them at their lake, at the end of the week. All that time Grace Brown was in the same train, on her own.
@@ -129,146 +129,143 @@ The next morning, the hotel sent out a search. They found the boat, bottom up, n
 At first everybody thought that two people had drowned. They dragged the lake for Carl Graham of Albany. But the coroner saw the marks on her face, and he did not believe in an accident. And from Cortland came a name. There was a young man at the factory, away on holiday, whose initials were also C and G.
 
 **35** [ON SCREEN: bear mountain]
-And where was he? He was on holiday. On Thursday he climbed a mountain. On Friday he climbed it again, with a party from the inn, and showed them the way. They carved their initials in the rock at the top. In the evening there was singing on the porch. He said that he could not sing.
+And where was he? He was on holiday. On Thursday he climbed a mountain. On Friday he climbed it again, with a party from the inn, and they carved their initials in the rock. That same day he met the two young women from the train, as he had promised. In the evening there was singing on the porch. He said that he could not sing.
 
-**36** [ON SCREEN: post office girls]
-He met the two young women from the train again, that Friday, as he had promised. They asked him why he had not come sooner. He said he had forgotten the name of their camp. Later, in court, he was asked whether he had not been thinking, that Friday, of the girl he said he loved. I don't know, he answered.
-
-**37** [ON SCREEN: laundry]
+**36** [ON SCREEN: laundry]
 It was the washing that found him. The district attorney's men had a name from Cortland, and a rumour of a parcel. A deputy traced that parcel of laundry up the lakes, from one landing to the next. It led to the Arrowhead Inn. And there, on the veranda, sat Chester Gillette.
 
-**38** [ON SCREEN: three answers]
+**37** [ON SCREEN: three answers]
 The under sheriff was called Klock. He asked how the boat had turned over. I got up to fix my hat, said Gillette. He asked again. I was reaching for a pond lily. He asked a third time. I was going to the back of the boat, to talk to her. Three questions, and three different answers.
 
-**39** [ON SCREEN: klock; why not save]
+**38** [ON SCREEN: klock; why not save]
 Why did you not save her, asked the under sheriff. I was afraid, said Gillette, that if I tried, we would both be drowned. Then Klock looked at the suitcase. He looked at the collars, and the socks. And he asked the question that this whole case turns on. If the boat went over, why is this dry?
 
-**40** [ON SCREEN: lunch answer]
+**39** [ON SCREEN: lunch answer]
 Gillette had an answer. We went ashore to eat our lunch, he said, at about three o'clock. I left it there, on the bank. Later I went back for it. It was simple. It was even possible. If it was true, then the dry suitcase meant nothing at all. Was it true?
 
 
 ## Where is the racket?
 
-**41** [ON SCREEN: racket question]
-There was one thing missing. The hotel had seen a tennis racket. Klock asked where it was. Gillette said that he supposed it was floating in the lake. So men went out and looked for it on the water. It was not on the water.
+**40** [ON SCREEN: racket question]
+There was one thing missing. The hotel had seen a tennis racket. Klock asked where it was. Gillette said that he supposed it was floating in the lake. That was not true. And he had to know that it was not true, because he was the only person alive who knew where to look.
 
-**42** [ON SCREEN: sheriff bargain]
-In the end the sheriff went to the cell. There was a reward for the racket, of fifteen dollars. He told Gillette that he could have the money himself, if he would say where it was. And Gillette told him. The sheriff went back to the road, and this time he found it.
+**41** [ON SCREEN: sheriff bargain]
+Later he told the sheriff where it really was. The sheriff went to look, and found nothing. So he went back to the cell. There was a reward for the racket, of fifteen dollars. Gillette could have the money himself, he said, if he would tell him properly this time. And Gillette told him.
 
-**43** [ON SCREEN: found under log]
-It was about seventy-five feet from the road. It was under a log, and it had been covered over with moss and earth. It was still in its brown canvas case. The strings were broken. The frame was cracked, near the throat, but so finely that you could not see it from across the room.
+**42** [ON SCREEN: found under log]
+It was about seventy-five feet from the road. It was under a log, and it had been covered over with moss and earth. It was still in its brown canvas case. The strings were broken. The frame was cracked, near the throat, but so finely that you could not see it from across the room. Gillette swore that the strings had been whole when he last saw it.
 
-**44** [ON SCREEN: ANALYSIS: what it proves]
+**43** [ON SCREEN: ANALYSIS: what it proves]
 Let us be careful with this, because the newspapers were not. The racket had been outdoors for three weeks. The weather alone could have snapped those strings. A cracked frame is not a confession. What matters is that it was hidden at all. He carried it into the woods in the dark, he covered it up, and then he said that it was in the lake. Why lie about a tennis racket?
 
 
 ## The boat in the courtroom
 
-**45** [ON SCREEN: court sketch]
+**44** [ON SCREEN: court sketch]
 The trial opened in November, in the town of Herkimer. The crowds were so large that the doors had to be locked. People brought lunch in baskets, and lanterns for the evening. The jurors were mostly farmers. And on the floor in front of them stood the rowing boat itself.
 
-**46** [ON SCREEN: ward reads letters]
+**45** [ON SCREEN: ward reads letters]
 The prosecutor was George Ward. On the second day he stood up with a bundle of paper, and began to read. He read Grace Brown's letters, one after another. When he stopped, some people were crying. Most of them just stared at the place where he had been standing.
 
-**47** [ON SCREEN: doctors]
+**46** [ON SCREEN: doctors]
 Then came the medicine. Five doctors had examined her. They swore that she had been struck before she went into the water, hard enough to make her senseless. One of them swung the racket through the air, to show how it could be done. The whole court stood up to look.
 
-**48** [ON SCREEN: defence doctors]
+**47** [ON SCREEN: defence doctors]
 The defence did not let that pass. One of those doctors had to agree that many of the signs of drowning were there too. Her head could have struck the side of the boat. One of the defence lawyers went further. He told the jury that the medical record had been distorted. That was his charge. Nobody proved it.
 
-**49** [ON SCREEN: half of the case]
-So here is where the case stood, halfway through. There was one body, and one boat, and nobody who had seen it. The doctors could be doubted. The racket could be doubted. But that dry suitcase was still on the table. And there was a man in the room who knew what time it was.
+**48** [ON SCREEN: half of the case]
+So here is where the case stood, halfway through. There was one body, and one boat, and nobody who had seen it. The doctors could be doubted. The racket could be doubted. But that dry suitcase was still on the table. And one witness had been looking at his watch.
 
 
 ## The only witness
 
-**50** [ON SCREEN: takes stand]
+**49** [ON SCREEN: takes stand]
 On the twenty-eighth of November, Chester Gillette took the stand. The court was so quiet that one reporter called the silence oppressive. He sat low in the chair, with his chin in his hand. And now there was a fourth story.
 
-**51** [ON SCREEN: his account]
+**50** [ON SCREEN: his account]
 They had talked about what to do, he said. He told her that they should go to her parents, and tell them everything. She began to cry. She stood up in the boat. She said, I will end it now. And she jumped. He tried to reach her. The boat went over. He never saw her again.
 
-**52** [ON SCREEN: tone]
+**51** [ON SCREEN: tone]
 He told it in a flat, tired voice. The reporter from the New York Sun wrote that he might have been describing how a child's toy house fell down. A calm voice is not evidence. People break down in different ways. But then the prosecutor stood up, and he had some questions.
 
-**53** [ON SCREEN: cross 1]
+**52** [ON SCREEN: cross 1]
 Did you dive for her? No. Did you try to find out how deep it was? No. You had swum in the ocean, in Hawaii? Yes. And you swam ashore, and left her there? Yes. Ward turned to his assistant. My God, he said, what effrontery.
 
-**54** [ON SCREEN: cross 2 cameras]
+**53** [ON SCREEN: cross 2 cameras]
 Then he asked about the walk through the woods. The suitcase was heavy, wasn't it? Yes. And you were in a hurry? Yes. Did you take your cameras? Yes. Why did you take them? Because, said Gillette, they were expensive. He had grown tired, he explained, of carrying the racket. So he kept the heavy things, and hid the light one.
 
-**55** [ON SCREEN: cross 3 name]
+**54** [ON SCREEN: cross 3 name]
 And why Carl Graham? Why did he write her real name in the book, and a false one for himself? The name had just occurred to him, he said. Did you want Grace Brown of South Otselic, asked Ward, to be drowned in Big Moose Lake, with Carl Graham of Albany? No, he said.
 
-**56** [ON SCREEN: defence fair]
+**55** [ON SCREEN: defence fair]
 The defence called people from the factory. Grace had cried at her work, they said. She had said that she wished she could die. It is there in her letters, too. The jury had to weigh that honestly, and so do we. A frightened girl who wishes to die in June might really have jumped in July.
 
 
 ## Twenty past five
 
-**57** [ON SCREEN: barrett intro]
-So it all came down to lunch. He said the suitcase had been on the bank since lunch. If that was so, then it was dry for an innocent reason. Then the prosecution called its answer. Thomas Barrett was a guide, at one of the camps on the lake.
+**56** [ON SCREEN: barrett intro]
+So it all came down to lunch. In court, he said that the suitcase had been on the bank since the middle of the day. But the jury had already heard from a man who said that this could not be true. Days before Gillette took the stand, the prosecution had called a surprise witness. Thomas Barrett was a guide, at one of the camps on the lake.
 
-**58** [ON SCREEN: barrett watch]
-That afternoon he had two boys in his care. He had taken them to a swimming float, off South Bay. He did not want to let the older one stay in the water for too long. So he was watching the time. And at twenty past five, he saw a rowing boat.
+**57** [ON SCREEN: barrett watch]
+That afternoon he had two boys in his care, at a swimming float off South Bay. He did not want the older one to stay in for too long. So he was watching the time. And at twenty past five, he saw a rowing boat. There was a man in it, and a woman. They were young. And between the two of them was a suitcase.
 
-**59** [ON SCREEN: barrett suitcase]
-There was a man in it, and a woman. They were young. The man was rowing slowly, a stroke now and then, and leaning forward to talk to her. And between the two of them, in the boat, was a suitcase. He had told the sheriff three o'clock. This was more than two hours later. And the suitcase was not on the bank. It was in the boat.
+**58** [ON SCREEN: barrett suitcase]
+Gillette had told the under sheriff three o'clock. At twenty past five it was still in the boat. And Barrett saw them once more. Some minutes after a quarter to six they came out again, heading for the south shore. The man was leaning forward, talking to her, and rowing a stroke at a time. Minutes later, Missus Carey heard the cry.
 
-**60** [ON SCREEN: bog]
-One more man was called. He knew the place where Gillette said they had eaten their picnic, and sat reading for nearly an hour. It was a swamp, he said. And in July it was thick with punkies, the tiny biting flies of the mountains. If he was right, it was no place to sit and read.
+**59** [ON SCREEN: bog]
+Gillette swore that he had not seen Barrett. So the guide was called back. They had met at the Grand Jury, he said. He had asked Gillette, don't you know me? And Gillette, he swore, had said yes. He remembered him as the man with the two boys, at the swimming float. If that was true, then Gillette knew very well that somebody had seen him.
 
-**61** [ON SCREEN: ANALYSIS timeline]
-Put the times next to each other. At twenty past five, the suitcase is in the boat. At about six o'clock, there is a cry. When the boat goes over, the suitcase is not in it, because it never gets wet. So in those last forty minutes, somebody put the luggage on dry land. That is an inference. But it is hard to find another.
+**60** [ON SCREEN: ANALYSIS timeline]
+Put the times next to each other. At twenty past five, the suitcase is in the boat. At about six o'clock, there is a cry. When the boat goes over, the suitcase is not in it, because it never gets wet. So some time in those last forty minutes, the luggage went on to dry land. He never explained that. His own story put it there hours before.
 
-**62** [ON SCREEN: ANALYSIS answer dry]
-And that is why the suitcase was dry. It was dry because, before anything went wrong, he had already made it safe. An accident does not wait for you to unload the boat. Nor does a girl who jumps, because she cannot bear any more.
+**61** [ON SCREEN: ANALYSIS answer dry]
+So why was the suitcase dry? The likeliest answer is the simplest. Before anything went wrong, he had already put it somewhere safe. That does not tell us what happened in the boat. But if Barrett was right, then Gillette lied about the one thing that mattered. And an innocent man had no reason to lie about where he left his luggage.
 
 
 ## Not about tennis
 
-**63** [ON SCREEN: racket why]
+**62** [ON SCREEN: racket why]
 So then, why take a tennis racket in a rowing boat? People have often told this story as if he chose it as a weapon. One newspaper doubted that at the time. No premeditated murder, it said, was ever committed with a tennis racquet. And it may well have been right.
 
-**64** [ON SCREEN: prosecutor theory]
+**63** [ON SCREEN: prosecutor theory]
 Even the prosecutor did not quite claim it. He told the jury that Gillette had only meant to throw her over the side. But she understood, and she fought for her life. And then he used what was in reach. Whether that is just how it happened, nobody living can say.
 
-**65** [ON SCREEN: answer: strapped]
-But there is an answer, and it is not about tennis. The racket was in the boat because it was strapped to the suitcase. The suitcase was in the boat because everything he owned was in the boat. And everything he owned was in the boat because he was not going back to that hotel.
+**64** [ON SCREEN: answer: strapped]
+But there is an answer, and it is not about tennis. The racket was in the boat because it was strapped to the suitcase. And the suitcase was in the boat because everything he had brought to that hotel was in the boat. The prosecution said that he was never going back.
 
-**66** [ON SCREEN: two people two plans]
+**65** [ON SCREEN: two people two plans]
 She hung up her hat. She asked the driver to come for us tonight. He took his coat, his camera, and his umbrella. His money was coming on Friday, to another lake. She had packed for a day on the water. He had packed for the day after.
 
 
 ## Six ballots
 
-**67** [ON SCREEN: jury]
+**66** [ON SCREEN: jury]
 The jury went out on the fourth of December. They voted, and one man would not say guilty. They voted again. For five ballots he held out alone. On the sixth, there were twelve. It had taken them four hours and fifty-five minutes. Gillette had spent the time playing cards by himself, in his cell.
 
-**68** [ON SCREEN: mother]
+**67** [ON SCREEN: mother]
 His mother came from Denver to hear him sentenced. She had no money for the train. So she wrote for two newspapers, to pay her fare. She had to file a report on the day that her own son was condemned to death.
 
-**69** [ON SCREEN: appeal]
-In February, nineteen oh eight, the highest court in the state upheld the verdict, and no judge dissented. It agreed with the prosecution. He had taken all of his belongings, because he meant to end that boat ride somewhere else. Then the governor was asked for mercy. He looked at the evidence twice, and refused.
+**68** [ON SCREEN: appeal]
+In February, nineteen oh eight, the highest court in the state upheld the verdict, and it was unanimous. Its reading was close to the prosecution's. He had taken all of his belongings, because he meant to end that boat ride somewhere else. Then the governor was asked for mercy. He looked at the evidence twice, and refused.
 
-**70** [ON SCREEN: execution]
+**69** [ON SCREEN: execution]
 Chester Gillette died in the electric chair at Auburn prison, on the thirtieth of March, nineteen oh eight. In public he had never admitted it. But two ministers had been with him to the end, and they gave out one sentence. No legal mistake, they said, was made in his electrocution.
 
-**71** [ON SCREEN: mother's word]
+**70** [ON SCREEN: mother's word]
 His mother put out a statement as well. She seemed to accept that he was responsible. But she insisted on one thing. He did not strike Grace Brown. A full account, she said, will never be given out. And it never has been.
 
 
 ## What she left
 
-**72** [ON SCREEN: dreiser]
+**71** [ON SCREEN: dreiser]
 In nineteen twenty-five, Theodore Dreiser turned the case into a novel, An American Tragedy. It became a famous film, with Elizabeth Taylor, called A Place in the Sun. In the stories, the young man hesitates in the boat, and what happens is half an accident. The real case had a dry suitcase in it.
 
-**73** [ON SCREEN: grace remembered]
+**72** [ON SCREEN: grace remembered]
 Grace Brown was twenty. Her letters are funny, and proud, and they see her own situation more clearly than anyone around her did. She was buried at home, near the farm, and the spring house, and the apple tree. She never came back for the hat.
 
-**74** [ON SCREEN: question]
+**73** [ON SCREEN: question]
 So here is a question for you. Take away the doctors, and take away the racket. Would one dry suitcase have been enough for you to convict him? Or would you have been the one man who held out for five ballots? Tell us below, and tell us why.
 
-**75** [ON SCREEN: signoff]
+**74** [ON SCREEN: signoff]
 This case file is closed. A new one opens here every day, so subscribe, if you would like to be in the room when it does. And if you want another case where a woman's letters were read out to the jury, it is waiting on your screen now.
 

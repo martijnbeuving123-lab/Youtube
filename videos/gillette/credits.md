@@ -9,6 +9,7 @@
 - **casesman**: [Man in suit carrying equipment cases in stadium] (1909-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication. For more information, see National Photo Company Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/275_npco.html. https://www.loc.gov/item/2016820298/
 - **chateaugay**: Ralph's Hotel, Upper Chateaugay Lake, Adirondack Mountains (1900-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2016803705/
 - **clearwater**: Passenger steamer Clearwater, Fulton Chain Lakes, N.Y. (1913). Library of Congress, Prints & Photographs Division. Rights status not evaluated. For general information see: "Copyright and Other Restrictions..." https://hdl.loc.gov/loc.pnp/res.195.copr. https://www.loc.gov/item/2024691322/
+- **factory2**: Girls winding armatures (1904), film, 58-72 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/96522180/
 - **g2007661119**: The Glennmore, Big Moose, N.Y. (1911-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2007661119/
 - **g2007661121**: Lake View Lodge, Big Moose, N.Y. (1911-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2007661121/
 - **g2007661122**: The Glennmoore, Big Moose, N.Y. (1911-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2007661122/
@@ -28,6 +29,7 @@
 - **jail2**: Herkimer Jail, Herkimer, Herkimer County, NY. Library of Congress, Prints & Photographs Division. No known restrictions on images made by the U.S. Government; images     copied from other sources may be restricted.    https://www.loc.gov/rr/print/res/114_habs.html. https://www.loc.gov/item/ny0235/
 - **landboat**: [Landscape with rowboat] (1900-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2016796857/
 - **lilypond**: A lily pond (1902-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2016802308/
+- **mailtrain**: Train taking up mail bag, U.S.P.O. (1903), film, 44-56 s. Library of Congress. No known restrictions on publication (Library of Congress). https://www.loc.gov/item/00564551/
 - **mirror**: Mirror Lake, Adirondack Mountains (1902). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2016800941/
 - **nehasac**: [Steamer Nehasac, Adirondack Mts., N.Y.] (1900-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2016807635/
 - **oberlin**: Oberlin College view, students & faculty (1906-01-01). Library of Congress, Prints & Photographs Division. No known restrictions on publication.. https://www.loc.gov/item/2007661848/

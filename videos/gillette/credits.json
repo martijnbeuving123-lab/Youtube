@@ -376,5 +376,21 @@
   "license": "No known restrictions on publication.",
   "artist": "",
   "credit": "Library of Congress, Prints & Photographs Division"
+ },
+ "factory2": {
+  "title": "Girls winding armatures (1904), film, 58-72 s",
+  "page": "https://www.loc.gov/item/96522180/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
+ },
+ "mailtrain": {
+  "title": "Train taking up mail bag, U.S.P.O. (1903), film, 44-56 s",
+  "page": "https://www.loc.gov/item/00564551/",
+  "license": "No known restrictions on publication (Library of Congress)",
+  "artist": "",
+  "credit": "Library of Congress",
+  "kind": "footage"
  }
 }
