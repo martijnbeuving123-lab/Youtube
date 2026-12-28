@@ -793,6 +793,11 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P134 (28 Dec): `render.py` runs the Python drawing in 3 threads that wait for each other. `tools/render_cached.py` uses 4 processes and reuses unchanged beats, so the render can start while the Gate B judge is still looking.
 - P135 (28 Dec): text cards were small print at the top of an empty sheet; `tools/anim.py` now grows the type to fill the card.
 - P136 (28 Dec): captions longer than about 1,650 pixels run off the frame without a warning. Measure them in `make_edit.py`.
+- P137 (28 Dec): three YouTube uploads at the same moment gave `rateLimitExceeded` on one Short. vidIQ retried by itself and it was up within 2 minutes; do not publish it a second time. Start the Shorts one after another.
+- P138 (28 Dec): modern case scouting from the cloud: justice.gov returns a bot page and fbi.gov 403, so the pictures of a federal case cannot be checked with curl. The web search does reach the texts.
+- 28 Dec, first look at the new-style Shorts (own mini story, why-question): Parkman 1 had 8 views @1 h and 515 @4.6 h; Parkman 2 had 0 @1.6 h. One case, too early to judge.
+- Time 28 Dec (Amsterdam): 09:50 start; preview ready 11:48; full render 11:59-14:24; long video uploaded and scheduled 14:30; Shorts and Reels scheduled 14:35.
+- vidIQ credits 28 Dec: user_videos 5 + analytics 5 + comments 5 + two read-backs 10 = 25. Balance 1,302 to 1,277. Composio: no cost reported.
 
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
