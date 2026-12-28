@@ -24,14 +24,14 @@ Watch the full case: {L}
 Images: Library of Congress; Wikimedia Commons; The Evening World and The Sun, 1906 (public domain). The suitcase and racket are period photographs, illustrative. Narration is AI-generated.
 #Shorts #TrueCrime #History #AnAmericanTragedy
 
-2. The racket was found under a log three weeks after Grace Brown drowned in Big Moose Lake, New York, in 1906. The prosecutor called it the weapon; the strings proved less than he said. Chester Gillette was convicted of murder and executed in 1908.
+2. The racket was found under a log three weeks after Grace Brown drowned in Big Moose Lake, New York, in 1906. Gillette himself told the sheriff where to look, and said that he kept the cameras because they were expensive. The prosecutor called the racket the weapon; three weeks outdoors can also break strings. Chester Gillette was convicted of murder and executed in 1908.
 
 Watch the full case: {L}
 
 Images: Library of Congress; Wikimedia Commons; The Evening World and The Sun, 1906 (public domain). The suitcase and racket are period photographs, illustrative. Narration is AI-generated.
 #Shorts #TrueCrime #History #AnAmericanTragedy
 
-3. Grace Brown left her hat on a hotel hook in July 1906 and told the driver to come for them that night. Chester Gillette took his coat, his camera and his suitcase. He was convicted of her murder and executed in 1908.
+3. Grace Brown left her hat on the hotel rack in July 1906 and told the driver to come for them that night. Chester Gillette took his coat, his camera and his suitcase. He was convicted of her murder and executed in 1908.
 
 Watch the full case: {L}
 

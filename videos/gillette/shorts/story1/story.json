@@ -17,7 +17,7 @@
   },
   {
    "line": "7",
-   "text": "WHO MOVED IT?"
+   "text": "THEN, A *CRY*"
   },
   {
    "line": "8",
@@ -40,15 +40,16 @@
     "w": 1.3
    },
    {
-    "src": "videos/gillette/assets/img/boat_up.jpg",
+    "src": "videos/gillette/assets/img/boat_ink.jpg",
     "c": [
-     0.42,
+     0.47,
      0.5
     ],
     "z": [
-     1.05,
-     1.35
+     1.0,
+     1.06
     ],
+    "tag": "drawn in the newspaper, 1906",
     "w": 1
    }
   ],
@@ -140,15 +141,16 @@
     "tag": "illustrative"
    },
    {
-    "src": "videos/gillette/assets/img/chester_eyes.jpg",
+    "src": "videos/gillette/assets/img/casesman.jpg",
     "c": [
-     0.35,
+     0.45,
      0.5
     ],
     "z": [
-     1.0,
+     1.05,
      1.3
-    ]
+    ],
+    "tag": "illustrative"
    },
    {
     "src": "videos/gillette/assets/img/case_near.jpg",
@@ -232,7 +234,7 @@
     ],
     "z": [
      1.15,
-     1.9
+     1.45
     ]
    },
    {
@@ -257,7 +259,7 @@
     ],
     "z": [
      1.2,
-     1.9
+     1.45
     ]
    },
    {
@@ -293,7 +295,7 @@
     ],
     "z": [
      1.2,
-     1.8
+     1.45
     ]
    },
    {

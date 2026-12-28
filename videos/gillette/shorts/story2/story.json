@@ -13,7 +13,7 @@
   },
   {
    "line": "6",
-   "text": "\"HE *BEAT* HER\""
+   "text": "\"...*BEAT* HER\""
   },
   {
    "line": "7",
@@ -27,14 +27,14 @@
  "shots": {
   "1": [
    {
-    "src": "videos/gillette/assets/img/racket_paper.jpg",
+    "src": "videos/gillette/assets/img/racket_ink.jpg",
     "c": [
-     0.42,
-     0.5
+     0.5,
+     0.45
     ],
     "z": [
-     1.0,
-     1.15
+     1.25,
+     1.35
     ],
     "tag": "drawn in the newspaper, 1906",
     "w": 1.2
@@ -42,12 +42,12 @@
    {
     "src": "videos/gillette/assets/img/lodge_woods.jpg",
     "c": [
-     0.35,
+     0.85,
      0.5
     ],
     "z": [
-     1.05,
-     1.35
+     1.0,
+     1.15
     ],
     "tag": "Big Moose Lake, 1911"
    }
@@ -114,30 +114,18 @@
     "tag": "advertising print, 1887"
    },
    {
-    "src": "videos/gillette/assets/img/gill_three.jpg",
+    "src": "videos/gillette/assets/img/court_gill.jpg",
     "c": [
-     0.5,
-     0.45
+     0.35,
+     0.4
     ],
     "z": [
-     1.0,
-     1.2
+     1.1,
+     1.25
     ]
    }
   ],
   "4": [
-   {
-    "src": "videos/gillette/assets/img/lake_trees.jpg",
-    "c": [
-     0.5,
-     0.5
-    ],
-    "z": [
-     1.0,
-     1.25
-    ],
-    "tag": "Big Moose Lake, 1911"
-   },
    {
     "src": "videos/gillette/assets/img/jail_door.jpg",
     "c": [
@@ -149,20 +137,32 @@
      1.2
     ],
     "tag": "Herkimer jail"
+   },
+   {
+    "src": "videos/gillette/assets/img/lake_trees.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.0,
+     1.25
+    ],
+    "tag": "Big Moose Lake, 1911"
    }
   ],
   "5": [
    {
-    "src": "videos/gillette/assets/img/path_w.jpg",
+    "src": "videos/gillette/assets/img/lodge_woods.jpg",
     "c": [
-     0.45,
+     0.85,
      0.5
     ],
     "z": [
-     1.05,
-     1.4
+     1.3,
+     1.5
     ],
-    "tag": "illustrative"
+    "tag": "Big Moose Lake, 1911"
    },
    {
     "src": "videos/gillette/assets/img/t_log.jpg",
@@ -172,18 +172,18 @@
     ],
     "z": [
      1.2,
-     1.9
+     1.5
     ]
    },
    {
-    "src": "videos/gillette/assets/img/racket_paper.jpg",
+    "src": "videos/gillette/assets/img/t_log.jpg",
     "c": [
-     0.42,
-     0.5
+     0.5,
+     0.77
     ],
     "z": [
-     1.3,
-     1.8
+     1.2,
+     1.5
     ]
    }
   ],
@@ -207,7 +207,7 @@
     ],
     "z": [
      1.2,
-     1.9
+     1.5
     ]
    },
    {
@@ -268,7 +268,7 @@
     ],
     "z": [
      1.2,
-     1.8
+     1.5
     ]
    },
    {

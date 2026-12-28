@@ -38,14 +38,14 @@
    {
     "src": "videos/gillette/assets/img/t_hatrack.jpg",
     "c": [
-     0.5,
+     0.33,
      0.5
     ],
     "z": [
-     1.3,
-     1.9
+     1.1,
+     1.3
     ],
-    "w": 1
+    "w": 0.8
    },
    {
     "src": "videos/gillette/assets/img/s_object.jpg",
@@ -75,25 +75,26 @@
     "tag": "illustrative"
    },
    {
-    "src": "videos/gillette/assets/img/grace_f.jpg",
+    "src": "videos/gillette/assets/img/grace_ew.jpg",
     "c": [
      0.5,
-     0.45
+     0.35
     ],
     "z": [
      1.0,
-     1.2
-    ]
+     1.15
+    ],
+    "tag": "The Evening World, 1906"
    },
    {
-    "src": "videos/gillette/assets/img/grace_eyes.jpg",
+    "src": "videos/gillette/assets/img/grace_full.jpg",
     "c": [
-     0.45,
-     0.5
+     0.5,
+     0.4
     ],
     "z": [
      1.0,
-     1.2
+     1.12
     ]
    }
   ],
@@ -132,7 +133,7 @@
     ],
     "z": [
      1.2,
-     1.9
+     1.45
     ]
    },
    {
@@ -199,15 +200,16 @@
     "tag": "Big Moose Lake, 1911"
    },
    {
-    "src": "videos/gillette/assets/img/chester_eyes.jpg",
+    "src": "videos/gillette/assets/img/casesman.jpg",
     "c": [
-     0.35,
+     0.45,
      0.5
     ],
     "z": [
      1.0,
-     1.3
-    ]
+     1.25
+    ],
+    "tag": "illustrative"
    },
    {
     "src": "videos/gillette/assets/img/case_near.jpg",
@@ -243,7 +245,7 @@
     ],
     "z": [
      1.2,
-     2.0
+     1.45
     ]
    },
    {
@@ -279,7 +281,7 @@
     ],
     "z": [
      1.2,
-     1.8
+     1.45
     ]
    },
    {
