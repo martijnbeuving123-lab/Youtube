@@ -6,7 +6,7 @@
 edit.json: {"beats": [{"id": "01", "visual": "assets/img/x.jpg" | "assets/cards/x.png",
              "motion": "in|out|left|right|still", "caption": "optional text",
              "pause_before": 1.8, "grade": true}], "music_db": -24,
-             "cta": [{"beat": "04", "at": 3.0}]}   # animated LIKE + SUBSCRIBE button, `at` seconds into that beat (tools/cta.py)
+             "cta": [{"beat": "04"}]}   # LIKE + SUBSCRIBE bar; it finds the words "like" and "subscribe" in that beat itself (tools/cta.py)
 audio.json: voiceover parts with per-line start times (from vidIQ), plus music.
 Output: <video_dir>/out/<slug>.mp4, narration.wav, timeline.json, captions.srt
 
@@ -334,12 +334,17 @@ def main():
         last = f"x{i}"
     video = f"{work}/video.mp4"
     ctas = [c for c in edit.get("cta", []) if any(tl["id"] == c["beat"] for tl in timeline)]
+    cta_clicks = []
     if fc and ctas:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import cta as CT
-        btn = f"{work}/cta.mov"; CT.mov(btn, W, H, FPS)
-        for k, c in enumerate(ctas):
-            at = next(tl["start"] for tl in timeline if tl["id"] == c["beat"]) + float(c.get("at", 0))
+        import soundfile as sf
+        from short_story import pauses, words_of
+        for k, c in enumerate(ctas):                # the pointer clicks when the narrator says "like" and "subscribe"
+            tl = next(tl for tl in timeline if tl["id"] == c["beat"]); wav, wsr = sf.read(f"{work}/vo_{c['beat']}.wav", dtype="float32")
+            ws = words_of(beats_txt[c["beat"]], 0, tl["speech"], pauses(wav[:int(tl["speech"] * wsr)], wsr))
+            s0, lk, sb = CT.spoken([w for g in ws for w in g], float(c["at"]) if "at" in c else None)
+            at = tl["start"] + s0; btn = f"{work}/cta{k}.mov"; CT.mov(btn, W, H, FPS, like=lk, sub=sb); cta_clicks += [at + lk, at + sb]
             inputs += ["-itsoffset", f"{at:.3f}", "-i", btn]
             fc.append(f"[{last}][{len(clips) + k}:v]overlay=0:0:eof_action=pass[c{k}]")
             last = f"c{k}"
@@ -355,7 +360,7 @@ def main():
     mdb = edit.get("music_db", -24)
     out = f"{vdir}/out/{slug}{'_preview' if preview else ''}.mp4"
     if live:
-        ev, prev_kind = [], None
+        ev, prev_kind = [{"t": x, "kind": "mouse", "gain": 0.7} for x in cta_clicks], None
         for i, (b, tl) in enumerate(zip(beats, timeline)):
             v = b.get("shots", [b["visual"]])[0]
             v = v if isinstance(v, str) else "assets/cards/anim"

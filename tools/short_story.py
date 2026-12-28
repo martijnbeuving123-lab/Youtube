@@ -14,7 +14,7 @@ storyN/story.json:
 
 heads: the question stays on screen from the first frame until the line that answers it; "|" = new line, *word* = yellow.
 shots: per line, shown in order for equal time (optional "w": weight). Aim for a new picture every 1-2 seconds.
-cta: the line where the animated LIKE + SUBSCRIBE button appears for 4 s (the line that promises the ending).
+cta: the line that says "like and subscribe"; the bar's mouse pointer clicks on exactly those words (tools/cta.py).
 c = centre (0-1), z = zoom from/to (1 = whole height or width fills the frame). "src": "hold" is not allowed: no static shots.
 "tag": small honest label for a picture that is not the case itself. Real pictures only, in their own colours.
 Pure pictures plus voice, word-by-word captions, soft music and hits; no end card, so the last line loops into the first.
@@ -120,12 +120,18 @@ def main():
     if longest > 2.6: print("WARNING: a shot is longer than 2.6 s")
     if not 18 <= dur <= 40: print("WARNING: aim for 20-38 s")
 
+    if spec.get("cta"):
+        b = next(b for b in beats if b["id"] == spec["cta"])
+        cta_at, cta_like, cta_sub = cta.spoken([w for g in words_of(b["text"], *line[b["id"]], quiet[b["id"]]) for w in g])
+
     bed = np.zeros(len(vo), "float32")
     def add(y, at, g):
         n0 = max(0, int(at * SR)); y = np.asarray(y, "float32")[:max(0, len(bed) - n0)]; bed[n0:n0 + len(y)] += g * y
     for x, _, s in shots[1:]: add(sfx.whoosh(), x - 0.08, 0.05)
     for i in spec.get("hits", []): add(sfx.hit(), begin[i], 0.30)
     for i in spec.get("hits", [])[1:]: add(sfx.riser(1.6), begin[i] - 1.6, 0.10)
+    if spec.get("cta"):
+        for x in (cta_at + cta_like, cta_at + cta_sub): add(sfx.mouse(), x, 0.35)
     tt = np.arange(len(vo)) / SR                                    # quiet pulse in D minor; same level at both ends, so it loops
     pulse = sum(np.sin(2 * np.pi * f * tt) for f in (73.42, 110.0, 146.83, 174.61)) / 4
     bed += (0.05 * pulse * (0.45 + 0.55 * np.exp(-((tt * 1.6) % 1) * 4))).astype("float32")
@@ -155,8 +161,8 @@ def main():
                 for n, (w, _) in enumerate(g):
                     d.text((x, 1270), w.upper(), font=f, fill=YELLOW if n == now else WHITE, stroke_width=9, stroke_fill=DARK)
                     x += f.getlength(w.upper() + " ")
-        b = cta.button(t - begin[spec["cta"]] - 0.2, 760) if spec.get("cta") else None
-        if b: img.paste(b, ((W - b.width) // 2, 1150 - b.height // 2), b)
+        b = cta.button(t - cta_at, 880, cta_like, cta_sub) if spec.get("cta") else None
+        if b: img.paste(b, (490 - b.width // 2, 1130 - b.height // 2), b)   # left of centre: clear of the app's own buttons
         if s.get("tag"):
             d.rectangle((40, 1440, 64 + ft.getlength(s["tag"]), 1502), fill=DARK); d.text((52, 1444), s["tag"], font=ft, fill=WHITE)
         return img

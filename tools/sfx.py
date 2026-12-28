@@ -34,6 +34,15 @@ def click():
     return (body * 0.6 + thock) * rng.uniform(0.6, 1.0)
 
 
+def mouse():
+    """A soft computer-mouse click: button down, then up."""
+    n = int(0.16 * SR); y = np.zeros(n)
+    for at, g, lo in ((0, 1.0, 1800), (0.085, 0.55, 2600)):
+        m = int(0.03 * SR); k = int(at * SR)
+        y[k:k + m] += g * (bandnoise(m, lo, 7500) * env(m, 0.0004, 0.0035) + 0.35 * np.sin(2 * np.pi * 950 * np.arange(m) / SR) * env(m, 0.0004, 0.005))
+    return y
+
+
 def riser(d):
     n = int(d * SR); t = np.arange(n) / SR
     f = 200 + 1800 * (t / d) ** 2
@@ -73,7 +82,7 @@ def main():
     out = np.zeros(int(a.len * SR) + SR)
     for e in json.load(open(a.events)):
         k = e["kind"]; d = e.get("dur", 2.0)
-        s = {"click": click, "hit": hit, "whoosh": whoosh}.get(k)
+        s = {"click": click, "mouse": mouse, "hit": hit, "whoosh": whoosh}.get(k)
         y = s() if s else {"riser": riser, "rumble": rumble, "hiss": hiss}[k](d)
         i = int(e["t"] * SR); y = y * e.get("gain", 1.0)
         out[i:i + len(y)] += y[:len(out) - i]
