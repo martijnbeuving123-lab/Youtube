@@ -119,5 +119,5 @@ for k, b in enumerate(json.load(open(f"{vdir}/beats.json"))):
     if i in FOG: o["fog"] = .5
     if i in CH and i != "01": o["pause_before"] = 1.4
     beats.append(o)
-json.dump({"music_db": -23, "chapters": CH, "cta": [{"beat": "04", "at": 5.0}], "beats": beats}, open(f"{vdir}/edit.json", "w"), indent=1, ensure_ascii=False)
+json.dump({"music_db": -23, "chapters": CH, "cta": [{"beat": "04", "at": 7.6}], "beats": beats}, open(f"{vdir}/edit.json", "w"), indent=1, ensure_ascii=False)
 print(len(beats), "beats", docs, "docs", len({v for s in S.values() for v in s if isinstance(v, str)}), "different pictures and clips")

@@ -6,9 +6,9 @@ Options, questions: Why Was His Suitcase Dry When She Drowned? / Why Did He Pack
 Options, statements: She Drowned. His Suitcase Was Dry. / He Rented a Boat, and Packed for Friday / She Hung Up Her Hat. He Took His Coat. / He Buried His Tennis Racket and Kept His Camera / His Laundry Told the Police Where He Was / The Lake Was Wet. His Socks Were Dry. / Three Questions, Three Answers, One Dry Suitcase / Any Old Hotel Will Do, If It Has Boats
 
 ## Thumbnail
-b (used): Grace Brown and Chester Gillette, the exhibit racket between them, the real lake behind. Words: ONLY HE PACKED. a: WHY THIS? c: A RACKET?
-Concepts on paper also: suitcase on the water / the upturned boat of the Evening World with the question mark.
-Thumbnail vs previous 7: bright daylight water against seven dark painted scenes; real faces; new words; no red arrow; leans on Beck and Brodie (a face that looks at you).
+a (used): Grace Brown and Chester Gillette (real portraits), a period suitcase with a racket standing in a real rowing boat. Words: FOR A BOAT RIDE? Judge: 7, then 7.5; the last requested fix (case inside the boat, gunwale over it) was made afterwards.
+b: ONLY HE PACKED. c: A RACKET? (thumbs/)
+Thumbnail vs previous 7: bright daylight water against seven dark painted scenes; real faces; new words; no red arrow.
 
 ## Search terms (live YouTube autocomplete, 28 Dec 2026)
 Main: chester gillette and grace brown. Supporting: an american tragedy, big moose lake, historical true crime documentary, true crime documentary, solved murder documentary, a place in the sun.
@@ -18,3 +18,7 @@ chester gillette, grace brown, chester gillette and grace brown, big moose lake,
 
 ## Pinned comment
 Take away the doctors and the racket. Would one dry suitcase have been enough for you, or would you have been the one juror who held out for five ballots?
+
+## Gates
+Originality gate: passed — angle: the case told through luggage (suitcase, hat, laundry, racket) and one witness with a watch, from the daily court reports of 1906.
+Gate A: round 1 facts FAIL (order of the guide's testimony, two sightings merged), fixed; round 2 title 9, opening 9, script 8, case 9, description 8, facts / ethics / originality PASS.
