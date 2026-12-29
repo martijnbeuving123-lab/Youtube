@@ -30,6 +30,7 @@
    "id": "02",
    "visual": "assets/cards/b02.mp4",
    "uses": [
+    "assets/img/page4.jpg",
     "assets/img/pexton.jpg",
     "assets/img/rolex_close.jpg"
    ]
@@ -59,9 +60,7 @@
   {
    "id": "06",
    "visual": "assets/cards/b06.mp4",
-   "uses": [
-    "assets/img/page1.jpg"
-   ]
+   "uses": []
   },
   {
    "id": "07",
@@ -180,23 +179,18 @@
   {
    "id": "23",
    "visual": "assets/cards/b23.mp4",
-   "uses": [
-    "assets/img/station.jpg"
-   ]
+   "uses": []
   },
   {
    "id": "24",
    "visual": "assets/cards/b24.mp4",
-   "uses": [
-    "assets/img/crescent_sign.jpg"
-   ]
+   "uses": []
   },
   {
    "id": "25",
    "visual": "assets/cards/b25.mp4",
    "uses": [
-    "assets/img/page2.jpg",
-    "assets/img/place_street.jpg"
+    "assets/img/page2.jpg"
    ]
   },
   {
@@ -219,8 +213,7 @@
    "uses": [
     "assets/img/page7.jpg",
     "assets/img/page8.jpg",
-    "assets/img/place_street.jpg",
-    "assets/img/rolex_close.jpg"
+    "assets/img/place_tree.jpg"
    ]
   },
   {
@@ -249,7 +242,7 @@
    "id": "32",
    "visual": "assets/cards/b32.mp4",
    "uses": [
-    "assets/img/place_street.jpg"
+    "assets/img/place_row.jpg"
    ]
   },
   {
@@ -273,8 +266,7 @@
    "visual": "assets/cards/b35.mp4",
    "uses": [
     "assets/img/page4.jpg",
-    "assets/img/page8.jpg",
-    "assets/img/rolex_close.jpg"
+    "assets/img/page8.jpg"
    ]
   },
   {
@@ -296,8 +288,7 @@
    "id": "38",
    "visual": "assets/cards/b38.mp4",
    "uses": [
-    "assets/img/page4.jpg",
-    "assets/img/rolex_close.jpg"
+    "assets/img/page4.jpg"
    ]
   },
   {

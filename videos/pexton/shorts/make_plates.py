@@ -11,12 +11,16 @@ def put(cv, im, y, w=1000, border=8):
 o = lambda n: Image.open(D + n + ".jpg").convert("RGB")
 def crop(im, x0, y0, x1, y1): return im.crop((int(x0 * im.width), int(y0 * im.height), int(x1 * im.width), int(y1 * im.height)))
 def save(cv, n): cv.save(D + f"asis_{n}.jpg", quality=94)
-def text(n, t, k="n", sub="", s=300):
+def text(n, t, k="n", sub="", s=250):
+    import re
     cv = bg(k); d = ImageDraw.Draw(cv); ls = t.split("|"); dark = k not in "ly"
-    while max(c.F("a", s).getlength(l.strip("*")) for l in ls) > 960: s -= 6
-    y = 880 - len(ls) * s * .6
-    for l in ls: d.text((540, y - s * .08), l.strip("*"), font=c.F("a", s), fill=((c.YEL if dark else c.RED) if l[0] == "*" else c.WHITE if dark else c.INK), anchor="ma"); y += s * 1.2
-    if sub: d.text((540, y + 20), sub, font=c.F("b", 46), fill=c.GREY if dark else (70, 78, 92), anchor="ma")
+    while max(c.F("a", s).getlength(l.replace("*", "")) for l in ls) > 900: s -= 6
+    y = 800 - len(ls) * s * .6
+    for l in ls:
+        x = 540 - c.F("a", s).getlength(l.replace("*", "")) / 2
+        for q in re.findall(r"\*[^*]+\*|[^*]+", l): d.text((x, y - s * .08), q.strip("*"), font=c.F("a", s), fill=(c.YEL if dark else c.RED) if q[0] == "*" else c.WHITE if dark else c.INK); x += c.F("a", s).getlength(q.strip("*"))
+        y += s * 1.2
+    if sub: d.text((540, y + 24), sub, font=c.F("b", 46), fill=c.GREY if dark else (70, 78, 92), anchor="ma")
     save(cv, n)
 def note(n, t, hi=""):
     cv = bg("l"); d = ImageDraw.Draw(cv); d.rounded_rectangle((60, 520, 1020, 1420), 60, fill="white", outline=(214, 220, 230), width=4); d.text((120, 560), "Reminders", font=c.F("b", 66), fill=c.BLUE); d.text((960, 560), "41", font=c.F("b", 66), fill=c.BLUE, anchor="ra"); d.line((120, 668, 960, 668), fill=(214, 217, 224), width=4)

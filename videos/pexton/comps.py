@@ -17,7 +17,7 @@ def bg(kind="n"):
     a, b = {"n": (NAVY2, NAVY), "l": ((248, 249, 251), (219, 225, 234)), "r": ((120, 26, 30), (40, 8, 14)), "y": ((255, 214, 70), (240, 176, 30)), "g": ((30, 92, 84), (10, 36, 38))}[kind]
     yy, xx = np.mgrid[0:H, 0:W]; t = np.clip(np.hypot(xx - W * .5, yy - H * .3) / (W * .72), 0, 1)[..., None]
     return Image.fromarray((np.array(a) * (1 - t) + np.array(b) * t).astype("uint8"))
-def src(d, t, c=GREY): d.text((70, H - 58), t, font=F("s", 27), fill=c)
+def src(d, t, c=GREY): d.text((70, H - 66), t, font=F("s", 34), fill=c)
 def wrap(t, f, w):
     out, l = [], ""
     for x in t.split():
@@ -48,7 +48,7 @@ def pol(n, z0=1.0, z1=1.12, c=(.5, .5), cap="", back="l", side=None):
                     f = F("a" if l[0] == "*" else "b", 118 if l[0] == "*" else 60)
                     for q in wrap(l.strip("*"), f, W - (150 + w // S + 110) - 70): dr.text((150 + w // S + 90 + 40 * (1 - e), yy), q, font=f, fill=(RED if l[0] == "*" else INK) if not dark else (YEL if l[0] == "*" else WHITE)); yy += int(f.size * 1.25)
                     yy += 26
-        t_ = "Metropolitan Police" + (" · " + cap if cap else ""); L = F("s", 27).getlength(t_); dr.rounded_rectangle((52, H - 74, 88 + L, H - 22), 10, fill=(12, 16, 24)); src(dr, t_, WHITE); return np.asarray(o)
+        t_ = "Metropolitan Police" + (" · " + cap if cap else ""); L = F("s", 34).getlength(t_); dr.rounded_rectangle((52, H - 80, 88 + L, H - 18), 10, fill=(12, 16, 24)); src(dr, t_, WHITE); return np.asarray(o)
     return fr
 def place(n, cap, move="in", c=(.5, .5)):
     im = Image.open(I + n + ".jpg").convert("RGB"); s = max(W / im.width, H / im.height); k = max(1.0, min(1.5, 1 / s)); im = im.resize((int(im.width * s * k) + 1, int(im.height * s * k) + 1), Image.LANCZOS)
@@ -65,6 +65,7 @@ nrm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 # injuries and the state of the body stay unreadable on screen (said so in the caption)
 HIDE = {2: ["One was a deep slit to your sister's throat causing severe internal damage The other was a deep stab wound to her neck"],
         4: ["You positioned your sisters almost naked body on the sofa and covered it with a blanket"],
+        8: ["during which time it had begun to decompose"],
         7: ["You did not just stab her once You subjected your sister to repeated stabbing and slashing with a focus upon her neck both back and front",
             "You slit her throat dividing her larynx between the hyoid bone and the thyroid cartilages", "You stabbed deeply into her lower left side of her neck puncturing her lung"]}
 def find(p, phrase):
@@ -92,7 +93,7 @@ def page(p, phrase, width=1.9, col=YEL, wide=1.0):
             for l in L:
                 if left <= 0: break
                 x1 = l[0] + min(left, l[2] - l[0]); left -= l[2] - l[0]; b = (slice(int((l[1] - 2) * s), int((l[3] + 2) * s)), slice(int((l[0] - 3) * s), int((x1 + 3) * s))); a[b] *= np.array(col, "float32") / 255
-        o = Image.fromarray(view(sm(t / (1.4 * sp)) + .0, a)); dr = ImageDraw.Draw(o); t_ = f"Rex v Nancy Pexton · sentencing remarks, page {p} · Judiciary, OGL v3.0" + (" · injury details blurred by us" if p in HIDE else ""); L_ = F("s", 27).getlength(t_); dr.rounded_rectangle((52, H - 74, 88 + L_, H - 22), 10, fill=(12, 16, 24)); src(dr, t_, WHITE); return np.asarray(o)
+        o = Image.fromarray(view(sm(t / (1.4 * sp)) + .0, a)); dr = ImageDraw.Draw(o); t_ = f"Rex v Nancy Pexton · sentencing remarks, page {p} · Judiciary, OGL v3.0" + (" · injury details blurred by us" if p in HIDE else ""); L_ = F("s", 34).getlength(t_); dr.rounded_rectangle((52, H - 80, 88 + L_, H - 18), 10, fill=(12, 16, 24)); src(dr, t_, WHITE); return np.asarray(o)
     return fr
 def note(text, foot="our typography · words from the note read by the judge", hi="", n="41"):
     base = bg("l").copy(); d0 = ImageDraw.Draw(base); x, y, w, h = 250, 90, 1420, 850; m = Image.new("L", (W, H), 0); ImageDraw.Draw(m).rounded_rectangle((x + 6, y + 18, x + w + 6, y + h + 18), 54, fill=110); base.paste((40, 50, 70), (0, 0), m.filter(ImageFilter.GaussianBlur(26)))
@@ -148,18 +149,36 @@ def clock(time, what, marks=("7.36", "11.36", "12.45", "about 13.45")):
         if e > 0: dr.text((W / 2, 610 + 30 * (1 - e)), what, font=F("b", 66), fill=YEL, anchor="ma")
         return np.asarray(o)
     return fr
-def rows(head, items, back="l", foot="", at=None):
+def rows(head, items, back="l", foot="", at=None, say=None, at_s=None):
     """items: (left text, right text, colour key)"""
     B = bg(back).copy(); d0 = ImageDraw.Draw(B); dark = back != "l"; d0.text((130, 86), head, font=F("a", 92), fill=WHITE if dark else INK); src(d0, foot, GREY if dark else (92, 102, 120)); n = len(items); st = min(230, 700 // n); fs = min(96, int(st * .46))
     while any(F("b", fs).getlength(i[0]) + F("b", fs).getlength(i[1]) > W - 400 for i in items): fs -= 2
-    C = {"r": RED, "g": (22, 130, 84), "b": BLUE, "y": YEL, "n": WHITE if dark else INK, "": (92, 102, 120) if not dark else GREY}
+    C = {"r": (255, 96, 88) if dark else RED, "g": (96, 214, 150) if dark else (22, 130, 84), "b": BLUE, "y": YEL, "n": WHITE if dark else INK, "": (92, 102, 120) if not dark else GREY}
     def fr(t, d):
         o = B.copy(); dr = ImageDraw.Draw(o); g = min(1.5, d * .72 / n)
         for k, (a, b, c) in enumerate(items):
-            e = ease((t - .25 - (at[k] * d if at else k * g)) / .4)
+            e = ease((t - .25 - (at_s[k] - .3 if at_s else at[k] * d if at else k * g)) / .4)
             if e <= 0: continue
             y = 256 + k * st; dr.line((130, y + st - 14, 130 + (W - 260) * e, y + st - 14), fill=(200, 207, 218) if not dark else (60, 78, 108), width=3); dr.text((130 + 40 * (1 - e), y + st / 2 - 12), a, font=F("b", fs), fill=WHITE if dark else INK, anchor="lm")
             if e > .6: dr.text((W - 130, y + st / 2 - 12), b, font=F("b", fs), fill=C[c], anchor="rm")
+        return np.asarray(o)
+    return fr
+def scales(items, sure=False, head="", foot="our picture of the weighing · from the sentencing remarks", say=None, at_s=None, done=0):
+    """items: (side 'l'/'r', text). The left pan (a plan) sinks, the right pan (doubt) pulls it back; the SURE line is never reached"""
+    B = bg("n").copy(); d0 = ImageDraw.Draw(B); d0.text((130, 70), head, font=F("a", 92), fill=WHITE); src(d0, foot)
+    d0.polygon([(960, 330), (915, 960), (1005, 960)], fill=(70, 90, 124)); d0.rounded_rectangle((760, 950, 1160, 980), 12, fill=(70, 90, 124))
+    def fr(t, d):
+        o = B.copy(); dr = ImageDraw.Draw(o); n = len(items); T_ = [(-9 if k < done else at_s[k] - .3 if at_s else .3 + k * min(1.6, d * .7 / n)) for k in range(n)]; e = [ease((t - q) / .5) for q in T_]
+        L = sum(e[k] for k in range(n) if items[k][0] == "l"); R_ = sum(e[k] for k in range(n) if items[k][0] == "r"); a = max(-.2, min(.2, .055 * L - .075 * R_)); X = 560
+        for sg, c in ((-1, RED), (1, BLUE)):
+            px, py = 960 + sg * X * math.cos(a), 340 - sg * X * math.sin(a) ; dr.line((960, 340, px, py), fill=(190, 200, 216), width=16); y = py + 330; dr.line((px, py, px - 210, y), fill=(120, 136, 164), width=5); dr.line((px, py, px + 210, y), fill=(120, 136, 164), width=5); dr.rounded_rectangle((px - 260, y, px + 260, y + 26), 13, fill=(190, 200, 216)); yy = y - 74
+            for k, (sd, tx) in enumerate(items):
+                if (sd == "l") == (sg < 0) and e[k] > 0:
+                    f = F("b", 42); w = f.getlength(tx) + 44; h = yy - 260 * (1 - e[k]); dr.rounded_rectangle((px - w / 2, h, px + w / 2, h + 66), 16, fill=c); dr.text((px, h + 32), tx, font=f, fill=WHITE, anchor="mm"); yy -= 74
+        dr.ellipse((936, 316, 984, 364), fill=(190, 200, 216))
+        if sure:
+            q = ease((t - .4) / .6); dr.line((60, 900, 60 + 640 * q, 900), fill=YEL, width=10)
+            if q > .6: dr.text((716, 842), "SURE", font=F("a", 84), fill=YEL)
         return np.asarray(o)
     return fr
 def bars(a=1, b=1, hot=None, head="WHERE THE COUNT STARTS"):
@@ -184,7 +203,7 @@ def days(marks, head="JUNE 2025", foot="our calendar"):
     B = bg("l").copy(); d0 = ImageDraw.Draw(B); d0.text((130, 70), head, font=F("a", 92), fill=INK); src(d0, foot, (92, 102, 120)); X, Y, cw, ch = 130, 285, 236, 172
     for k, n in enumerate("MON TUE WED THU FRI SAT SUN".split()): d0.text((X + k * cw + cw / 2, 225), n, font=F("b", 34), fill=(110, 120, 138), anchor="ma")
     pos = lambda q: (X + ((q + 5) % 7) * cw, Y + ((q + 5) // 7 - 1) * ch)
-    for q in range(9 - 7 + 1, 23): x, y = pos(q); (y >= Y) and (d0.rounded_rectangle((x + 6, y + 6, x + cw - 6, y + ch - 6), 16, fill="white"), d0.text((x + 24, y + 16), str(q), font=F("b", 46), fill=INK))
+    for q in range(2, 23): x, y = pos(q); (y >= Y) and (d0.rounded_rectangle((x + 6, y + 6, x + cw - 6, y + ch - 6), 16, fill="white"), d0.text((x + 24, y + 16), str(q), font=F("b", 46), fill=INK))
     def fr(t, d):
         o = B.copy(); dr = ImageDraw.Draw(o); g = min(1.3, d * .7 / len(marks))
         for k, (q, (l, c)) in enumerate(marks.items()):
@@ -209,14 +228,14 @@ def quote(text, who, back="n", hi=""):
             y += f.size * 1.24
         return np.asarray(o)
     return fr
-def title(sub="Nancy Pexton and Jennifer Abbott · Camden, 2025"):
-    B = bg("n").copy(); lg = Image.open(f"{R}/tools/brand/logo.png").convert("RGBA").resize((230, 230), Image.LANCZOS); B.paste(lg, (W // 2 - 115, 190), lg)
+def title(sub=""):
+    B = bg("n").copy(); lg = Image.open(f"{R}/tools/brand/logo.png").convert("RGBA").resize((230, 230), Image.LANCZOS); B.paste(lg, (W // 2 - 115, 90), lg)
     def fr(t, d):
-        o = B.copy(); dr = ImageDraw.Draw(o); e = ease(t / .6); dr.text((W / 2, 480 + 30 * (1 - e)), "PRECINCT ARCHIVE", font=F("a", 170), fill=WHITE, anchor="ma"); dr.line((W / 2 - 330 * e, 735, W / 2 + 330 * e, 735), fill=RED, width=8)
-        if t > .5: dr.text((W / 2, 770), sub, font=F("s", 48), fill=GREY, anchor="ma")
+        o = B.copy(); dr = ImageDraw.Draw(o); e = ease(t / .6); dr.text((W / 2, 370 + 30 * (1 - e)), "PRECINCT ARCHIVE", font=F("a", 170), fill=WHITE, anchor="ma"); dr.line((W / 2 - 330 * e, 620, W / 2 + 330 * e, 620), fill=RED, width=8)
+        if t > .5: dr.text((W / 2, 655), sub, font=F("s", 48), fill=GREY, anchor="ma")
         return np.asarray(o)
     return fr
-K = dict(pol=pol, place=place, page=page, note=note, msg=msg, big=big, clock=clock, rows=rows, bars=bars, count=count, days=days, quote=quote, title=title)
+K = dict(pol=pol, place=place, page=page, note=note, msg=msg, big=big, clock=clock, rows=rows, bars=bars, count=count, days=days, quote=quote, title=title, scales=scales)
 def cues(text, phrases, speech):
     """start of every shot in seconds: the share of the text before its cue phrase, with pauses at full stops"""
     wt = lambda s: len(s) + 9 * len(re.findall(r"[.?!]", s)) + 4 * s.count(","); T = wt(text); out = []
@@ -230,7 +249,13 @@ def make(a):
     if au and len(au["starts"]) == len(ids): z = (au["starts"] + [au["end"]])[k + 1]; sp = z - au["starts"][k]
     else: sp = len(tx.split()) / 2.95
     lead = 1.0 if k == 0 else 0; dur = lead + sp + (6.0 if k == len(ids) - 1 else 3.4); sh = PLAN[bid]; cs = json.load(open(f"{V}/cues.json"))[bid] if os.path.exists(f"{V}/cues.json") else cues(tx, [s[0] for s in sh], sp); cs = [0 if c == 0 else c + lead - .12 for c in cs] + [dur]
-    fs = [K[s[1]](*[x for x in s[2:] if not isinstance(x, dict) or s[1] == "days"], **({} if s[1] == "days" else {k_: v for x in s[2:] if isinstance(x, dict) for k_, v in x.items()})) for s in sh]
+    CJ = json.load(open(f"{V}/cues.json")) if os.path.exists(f"{V}/cues.json") else {}
+    def build(n_, q):
+        if q[1] == "days": return days(*q[2:])
+        kw = {k_: v for x in q[2:] if isinstance(x, dict) for k_, v in x.items()}
+        if CJ.get(f"{bid}/{n_}"): kw["at_s"] = [z_ - CJ[bid][n_] for z_ in CJ[f"{bid}/{n_}"]]
+        return K[q[1]](*[x for x in q[2:] if not isinstance(x, dict)], **kw)
+    fs = [build(n_, q) for n_, q in enumerate(sh)]
     if still:
         ims = [Image.fromarray(np.asarray(f(max(.05, (cs[i + 1] - cs[i]) * .72 if i + 1 < len(fs) else (sp + lead - cs[i]) * .8), max(1, cs[i + 1] - cs[i])))).resize((480, 270)) for i, f in enumerate(fs)]
         for i, im in enumerate(ims): d = ImageDraw.Draw(im); d.rectangle((0, 0, 110, 24), fill="black"); d.text((4, 3), f"{bid} {cs[i]:.1f}s", font=F("s", 16), fill="white")

@@ -65,15 +65,17 @@
   ],
   "2": [
    {
-    "src": "videos/pexton/assets/img/asis_t_dead.jpg",
+    "src": "videos/pexton/assets/img/place_street.jpg",
     "c": [
-     0.5,
-     0.46
+     0.3,
+     0.5
     ],
     "z": [
      1.0,
-     1.08
-    ]
+     1.15
+    ],
+    "tag": "Mornington Place, Camden",
+    "w": 1
    },
    {
     "src": "videos/pexton/assets/img/asis_t_dead2.jpg",
@@ -149,15 +151,17 @@
   ],
   "4": [
    {
-    "src": "videos/pexton/assets/img/asis_t_rob.jpg",
+    "src": "videos/pexton/assets/img/crescent_sign.jpg",
     "c": [
-     0.5,
-     0.46
+     0.55,
+     0.5
     ],
     "z": [
      1.0,
-     1.08
-    ]
+     1.12
+    ],
+    "tag": "round the corner",
+    "w": 1
    },
    {
     "src": "videos/pexton/assets/img/asis_p_rob.jpg",
@@ -321,16 +325,17 @@
   ],
   "8": [
    {
-    "src": "videos/pexton/assets/img/asis_p_life.jpg",
+    "src": "videos/pexton/assets/img/bailey_roof.jpg",
     "c": [
-     0.5,
-     0.46
+     0.6,
+     0.45
     ],
     "z": [
      1.0,
-     1.08
+     1.15
     ],
-    "tag": "the judge's sentencing remarks"
+    "tag": "the Old Bailey",
+    "w": 1
    },
    {
     "src": "videos/pexton/assets/img/asis_t_22.jpg",
