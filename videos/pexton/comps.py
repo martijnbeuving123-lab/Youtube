@@ -123,12 +123,12 @@ def msg(items, head="", foot="our typography · words as reported from the trial
             for q, l in enumerate(ls): dr.text((x + 44, Y + 26 + q * f.size * 1.25), l, font=f, fill=WHITE)
         return np.asarray(o)
     return fr
-def big(text, sub="", back="n", size=0):
+def big(text, sub="", back="n", size=0, up=0):
     ls = text.split("|"); fs = size or 300
     while max(F("a", fs).getlength(l.replace("*", "")) for l in ls) > W - 260 or fs * 1.2 * len(ls) > 760: fs -= 6
     B = bg(back); dark = back not in "ly"
     def fr(t, d):
-        o = B.copy(); dr = ImageDraw.Draw(o); y = H / 2 - len(ls) * fs * .6 - (50 if sub else 0)
+        o = B.copy(); dr = ImageDraw.Draw(o); y = H / 2 - len(ls) * fs * .6 - (50 if sub else 0) - up
         for k, l in enumerate(ls):
             e = ease((t - .05 - k * .28) / .35)
             if e > 0:
