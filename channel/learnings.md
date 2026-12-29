@@ -805,6 +805,16 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Time 28 Dec (Amsterdam): 09:50 start; preview ready 11:48; full render 11:59-14:24; long video uploaded and scheduled 14:30; Shorts and Reels scheduled 14:35.
 - vidIQ credits 28 Dec: user_videos 5 + analytics 5 + comments 5 + two read-backs 10 = 25. Balance 1,302 to 1,277. Composio: no cost reported.
 
+- P139 (29 Dec): modern case scouting that works from the cloud: the Met newsroom keeps about 18 months. The pictures are in `news.met.police.uk/search?q=<name>&global_search_tab=medias` (`case_media.py --search-police` reads the stories tab only), licence "Media Use" on every image page. Older pages are gone (Koppel 404). Met videos stay behind the bot check: not worked around. The judge's PDF on judiciary.uk and the releases on cps.gov.uk open with curl and are OGL.
+- P140 (29 Dec): news sites (ITV, LBC, PA titles) are outside the network policy; the search extracts give facts but no full text. Every quote from them is worded "as reported". A lone extract is not a source: the Gate A judge threw out seven such lines.
+- P141 (29 Dec): Commons limits the API and the originals (Retry-After 600), but `upload.wikimedia.org/.../thumb/...` asks for 10 s and gave 13 pictures in 13 minutes. Category pages open normally. Method: `videos/pexton/get_places.py`. That cost an hour of waiting before it was found.
+- P142 (29 Dec): one composed clip per beat (`videos/pexton/comps.py` + `plan.py`), cut on word times from faster-whisper (`word_times.py`), instead of equal shot lengths. Cuts land on the word; list rows can appear as they are spoken (`say`).
+- P143 (29 Dec): **out of memory:** the Qwen voice (6 GB) and the 67-clip join together were killed at 98 %. Never run them at the same time. Cost: 13 minutes.
+- P144 (29 Dec): `render_cached.py` reused old opening clips because its key ignored changed picture files; found on the frame sheet of the finished film. Fixed (file time is in the key now). Look at the first minute of the FINAL file, second by second, every time.
+- P145 (29 Dec): four different police pictures are too few for 17 minutes (Gate B judge: opening 8, pacing 7). Court pages and places passed the 8-picture gate but did not give the film faces and scenes. See the proposal below.
+- P146 (29 Dec): a `pgrep -f` wait loop matched itself again (P105). Write the pattern as `[w]ord_times`.
+- P147 (29 Dec): the spoken text of a Short is checked by its judge AFTER the voice; two lines were wrong ("He knocked", "every day"). Let the judge read the three scripts before the voice.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
@@ -859,6 +869,10 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - (16 Dec) **Shorts card frames:** in step 6b, document/quote cards must use `"mode": "card"` with box ≈ [1,2,86,58]; `clip:` on a text card crops it unreadably in 9:16 (found in QA today, rebuilt).
 - vidIQ credits 17 Dec: L1 user_videos 5 + read-back 5 = 10. Balance 1,603 → 1,593. Composio: no cost reported.
 - vidIQ credits 16 Dec: L1 10 + read-back 5 + atmosphere library 540 (15 × 36) = 555. Balance before: 2,153.
+
+- **29 Dec:** modern cases: count at least 8 DIFFERENT pictures of the case itself (people, evidence, scene, CCTV); court pages and street views come on top and do not count. If that is impossible, allow a 10 to 12 minute film for a modern case.
+- **29 Dec:** `tools/case_media.py --search-police` should also read the `medias` tab.
+- **29 Dec:** gate A should include the three Shorts scripts.
 
 ## Week scores
 | Week | Videos | Median views 7 d | Median CTR | Median % viewed | Subs gained | Best / worst and why |
