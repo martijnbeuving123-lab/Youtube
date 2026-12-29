@@ -20,6 +20,10 @@ import numpy as np, cv2
 HERE = os.path.dirname(os.path.abspath(__file__))
 M = os.path.join(HERE, "models")
 _S = {}
+# One look per film (edit.json "tone"), so films do not all share one sepia. BGR gains, contrast, black lift, grain.
+TONES = {"sepia": ((0.86, 0.95, 1.05), 1.00, 0, 7), "silver": ((1.00, 1.00, 1.00), 1.14, 0, 8), "cold": ((1.10, 1.00, 0.88), 1.10, 0, 6),
+         "ember": ((0.72, 0.90, 1.12), 1.08, 0, 7), "green": ((0.90, 1.03, 0.93), 1.08, 4, 9), "faded": ((0.95, 0.98, 1.02), 0.88, 16, 6)}
+TONE = "sepia"
 
 
 def sess(name):
@@ -114,7 +118,7 @@ class Grade:
         self.grains = []
         for _ in range(8):  # a small pool of grain frames, cycled (much faster than one per frame)
             g = self.rng.standard_normal((H // 2, W // 2)).astype(np.float32)
-            self.grains.append(cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR)[..., None] * 7)
+            self.grains.append(cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR)[..., None] * TONES[TONE][3])
 
     def __call__(self, fr, i):
         f = fr.astype(np.float32)
@@ -138,8 +142,9 @@ def render(src, out, dur=6.0, mode="auto", move="in", focus=(0.5, 0.4), fog=0.0,
     if img is None:
         sys.exit(f"cannot read {src}")
     if sepia:
-        g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).astype(np.float32)
-        img = np.clip(np.stack([g * 0.86, g * 0.95, g * 1.05], -1), 0, 255).astype(np.uint8)  # BGR: warm
+        (cb, cg, cr), con, lift, _ = TONES[TONE]
+        g = (cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).astype(np.float32) - 118) * con + 118 + lift
+        img = np.clip(np.stack([g * cb, g * cg, g * cr], -1), 0, 255).astype(np.uint8)  # BGR: warm
     img = fill_frame(img, W, H, focus, side)
     if max(img.shape[:2]) < 1600:  # upscale small plates before moving them (plain resampling, no AI)
         k = 1600 / max(img.shape[:2])

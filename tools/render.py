@@ -6,7 +6,10 @@
 edit.json: {"beats": [{"id": "01", "visual": "assets/img/x.jpg" | "assets/cards/x.png",
              "motion": "in|out|left|right|still", "caption": "optional text",
              "pause_before": 1.8, "grade": true, "pace": "fast",  # hard cuts, a new picture every ~2.4 s
-             "mood": "tension"}], "music_db": -17,            # moods: see tools/music.py
+             "mood": "tension",
+             "breathe": 2.5,                                  # no narrator for 2.5 s after this beat: picture, place and music
+             "amb": "rain", "fx": [{"at": 1.2, "kind": "door"}], "break": "none",   # tools/sfx.py: place, single sounds, act change
+             }], "tone": "cold", "paper": "printed", "music_db": -17,            # moods: see tools/music.py
              "cta": [{"beat": "04"}]}   # LIKE + SUBSCRIBE bar; it finds the words "like" and "subscribe" in that beat itself (tools/cta.py)
 audio.json: voiceover parts with per-line start times (from vidIQ), plus music.
 Output: <video_dir>/out/<slug>.mp4, narration.wav, timeline.json, captions.srt
@@ -92,6 +95,21 @@ def motion_filter(m, dur):
             f"format=yuv420p")
 
 
+def tone_of(edit, slug):
+    """The look of this film: colour tone of the archive pictures and the face of its documents."""
+    import hashlib
+    h = int(hashlib.sha1(("look" + slug).encode()).hexdigest()[:6], 16)
+    tones, papers = ("sepia", "silver", "cold", "ember", "green", "faded"), ("typed", "printed", "file")
+    return edit.get("tone") or tones[h % 6], edit.get("paper") or papers[h // 6 % 3]
+
+
+def master(mix, out_audio):
+    """-14 LUFS by one fixed gain plus a limiter: one-pass loudnorm pulled the silences up and flattened the film."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", mix, "-af", "loudnorm=I=-14:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
+    gain = -14 - float(json.loads(r[r.rindex("{"):r.rindex("}") + 1])["input_i"])
+    sh(["ffmpeg", "-y", "-i", mix, "-af", f"volume={gain:.2f}dB,alimiter=limit=0.82:attack=4:release=80:level=false", "-ar", str(SR), "-c:a", "pcm_s16le", out_audio])
+
+
 def main():
     vdir = sys.argv[1].rstrip("/")
     slug = os.path.basename(vdir)
@@ -134,7 +152,7 @@ def main():
             sh(["ffmpeg", "-y", "-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", str(pre), p])
             concat.append(p); t += pre
         seg = f"{work}/vo_{b['id']}.wav"
-        gap = GAP if i < len(beats) - 1 else TAIL
+        gap = (GAP if i < len(beats) - 1 else TAIL) + float(b.get("breathe", 0))   # breathe: seconds without the narrator
         sh(["ffmpeg", "-y", "-ss", f"{a:.3f}", "-to", f"{z:.3f}", "-i", src, "-ac", "1", "-ar", str(SR),
             "-af", f"apad=pad_dur={gap}", seg])
         dur = float(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", seg]))
@@ -163,6 +181,15 @@ def main():
     # 2. one clip per beat
     live = edit.get("style", "live") != "classic"
     modern = edit.get("look") == "modern"  # modern cases (owner 2026-12-26): true colours, case material unaltered
+    # one look per film: "tone" and "paper" in edit.json; without them the slug decides (owner, 29 Dec 2026: no template)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import anim as _AN
+    tone, _AN.STYLE = tone_of(edit, slug)
+    if not modern:
+        import motion as _MO
+        _MO.TONE = tone; rb = _MO.TONES[tone]
+    _bgr, _con, _lift = rb[:3] if not modern else ((1, 1, 1), 1, 0)
+    foot_grade = f"format=gray,format=rgb24,colorchannelmixer={_bgr[2] * .92:.2f}:0:0:0:0:{_bgr[1] * .92:.2f}:0:0:0:0:{_bgr[0] * .92:.2f},eq=brightness={0.05 + _lift / 255:.3f}:contrast={1.08 * _con:.2f},noise=alls=12:allf=t,vignette=PI/5,"
 
     def shots_of(b, dur):
         """The visuals of one beat, each with its share of the beat (v2: a new picture every ~4-7 s)."""
@@ -262,7 +289,7 @@ def main():
             foot = "/footage/" in src and not modern
             slow = "setpts=1.25*PTS," if foot else ""
             g = (f"{slow}fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
-                 + ("format=gray,format=rgb24,colorchannelmixer=.95:0:0:0:0:.88:0:0:0:0:.76,eq=brightness=0.05:contrast=1.08,noise=alls=12:allf=t,vignette=PI/5,"
+                 + (foot_grade
                     if foot else "") + "format=yuv420p")
             img = src
             cmd = ["ffmpeg", "-y", "-stream_loop", "-1" if fd - ss < dur else "0", "-ss", f"{ss:.2f}", "-i", src]
@@ -364,18 +391,25 @@ def main():
     mdb = edit.get("music_db", -24)
     out = f"{vdir}/out/{slug}{'_preview' if preview else ''}.mp4"
     if live:
-        ev, prev_kind = [{"t": x, "kind": "mouse", "gain": 0.7} for x in cta_clicks], None
+        ev, prev_kind = [{"t": x, "kind": "mouse", "gain": 0.7} for x in cta_clicks], None; acts = 0; amb = None
         for i, (b, tl) in enumerate(zip(beats, timeline)):
             v = b.get("shots", [b["visual"]])[0]
             v = v if isinstance(v, str) else "assets/cards/anim"
             kind = "foot" if v.endswith(".mp4") else "card" if v.startswith("assets/cards") else "img"
             st = tl.get("vstart", tl["start"]) if i == 0 else tl["start"] - float(b.get("pause_before", 0))
             if float(b.get("pause_before", 0)) >= 1.0 and i > 0:
-                ev += [{"t": max(0, st - 1.8), "kind": "riser", "dur": 1.8, "gain": 0.55}, {"t": st, "kind": "hit", "gain": 0.8}]
+                br = b.get("break") or ("hit", "none", "low", "none", "riser")[acts % 5]; acts += 1   # never the same act change twice in a row
+                if br in ("hit", "riser"): ev.append({"t": max(0, st - 1.8), "kind": "riser", "dur": 1.8, "gain": 0.55 if br == "hit" else 0.7})
+                if br in ("hit", "low"): ev.append({"t": st, "kind": br, "gain": 0.8})
             elif i > 0 and kind != prev_kind:
                 ev.append({"t": max(0, st - 0.35), "kind": "whoosh", "gain": 0.7})
             if "/footage/" in v:
                 ev.append({"t": st, "kind": "rumble", "dur": tl["vis"], "gain": 0.8})
+            for x in b.get("fx", []): ev.append({"t": st + float(x["at"]), "kind": x["kind"], "gain": float(x.get("gain", 0.6))})
+            if b.get("amb"):                                   # the air of the place: holds until the next beat that names one ("none" ends it)
+                if amb: amb["dur"] = st - amb["t"] + 0.8
+                amb = {"t": max(0, st), "kind": "amb:" + b["amb"], "gain": float(b.get("amb_gain", 1.0)), "dur": total - st} if b["amb"] != "none" else None
+                if amb: ev.append(amb)
             cj = f"{vdir}/{v}.clicks.json"
             if os.path.exists(cj):
                 ev += [{"t": st + c, "kind": "click", "gain": 0.45} for c in json.load(open(cj))]
@@ -387,13 +421,15 @@ def main():
         sh([py, os.path.join(os.path.dirname(os.path.abspath(__file__)), "sfx.py"), sfx, "--len", f"{total + 2:.2f}", "--events", f"{work}/sfx_events.json"])
         af = (f"[1:a]aloop=loop=-1:size=2e9,atrim=0:{total:.3f},aformat=channel_layouts=stereo,volume={mdb + 3}dB,"
               f"afade=t=in:d=0.3,afade=t=out:st={total-4:.3f}:d=4[m];"
-              f"[2:a]aformat=channel_layouts=stereo,asplit=2[n][sc];"
+              f"[2:a]highpass=f=65,acompressor=threshold=-21dB:ratio=2.2:attack=10:release=160:makeup=1.3,aformat=channel_layouts=stereo,asplit=2[n][sc];"
               f"[m][sc]sidechaincompress=threshold=0.03:ratio=5:attack=30:release=600[md];"
               f"[3:a]aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume={edit.get('sfx_db', -6)}dB[fx];"
-              f"[n][md][fx]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
-        sh(["ffmpeg", "-y", "-i", video, "-i", music, "-i", narration, "-i", sfx, "-filter_complex", af,
-            "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-            "-ar", str(SR), "-movflags", "+faststart", "-shortest", out])
+              f"[n][md][fx]amix=inputs=3:duration=first:normalize=0[a]")
+        mixwav, finwav = f"{work}/mix.wav", f"{work}/final.wav"
+        sh(["ffmpeg", "-y", "-i", video, "-i", music, "-i", narration, "-i", sfx, "-filter_complex", af, "-map", "[a]", "-ar", str(SR), "-c:a", "pcm_f32le", mixwav])
+        master(mixwav, finwav)
+        sh(["ffmpeg", "-y", "-i", video, "-i", finwav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k",
+            "-movflags", "+faststart", "-shortest", out])
     else:
         af = (f"[1:a]aloop=loop=-1:size=2e9,atrim=0:{total:.3f},volume={mdb}dB,"
               f"afade=t=in:d=0.3,afade=t=out:st={total-4:.3f}:d=4[m];"

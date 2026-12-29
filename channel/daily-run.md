@@ -1,6 +1,6 @@
 # Daily production run
 
-A scheduled task starts a fresh session every morning (about 09:45 Amsterdam time). That session
+A scheduled task starts a fresh session every morning (about 05:35 Amsterdam time since 30 Dec 2026). That session
 follows this runbook. **Deadline: the video is uploaded to YouTube as private by 17:00 Amsterdam
 time**, **scheduled at upload to go public at 18:00 today**; the one Short is scheduled at upload for
 **12:00 tomorrow**, on YouTube and on TikTok fortyn-clips (owner's decisions 2026-12-02 and
@@ -13,8 +13,8 @@ The owner decided on 2026-11-27:
 - Claude uploads as private only. Never public or unlisted. (Since 2026-12-02 the upload itself
   carries the publish time: long video today 18:00, Short tomorrow 12:00; no other times.)
 
-**New 29 Dec 2026, from the owner: `ceo-standard.md` sections 7 (greenlight: will this land?) and 8 (retention: action, fast cuts, a real
-score) win over everything older below, including the cold-open recipe and the music line.**
+**New 29 Dec 2026, from the owner: `ceo-standard.md` sections 7 (greenlight: will this land?) , 8 (retention: action, fast cuts, a real
+score) and 9 (craft: a real documentary, not AI slop) win over everything older below, including the cold-open recipe and the music line.**
 
 **Read `channel/ceo-standard.md` first (owner's decision 2026-12-27): it wins on role, case choice, titles,
 thumbnails, descriptions and the two judge gates.** Read `CLAUDE.md`, `.claude/youtube/ceo-brief.md` and `.claude/youtube/voice.md` first.
@@ -274,7 +274,7 @@ archive images** per video:
 
 
 ## 6b. One Short for tomorrow 12:00 — YouTube and TikTok (owner's decision 2026-12-29; was three)
-Every day **one** Short about today's case, its own 20-35 s story, published
+Every day **one** Short about today's case, the whole case in 45-58 s (`ceo-standard.md` section 6, 29 Dec), published
 **tomorrow at 12:00 Amsterdam**, on YouTube (Precinct Archive) **and** on TikTok (account
 **fortyn-clips**). The long video always comes first: the Short may be uploaded after the
 17:00 deadline, as long as it is scheduled the same day.
@@ -283,8 +283,8 @@ Rules and scoring: `channel/ceo-standard.md` section 6. `tools/short.py` (cuttin
 `videos/lamson/shorts/story1/`.
 1. **Pick** three moments of the case that each give a different, strong "Why ___?"; the judge chooses the strongest and only that
    one is made (`story1`). It needs no other knowledge of the case.
-2. **Write** it as `videos/<slug>/shorts/story1/beats.json`: 7-10 spoken lines, 65-95 words, 20-38 seconds. Line 1 is the
-   why-question, line 3 "Like and subscribe, and stay to the end, because ..." with the logo bar and mouse click (`"cta": "3"` in `story.json`). Check every sentence against `research.md`: shorter never means less true.
+2. **Write** it as `videos/<slug>/shorts/story1/beats.json`: 10-14 spoken lines, 140-185 words, 45-58 seconds, the whole case. Line 1 is the
+   winning hook, line 3 "Like and subscribe, and stay to the end, because ..." with the logo bar and mouse click (`"cta": "3"` in `story.json`). Check every sentence against `research.md`: shorter never means less true.
 3. **Voice** it with `~/kvenv/bin/python tools/voiceover.py videos/<slug>/shorts/story1` (about 4-6 minutes),
    straight after the long video's voice and not during a render.
 4. **Build** with `story.json` (its format is in the tool) and `~/kvenv/bin/python tools/short_story.py videos/<slug>/shorts/story1
@@ -373,6 +373,12 @@ On Sundays, **after** today's uploads are scheduled (the 17:00 deadline comes fi
 `channel/weekly-review.md` for Precinct Archive only (The Defector Files is stopped): analysis, repackaging
 of underperforming videos (step 3b), runbook improvements, report in `reports/weekly/`, dashboard, and next
 week's experiments in `channel/learnings.md`.
+
+**Title, thumbnail and description (owner, 29 Dec 2026):** Claude makes a good first version; the owner often improves them himself with another tool. So: one careful round, no
+endless rework, put the time in the film. Upload by 14:30 if possible so he has time before 18:00. Read the live title and thumbnail back before any later change; what the owner wrote stays.
+
+**1440p copy (experiment, 29 Dec 2026):** before 15:00, `python3 tools/master_1440.py videos/<slug>/out/<slug>.mp4` (about 25 minutes, about 2 GB) and upload that file for YouTube; the 1080p file is
+uploaded to vidIQ too, for Facebook. If the 1440p transfer fails or it is later: use the 1080p file everywhere.
 
 ## 9. Report
 Update `channel/pipeline.md`: mark today's case **Produced** in the case log (with the YouTube

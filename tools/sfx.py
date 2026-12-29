@@ -76,14 +76,91 @@ def whoosh():
     return bandnoise(n, 300, 5000) * np.sin(np.pi * t / 0.9) ** 3 * 0.35
 
 
+def _slow(n, rate, lo=0.0, hi=1.0):
+    """A slow random curve between lo and hi, `rate` changes per second."""
+    k = max(4, int(n / SR * rate) + 4); return lo + (hi - lo) * np.interp(np.linspace(0, k - 1, n), np.arange(k), rng.random(k))
+
+
+def _scatter(n, per_s, make, lo=0.2, hi=1.0):
+    y = np.zeros(n)
+    for at in rng.integers(0, n, int(n / SR * per_s)):
+        x = make() * rng.uniform(lo, hi); m = min(len(x), n - at); y[at:at + m] += x[:m]
+    return y
+
+
+def _drop():
+    m = int(0.02 * SR); return np.sin(2 * np.pi * rng.uniform(1800, 5200) * np.arange(m) / SR) * env(m, 0.0004, 0.003)
+
+
+def _crack():
+    m = int(0.03 * SR); return bandnoise(m, 900, 7000) * env(m, 0.0003, 0.004)
+
+
+def step():
+    n = int(0.22 * SR); t = np.arange(n) / SR
+    return np.sin(2 * np.pi * 78 * t) * np.exp(-t / 0.035) + 0.35 * bandnoise(n, 400, 3000) * np.exp(-t / 0.02)
+
+
+def ambience(kind, d):
+    """The air of a place under a scene: rain, wind, water, room, street, train, fire, crowd, night, clock, steps. Recreated, so say so in the description."""
+    n = int(d * SR); t = np.arange(n) / SR
+    if kind == "rain": y = bandnoise(n, 900, 9000) * 0.28 * _slow(n, 0.5, 0.8, 1) + _scatter(n, 60, _drop) * 0.25
+    elif kind == "wind": y = bandnoise(n, 120, 520) * _slow(n, 0.45, 0.1, 1) + 0.25 * bandnoise(n, 500, 1300) * _slow(n, 0.6) ** 3
+    elif kind == "water": y = bandnoise(n, 150, 900) * _slow(n, 1.1, 0.15, 1) ** 2 + 0.2 * bandnoise(n, 1000, 4500) * _slow(n, 1.6) ** 3
+    elif kind == "street": y = bandnoise(n, 50, 260) * _slow(n, 0.3, 0.3, 1) + 0.12 * bandnoise(n, 300, 1800) * _slow(n, 0.8)
+    elif kind == "train":
+        y = bandnoise(n, 40, 320) * 0.6
+        for k in np.arange(0.2, d - 0.3, 0.92):
+            for o, g in ((0, 1), (0.17, 0.7)): x = step() * g; i = int((k + o) * SR); m = min(len(x), n - i); y[i:i + m] += 0.7 * x[:m]
+    elif kind == "fire": y = bandnoise(n, 80, 600) * 0.35 * _slow(n, 3, 0.5, 1) + _scatter(n, 14, _crack) * 0.8
+    elif kind == "crowd": y = sum(bandnoise(n, f, f * 2.2) * _slow(n, r, 0, 1) ** 2 for f, r in ((180, 4), (260, 5), (420, 4.5), (700, 6))) * 0.35
+    elif kind == "night": y = 0.3 * bandnoise(n, 60, 300) + 0.10 * np.sin(2 * np.pi * 4100 * t) * (np.sin(2 * np.pi * 17 * t) > 0.3) * (np.sin(2 * np.pi * 0.9 * t) > 0.2)
+    elif kind in ("clock", "steps"):
+        y = 0.04 * bandnoise(n, 60, 400); k = 0.15
+        while k < d - 0.3:
+            x = click() * 0.5 if kind == "clock" else step() * rng.uniform(0.6, 1); i = int(k * SR); m = min(len(x), n - i); y[i:i + m] += x[:m]
+            k += 1.0 if kind == "clock" else rng.uniform(0.54, 0.62)
+    else: y = bandnoise(n, 50, 380) * 0.5                                    # room tone
+    y = y * 0.055 / (np.sqrt((y ** 2).mean()) + 1e-9); f = min(int(0.8 * SR), n // 3)
+    y[:f] *= np.linspace(0, 1, f); y[n - f:] *= np.linspace(1, 0, f)
+    return y
+
+
+def door():
+    n = int(0.7 * SR); t = np.arange(n) / SR
+    return (np.sin(2 * np.pi * 62 * t) * np.exp(-t / 0.09) + 0.6 * bandnoise(n, 120, 1500) * np.exp(-t / 0.05)) * 0.8
+
+
+def paper():
+    n = int(0.5 * SR); return bandnoise(n, 1800, 9000) * _slow(n, 22) ** 2 * np.sin(np.pi * np.arange(n) / n) * 0.35
+
+
+def shutter():
+    y = np.zeros(int(0.25 * SR))
+    for at, g in ((0, 1), (0.09, 0.7)): m = int(0.03 * SR); k = int(at * SR); y[k:k + m] += g * bandnoise(m, 1200, 8000) * env(m, 0.0004, 0.006)
+    return y * 0.7
+
+
+def stamp():
+    n = int(0.4 * SR); t = np.arange(n) / SR; return np.sin(2 * np.pi * 95 * t) * np.exp(-t / 0.05) + 0.4 * bandnoise(n, 300, 3500) * np.exp(-t / 0.015)
+
+
+def low():
+    """A single deep swell without a crack: a quieter act change than riser plus hit."""
+    n = int(3.2 * SR); t = np.arange(n) / SR; return np.sin(2 * np.pi * 41 * t) * np.sin(np.pi * t / 3.2) ** 2 * 0.8
+
+
+AMBIENT = ("rain", "wind", "water", "street", "train", "fire", "crowd", "night", "clock", "steps", "room")
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("out"); ap.add_argument("--len", type=float, required=True); ap.add_argument("--events", required=True)
     a = ap.parse_args()
     out = np.zeros(int(a.len * SR) + SR)
     for e in json.load(open(a.events)):
         k = e["kind"]; d = e.get("dur", 2.0)
-        s = {"click": click, "mouse": mouse, "hit": hit, "whoosh": whoosh}.get(k)
-        y = s() if s else {"riser": riser, "rumble": rumble, "hiss": hiss}[k](d)
+        s = {"click": click, "mouse": mouse, "hit": hit, "whoosh": whoosh, "door": door, "paper": paper, "shutter": shutter, "stamp": stamp, "step": step, "low": low}.get(k)
+        y = s() if s else ambience(k[4:], d) if k.startswith("amb:") else {"riser": riser, "rumble": rumble, "hiss": hiss}[k](d)
         i = int(e["t"] * SR); y = y * e.get("gain", 1.0)
         out[i:i + len(y)] += y[:len(out) - i]
     out = out / max(1.0, np.abs(out).max() / 0.9)

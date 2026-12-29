@@ -9,7 +9,7 @@ the hook to biography. beats.json needs, per beat where it applies:
   "turn": "..."       the new question, find or reversal in this beat, in a few words
 Exit code 1 = not good enough. It counts; the judge decides whether a tagged beat really is what it says.
 """
-import re, sys
+import collections, re, sys
 import timing
 
 BIO = re.compile(r"\b(was born|born in|born on|grew up|the (?:eldest|youngest|only) (?:son|daughter|child)|(?:son|daughter) of an?\b|was educated|"
@@ -59,6 +59,12 @@ def check(vdir, script_only=False):
     if importlib.util.find_spec("numpy") is None or importlib.util.find_spec("soundfile") is None: sys.exit("run this with ~/kvenv/bin/python")
     if not any(r.get("mood") for r in rows): return bad + ["no \"mood\" on any beat: the music would be one flat bed"]
     import music
+    bed = [r for r in rows if float(r.get("breathe", 0)) >= 1.5 and r["start"] > 75]                         # 5a. room to breathe, a place you can hear
+    if len(bed) < 5: bad.append(f"{len(bed)} moments without the narrator (\"breathe\": 1.5-4); at least 5 after the first scene, or it is a lecture")
+    if len({r["amb"] for r in rows if r.get("amb") not in (None, "none")}) < 3: bad.append("fewer than 3 places you can hear (\"amb\"); see tools/sfx.py")
+    use = collections.Counter(v for r in rows for v in dict.fromkeys(x for x in (r.get("shots") or [r.get("visual")]) + (r.get("uses") or []) if isinstance(x, str) and "assets/img" in x))
+    for v, n in use.items():
+        if n > 4: bad.append(f"{v} is used in {n} beats; 4 at most")
     segs = music.plan(rows, total); used = {m for _, _, m in segs}
     for a, z, m in segs:
         if z - a > 120 and a < end - 60: bad.append(f"{mmss(a)}: the same music ({m}) for {z - a:.0f} s; 120 at most")
