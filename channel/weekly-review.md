@@ -18,7 +18,7 @@ before every push. Read first: `CLAUDE.md`, `.claude/youtube/ceo-brief.md`,
   to **private** (never delete). Never public/unlisted, schedule, made-for-kids, AI disclosure,
   category, comments, posts, uploads or deletions.
 - **Thumbnails** follow `channel/ceo-standard.md` section 3 (`tools/thumbnail_case.py`; the poster style is retired,
-  owner 2026-12-27). Never change a title the owner wrote back.
+  owner 2026-12-27). Never change back or overwrite a title, thumbnail or description the owner made (he polishes them himself since 2026-12-29).
 - No spending: never buy credits, plans or paid services. vidIQ: at most **60 credits** per
   review (analytics 5 per call, each title/description/tags update 5, each thumbnail 5); check
   `vidiq_balance` first. Owner's decision 2026-12-02: the balance is no obstacle ("het saldo is geen

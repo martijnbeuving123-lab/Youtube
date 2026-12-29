@@ -106,7 +106,7 @@ and is told to be harsh: "a 9 can stand beside the top channels in section 2".
 - Pass is 9 on title, thumbnail and opening, and 8 on the rest. Below that: redo it, at most **two** rounds per
   gate. Then take the best version and report its real score. Never raise a score to pass.
 - Facts, ethics, licences and originality are pass/fail; a fail always blocks.
-- Finish gate A by 11:30 and gate B by 13:00 so 17:00 is safe. Late: skip the second round, never the gate.
+- Finish gate A by 08:30 and gate B by 11:30 (the run starts before 06:00 since 30 Dec); target upload 14:30, hard deadline 17:00. Late: skip the second round, never the gate.
 - Shorts: see section 6.
 Record all scores in `metadata.md`.
 
@@ -154,6 +154,17 @@ Those who stayed often watched more than half: **the opening is the problem.**
 - **Measure at 48 h:** engaged views divided by views (did they stay?), average % viewed, likes and comments per 1,000 views.
   Compare with the old cut Shorts (47% engaged). Small numbers: say so.
 
+**The whole case in under a minute (owner, 29 Dec 2026; wins over the lengths above).** The Short tells the story of the long film, complete: hook, find,
+hunt, twist, outcome. 45-58 seconds, about 140-185 words, 10-14 lines. Measured that day: Coffeehouse Crime's and The Casual Criminalist's Shorts with 76,000-236,000
+views run 55-60 s and are whole cases ("Was this murder or just a very embarrassing way to die?" ... "a shoe" ... "an entire body" ... "So, how did he get down
+there?" ... two possible answers). Ours ran 27-36 s and told one clue. Views of other channels say what lands there, not that length causes it: test it.
+- **The hook is written ten times** and scored by the judge without context: understood in two seconds by someone of fourteen, one picture in the head, something that cannot
+  be right, at most 13 words, no name, date or place. It may be a why-question, a choice ("murder or accident?") or a flat impossible fact. Best three go on; one wins.
+- **Then a staircase:** each line makes the last one bigger or turns it over. Small thing first, then what it really was. "But", "so", "then", never "and also".
+- **Research before writing, every day:** five Shorts of the last year on comparable cases with far more views than their channel's others: write down the hook, the second line, the
+  length and the last line in `videos/<slug>/shorts/research.md`, and what ours does better. Never copy a line.
+- Compare engaged views and average % viewed at 96 h with the 27-36 s Shorts of 27-30 Dec. Clearly worse after seven Shorts: say so and propose shorter ones to the owner.
+
 ## 7. Greenlight: will this land? (owner, 29 Dec 2026: "elke keer analyses doen voordat je de video maakt")
 Before research, after the YouTube check. No voice, picture or script work before this is on paper in `channel/selection/<date>.md`.
 For each of the best 3 candidates:
@@ -197,3 +208,25 @@ What the hits do: MrBallen opens on a farmer who hears an engine, runs out, jump
 - **Shorts:** the same. Line 1 the question, line 2 someone doing something. No line that only gives background. `"moods"` in `story.json`.
 - **Measure:** the share still watching at 1:15 (now 40-79%), per video, in `learnings.md`. Target 65%. This is the channel's number one figure, above views.
 - **Proud test, last question before upload:** "Would I send this to a friend who does not know the channel?" No means: name the weakest minute and redo it.
+
+## 9. Craft: a real documentary, not AI slop (owner, 29 Dec 2026: "echt documentaires, die van Netflix afkomen")
+YouTube calls image slideshows and templated storylines with the same narration inauthentic and does not pay for them (policy clarified July 2026). Viewers feel it sooner.
+The narrator's voice is the only thing that stays the same. Everything else belongs to this film alone.
+- **A director's page before the script** (`videos/<slug>/direction.md`, half a page): what is this film about underneath the case (trust, greed, being believed)? Whose eyes do we look
+  through? Which object returns three times and means something else each time? Which form fits this case: a clock, a chase, a trial told backwards, two stories
+  that meet, one night? The form differs from the last five films.
+- **Scenes, not a lecture.** At least five moments of 1.5-4 seconds without the narrator (`"breathe"`): a face, a street, water, and we listen. Let a picture answer a question
+  the voice asked. Never say what the viewer already sees.
+- **A place you can hear.** `"amb"`: rain, wind, water, street, train, fire, crowd, night, clock, steps, room; `"fx"`: door, paper, shutter, stamp, step. Only what fits the
+  documented place and time (rain only if a source says it rained). It is recreated: one line in the description says "Sound is recreated".
+- **Own music per film.** `tools/music.py` chooses another lead instrument, drum, key, tempo and theme and remembers them in `channel/music-log.csv`. The theme belongs to a person
+  or an object and returns when they do. Not right for the case? Another `--seed`.
+- **Own look per film.** `"tone"` (sepia, silver, cold, ember, green, faded) and `"paper"` (typed, printed, file), chosen for the story, not the same as the last two films.
+- **Act changes differ** (`"break"`: hit, low, riser, none). A cut to silence is stronger than the fifth boom.
+- **Evidence is filmed, not shown as a slide:** documents lie under a lamp and the camera moves to the phrase that matters. Real documents and photographs before our own cards;
+  no picture in more than four beats; a quote card only for words that were really said, at most four per film.
+- **Real words of real people** from court records and letters, short, and always who says them. That is our replacement for interviews.
+- **Write like a person.** No stock phrases, no lists of three, no line that announces that something is important. `tools/sameness_check.py` compares with the last ten films.
+- **Two full drafts.** Draft one is read by a fresh judge who may only mark: bored, confused, or leaning in. Rewrite everything marked bored or confused. Then gate A.
+- **Watch the film before the upload:** a frame every 5 seconds of the whole film in contact sheets, plus loudness per minute. Fix the three weakest minutes; that is what the early start is for.
+- **What we do not have:** interviews and re-enactments. Do not fake them. Never AI pictures or voices of real people.

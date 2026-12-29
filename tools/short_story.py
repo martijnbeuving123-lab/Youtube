@@ -4,14 +4,17 @@
     ~/kvenv/bin/python tools/voiceover.py videos/<slug>/shorts/storyN      # speaks beats.json (house narrator)
     ~/kvenv/bin/python tools/short_story.py videos/<slug>/shorts/storyN out/shortN.mp4 [--stills]
 
-storyN/beats.json: [{"id": "1", "text": "one spoken line"}, ...]  the first line IS the why-question, 20-38 s in all.
+storyN/beats.json: [{"id": "1", "text": "one spoken line"}, ...]  the first line IS the hook; the WHOLE case in 45-58 s (about 140-185 words).
 storyN/story.json:
 { "speed": 1.08,
   "heads": [{"line": "1", "text": "WHY DID HE|*TASTE* IT?"}, {"line": "7", "text": "THE *ANSWER*"}],
   "shots": {"1": [{"src": "videos/x/assets/img/a.jpg", "c": [0.5, 0.3], "z": [1.6, 1.9], "tag": "illustrative"}, ...]},
   "cta": "3",
   "hits": ["1", "7"],
-  "moods": {"1": "tension", "4": "chase", "7": "reveal"}, "seed": 29 }
+  "moods": {"1": "tension", "4": "chase", "7": "reveal"}, "amb": {"2": "water"}, "fx": {"5": [{"at": 0.4, "kind": "door"}]} }
+
+The music is the sound of the long film of the same case (channel/music-log.csv), so a Short never sounds like last week's.
+amb / fx: the air of a place under a line and single sounds (kinds in tools/sfx.py).
 
 moods: the music per line, held until the next one (list in tools/music.py); without it: tension, then reveal at the second head.
 
@@ -23,7 +26,7 @@ c = centre (0-1), z = zoom from/to (1 = whole height or width fills the frame). 
 Pure pictures plus voice, word-by-word captions, a score that turns with the story, and hits; no end card, so the last line loops into the first.
 --stills also writes a contact sheet (<out>.sheet.jpg): 0.2 s, 1 s, 2 s, 3 s first, then the rest of the Short.
 """
-import argparse, json, os, re, subprocess, sys
+import argparse, csv, json, os, re, subprocess, sys
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageEnhance, ImageFont, ImageOps
 
@@ -122,7 +125,8 @@ def main():
     longest = max(b - a_ for a_, b, _ in shots)
     print(f"{dur:.1f}s, {len(shots)} shots, average {dur / len(shots):.2f}s, longest {longest:.2f}s")
     if longest > 2.6: print("WARNING: a shot is longer than 2.6 s")
-    if not 18 <= dur <= 40: print("WARNING: aim for 20-38 s")
+    if not 42 <= dur <= 59: print("WARNING: aim for 45-58 s: the whole case, nothing extra")
+    if (n := len(beats[0]["text"].split())) > 13: print(f"WARNING: the hook has {n} words; 13 at most")
 
     if spec.get("cta"):
         b = next(b for b in beats if b["id"] == spec["cta"])
@@ -139,7 +143,13 @@ def main():
     moods = spec.get("moods") or {ids[0]: "tension", **({spec["heads"][1]["line"]: "reveal"} if len(spec["heads"]) > 1 else {})}
     segs = [[begin[i] if n else 0.0, dur, moods[i]] for n, i in enumerate(i for i in ids if i in moods)]     # tools/music.py: a score, not a drone
     for p, q in zip(segs, segs[1:]): p[1] = q[0]
-    add(music.Score(spec.get("key", "D"), int(spec.get("seed", 1))).mix(segs, dur).mean(1), 0, float(spec.get("music", 0.16)))
+    for i, k in spec.get("amb", {}).items(): add(sfx.ambience(k, stop[i] - begin[i] + 0.4), begin[i], 0.55)
+    for i, xs in spec.get("fx", {}).items():
+        for x in xs: add(getattr(sfx, x["kind"])(), begin[i] + float(x["at"]), float(x.get("gain", 0.25)))
+    slug = os.path.basename(os.path.dirname(os.path.dirname(os.path.abspath(a.dir)))); log = {}
+    if os.path.exists(music.LOG): log = {r["slug"]: int(r["seed"]) for r in csv.DictReader(open(music.LOG))}
+    seed = int(spec.get("seed", log.get(slug, music.seed_for(slug)))); print("music:", music.traits(seed)["lead"], "seed", seed)
+    add(music.Score(spec.get("key"), seed).mix(segs, dur).mean(1), 0, float(spec.get("music", 0.16)))
     sf.write(tmp, np.clip(vo * 0.95 + bed, -1, 1), SR)
 
     heads = spec["heads"]; hs = [(begin[h["line"]], head_img(h["text"])) for h in heads]

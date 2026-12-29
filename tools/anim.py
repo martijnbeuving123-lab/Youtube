@@ -21,12 +21,16 @@ MONO_B = "/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf"
 ANTON = os.path.join(HERE, "fonts", "Anton-Regular.ttf")
 BEBAS = os.path.join(HERE, "fonts", "BebasNeue-Regular.ttf")
 SERIF_I = "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf"
+STYLE = "typed"          # one per film (render sets it): typed = typewriter on aged paper, printed = serif on cream, file = clean type on a grey form
+SERIF, SERIF_B = (f"/usr/share/fonts/truetype/liberation/LiberationSerif-{x}.ttf" for x in ("Regular", "Bold"))
+INTER, INTER_B = os.path.join(HERE, "fonts", "Inter-SemiBold.otf"), os.path.join(HERE, "fonts", "InterDisplay-Bold.otf")
+FACES = {"typed": (MONO, MONO_B, (214, 201, 172)), "printed": (SERIF, SERIF_B, (228, 220, 200)), "file": (INTER, INTER_B, (206, 210, 208))}
 INK = (38, 30, 24); RED = (190, 28, 28); CREAM = (236, 226, 204)
 
 
 def paper(w, h, seed=3):
     rng = np.random.default_rng(seed)
-    base = np.ones((h, w, 3), np.float32) * [214, 201, 172]
+    base = np.ones((h, w, 3), np.float32) * FACES[STYLE][2]
     n = rng.standard_normal((h // 4, w // 4)).astype(np.float32)
     n = np.array(Image.fromarray(((n * 20) + 128).clip(0, 255).astype(np.uint8)).resize((w, h), Image.BICUBIC).filter(ImageFilter.GaussianBlur(3)), np.float32) - 128
     base += n[..., None] * 0.6
@@ -60,8 +64,33 @@ def grain(fr, i, rng):
     return a.clip(0, 255).astype(np.uint8)
 
 
+def shoot(page, t, dur, cam, focus, pull):
+    """Film a page lying on the desk: tilted camera, slow drift, and a push towards what matters (focus, in page pixels). Returns W x H."""
+    import cv2
+    pw, ph = page.size; p = t / dur; e = pull * pull * (3 - 2 * pull)
+    side, tilt = ((1, 0.10), (-1, 0.12), (1, 0.05), (-1, 0.03))[cam % 4]
+    z = 1.10 + 0.05 * p + 0.22 * e
+    cx = pw / 2 + (focus[0] - pw / 2) * 0.6 * e + side * (14 - 28 * p); cy = ph / 2 + (focus[1] - ph / 2) * 0.75 * e
+    s = z * W / (pw * 1.22); q = []
+    for x, y in ((0, 0), (pw, 0), (pw, ph), (0, ph)):
+        u, v = (x - cx) * s, (y - cy) * s; d = 1 + tilt * (side * u / W - 0.9 * v / H); r = math.radians(side * 1.6)
+        q.append((W / 2 + (u * math.cos(r) - v * math.sin(r)) / d, H / 2 + (u * math.sin(r) + v * math.cos(r)) / d))
+    M = cv2.getPerspectiveTransform(np.float32([(0, 0), (pw, 0), (pw, ph), (0, ph)]), np.float32(q))
+    pic = cv2.warpPerspective(np.asarray(page, np.uint8), M, (W, H), flags=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC)
+    m = cv2.warpPerspective(np.full((ph, pw), 255, np.uint8), M, (W, H)).astype(np.float32)[..., None] / 255
+    sh = cv2.resize(cv2.GaussianBlur(cv2.resize(np.roll(m[..., 0], (26, 18 * side), (0, 1)), (W // 4, H // 4)), (0, 0), 9), (W, H))[..., None]
+    global _LAMP
+    if _LAMP is None or _LAMP[0] != cam:
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); r = np.hypot((xx - W * (0.5 + 0.14 * side)) / (W * 0.62), (yy - H * 0.42) / (H * 0.75))
+        _LAMP = (cam, np.clip(1.06 - 0.55 * r ** 2, 0.25, 1.06)[..., None], np.asarray(desk(cam), np.float32))
+    return Image.fromarray(((_LAMP[2] * (1 - 0.75 * sh) * (1 - m) + pic * m) * _LAMP[1]).clip(0, 255).astype(np.uint8))   # one lamp over the desk
+
+
+_LAMP = None
+
+
 def doc(out, dur, head, lines, hi="", circle="", foot=""):
-    n = int(dur * FPS); rng = np.random.default_rng(5)
+    n = int(dur * FPS); rng = np.random.default_rng(5); MONO, MONO_B, _ = FACES[STYLE]
     pw, ph = 1500, 860
     pap = paper(pw, ph)
     fh, fb, ff = ImageFont.truetype(MONO_B, 44), ImageFont.truetype(MONO, 50), ImageFont.truetype(SERIF_I, 30)
@@ -73,13 +102,14 @@ def doc(out, dur, head, lines, hi="", circle="", foot=""):
     fh = ImageFont.truetype(MONO_B, int(min(60, (pw - 170) / (0.602 * max(1, len(head)))))); ff = ImageFont.truetype(SERIF_I, 36)
     full = [(head, fh, 70)] + [(l, fb, 0) for l in lines]
     total = sum(len(t) for t, _, _ in full)
-    t_type = min(dur * 0.55, 0.045 * total + 0.5)
+    typed = STYLE == "typed"; cam = sum(map(ord, head + "".join(lines))); focus, gaps = (pw / 2, ph / 2), rng.uniform(0.11, 0.19, 4000)
+    t_type = min(dur * 0.55, 0.045 * total + 0.5) if typed else min(0.8, dur * 0.2)     # only a typewriter types; print is simply there
     clicks = []
     p = writer(out, n)
     d0 = desk()
     for i in range(n):
         t = i / FPS
-        k = int(total * min(1, t / t_type))
+        k = int(total * min(1, t / t_type)) if typed else total
         page = pap.copy(); d = ImageDraw.Draw(page)
         y = 70; shown = 0; positions = {}
         for j, (txt, f, gap) in enumerate(full):
@@ -98,6 +128,7 @@ def doc(out, dur, head, lines, hi="", circle="", foot=""):
             for j, (x, yy, f, txt) in positions.items():
                 if phrase in txt:
                     x0 = x + d.textlength(txt[:txt.index(phrase)], font=f); x1 = x0 + d.textlength(phrase, font=f)
+                    if kind == "hi" or not hi: focus = ((x0 + x1) / 2, yy + 30 * q)
                     prog = min(1, max(0, (after - (0 if kind == "hi" else 0.8)) / 0.7))
                     if kind == "hi" and prog > 0:
                         ov = Image.new("RGBA", page.size, (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
@@ -109,22 +140,18 @@ def doc(out, dur, head, lines, hi="", circle="", foot=""):
                         d.line(pts, fill=RED, width=7, joint="curve")
         if foot:
             d.text((80, ph - 76), foot, font=ff, fill=(110, 90, 70))
-        if k < total and i % 2 == 0 and (not clicks or t - clicks[-1] > 0.07):
+        if k < total and i % 2 == 0 and (not clicks or t - clicks[-1] > gaps[len(clicks)]):
             clicks.append(round(t, 3))
-        z = 1.0 + 0.06 * (t / dur)
-        pg = page.resize((int(pw * z * 1.08), int(ph * z * 1.08)), Image.LANCZOS)
-        fr = d0.copy()
-        sh = Image.new("RGBA", fr.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle(((W - pg.width) // 2 + 18, (H - pg.height) // 2 + 22, (W + pg.width) // 2 + 18, (H + pg.height) // 2 + 22), fill=(0, 0, 0, 140))
-        fr = Image.alpha_composite(fr.convert("RGBA"), sh.filter(ImageFilter.GaussianBlur(18))).convert("RGB")
-        fr.paste(pg, ((W - pg.width) // 2, (H - pg.height) // 2))
+        fr = shoot(page, t, dur, cam, focus, min(1, max(0, after / max(0.6, dur - t_type - 0.3))) if (hi or circle) else 0)
         p.stdin.write(grain(fr, i, rng).tobytes())
     p.stdin.close(); p.wait()
     json.dump(clicks, open(out + ".clicks.json", "w"))
 
 
 def big(out, dur, text, sub=""):
-    n = int(dur * FPS); rng = np.random.default_rng(7)
-    f = ImageFont.truetype(MONO_B, 220); fs = ImageFont.truetype(SERIF_I, 46)
+    n = int(dur * FPS); rng = np.random.default_rng(7); f = ImageFont.truetype(FACES[STYLE][1], 220)
+    while f.getlength(text) > W - 200: f = f.font_variant(size=f.size - 8)
+    f = f; fs = ImageFont.truetype(SERIF_I, 46)
     p = writer(out, n); d0 = desk(3); clicks = []
     for i in range(n):
         t = i / FPS

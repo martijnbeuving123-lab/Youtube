@@ -51,8 +51,11 @@ rules and the independent judge, and wins over older lines on those subjects.
   that into Rules, Hypotheses and next week's experiments, and improves the runbooks itself. The
   vidIQ balance is no obstacle for this analysis (within the weekly review's credit cap).
 
+- **A real documentary, never AI slop** (owner's decision 2026-12-29): only the narrator's voice stays the same; music, look, form and
+  sound differ per film. Rules: `channel/ceo-standard.md` section 9; gate: `tools/sameness_check.py`. The cadence stays daily.
+- **The owner polishes title, thumbnail and description himself** (2026-12-29): Claude makes the first version and never overwrites his.
 - **Stay, like, subscribe** (owner's decision 2026-12-27): every long video and Short has a true cliffhanger that is answered
-  at the end, and asks out loud to like and subscribe (long video between 0:25 and 1:00, Short in line 3), with the logo bar and
+  at the end, and asks out loud to like and subscribe (long video between 1:20 and 2:30 since 2026-12-29, Short in line 3), with the logo bar and
   mouse click of `tools/cta.py` (owner, 2026-12-28).
   Rules: `channel/ceo-standard.md` section 3.
 - One case, one video, about 20 minutes (~3,000 words of narration). No multi-part series.
@@ -94,7 +97,7 @@ rules and the independent judge, and wins over older lines on those subjects.
   2026-12-02.
 - **One channel, one task** (owner's decision 2026-12-10): The Defector Files is stopped; all work
   goes to Precinct Archive. One scheduled task (prompt in `channel/scheduled-task-prompt.md`, every
-  morning ~09:45) does everything: the daily video, **one Short**, TikTok, the check and comment
+  morning ~05:35 since 2026-12-30) does everything: the daily video, **one Short**, TikTok, the check and comment
   replies, and on Sundays the weekly review. The separate daily-check and weekly-review tasks are
   switched off; their runbooks (`channel/daily-check.md` part B, `channel/weekly-review.md`) are
   followed inside the daily run.
@@ -102,8 +105,8 @@ rules and the independent judge, and wins over older lines on those subjects.
   2026-12-29, was three), scheduled at upload for **tomorrow 12:00** Amsterdam, on YouTube
   (vidIQ, private + publishAt) **and on TikTok** account **fortyn-clips** (vidIQ, same time). TikTok
   settings are the owner's standing choice (2026-12-10): visible to everyone, comments on, music usage
-  confirmed, AI-generated label on. Since 2026-12-27 each Short is its own 20-35 s
-  mini film around one why-question, never a cut from the long video: `tools/short_story.py`
+  confirmed, AI-generated label on. Since 2026-12-29 the Short tells the whole case in 45-58 s,
+  its own mini film with one perfect hook, never a cut from the long video: `tools/short_story.py`
   (`channel/daily-run.md` step 6b, `channel/ceo-standard.md` section 6).
 - Budget: no paid services or credits beyond the vidIQ upload; anything that costs money is the
   owner's call.
