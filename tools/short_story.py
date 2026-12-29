@@ -41,6 +41,7 @@ def crop(im, z, c):
 
 def load(p):
     im = Image.open(p if os.path.isabs(p) else f"{REPO}/{p}").convert("RGB")
+    if os.path.basename(p).startswith("asis_"): return im   # police press photos and our own plates: colours stay exactly as they are
     im = ImageOps.autocontrast(im, cutoff=0.5, preserve_tone=True)
     return ImageEnhance.Color(ImageEnhance.Contrast(im).enhance(1.08)).enhance(1.15)
 

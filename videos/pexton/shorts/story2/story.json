@@ -1,0 +1,372 @@
+{
+ "speed": 1.15,
+ "cta": "3",
+ "hits": [
+  "1",
+  "5",
+  "7"
+ ],
+ "heads": [
+  {
+   "line": "1",
+   "text": "SHE SAID:|*ROBBERY*"
+  },
+  {
+   "line": "5",
+   "text": "IN HER|*OWN BAG*"
+  },
+  {
+   "line": "7",
+   "text": "SO, FOR THE|*ROLEX?*"
+  },
+  {
+   "line": "8",
+   "text": "*WHY* DID SHE|TAKE IT?"
+  }
+ ],
+ "shots": {
+  "1": [
+   {
+    "src": "videos/pexton/assets/img/asis_rolex2.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police",
+    "w": 1.2
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_rob.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_face.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police"
+   }
+  ],
+  "2": [
+   {
+    "src": "videos/pexton/assets/img/asis_t_dead.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_dead2.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_gone.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.08,
+     1.0
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_rolexs.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police"
+   }
+  ],
+  "3": [
+   {
+    "src": "videos/pexton/assets/img/asis_face2.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_p_gain.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "the judge's sentencing remarks"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_gone.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   }
+  ],
+  "4": [
+   {
+    "src": "videos/pexton/assets/img/asis_t_rob.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_p_rob.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "the judge's sentencing remarks"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_face.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.08,
+     1.0
+    ],
+    "tag": "Metropolitan Police"
+   }
+  ],
+  "5": [
+   {
+    "src": "videos/pexton/assets/img/asis_rolex.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_rolexz.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_p_bag.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "the judge's sentencing remarks"
+   }
+  ],
+  "6": [
+   {
+    "src": "videos/pexton/assets/img/asis_t_quote.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_rolex2.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_p_gift.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "the judge's sentencing remarks"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_never.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   }
+  ],
+  "7": [
+   {
+    "src": "videos/pexton/assets/img/asis_rolexz.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_gain.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_p_gain.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "the judge's sentencing remarks"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_p_after.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "the judge's sentencing remarks"
+   }
+  ],
+  "8": [
+   {
+    "src": "videos/pexton/assets/img/asis_p_life.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "the judge's sentencing remarks"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_22.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_face2.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_rolex.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police"
+   }
+  ]
+ }
+}

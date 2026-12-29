@@ -1,0 +1,331 @@
+{
+ "speed": 1.15,
+ "cta": "3",
+ "hits": [
+  "1",
+  "5",
+  "6"
+ ],
+ "heads": [
+  {
+   "line": "1",
+   "text": "A DOG WENT|*QUIET*"
+  },
+  {
+   "line": "6",
+   "text": "THE LAST|*VISITOR*"
+  },
+  {
+   "line": "8",
+   "text": "WOULD *YOU*|HAVE KNOCKED?"
+  }
+ ],
+ "shots": {
+  "1": [
+   {
+    "src": "videos/pexton/assets/img/asis_t_dog.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.3
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_lock.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_dog2.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   }
+  ],
+  "2": [
+   {
+    "src": "videos/pexton/assets/img/asis_t_dead.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_dog2.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_silent.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_3.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   }
+  ],
+  "3": [
+   {
+    "src": "videos/pexton/assets/img/asis_t_last.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_family.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_hour.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.08,
+     1.0
+    ]
+   }
+  ],
+  "4": [
+   {
+    "src": "videos/pexton/assets/img/asis_t_knock.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_silent.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.08,
+     1.0
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_lock.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   }
+  ],
+  "5": [
+   {
+    "src": "videos/pexton/assets/img/asis_t_dead2.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_p_72.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "the judge's sentencing remarks"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_alive.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   }
+  ],
+  "6": [
+   {
+    "src": "videos/pexton/assets/img/asis_t_1245.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_hour.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_sis.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_face.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police"
+   }
+  ],
+  "7": [
+   {
+    "src": "videos/pexton/assets/img/asis_t_90.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_face2.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police"
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_guilty.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   }
+  ],
+  "8": [
+   {
+    "src": "videos/pexton/assets/img/asis_t_silent.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_dog.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_knock.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   }
+  ]
+ }
+}

@@ -229,7 +229,7 @@ def make(a):
     beats = {b["id"]: b for b in json.load(open(f"{V}/beats.json"))}; au = json.load(open(f"{V}/audio.json"))["parts"][0] if os.path.exists(f"{V}/audio.json") else None; ids = list(beats); k = ids.index(bid); tx = beats[bid]["text"]
     if au and len(au["starts"]) == len(ids): z = (au["starts"] + [au["end"]])[k + 1]; sp = z - au["starts"][k]
     else: sp = len(tx.split()) / 2.95
-    lead = 1.0 if k == 0 else 0; dur = lead + sp + 3.4; sh = PLAN[bid]; cs = cues(tx, [s[0] for s in sh], sp); cs = [0 if c == 0 else c + lead - .12 for c in cs] + [dur]
+    lead = 1.0 if k == 0 else 0; dur = lead + sp + (6.0 if k == len(ids) - 1 else 3.4); sh = PLAN[bid]; cs = cues(tx, [s[0] for s in sh], sp); cs = [0 if c == 0 else c + lead - .12 for c in cs] + [dur]
     fs = [K[s[1]](*[x for x in s[2:] if not isinstance(x, dict) or s[1] == "days"], **({} if s[1] == "days" else {k_: v for x in s[2:] if isinstance(x, dict) for k_, v in x.items()})) for s in sh]
     if still:
         ims = [Image.fromarray(np.asarray(f(max(.05, (cs[i + 1] - cs[i]) * .72 if i + 1 < len(fs) else (sp + lead - cs[i]) * .8), max(1, cs[i + 1] - cs[i])))).resize((480, 270)) for i, f in enumerate(fs)]
