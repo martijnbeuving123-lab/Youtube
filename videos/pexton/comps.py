@@ -164,7 +164,7 @@ def rows(head, items, back="l", foot="", at=None, say=None, at_s=None):
             if e > .6: dr.text((W - 130, y + st / 2 - 12), b, font=F("b", fs), fill=C[c], anchor="rm")
         return np.asarray(o)
     return fr
-def scales(items, sure=False, head="", foot="our picture of the weighing · from the sentencing remarks", say=None, at_s=None, done=0):
+def scales(items, sure=False, head="", foot="our picture of the weighing · words from the remarks, a police photo and trial reports", say=None, at_s=None, done=0):
     """items: (side 'l'/'r', text). The left pan (a plan) sinks, the right pan (doubt) pulls it back; the SURE line is never reached"""
     B = bg("n").copy(); d0 = ImageDraw.Draw(B); d0.text((130, 70), head, font=F("a", 92), fill=WHITE); src(d0, foot)
     d0.polygon([(960, 330), (915, 960), (1005, 960)], fill=(70, 90, 124)); d0.rounded_rectangle((760, 950, 1160, 980), 12, fill=(70, 90, 124))

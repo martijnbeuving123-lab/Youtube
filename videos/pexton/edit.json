@@ -45,7 +45,9 @@
   {
    "id": "04",
    "visual": "assets/cards/b04.mp4",
-   "uses": []
+   "uses": [
+    "assets/img/bailey_roof.jpg"
+   ]
   },
   {
    "id": "05",
