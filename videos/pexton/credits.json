@@ -118,5 +118,101 @@
   "artist": "No Swan So Fine",
   "credit": "Wikimedia Commons",
   "kind": "case"
+ },
+ "place_row": {
+  "title": "3-7 Mornington Place, Camden Town, April 2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:3-7_Mornington_Place%2C_Camden_Town%2C_April_2026.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "No Swan So Fine",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "place_street": {
+  "title": "Mornington Place, Camden Town - geograph.org.uk - 1069455.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mornington_Place%2C_Camden_Town_-_geograph.org.uk_-_1069455.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Stephen McKay",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "crescent": {
+  "title": "2-12 Mornington Crescent, Camden Town, April 2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2-12_Mornington_Crescent%2C_Camden_Town%2C_April_2026.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "No Swan So Fine",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "crescent_sign": {
+  "title": "Mornington Crescent street sign.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mornington_Crescent_street_sign.jpg",
+  "license": "CC BY 2.0",
+  "artist": "R/DV/RS",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "station": {
+  "title": "Mornington Crescent tube station 2024-02-08.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mornington_Crescent_tube_station_2024-02-08.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Tom Page",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "bailey": {
+  "title": "Old Bailey October 2022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Bailey_October_2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Nick-D",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "bailey_roof": {
+  "title": "Old Bailey with roof of Central Criminal Court.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Bailey_with_roof_of_Central_Criminal_Court.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "VirtuallyLondonBecky",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "bailey_sign": {
+  "title": "Old bailey sign.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_bailey_sign.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Jimmy Harris",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "bailey_street": {
+  "title": "View up Old Bailey from Ludgate Hill - geograph.org.uk - 5165223.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_up_Old_Bailey_from_Ludgate_Hill_-_geograph.org.uk_-_5165223.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Robert Lamb",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "gloucester": {
+  "title": "151-179 Gloucester Place, Marylebone, April 2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:151-179_Gloucester_Place%2C_Marylebone%2C_April_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "No Swan So Fine",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "rcj1": {
+  "title": "1264258 I Royal Courts of Justice, The Strand WC2A 2LL London 20250615 0001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1264258_I_Royal_Courts_of_Justice%2C_The_Strand_WC2A_2LL_London_20250615_0001.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Tilman2007",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "rcj2": {
+  "title": "1264258 I Royal Courts of Justice, The Strand WC2A 2LL London 20250615 0005.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1264258_I_Royal_Courts_of_Justice%2C_The_Strand_WC2A_2LL_London_20250615_0005.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Tilman2007",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
  }
 }

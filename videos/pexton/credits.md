@@ -1,5 +1,12 @@
 # Image credits
 
+- **bailey**: Old Bailey October 2022.jpg — Nick-D. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Old_Bailey_October_2022.jpg
+- **bailey_roof**: Old Bailey with roof of Central Criminal Court.jpg — VirtuallyLondonBecky. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Old_Bailey_with_roof_of_Central_Criminal_Court.jpg
+- **bailey_sign**: Old bailey sign.jpg — Jimmy Harris. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Old_bailey_sign.jpg
+- **bailey_street**: View up Old Bailey from Ludgate Hill - geograph.org.uk - 5165223.jpg — Robert Lamb. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:View_up_Old_Bailey_from_Ludgate_Hill_-_geograph.org.uk_-_5165223.jpg
+- **crescent**: 2-12 Mornington Crescent, Camden Town, April 2026.jpg — No Swan So Fine. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2-12_Mornington_Crescent%2C_Camden_Town%2C_April_2026.jpg
+- **crescent_sign**: Mornington Crescent street sign.jpg — R/DV/RS. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Mornington_Crescent_street_sign.jpg
+- **gloucester**: 151-179 Gloucester Place, Marylebone, April 2021.jpg — No Swan So Fine. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:151-179_Gloucester_Place%2C_Marylebone%2C_April_2021.jpg
 - **msg1**: Redacted-Message-1.jpg — Metropolitan Police. Metropolitan Police newsroom. Media Use. https://news.met.police.uk/images/redacted-message-1-dot-jpg-3462931
 - **msg2**: Redacted-Message-2.jpg — Metropolitan Police. Metropolitan Police newsroom. Media Use. https://news.met.police.uk/images/redacted-message-2-dot-jpg-3462932
 - **page1**: Rex v Nancy Pexton, sentencing remarks, page 1 — HHJ Dhir KC. Judiciary of England and Wales. OGL v3.0. https://www.judiciary.uk/judgments/r-v-nancy-pexton/
@@ -12,6 +19,11 @@
 - **page8**: Rex v Nancy Pexton, sentencing remarks, page 8 — HHJ Dhir KC. Judiciary of England and Wales. OGL v3.0. https://www.judiciary.uk/judgments/r-v-nancy-pexton/
 - **page9**: Rex v Nancy Pexton, sentencing remarks, page 9 — HHJ Dhir KC. Judiciary of England and Wales. OGL v3.0. https://www.judiciary.uk/judgments/r-v-nancy-pexton/
 - **pexton**: Nancy Pexton HIGH RES (1).jpg — Metropolitan Police. Metropolitan Police newsroom. Media Use. https://news.met.police.uk/images/nancy-pexton-high-res-1-dot-jpg-3461725
+- **place_row**: 3-7 Mornington Place, Camden Town, April 2026.jpg — No Swan So Fine. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:3-7_Mornington_Place%2C_Camden_Town%2C_April_2026.jpg
+- **place_street**: Mornington Place, Camden Town - geograph.org.uk - 1069455.jpg — Stephen McKay. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Mornington_Place%2C_Camden_Town_-_geograph.org.uk_-_1069455.jpg
 - **place_tree**: Tree at the corner of Albert Street and Mornington Place, Camden, April 2026.jpg — No Swan So Fine. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Tree_at_the_corner_of_Albert_Street_and_Mornington_Place%2C_Camden%2C_April_2026.jpg
+- **rcj1**: 1264258 I Royal Courts of Justice, The Strand WC2A 2LL London 20250615 0001.jpg — Tilman2007. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:1264258_I_Royal_Courts_of_Justice%2C_The_Strand_WC2A_2LL_London_20250615_0001.jpg
+- **rcj2**: 1264258 I Royal Courts of Justice, The Strand WC2A 2LL London 20250615 0005.jpg — Tilman2007. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:1264258_I_Royal_Courts_of_Justice%2C_The_Strand_WC2A_2LL_London_20250615_0005.jpg
 - **rolex**: Rolex Watch.jpg — Metropolitan Police. Metropolitan Police newsroom. Media Use. https://news.met.police.uk/images/rolex-watch-dot-jpg-3462933
 - **rolex_close**: D320 - Exh HAP19JUNE2501 - Close up image of Rolex watch.jpg — Metropolitan Police. Metropolitan Police newsroom. Media Use. https://news.met.police.uk/images/d320-exh-hap19june2501-close-up-image-of-rolex-watch-dot-jpg-3461722
+- **station**: Mornington Crescent tube station 2024-02-08.jpg — Tom Page. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Mornington_Crescent_tube_station_2024-02-08.jpg

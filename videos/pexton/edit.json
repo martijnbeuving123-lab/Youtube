@@ -188,7 +188,7 @@
    "id": "24",
    "visual": "assets/cards/b24.mp4",
    "uses": [
-    "assets/img/place_street.jpg"
+    "assets/img/crescent_sign.jpg"
    ]
   },
   {
@@ -196,7 +196,7 @@
    "visual": "assets/cards/b25.mp4",
    "uses": [
     "assets/img/page2.jpg",
-    "assets/img/place_row.jpg"
+    "assets/img/place_street.jpg"
    ]
   },
   {
@@ -242,7 +242,7 @@
    "id": "31",
    "visual": "assets/cards/b31.mp4",
    "uses": [
-    "assets/img/place_row.jpg"
+    "assets/img/crescent.jpg"
    ]
   },
   {
