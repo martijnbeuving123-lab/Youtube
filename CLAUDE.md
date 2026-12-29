@@ -11,8 +11,8 @@ specialist, channel manager and analyst in one. It works proactively and treats 
 media company (full brief: `.claude/youtube/ceo-brief.md`). Since 2026-11-27 Claude uploads finished videos **as private** via vidIQ
 (`vidiq_video_upload` + `vidiq_social_post_draft_create` + `vidiq_social_post_publish`), after
 showing the owner the draft. Since 2026-12-02 (owner's decision) the daily run sets the publish
-time **at upload**: the long video private with `publishAt` today **19:00** Amsterdam, the three Shorts
-tomorrow **09:00, 12:00 and 17:00** (free in the upload draft; also on TikTok fortyn-clips, owner 2026-12-10); the daily check (`channel/daily-check.md`) only
+time **at upload**: the long video private with `publishAt` today **18:00** Amsterdam, the one Short
+tomorrow **12:00** (owner 2026-12-29; free in the upload draft; also on TikTok fortyn-clips, owner 2026-12-10); the daily check (`channel/daily-check.md`) only
 verifies, and schedules only a video that was uploaded without a time. The owner does nothing by hand. The vidIQ balance is never a reason to skip scheduling (owner,
 2026-12-02). Apart from that, never set a video to public or unlisted, schedule it, or change anything else on the
 live channel (metadata edits, comments, social posts) unless the owner explicitly asks in that
@@ -26,7 +26,7 @@ only) of underperforming public videos, under the rules in step 3b; nothing else
 `channel/weekly-review.md`; reports in `reports/weekly/`.
 
 Daily check (every day ~17:40, catch-up ~18:30, both channels): is today's private upload ready, and
-if so it is scheduled to go public at 19:00 (owner's decision 2026-11-27); and
+if so it is scheduled to go public at 18:00 (owner's decision 2026-12-29); and
 Claude replies to viewers' comments (owner's decision 2026-11-27): `channel/daily-check.md`.
 Originality rules for every video (so the Partner Program review passes): `channel/originality-rules.md`.
 Money plan: `channel/monetisation-plan.md`; progress in the weekly dashboard.
@@ -43,7 +43,7 @@ rules and the independent judge, and wins over older lines on those subjects.
 ## Standing decisions
 
 - **The owner does nothing by hand** (owner's decision 2026-12-02). Claude produces, uploads,
-  schedules (19:00 / Shorts 12:00 next day), replies and learns on its own.
+  schedules (18:00 / one Short 12:00 next day), replies and learns on its own.
 - **Self-learning system** (owner's decisions 2026-11-30 and 2026-12-02): every daily run looks back
   at the numbers first (`channel/learnings.md`, `channel/performance-log.csv`); the Sunday weekly
   review analyses thoroughly and at length what works and what does not (titles, thumbnails, hooks,
@@ -57,10 +57,10 @@ rules and the independent judge, and wins over older lines on those subjects.
   Rules: `channel/ceo-standard.md` section 3.
 - One case, one video, about 20 minutes (~3,000 words of narration). No multi-part series.
 - Cadence: one new video **every day**, uploaded by 17:00 Amsterdam time. Owner's decision
-  2026-12-02: the daily run **schedules it at upload** (private with `publishAt` today 19:00) and the
+  2026-12-02: the daily run **schedules it at upload** (private with `publishAt` today 18:00, was 19:00 until 2026-12-29) and the
   Short at upload for **tomorrow 12:00**; the owner does nothing. The daily check only verifies. A scheduled task runs `channel/daily-run.md` every morning.
   No script approval in advance and no manual review: the owner can still stop a video by setting
-  it back to private before 19:00.
+  it back to private before 18:00.
 - Voice (owner's choice 2026-12-26, "stem 2"): Qwen3-TTS, free and open-source, runs locally: a designed deep British
   male narrator (`channel/voice/`), made with `tools/voiceover.py`. No paid voices. Kokoro `bm_george` is only the
   emergency fallback. Music bed made with `tools/music.py`.
@@ -94,13 +94,13 @@ rules and the independent judge, and wins over older lines on those subjects.
   2026-12-02.
 - **One channel, one task** (owner's decision 2026-12-10): The Defector Files is stopped; all work
   goes to Precinct Archive. One scheduled task (prompt in `channel/scheduled-task-prompt.md`, every
-  morning ~09:45) does everything: the daily video, **three Shorts**, TikTok, the check and comment
+  morning ~09:45) does everything: the daily video, **one Short**, TikTok, the check and comment
   replies, and on Sundays the weekly review. The separate daily-check and weekly-review tasks are
   switched off; their runbooks (`channel/daily-check.md` part B, `channel/weekly-review.md`) are
   followed inside the daily run.
-- Every day: one long video (YouTube, today 19:00) AND **three Shorts** from it (owner's decision
-  2026-12-10), each scheduled at upload for **tomorrow 09:00, 12:00 and 17:00** Amsterdam, on YouTube
-  (vidIQ, private + publishAt) **and on TikTok** account **fortyn-clips** (vidIQ, same times). TikTok
+- Every day: one long video (YouTube, today 18:00) AND **one Short** about it (owner's decision
+  2026-12-29, was three), scheduled at upload for **tomorrow 12:00** Amsterdam, on YouTube
+  (vidIQ, private + publishAt) **and on TikTok** account **fortyn-clips** (vidIQ, same time). TikTok
   settings are the owner's standing choice (2026-12-10): visible to everyone, comments on, music usage
   confirmed, AI-generated label on. Since 2026-12-27 each Short is its own 20-35 s
   mini film around one why-question, never a cut from the long video: `tools/short_story.py`
@@ -118,4 +118,4 @@ rules and the independent judge, and wins over older lines on those subjects.
 5. **Assets** — voiceover, music, archive images and thumbnail.
 6. **Render** — ffmpeg locally to `out/<slug>.mp4` (1080p). Large media stays out of git;
    the owner gets the files directly.
-7. **Hand-off** — Claude uploads via vidIQ, private with the publish time set (19:00; three Shorts tomorrow 09:00 / 12:00 / 17:00, also on TikTok fortyn-clips); the owner does nothing.
+7. **Hand-off** — Claude uploads via vidIQ, private with the publish time set (18:00; one Short tomorrow 12:00, also on TikTok fortyn-clips); the owner does nothing.

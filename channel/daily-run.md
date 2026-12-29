@@ -2,16 +2,19 @@
 
 A scheduled task starts a fresh session every morning (about 09:45 Amsterdam time). That session
 follows this runbook. **Deadline: the video is uploaded to YouTube as private by 17:00 Amsterdam
-time**, **scheduled at upload to go public at 19:00 today**; the three Shorts are scheduled at upload for
-**09:00, 12:00 and 17:00 tomorrow**, on YouTube and on TikTok fortyn-clips (owner's decisions 2026-12-02 and
-2026-12-10; steps 6b and 8). This one task also does the check and comment replies (8b) and, on Sundays,
+time**, **scheduled at upload to go public at 18:00 today**; the one Short is scheduled at upload for
+**12:00 tomorrow**, on YouTube and on TikTok fortyn-clips (owner's decisions 2026-12-02 and
+2026-12-29; steps 6b and 8). This one task also does the check and comment replies (8b) and, on Sundays,
 the weekly review (8c); there are no separate daily-check or weekly-review tasks any more.
 
 The owner decided on 2026-11-27:
 - one new 20-minute video every day;
 - no script approval in advance: the owner approves by watching the private upload in Studio;
 - Claude uploads as private only. Never public or unlisted. (Since 2026-12-02 the upload itself
-  carries the publish time: long video today 19:00, Short tomorrow 12:00; no other times.)
+  carries the publish time: long video today 18:00, Short tomorrow 12:00; no other times.)
+
+**New 29 Dec 2026, from the owner: `ceo-standard.md` sections 7 (greenlight: will this land?) and 8 (retention: action, fast cuts, a real
+score) win over everything older below, including the cold-open recipe and the music line.**
 
 **Read `channel/ceo-standard.md` first (owner's decision 2026-12-27): it wins on role, case choice, titles,
 thumbnails, descriptions and the two judge gates.** Read `CLAUDE.md`, `.claude/youtube/ceo-brief.md` and `.claude/youtube/voice.md` first.
@@ -150,6 +153,9 @@ and `channel/niche-leaderboard.md` (this week's outliers in the niche) first.
    in the case log. If no candidate passes, take the best one that has a clearly different angle
    and say so in the report.
 
+6. **Greenlight (owner, 29 Dec): `ceo-standard.md` section 7** for the best 3 candidates: two hits, one flop, our own evidence, the opening
+   scene, three more action scenes, faces, forecast. Row in `channel/forecast-log.csv`. A case that fails is dropped here, before it costs a day.
+
 Packaging and scripts also use the repo skills: `/yt-script` (hookscore.py), `/yt-package`
 (title.py), `/yt-seo`, `/yt-chapters`.
 
@@ -169,8 +175,12 @@ Packaging and scripts also use the repo skills: `/yt-script` (hookscore.py), `/y
   report which primary sources were used.
 
 ## 3. Script (45 min) → `script.md` and `beats.json`
+- **Retention first (`ceo-standard.md` section 8):** list the case's action scenes, put the strongest one first and let it run to about 1:20. Tag
+  beats in `beats.json` with `"scene": "action"` and `"turn": "<what is new>"`. Then
+  `python3 tools/pace_check.py videos/<slug> --script` must say OK **before the voice is started**.
 - **v2 story rules (2026-12-13, research):**
-  - **Cold open, done by 40 s:** 0–8 s the most striking concrete moment told as a scene (the bag opened, the body
+  - (the timings in this item are replaced by section 8: one running scene until about 1:20, the ask after it)
+    **Cold open, done by 40 s:** 0–8 s the most striking concrete moment told as a scene (the bag opened, the body
     found, the arrest), 8–25 s the stakes and the central question, 25–40 s the promise of the payoff; then
     the cliffhanger and the like + subscribe ask with the button (`ceo-standard.md` section 3, "Stay, like, subscribe";
     0:25–1:00), then "This is Precinct Archive." at ~0:50–1:00. No date-time-place throat-clearing first.
@@ -233,8 +243,8 @@ archive images** per video:
   `beats.json` is final** and collect images meanwhile; do not render at the same time. It resumes if interrupted.
   Only if it cannot be finished by 14:30: the whole video with `--engine kokoro`, and say so at the top of the report.
   Never mix two voices in one video.
-- Music: `~/kvenv/bin/python tools/music.py videos/<slug> --minutes 22 --key D --seed <day>`
-  (generated low, sombre pad; vary key and seed per video).
+- Music comes **after** `edit.json` (step 6): a score per scene. Give beats a `"mood"` (list in `tools/music.py`), then
+  `~/kvenv/bin/python tools/music.py videos/<slug> --key D --seed <day of the month>`; vary the key. `"music_db": -17`.
 - Listen-check: spot-check a few beats for mispronounced names; fix with phonetic spelling in
   `beats.json` (never in `script.md`) and re-run with `--only <ids>` to test.
 
@@ -252,36 +262,39 @@ archive images** per video:
   Captions attach to the shot of their own picture; animations are rendered to the shot's exact length;
   `{"anim": {"kind": "big", "text": "E. B. K."}}` for a one-line reveal; `"mode": "portrait"|"depth"` forces the
   motion type; `"no_bg": true` keeps a card on plain dark.
+- **Pace gate (29 Dec):** action beats get `"pace": "fast"` with 4-8 `shots`, every scene a `"mood"`; a ready-made clip that holds several
+  pictures gets `"cuts": <number>`. Make the score, then `~/kvenv/bin/python tools/pace_check.py videos/<slug>` must say OK before any render.
 - **Gate B: the independent judge** on a `--preview` render, before the full render (`ceo-standard.md` section 4).
 - **Originality gate first:** check `channel/originality-rules.md` rules 1–6 and record the result
   in `metadata.md`. Fix before rendering; never skip it for the deadline.
 - `edit.json` (beats with visual, motion, caption, pause_before 1.4 at act changes, fallback;
-  `music_db` -23; `chapters`), as in `videos/crippen/edit.json`.
+  `music_db` -17; `chapters`), as in `videos/crippen/edit.json`.
 - `python3 tools/render.py videos/<slug>`, then `python3 tools/finalize_metadata.py videos/<slug>`.
 - QA: duration, 1080p, loudness about -14 LUFS, look at sampled frames.
 
 
-## 6b. Three Shorts for tomorrow 09:00, 12:00 and 17:00 — YouTube and TikTok (owner's decision 2026-12-10)
-Every day **three** Shorts about today's case, each its own 20-35 s story, published
-**tomorrow at 09:00, 12:00 and 17:00 Amsterdam**, on YouTube (Precinct Archive) **and** on TikTok (account
-**fortyn-clips**). The long video always comes first: if it is not uploaded with less than 90 minutes to the
-17:00 deadline, make one Short (12:00) and say so; the other two are made the next morning first.
+## 6b. One Short for tomorrow 12:00 — YouTube and TikTok (owner's decision 2026-12-29; was three)
+Every day **one** Short about today's case, its own 20-35 s story, published
+**tomorrow at 12:00 Amsterdam**, on YouTube (Precinct Archive) **and** on TikTok (account
+**fortyn-clips**). The long video always comes first: the Short may be uploaded after the
+17:00 deadline, as long as it is scheduled the same day.
 **Owner's decision 2026-12-27: a Short is its own mini film around one why-question, never a cut from the long video.**
 Rules and scoring: `channel/ceo-standard.md` section 6. `tools/short.py` (cutting) is retired; worked example:
 `videos/lamson/shorts/story1/`.
-1. **Pick** three moments of the case that each give a different, strong "Why ___?". They need no other knowledge of the case.
-2. **Write** each as `videos/<slug>/shorts/storyN/beats.json`: 7-10 spoken lines, 65-95 words, 20-38 seconds. Line 1 is the
+1. **Pick** three moments of the case that each give a different, strong "Why ___?"; the judge chooses the strongest and only that
+   one is made (`story1`). It needs no other knowledge of the case.
+2. **Write** it as `videos/<slug>/shorts/story1/beats.json`: 7-10 spoken lines, 65-95 words, 20-38 seconds. Line 1 is the
    why-question, line 3 "Like and subscribe, and stay to the end, because ..." with the logo bar and mouse click (`"cta": "3"` in `story.json`). Check every sentence against `research.md`: shorter never means less true.
-3. **Voice** all three with `~/kvenv/bin/python tools/voiceover.py videos/<slug>/shorts/storyN` (about 4-6 minutes each),
+3. **Voice** it with `~/kvenv/bin/python tools/voiceover.py videos/<slug>/shorts/story1` (about 4-6 minutes),
    straight after the long video's voice and not during a render.
-4. **Build** with `story.json` (its format is in the tool) and `~/kvenv/bin/python tools/short_story.py videos/<slug>/shorts/storyN
-   out/shortN.mp4 --stills`. Look at the contact sheet: the first four pictures are 0.05, 1, 2 and 3 seconds. Then the
-   judge. Copy to `deliveries/<slug>/shortN.mp4`.
-5. **Upload** each once with `vidiq_video_upload` (localFile), then ONE draft per Short with two destinations:
+4. **Build** with `story.json` (its format is in the tool) and `~/kvenv/bin/python tools/short_story.py videos/<slug>/shorts/story1
+   out/short1.mp4 --stills`. Look at the contact sheet: the first four pictures are 0.05, 1, 2 and 3 seconds. Then the
+   judge. Copy to `deliveries/<slug>/short1.mp4`.
+5. **Upload** it once with `vidiq_video_upload` (localFile), then ONE draft with two destinations:
    - YouTube: title = the why-question + " #Shorts" (under 100 characters); description = one line of
      context, "Watch the full case:" + the long video's link, image credits, "Narration is AI-generated.";
-     category 27; `privacyStatus: "private"`; `publishAt` = tomorrow 09:00 / 12:00 / 17:00 Europe/Amsterdam
-     (`date -u -d 'TZ="Europe/Amsterdam" 09:00 tomorrow' +%Y-%m-%dT%H:%M:%SZ`, same for 12:00 and 17:00).
+     category 27; `privacyStatus: "private"`; `publishAt` = tomorrow 12:00 Europe/Amsterdam
+     (`date -u -d 'TZ="Europe/Amsterdam" 12:00 tomorrow' +%Y-%m-%dT%H:%M:%SZ`).
    - TikTok (fortyn-clips, `platformAccountId` from `vidiq_social_account_list`): caption = the hook + one line
      of context + "Full documentary on YouTube: Precinct Archive" + 4-5 hashtags; the owner's standing
      settings (2026-12-10): `privacyLevel: PUBLIC_TO_EVERYONE`, `allowComment: true`,
@@ -289,11 +302,11 @@ Rules and scoring: `channel/ceo-standard.md` section 6. `tools/short.py` (cuttin
    Then `vidiq_social_post_publish`. **Before publishing, `draft_get` and check `scheduledFor` on every
    destination** (a refusal or a text update can clear it, P21/P38). Never let a Short go out on upload day
    unscheduled: if the publish with a time is refused, keep the files in `deliveries/<slug>/` and mark them
-   "Shorts ready, not uploaded" in the pipeline.
-6. **Read back:** `vidiq_social_post_status` per post (TikTok "completed" means delivered; note the post URL),
-   and one `vidiq_user_videos` call (videoType short) for the three YouTube ids: `privacyStatus` private and
-   `scheduledPublishAt` tomorrow 08:00Z / 11:00Z / 16:00Z (winter; 07:00Z / 10:00Z / 15:00Z in summer).
-   Record each in the pipeline's Shorts table: slot, hook, hook form, YouTube id, TikTok status.
+   "Short ready, not uploaded" in the pipeline.
+6. **Read back:** `vidiq_social_post_status` (TikTok "completed" means delivered; note the post URL),
+   and one `vidiq_user_videos` call (videoType short) for the YouTube id: `privacyStatus` private and
+   `scheduledPublishAt` tomorrow 11:00Z (winter; 10:00Z in summer).
+   Record it in the pipeline's Shorts table: hook, hook form, YouTube id, TikTok status.
 
 ## 7. Package → `metadata.md` and `out/thumbnail.jpg`
 **v2 (owner's decision 2026-12-13, extended by `ceo-standard.md`, 2026-12-27):**
@@ -323,8 +336,8 @@ Rules and scoring: `channel/ceo-standard.md` section 6. `tools/short.py` (cuttin
 - No hate symbols anywhere; never an AI-generated face, likeness or scene of a real case.
 - Description, chapters, sources, image credits, tags, pinned comment.
 
-## 8. Upload and schedule for 19:00 (by 17:00)
-Owner's decision 2026-12-02: Claude **schedules the long video for 19:00 today and the Short for
+## 8. Upload and schedule for 18:00 (by 17:00)
+Owner's decisions 2026-12-02 and 2026-12-29 (18:00, was 19:00): Claude **schedules the long video for 18:00 today and the Short for
 12:00 tomorrow at upload time**; the owner does nothing. This replaces "upload as private without a
 publish time" (also where an older task prompt still says the daily check does the scheduling).
 Scheduling at upload is free (0 credits); scheduling afterwards with `vidiq_update_video` costs 5
@@ -334,9 +347,9 @@ upload went out without a time, schedule it straight away with `vidiq_update_vid
 - `vidiq_video_upload` with `localFile` (run the command it returns), then the thumbnail via
   `vidiq_upload_image` (a public raw GitHub URL of the pushed thumbnail works; mcp.vidiq.com is
   blocked here), then `vidiq_social_post_draft_create` with `privacyStatus: "private"`,
-  `categoryId: 27` and `publishAt` = **today 19:00 Europe/Amsterdam**
-  (`date -u -d 'TZ="Europe/Amsterdam" 19:00 today' +%Y-%m-%dT%H:%M:%SZ`; 18:00Z in winter, 17:00Z in
-  summer). If 19:00 is less than 30 minutes away (late run), use the upload time + 30 minutes,
+  `categoryId: 27` and `publishAt` = **today 18:00 Europe/Amsterdam**
+  (`date -u -d 'TZ="Europe/Amsterdam" 18:00 today' +%Y-%m-%dT%H:%M:%SZ`; 17:00Z in winter, 16:00Z in
+  summer). If 18:00 is less than 30 minutes away (late run), use the upload time + 30 minutes,
   rounded up to the quarter hour, and say so in the report. Then `vidiq_social_post_publish`, then
   `vidiq_social_post_status` until it shows the video id and `scheduledFor`.
 - Standard from 3 Dec 2026, every day: never leave a finished upload unscheduled.
@@ -344,13 +357,13 @@ upload went out without a time, schedule it straight away with `vidiq_update_vid
   sampled frames, thumbnail looked at). If something is wrong that you cannot fix, upload as private
   **without** a publish time and put it at the top of the report.
 - Never public or unlisted immediately; never any other time.
-- Record in `channel/pipeline.md`: "Scheduled <date> 19:00 (set at upload)".
+- Record in `channel/pipeline.md`: "Scheduled <date> 18:00 (set at upload)".
 - Push `out/captions.srt` and the thumbnail to `deliveries/<slug>/` so the owner can add the captions.
 
 **Retry rule (owner's decision 2026-12-10):** if an upload or publish does not go through (a vidIQ error, a failed destination, an interrupted transfer, or a refused `vidiq_social_post_publish`), try again: first `vidiq_social_post_draft_get`, re-set `privacyStatus` private and the `publishAt` if `scheduledFor` was cleared, then publish again with the new revision. Up to 3 attempts, about 5 minutes apart (a transfer: rerun the same upload command, it resumes). Log every attempt in the pipeline. Only after the third failure: notify the owner (PushNotification) with the draft ids, keep the files in `deliveries/<slug>/`, and carry on with the rest of the run.
 
 ## 8b. Check and comment replies (replaces the evening daily check, owner 2026-12-10)
-- Read back today's long video and the three Shorts (step 6b.6 and step 8); fix anything unscheduled straight
+- Read back today's long video and the Short (step 6b.6 and step 8); fix anything unscheduled straight
   away (`vidiq_update_video`, private + publishAt). Never make anything public immediately.
 - Reply to viewers' comments as `channel/daily-check.md` part B describes (Precinct Archive only, vidIQ, at
   most 10 replies a day, log in `channel/comments-log.md`).
@@ -370,7 +383,7 @@ Then end with a short report in Dutch:
 - the YouTube check in one line (what already exists on the case, and why ours is different);
 - whether AI disclosure **Yes**, not made for kids and the captions were set at upload (write
   this in `channel/pipeline.md` too, so the daily check knows); the daily check schedules the
-  video for 19:00;
+  video for 18:00;
 - how many real archive images were used, and from which sources;
 - the judge's scores for case, title, thumbnail, opening and script, and what was redone;
 - the title form, the viewer's why and the search terms used;

@@ -72,8 +72,9 @@ reported to double for new applicants from 2027-02-01).
   `timestamp`; approximate, ±1 day). yt-dlp needs a venv (`python3 -m venv`, `pip install
   yt-dlp pillow`) when `~/kvenv` is missing.
 - vidIQ budget: within the 60-credit cap, first top_videos, day, traffic_sources and the 365-day
-  content split, then audit fixes; skip retention curves
-  for videos under ~100 views (they carry no signal).
+  content split, then the retention curve of each long video of the past 10 days with at least 25 engaged views: write the
+  share still watching at 1:15 in `learnings.md` (`ceo-standard.md` section 8), then audit fixes.
+- Compare `channel/forecast-log.csv` with the real 7-day views: which kind of case do we misjudge?
 
 Join the numbers to the repo: for each video find `videos/<slug>/` or
 `defector-files/videos/<slug>/` (title, hook, case, length, thumbnail text, selection scores in
@@ -197,7 +198,7 @@ The owner wants Claude to keep raising the bar, not just tick boxes. Every week:
 ## 3e. Growth: when to propose a new channel
 The owner wants to add a channel, run exactly like the other two, as soon as one is clearly going
 the right way. Check every week whether **one** channel meets all of these:
-- at least 4 weeks of daily uploads with no missed day and no failed 19:00 schedule;
+- at least 4 weeks of daily uploads with no missed day and no failed 18:00 schedule;
 - subscribers and long-form watch minutes up three weeks in a row;
 - the production runs finish without manual fixes (images, render, upload).
 

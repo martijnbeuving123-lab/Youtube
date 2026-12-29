@@ -3,7 +3,7 @@
 YouTube offers no way to set end screens outside YouTube Studio, so the daily cloud task cannot do it. This task runs
 in the Claude desktop app on the owner's computer, in a browser where the owner has signed in to YouTube themselves.
 Owner's decision 2026-12-26: every long video gets a next-video element and a subscribe element.
-Suggested time: every day 17:45 Amsterdam (after the upload, before 19:00). Computer on, app open.
+Suggested time: every day 17:15 Amsterdam (after the upload, before 18:00; the long video goes public at 18:00 since 2026-12-29). Computer on, app open.
 
 ## Prompt
 Add end screens to the long videos of my YouTube channel Precinct Archive (channel ID UCdRfVXC9tY_Poq1cNZ-JXGA), in

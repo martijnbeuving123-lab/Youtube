@@ -1,10 +1,12 @@
 # Daily check — both channels (every day ~17:40 Amsterdam)
 
+> Since 2026-12-10 only part B (comments) is used, inside the daily run. Times updated 2026-12-29: long video 18:00, one Short 12:00 the next day.
+
 A scheduled task starts a fresh session every day at about 17:40 Amsterdam time, after both
 upload deadlines (The Defector Files 15:00, Precinct Archive 17:00). Two jobs: **(A) check that
-today's video on each channel is fully ready and, if so, schedule it to go public at 19:00**, and
+today's video on each channel is fully ready and, if so, schedule it to go public at 18:00**, and
 **(B) reply to viewers' comments**. Owner's decisions, 2026-11-27: the owner no longer publishes
-by hand; Claude schedules every ready video for 19:00.
+by hand; Claude schedules every ready video for 18:00.
 
 A second, short run at about 18:30 (catch-up) does only part A, for a video that was not there
 or not ready at 17:40.
@@ -19,14 +21,14 @@ channel is connected there (`list_connector_accounts`; Hermoso is free, prefer i
 
 ## Hard limits
 - The only publishing action allowed: on **today's** upload of each channel, keep privacy
-  `private` and set `publishAt` to **today 19:00 Europe/Amsterdam** (work out the UTC time with
-  `date -u -d 'TZ="Europe/Amsterdam" 19:00 today' +%Y-%m-%dT%H:%M:%SZ`, which gives 18:00Z in winter
-  and 17:00Z in summer; it moves with summer time).
+  `private` and set `publishAt` to **today 18:00 Europe/Amsterdam** (work out the UTC time with
+  `date -u -d 'TZ="Europe/Amsterdam" 18:00 today' +%Y-%m-%dT%H:%M:%SZ`, which gives 17:00Z in winter
+  and 16:00Z in summer; it moves with summer time).
   The second allowed action: **yesterday's or today's private Short** of each channel (recorded
   in the pipeline) gets `publishAt` **tomorrow 12:00 Europe/Amsterdam** (`date -u -d 'TZ="Europe/Amsterdam" 12:00 tomorrow' +%Y-%m-%dT%H:%M:%SZ`),
   if it passes the Short checks in part A2.
   Never make a video public immediately, never unlisted, never schedule any other video or time,
-  never delete anything. If it is already past 18:55 Amsterdam time, do not schedule; report it.
+  never delete anything. If it is already past 17:55 Amsterdam time, do not schedule; report it.
 - vidIQ: at most 30 credits per day, and never below a balance of 550. Never buy anything.
   **Exception (owner's decision 2026-12-02): scheduling and reading back today's video and Short is
   always allowed, whatever the balance** ("het saldo is geen probleem, gewoon doen").
@@ -34,7 +36,7 @@ channel is connected there (`list_connector_accounts`; Hermoso is free, prefer i
   community tab.
 
 ## A0. Already scheduled at upload (owner's decision 2026-12-02)
-Since 2 Dec the daily run sets `publishAt` itself at upload (long video today 19:00, Short tomorrow
+Since 2 Dec the daily run sets `publishAt` itself at upload (long video today 18:00, Short tomorrow
 12:00; `channel/daily-run.md` steps 6b and 8). If the pipeline says "Scheduled … (set at upload)",
 only verify (read-only, if the credit floor allows) and report it; do not schedule again. Use part A
 only for a video that was uploaded without a publish time.
@@ -66,7 +68,7 @@ For Precinct Archive, vidIQ can set title/description/tags and the thumbnail; wh
 (captions, AI disclosure, made-for-kids) goes on the owner's to-do list unless Hermoso reaches
 that channel. Read every change back.
 
-**Schedule for 19:00 — only if all of these pass** (after your fixes): uploaded today, private,
+**Schedule for 18:00 — only if all of these pass** (after your fixes): uploaded today, private,
 processing finished, title, description, custom thumbnail, made for kids **No** and AI disclosure
 **Yes**. Missing captions or tags alone do not block it (fix them if you can, report them). If
 the connector cannot read or set made-for-kids / AI disclosure (vidIQ for Precinct Archive),
@@ -77,14 +79,14 @@ change). Read it back: the video must show as private with that publish time. Ne
 video that fails a check; leave it private and say why at the top of the report.
 
 **The Defector Files, since 2026-12-03:** the daily run uploads and schedules every video
-itself via Composio (long 19:00, Short 12:00 next day). Only verify: the video for today is
-private with publishAt today 19:00 (Short: tomorrow 12:00), thumbnail and captions present. A
+itself via Composio (long 18:00, Short 12:00 next day). Only verify: the video for today is
+private with publishAt today 18:00 (Short: tomorrow 12:00), thumbnail and captions present. A
 Defector video that is private WITHOUT a time but passes every check: schedule it as below.
 The two paragraphs that follow only apply to old manual uploads.
 
 **The Defector Files, manual upload:** if the pipeline says "awaiting manual upload", look for
 a private video with that title uploaded today (Hermoso `list_youtube_videos`). Found: check it
-and schedule it for 19:00 like any other (Hermoso `update_youtube_video` with `publishAt`; this
+and schedule it for 18:00 like any other (Hermoso `update_youtube_video` with `publishAt`; this
 uses no Hermoso posts), and fix missing captions/thumbnail from the delivery files. Not found:
 report "❌ nog niet geüpload door jou" with a reminder; the catch-up run at 18:30 checks again.
 The same goes for a manually uploaded Short ("awaiting manual upload (short)"): find it as a
@@ -95,7 +97,7 @@ once (`defector-files/deliveries/week-<date>/README.md` lists each video with it
 Every day, find the long video planned for **today** and the Short planned for **tomorrow 12:00**
 among the private videos (Hermoso `list_youtube_videos`, match the title; it may have been
 uploaded on an earlier day — "uploaded today" does not apply to these). Check and fix them as
-above and schedule them (today 19:00 / tomorrow 12:00). You may also schedule later videos of the
+above and schedule them (today 18:00 / tomorrow 12:00). You may also schedule later videos of the
 same package at their planned times once they pass every check. Not found by 17:40: report
 "❌ <titel> nog niet geüpload" at the top.
 
@@ -136,7 +138,7 @@ Never post the same reply twice; if a posting result is uncertain, check the thr
 retrying.
 
 ## Report (Dutch, short — the owner reads it as a notification)
-Start with one line per channel: **✅ ingepland voor 19:00** (with the title) or **❌ niet
+Start with one line per channel: **✅ ingepland voor 18:00** (with the title) or **❌ niet
 ingepland**, plus a line for the Short ("Short ingepland morgen 12:00: <title>" / "geen Short") (with the reason, and what the owner can do: e.g. fix X in Studio and schedule it).
 The owner can still stop a scheduled video by setting it back to private in Studio. Then per
 channel:

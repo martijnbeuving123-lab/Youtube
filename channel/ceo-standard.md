@@ -67,7 +67,7 @@ Then make title and thumbnail concepts for the winner. The script is written to 
    where natural, sources, credits, 3 hashtags. No keyword lists.
 
 ### Video and edit
-- 0-5 s: the title's promise on screen and in the voice. By 30 s: why it matters and what is still unknown.
+- 0-5 s: the title's promise on screen and in the voice. By 30 s: why it matters and what is still unknown. Section 8 is the full rule.
 - A new question, reveal or turn at least every 60-90 s. Cut any beat that neither moves the story nor proves it.
 - The picture shows what the voice says at that moment. No filler image, no repeat within 3 minutes.
 - Answer the why late, then stop quickly; the last line leads to the "Watch next" video.
@@ -75,7 +75,8 @@ Then make title and thumbnail concepts for the winner. The script is written to 
 ### Stay, like, subscribe (owner's decision 2026-12-27; replaces every older "no call to action" line)
 Every long video and every Short asks for it, because the owner wants viewers to stay, like and subscribe.
 - **Order: hook first, then the ask.** Never ask in the first 15 seconds of a long video or the first line of a Short.
-- **Long video, between 0:25 and 1:00**, in the beat after the central question, at most 30 words in all:
+- **Long video, between 1:20 and 2:30, straight after the first scene has paid off** (moved 29 Dec 2026 from 0:25-1:00: that is exactly
+  where most viewers leave, section 8), at most 30 words in all:
   1. a **cliffhanger**: name one concrete, true thing that is only answered near the end ("Stay to the end, because one
      line in a cash book decides this case."). Never "you won't believe". Note in `script.md` which beat answers it.
   2. the **ask**, in one sentence with a reason: "If you want a new true case every day, like this video and subscribe."
@@ -119,7 +120,8 @@ Record all scores in `metadata.md`.
   views at the same age, traffic sources and watch time.
 - Ask the owner only for money, legal risk, deleting things, or changing a standing decision.
 
-## 6. Shorts: three mini films a day (owner's decision 2026-12-27)
+## 6. The Short: one mini film a day, at 12:00 (owner's decisions 2026-12-27 and 2026-12-29)
+**One a day since 29 Dec, no longer three.** Write three why-questions, let the judge pick the strongest, and put all the time in that one.
 Why: until 27 Dec a Short was a piece of the long video's audio with a question pasted on top. The voice started in the
 middle ("He purified extracts from the samples..."), and the question vanished after 3 seconds. Measured 27 Nov-27 Dec:
 3,205 views but 1,516 engaged views, so more than half left in the first moments; 65 logged Shorts, 38 likes, 0 comments.
@@ -135,19 +137,63 @@ Those who stayed often watched more than half: **the opening is the problem.**
   the shots from one source, and no face hidden behind the banner.
 - **The first picture must be recognisable in half a second** (27 Dec: burnt jaw fragments read as rocks; the drawing of the whole set
   worked). For engravings: extend the page upwards, so the face or skull sits below the banner, and show a wide object whole.
-- **Not three yellow Shorts:** vary paper, colour and photograph; no portrait in more than a fifth of the shots.
+- **Not the same look every day:** compared with yesterday's Short, vary paper, colour and photograph; no portrait in more than a fifth of the shots.
 - `wellcome_get.py` and `loc_get.py` overwrite each other's credits when run at the same time for one video: run them one after another.
 - **Line 3 is the cliffhanger** (section 3), true and answered at the end.
 - **Line 2 says why we care:** who died, and how the suspect was close to them ("his own brother-in-law, a doctor").
 - **The answer** comes in the last third. The last line asks the viewer for a real judgement ("Would you have
   convicted him?"), after one true fact that speaks for the other side, and flows back into the first line. No end card, no "full case on the channel" in the picture or voice.
 - **Reply bait must be honest:** a question with two defensible answers. Like and subscribe: see section 3, "Stay, like, subscribe".
-- **Three different why-questions a day.** This replaces the experiment with hook forms: vary the subject, first picture or
+- **A different kind of why-question from yesterday's.** This replaces the experiment with hook forms: vary the subject, first picture or
   length instead, one thing at a time.
 - **Judge:** a fresh subagent sees only the 0-3 s stills and line 1, and must say what the Short is about and why it would
   stay. Then it scores the whole: 9 for the opening, 8 for the rest. Below that: rewrite, at most two rounds. A wrong
-  fact or misleading picture always blocks; a Short below 7 is dropped.
+  fact or misleading picture always blocks. Below 7: switch to the second why-question; still below 7, no Short that day.
 - **Leave nothing out that changes the answer** (a confession, a second test): put it in the Short, or else in the
   first line of the description.
 - **Measure at 48 h:** engaged views divided by views (did they stay?), average % viewed, likes and comments per 1,000 views.
   Compare with the old cut Shorts (47% engaged). Small numbers: say so.
+
+## 7. Greenlight: will this land? (owner, 29 Dec 2026: "elke keer analyses doen voordat je de video maakt")
+Before research, after the YouTube check. No voice, picture or script work before this is on paper in `channel/selection/<date>.md`.
+For each of the best 3 candidates:
+1. **Two hits**: long videos of the last 24 months on a comparable story (same kind of crime, person and twist) that did at least 3x their own
+   channel's median (`collect_channels.py` + `swipe.py`). Link, views, multiple, and in one line what the viewer clicked for.
+2. **One flop**: a comparable video far under its channel's median, and why it failed. Say what we do differently.
+3. **Our own evidence**: the most similar video of ours, its views at 7 days and its % viewed. What does it predict?
+4. **The opening scene**: one real person, one place, doing something in the next ten seconds, on record. Write its first three sentences.
+5. **Three more action scenes** on record: a hunt, an escape, a search, an arrest, a race against time, a clash in court.
+6. **Faces**: a real photograph or portrait of the killer, the victim or the investigator.
+7. **Forecast**: views after 7 days as a range, with the reason. Our own last 10 long videos are the starting point, never a competitor's numbers.
+**Any of 1, 4, 5 or 6 missing = drop the case**, however interesting its forensic "first" is. If none of 5 candidates passes, make the best one, and
+put what is missing at the top of the report. Write one row in `channel/forecast-log.csv`; fill `actual_7d` and `lesson` a week later. When three
+forecasts in a row are wrong in the same direction, change the way of scoring, and say so.
+
+What the market says (yt-dlp, 29 Dec 2026, last 40 long videos per channel): Real Crime's outliers are a husband who "got away with it for 22 years"
+(27x), a cold case solved after 41 years (19x), a family killed in one night (8x). Dark Histories, the channel closest to our old Victorian format, has a median
+of 1,600 views with 27,000 subscribers. So: **people, betrayal and getting caught sell; period and laboratory method do not.** Prefer cases after about 1920
+with photographs; take an older one only when its story is as strong as those outliers. Refresh on Sundays.
+
+## 8. Retention: a thriller that happens to be true (owner, 29 Dec 2026)
+**What we measured.** The biggest loss in all four long videos with a usable curve lies between 0:12 and 1:14: Brodie 88% to 40%, Pritchard 90% to 55%,
+Ardlamont 93% to 60%, Burke & Hare 107% to 79% (99, 29, 45 and 42 engaged viewers: small, but all the same). Whoever is left at 2:00 mostly stays. In
+the scripts, the hook ended there and biography began: "Pritchard was born in Southsea", "His name was William Brodie, born in...". Brodie's best scene, a burglary with
+loaded pistols under a lawyer's feet, came at beat 34. **So: the best scene goes first, and it keeps running through the first minute.**
+What the hits do: MrBallen opens on a farmer who hears an engine, runs out, jumps in his truck and finds nobody. Coffeehouse Crime opens on the arrest.
+
+- **0:00-1:20 is one scene.** One person, one place, moment by moment, verbs of movement, sentences of 12 words or fewer. The narrator does not summarise and
+  does not explain. It ends on a reversal that raises the central question.
+- **No biography, setting or history before 2:30.** After that only in the moment the story needs it, one or two sentences at a time.
+- **At least four action sequences, together 30% of the film**, spread out: in every quarter one. Action means that something can still go wrong.
+  Tell it in order, hold back the outcome, count the time ("Eight minutes left"), let the viewer know something the person does not.
+- **A turn** (new question, find, reversal) every 45 seconds in the first three minutes, every 80 after that. No scene ends on an answer without opening a question.
+- **True, always.** Tension comes from order, detail and what is withheld. Never an invented thought, word, sound or movement.
+- **Picture in action beats:** `"pace": "fast"`: hard cuts, a new picture every 1.5-3 seconds: face, hand, door, map, object, face. Outside
+  action the soft dissolves stay. In the first 75 seconds at most one text card.
+- **Music is a score, not wallpaper** (`tools/music.py`; the flat 22-minute pad is gone). Moods per scene: tension, chase, dread, reveal, sorrow, calm, silence.
+  Change on the word where the story turns, never the same music for over two minutes, and **silence before the sentence that must land**.
+- **The gate:** `tools/pace_check.py` with `--script` before the voice and again before the render. FAIL means rewrite, not explain away. The judge then checks
+  whether beats tagged "action" and "turn" really are, and reads the first 90 seconds aloud with one question: "where would I click away?" That line goes.
+- **Shorts:** the same. Line 1 the question, line 2 someone doing something. No line that only gives background. `"moods"` in `story.json`.
+- **Measure:** the share still watching at 1:15 (now 40-79%), per video, in `learnings.md`. Target 65%. This is the channel's number one figure, above views.
+- **Proud test, last question before upload:** "Would I send this to a friend who does not know the channel?" No means: name the weakest minute and redo it.
