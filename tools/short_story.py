@@ -10,14 +10,17 @@ storyN/story.json:
   "heads": [{"line": "1", "text": "WHY DID HE|*TASTE* IT?"}, {"line": "7", "text": "THE *ANSWER*"}],
   "shots": {"1": [{"src": "videos/x/assets/img/a.jpg", "c": [0.5, 0.3], "z": [1.6, 1.9], "tag": "illustrative"}, ...]},
   "cta": "3",
-  "hits": ["1", "7"] }
+  "hits": ["1", "7"],
+  "moods": {"1": "tension", "4": "chase", "7": "reveal"}, "seed": 29 }
+
+moods: the music per line, held until the next one (list in tools/music.py); without it: tension, then reveal at the second head.
 
 heads: the question stays on screen from the first frame until the line that answers it; "|" = new line, *word* = yellow.
 shots: per line, shown in order for equal time (optional "w": weight). Aim for a new picture every 1-2 seconds.
 cta: the line that says "like and subscribe"; the bar's mouse pointer clicks on exactly those words (tools/cta.py).
 c = centre (0-1), z = zoom from/to (1 = whole height or width fills the frame). "src": "hold" is not allowed: no static shots.
 "tag": small honest label for a picture that is not the case itself. Real pictures only, in their own colours.
-Pure pictures plus voice, word-by-word captions, soft music and hits; no end card, so the last line loops into the first.
+Pure pictures plus voice, word-by-word captions, a score that turns with the story, and hits; no end card, so the last line loops into the first.
 --stills also writes a contact sheet (<out>.sheet.jpg): 0.2 s, 1 s, 2 s, 3 s first, then the rest of the Short.
 """
 import argparse, json, os, re, subprocess, sys
@@ -25,7 +28,7 @@ import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageEnhance, ImageFont, ImageOps
 
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE); sys.path.insert(0, HERE)
-import cta, sfx  # noqa: E402
+import cta, music, sfx  # noqa: E402
 W, H, FPS, SR = 1080, 1920, 30, 48000
 ANTON = f"{HERE}/fonts/Anton-Regular.ttf"
 WHITE, YELLOW, DARK = (255, 255, 255), (255, 221, 45), (10, 10, 12)
@@ -133,9 +136,10 @@ def main():
     for i in spec.get("hits", [])[1:]: add(sfx.riser(1.6), begin[i] - 1.6, 0.10)
     if spec.get("cta"):
         for x in (cta_at + cta_like, cta_at + cta_sub): add(sfx.mouse(), x, 0.35)
-    tt = np.arange(len(vo)) / SR                                    # quiet pulse in D minor; same level at both ends, so it loops
-    pulse = sum(np.sin(2 * np.pi * f * tt) for f in (73.42, 110.0, 146.83, 174.61)) / 4
-    bed += (0.05 * pulse * (0.45 + 0.55 * np.exp(-((tt * 1.6) % 1) * 4))).astype("float32")
+    moods = spec.get("moods") or {ids[0]: "tension", **({spec["heads"][1]["line"]: "reveal"} if len(spec["heads"]) > 1 else {})}
+    segs = [[begin[i] if n else 0.0, dur, moods[i]] for n, i in enumerate(i for i in ids if i in moods)]     # tools/music.py: a score, not a drone
+    for p, q in zip(segs, segs[1:]): p[1] = q[0]
+    add(music.Score(spec.get("key", "D"), int(spec.get("seed", 1))).mix(segs, dur).mean(1), 0, float(spec.get("music", 0.16)))
     sf.write(tmp, np.clip(vo * 0.95 + bed, -1, 1), SR)
 
     heads = spec["heads"]; hs = [(begin[h["line"]], head_img(h["text"])) for h in heads]

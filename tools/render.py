@@ -5,7 +5,8 @@
 
 edit.json: {"beats": [{"id": "01", "visual": "assets/img/x.jpg" | "assets/cards/x.png",
              "motion": "in|out|left|right|still", "caption": "optional text",
-             "pause_before": 1.8, "grade": true}], "music_db": -24,
+             "pause_before": 1.8, "grade": true, "pace": "fast",  # hard cuts, a new picture every ~2.4 s
+             "mood": "tension"}], "music_db": -17,            # moods: see tools/music.py
              "cta": [{"beat": "04"}]}   # LIKE + SUBSCRIBE bar; it finds the words "like" and "subscribe" in that beat itself (tools/cta.py)
 audio.json: voiceover parts with per-line start times (from vidIQ), plus music.
 Output: <video_dir>/out/<slug>.mp4, narration.wav, timeline.json, captions.srt
@@ -21,7 +22,7 @@ v2 ("live" style, owner's decision 2026-12-13; on by default, edit.json "style":
 - a synthesised sound-design layer (tools/sfx.py): whooshes on cuts, riser + hit at act changes
   (pause_before), typewriter clicks on animated documents, rumble under footage; the music ducks under the voice.
 """
-import json, os, re, subprocess, sys
+import json, math, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
@@ -176,6 +177,8 @@ def main():
                 return vs
             k = max(len(vs), int(dur // 6.5) + 1 if dur > 7.5 else 1)
             k = min(k, max(1, int(dur // 3.2)))
+            if b.get("pace") == "fast":            # action: a new picture about every 2.4 s (owner, 29 Dec 2026)
+                k = max(len(vs), min(math.ceil(dur / 2.4), int(dur // 1.4) or 1))
             pics = [v for v in vs if isinstance(v, str) and v.startswith("assets/img")]
             extra = [pics[j % len(pics)] for j in range(k - len(vs))] if pics else []
             out = []
@@ -201,7 +204,8 @@ def main():
         if len(vs) == 1:
             c = dict(b); c["visual"] = vs[0]
             return one_clip(c, dur, b["id"])
-        n = len(vs); d = (dur + X * (n - 1)) / n
+        x = 0.08 if b.get("pace") == "fast" else X   # hard cuts in action, soft dissolves elsewhere
+        n = len(vs); d = (dur + x * (n - 1)) / n
         parts = []
         for j, v in enumerate(vs):
             c = {k: val for k, val in b.items() if k not in ("caption",)}
@@ -212,7 +216,7 @@ def main():
                 c["caption"] = b["caption2"]
             elif isinstance(v, str) and v in b.get("captions", {}) and v not in [x for x in vs[:j]]:
                 c["caption"] = b["captions"][v]
-            c["_offset"] = j * (d - X)
+            c["_offset"] = j * (d - x)
             c["motion"] = b.get("motion", "in") if j == 0 else MOVES[(MOVES.index(b.get("motion", "in")) + j) % 4]
             c["_seed"] = j
             c["_focus"] = (0.5, 0.4) if j % 2 == 0 else (0.5, 0.25)
@@ -222,9 +226,9 @@ def main():
         for c in parts:
             ins += ["-i", c]
         for j in range(1, n):
-            off += d - X
-            tr = "fade" if vs[j] != vs[j - 1] else "fadeblack"
-            fc.append(f"[{last}][{j}:v]xfade=transition={tr}:duration={X}:offset={off:.3f}[y{j}]"); last = f"y{j}"
+            off += d - x
+            tr = "fade" if vs[j] != vs[j - 1] or x < X else "fadeblack"
+            fc.append(f"[{last}][{j}:v]xfade=transition={tr}:duration={x}:offset={off:.3f}[y{j}]"); last = f"y{j}"
         sh(["ffmpeg", "-y", *ins, "-filter_complex", ";".join(fc), "-map", f"[{last}]",
             "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out])
         return out
@@ -382,7 +386,7 @@ def main():
         py = os.path.expanduser("~/kvenv/bin/python") if os.path.exists(os.path.expanduser("~/kvenv/bin/python")) else sys.executable
         sh([py, os.path.join(os.path.dirname(os.path.abspath(__file__)), "sfx.py"), sfx, "--len", f"{total + 2:.2f}", "--events", f"{work}/sfx_events.json"])
         af = (f"[1:a]aloop=loop=-1:size=2e9,atrim=0:{total:.3f},aformat=channel_layouts=stereo,volume={mdb + 3}dB,"
-              f"afade=t=in:d=3,afade=t=out:st={total-4:.3f}:d=4[m];"
+              f"afade=t=in:d=0.3,afade=t=out:st={total-4:.3f}:d=4[m];"
               f"[2:a]aformat=channel_layouts=stereo,asplit=2[n][sc];"
               f"[m][sc]sidechaincompress=threshold=0.03:ratio=5:attack=30:release=600[md];"
               f"[3:a]aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume={edit.get('sfx_db', -6)}dB[fx];"
@@ -392,7 +396,7 @@ def main():
             "-ar", str(SR), "-movflags", "+faststart", "-shortest", out])
     else:
         af = (f"[1:a]aloop=loop=-1:size=2e9,atrim=0:{total:.3f},volume={mdb}dB,"
-              f"afade=t=in:d=3,afade=t=out:st={total-4:.3f}:d=4[m];"
+              f"afade=t=in:d=0.3,afade=t=out:st={total-4:.3f}:d=4[m];"
               f"[2:a]aformat=channel_layouts=stereo[n];"
               f"[n][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
         sh(["ffmpeg", "-y", "-i", video, "-i", music, "-i", narration, "-filter_complex", af,

@@ -13,6 +13,9 @@ The owner decided on 2026-11-27:
 - Claude uploads as private only. Never public or unlisted. (Since 2026-12-02 the upload itself
   carries the publish time: long video today 19:00, Short tomorrow 12:00; no other times.)
 
+**New 29 Dec 2026, from the owner: `ceo-standard.md` sections 7 (greenlight: will this land?) and 8 (retention: action, fast cuts, a real
+score) win over everything older below, including the cold-open recipe and the music line.**
+
 **Read `channel/ceo-standard.md` first (owner's decision 2026-12-27): it wins on role, case choice, titles,
 thumbnails, descriptions and the two judge gates.** Read `CLAUDE.md`, `.claude/youtube/ceo-brief.md` and `.claude/youtube/voice.md` first.
 
@@ -150,6 +153,9 @@ and `channel/niche-leaderboard.md` (this week's outliers in the niche) first.
    in the case log. If no candidate passes, take the best one that has a clearly different angle
    and say so in the report.
 
+6. **Greenlight (owner, 29 Dec): `ceo-standard.md` section 7** for the best 3 candidates: two hits, one flop, our own evidence, the opening
+   scene, three more action scenes, faces, forecast. Row in `channel/forecast-log.csv`. A case that fails is dropped here, before it costs a day.
+
 Packaging and scripts also use the repo skills: `/yt-script` (hookscore.py), `/yt-package`
 (title.py), `/yt-seo`, `/yt-chapters`.
 
@@ -169,8 +175,12 @@ Packaging and scripts also use the repo skills: `/yt-script` (hookscore.py), `/y
   report which primary sources were used.
 
 ## 3. Script (45 min) → `script.md` and `beats.json`
+- **Retention first (`ceo-standard.md` section 8):** list the case's action scenes, put the strongest one first and let it run to about 1:20. Tag
+  beats in `beats.json` with `"scene": "action"` and `"turn": "<what is new>"`. Then
+  `python3 tools/pace_check.py videos/<slug> --script` must say OK **before the voice is started**.
 - **v2 story rules (2026-12-13, research):**
-  - **Cold open, done by 40 s:** 0–8 s the most striking concrete moment told as a scene (the bag opened, the body
+  - (the timings in this item are replaced by section 8: one running scene until about 1:20, the ask after it)
+    **Cold open, done by 40 s:** 0–8 s the most striking concrete moment told as a scene (the bag opened, the body
     found, the arrest), 8–25 s the stakes and the central question, 25–40 s the promise of the payoff; then
     the cliffhanger and the like + subscribe ask with the button (`ceo-standard.md` section 3, "Stay, like, subscribe";
     0:25–1:00), then "This is Precinct Archive." at ~0:50–1:00. No date-time-place throat-clearing first.
@@ -233,8 +243,8 @@ archive images** per video:
   `beats.json` is final** and collect images meanwhile; do not render at the same time. It resumes if interrupted.
   Only if it cannot be finished by 14:30: the whole video with `--engine kokoro`, and say so at the top of the report.
   Never mix two voices in one video.
-- Music: `~/kvenv/bin/python tools/music.py videos/<slug> --minutes 22 --key D --seed <day>`
-  (generated low, sombre pad; vary key and seed per video).
+- Music comes **after** `edit.json` (step 6): a score per scene. Give beats a `"mood"` (list in `tools/music.py`), then
+  `~/kvenv/bin/python tools/music.py videos/<slug> --key D --seed <day of the month>`; vary the key. `"music_db": -17`.
 - Listen-check: spot-check a few beats for mispronounced names; fix with phonetic spelling in
   `beats.json` (never in `script.md`) and re-run with `--only <ids>` to test.
 
@@ -252,11 +262,13 @@ archive images** per video:
   Captions attach to the shot of their own picture; animations are rendered to the shot's exact length;
   `{"anim": {"kind": "big", "text": "E. B. K."}}` for a one-line reveal; `"mode": "portrait"|"depth"` forces the
   motion type; `"no_bg": true` keeps a card on plain dark.
+- **Pace gate (29 Dec):** action beats get `"pace": "fast"` with 4-8 `shots`, every scene a `"mood"`; a ready-made clip that holds several
+  pictures gets `"cuts": <number>`. Make the score, then `~/kvenv/bin/python tools/pace_check.py videos/<slug>` must say OK before any render.
 - **Gate B: the independent judge** on a `--preview` render, before the full render (`ceo-standard.md` section 4).
 - **Originality gate first:** check `channel/originality-rules.md` rules 1–6 and record the result
   in `metadata.md`. Fix before rendering; never skip it for the deadline.
 - `edit.json` (beats with visual, motion, caption, pause_before 1.4 at act changes, fallback;
-  `music_db` -23; `chapters`), as in `videos/crippen/edit.json`.
+  `music_db` -17; `chapters`), as in `videos/crippen/edit.json`.
 - `python3 tools/render.py videos/<slug>`, then `python3 tools/finalize_metadata.py videos/<slug>`.
 - QA: duration, 1080p, loudness about -14 LUFS, look at sampled frames.
 

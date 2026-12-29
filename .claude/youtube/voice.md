@@ -96,6 +96,10 @@ Archive."
 
 ## My format
 
+> **29 Dec 2026, the owner:** more action, less documentary. `channel/ceo-standard.md` section 8 wins over the structure, cold open and
+> pace lines below: the film opens inside the strongest scene and stays there for about 80 seconds; no date-time-place
+> opening, no biography before 2:30. The voice itself stays calm; the story moves fast.
+
 - **One case, one video.** No parts, no series. The whole closed case is told in a single
   long video. (The first nine uploads were three-part series; that format is dropped.)
 - **Length:** about 20 minutes, at about 150 words a minute, so roughly 3,000 words of narration.
