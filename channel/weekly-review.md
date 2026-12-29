@@ -198,7 +198,7 @@ The owner wants Claude to keep raising the bar, not just tick boxes. Every week:
 ## 3e. Growth: when to propose a new channel
 The owner wants to add a channel, run exactly like the other two, as soon as one is clearly going
 the right way. Check every week whether **one** channel meets all of these:
-- at least 4 weeks of daily uploads with no missed day and no failed 19:00 schedule;
+- at least 4 weeks of daily uploads with no missed day and no failed 18:00 schedule;
 - subscribers and long-form watch minutes up three weeks in a row;
 - the production runs finish without manual fixes (images, render, upload).
 

@@ -120,7 +120,8 @@ Record all scores in `metadata.md`.
   views at the same age, traffic sources and watch time.
 - Ask the owner only for money, legal risk, deleting things, or changing a standing decision.
 
-## 6. Shorts: three mini films a day (owner's decision 2026-12-27)
+## 6. The Short: one mini film a day, at 12:00 (owner's decisions 2026-12-27 and 2026-12-29)
+**One a day since 29 Dec, no longer three.** Write three why-questions, let the judge pick the strongest, and put all the time in that one.
 Why: until 27 Dec a Short was a piece of the long video's audio with a question pasted on top. The voice started in the
 middle ("He purified extracts from the samples..."), and the question vanished after 3 seconds. Measured 27 Nov-27 Dec:
 3,205 views but 1,516 engaged views, so more than half left in the first moments; 65 logged Shorts, 38 likes, 0 comments.
@@ -136,18 +137,18 @@ Those who stayed often watched more than half: **the opening is the problem.**
   the shots from one source, and no face hidden behind the banner.
 - **The first picture must be recognisable in half a second** (27 Dec: burnt jaw fragments read as rocks; the drawing of the whole set
   worked). For engravings: extend the page upwards, so the face or skull sits below the banner, and show a wide object whole.
-- **Not three yellow Shorts:** vary paper, colour and photograph; no portrait in more than a fifth of the shots.
+- **Not the same look every day:** compared with yesterday's Short, vary paper, colour and photograph; no portrait in more than a fifth of the shots.
 - `wellcome_get.py` and `loc_get.py` overwrite each other's credits when run at the same time for one video: run them one after another.
 - **Line 3 is the cliffhanger** (section 3), true and answered at the end.
 - **Line 2 says why we care:** who died, and how the suspect was close to them ("his own brother-in-law, a doctor").
 - **The answer** comes in the last third. The last line asks the viewer for a real judgement ("Would you have
   convicted him?"), after one true fact that speaks for the other side, and flows back into the first line. No end card, no "full case on the channel" in the picture or voice.
 - **Reply bait must be honest:** a question with two defensible answers. Like and subscribe: see section 3, "Stay, like, subscribe".
-- **Three different why-questions a day.** This replaces the experiment with hook forms: vary the subject, first picture or
+- **A different kind of why-question from yesterday's.** This replaces the experiment with hook forms: vary the subject, first picture or
   length instead, one thing at a time.
 - **Judge:** a fresh subagent sees only the 0-3 s stills and line 1, and must say what the Short is about and why it would
   stay. Then it scores the whole: 9 for the opening, 8 for the rest. Below that: rewrite, at most two rounds. A wrong
-  fact or misleading picture always blocks; a Short below 7 is dropped.
+  fact or misleading picture always blocks. Below 7: switch to the second why-question; still below 7, no Short that day.
 - **Leave nothing out that changes the answer** (a confession, a second test): put it in the Short, or else in the
   first line of the description.
 - **Measure at 48 h:** engaged views divided by views (did they stay?), average % viewed, likes and comments per 1,000 views.
