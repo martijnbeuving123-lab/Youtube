@@ -32,7 +32,7 @@ This is Mornington Place, in Camden, in north London. It is a short street of ta
 She had another name as well, Sarah Steinberg. She wrote, and she made films. After her death the newspapers were full of red carpets and Beverly Hills. This file leaves most of that alone, because much of it was never tested by anyone. The court used plainer words.
 
 **07** [ON SCREEN: remarks page 1]
-A much-loved mother, the judge said. A grandmother, an aunt and a neighbour. She had several health problems, and they had made her frail. But every day she still went out with her dog. He was a corgi, and his name was Prince. The neighbours knew about that walk.
+A much-loved mother, the judge said. A grandmother, an aunt and a neighbour. She had several health problems, and they had made her frail. But she still went out regularly, with her dog. He was a corgi, and his name was Prince. The neighbours knew about that walk.
 
 **08** [ON SCREEN: the son; the gift]
 She had one child, a son. In his statement to the court he called her his hero, and his role model. And he had once thanked her, with a present. It was a watch.

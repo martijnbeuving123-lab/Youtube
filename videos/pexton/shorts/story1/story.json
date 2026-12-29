@@ -12,7 +12,7 @@
   },
   {
    "line": "6",
-   "text": "“I CANNOT BE|*SURE*”"
+   "text": "WAS IT THE|*PLAN?*"
   },
   {
    "line": "8",
@@ -136,15 +136,16 @@
     "tag": "the judge's sentencing remarks"
    },
    {
-    "src": "videos/pexton/assets/img/asis_t_cannot.jpg",
+    "src": "videos/pexton/assets/img/bailey_roof.jpg",
     "c": [
-     0.5,
-     0.46
+     0.6,
+     0.45
     ],
     "z": [
-     1.08,
-     1.0
-    ]
+     1.0,
+     1.14
+    ],
+    "tag": "the Old Bailey"
    }
   ],
   "4": [
@@ -235,20 +236,18 @@
   ],
   "6": [
    {
-    "src": "videos/pexton/assets/img/bailey_roof.jpg",
+    "src": "videos/pexton/assets/img/asis_t_guilty.jpg",
     "c": [
-     0.6,
-     0.45
+     0.5,
+     0.46
     ],
     "z": [
      1.0,
-     1.15
-    ],
-    "tag": "the Old Bailey",
-    "w": 1
+     1.08
+    ]
    },
    {
-    "src": "videos/pexton/assets/img/asis_msg2z.jpg",
+    "src": "videos/pexton/assets/img/asis_msg1z.jpg",
     "c": [
      0.5,
      0.46
@@ -357,7 +356,7 @@
     "tag": "Metropolitan Police"
    },
    {
-    "src": "videos/pexton/assets/img/asis_n_today.jpg",
+    "src": "videos/pexton/assets/img/asis_n_plan.jpg",
     "c": [
      0.5,
      0.46

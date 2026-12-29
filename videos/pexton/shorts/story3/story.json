@@ -9,7 +9,7 @@
  "heads": [
   {
    "line": "1",
-   "text": "A DOG WENT|*QUIET*"
+   "text": "WHY BREAK|*THE DOOR?*"
   },
   {
    "line": "6",
@@ -23,6 +23,18 @@
  "shots": {
   "1": [
    {
+    "src": "videos/pexton/assets/img/place_row.jpg",
+    "c": [
+     0.55,
+     0.5
+    ],
+    "z": [
+     1.0,
+     1.14
+    ],
+    "tag": "Mornington Place, Camden"
+   },
+   {
     "src": "videos/pexton/assets/img/asis_t_dog.jpg",
     "c": [
      0.5,
@@ -31,21 +43,7 @@
     "z": [
      1.0,
      1.08
-    ],
-    "w": 1.3
-   },
-   {
-    "src": "videos/pexton/assets/img/place_row.jpg",
-    "c": [
-     0.55,
-     0.5
-    ],
-    "z": [
-     1.0,
-     1.15
-    ],
-    "tag": "Mornington Place, Camden",
-    "w": 1
+    ]
    },
    {
     "src": "videos/pexton/assets/img/asis_t_dog2.jpg",
@@ -61,20 +59,30 @@
   ],
   "2": [
    {
-    "src": "videos/pexton/assets/img/place_street.jpg",
+    "src": "videos/pexton/assets/img/crescent.jpg",
     "c": [
-     0.3,
+     0.4,
      0.5
     ],
     "z": [
      1.0,
-     1.15
+     1.14
     ],
-    "tag": "Mornington Place, Camden",
-    "w": 1
+    "tag": "Mornington Crescent, Camden"
    },
    {
-    "src": "videos/pexton/assets/img/asis_t_dog2.jpg",
+    "src": "videos/pexton/assets/img/asis_t_silent.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_3.jpg",
     "c": [
      0.5,
      0.46
@@ -96,17 +104,6 @@
     ],
     "tag": "Mornington Place, Camden",
     "w": 1
-   },
-   {
-    "src": "videos/pexton/assets/img/asis_t_3.jpg",
-    "c": [
-     0.5,
-     0.46
-    ],
-    "z": [
-     1.0,
-     1.08
-    ]
    }
   ],
   "3": [
@@ -118,32 +115,30 @@
     ],
     "z": [
      1.0,
-     1.12
+     1.14
     ],
     "tag": "round the corner"
    },
    {
-    "src": "videos/pexton/assets/img/crescent.jpg",
-    "c": [
-     0.5,
-     0.5
-    ],
-    "z": [
-     1.0,
-     1.15
-    ],
-    "tag": "Mornington Crescent",
-    "w": 1
-   },
-   {
-    "src": "videos/pexton/assets/img/asis_t_hour.jpg",
+    "src": "videos/pexton/assets/img/asis_t_last.jpg",
     "c": [
      0.5,
      0.46
     ],
     "z": [
-     1.08,
-     1.0
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_t_family.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
     ]
    }
   ],
@@ -160,17 +155,16 @@
     ]
    },
    {
-    "src": "videos/pexton/assets/img/place_row.jpg",
+    "src": "videos/pexton/assets/img/place_street.jpg",
     "c": [
-     0.55,
+     0.3,
      0.5
     ],
     "z": [
-     1.3,
-     1.5
+     1.0,
+     1.14
     ],
-    "tag": "Mornington Place, Camden",
-    "w": 1
+    "tag": "Mornington Place, Camden"
    },
    {
     "src": "videos/pexton/assets/img/asis_t_lock.jpg",
@@ -186,7 +180,7 @@
   ],
   "5": [
    {
-    "src": "videos/pexton/assets/img/asis_t_dead2.jpg",
+    "src": "videos/pexton/assets/img/asis_t_dead.jpg",
     "c": [
      0.5,
      0.46
@@ -236,16 +230,16 @@
     "src": "videos/pexton/assets/img/place_tree.jpg",
     "c": [
      0.5,
-     0.6
+     0.45
     ],
     "z": [
-     1.2,
-     1.35
+     1.0,
+     1.14
     ],
     "tag": "Mornington Place, Camden"
    },
    {
-    "src": "videos/pexton/assets/img/asis_t_sis.jpg",
+    "src": "videos/pexton/assets/img/asis_t_hour.jpg",
     "c": [
      0.5,
      0.46
@@ -270,7 +264,7 @@
   ],
   "7": [
    {
-    "src": "videos/pexton/assets/img/asis_t_90.jpg",
+    "src": "videos/pexton/assets/img/asis_t_hourgone.jpg",
     "c": [
      0.5,
      0.46
@@ -308,17 +302,16 @@
   ],
   "8": [
    {
-    "src": "videos/pexton/assets/img/place_street.jpg",
+    "src": "videos/pexton/assets/img/place_row.jpg",
     "c": [
-     0.3,
+     0.45,
      0.5
     ],
     "z": [
-     1.2,
-     1.4
+     1.1,
+     1.2
     ],
-    "tag": "Mornington Place, Camden",
-    "w": 1
+    "tag": "Mornington Place, Camden"
    },
    {
     "src": "videos/pexton/assets/img/asis_t_dog.jpg",

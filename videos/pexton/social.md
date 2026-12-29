@@ -17,21 +17,21 @@ Subscribe on YouTube for a new case every day: https://www.youtube.com/@precinct
 3. 17:00 Why Did a Neighbour Break Down a Door Because a Dog Was Quiet? #Shorts
 
 ### YouTube descriptions ({L} = long video link)
-1. The note said "I am planning to kill my sister". The judge read it aloud, and still could not be sure that the murder was planned. Nancy Pexton was convicted in April 2026 of the murder of Jennifer Abbott in Camden, London, and sentenced to life with a minimum of 22 years. She said that the notes were venting.
+1. The judge was sure that Nancy Pexton meant to kill once the attack had started. She could not be sure that it was planned beforehand, although a note in the phone said "I am planning to kill my sister". Nancy Pexton was convicted in April 2026 of the murder of Jennifer Abbott in Camden, London, and sentenced to life with a minimum of 22 years. She said that the notes were venting.
 
 Watch the full case: {L}
 
 Pictures: Metropolitan Police (media use); sentencing remarks, OGL v3.0. Cards and typography are ours. Narration is AI-generated.
 #Shorts #TrueCrime #TrueCrimeUK
 
-2. The judge found that Nancy Pexton had lied to the police when she suggested a robbery: her sister's Rolex was in her own bag. But the judge did not accept that it was a murder for gain. Convicted in April 2026, life with a minimum of 22 years.
+2. The judge was sure that Nancy Pexton took the Rolex because it was valuable, and because she was jealous of her sister's greater financial security. She did not consider it a murder done for gain. Pexton had suggested a robbery to the police; the watch was in her own bag. Convicted in April 2026, life with a minimum of 22 years.
 
 Watch the full case: {L}
 
 Pictures: Metropolitan Police (media use); sentencing remarks, OGL v3.0. Cards and typography are ours. Narration is AI-generated.
 #Shorts #TrueCrime #TrueCrimeUK
 
-3. Jennifer Abbott walked her corgi every day in Camden, London. In June 2025 a neighbour worried because he could not hear the dog. Her sister Nancy Pexton was convicted of her murder in April 2026 and sentenced to life with a minimum of 22 years. The corgi, Prince, was brought out alive.
+3. Jennifer Abbott regularly walked her corgi in Camden, London. In June 2025 a neighbour worried because he could not hear the dog. Her sister Nancy Pexton was convicted of her murder in April 2026 and sentenced to life with a minimum of 22 years. The corgi, Prince, was brought out alive.
 
 Watch the full case: {L}
 
@@ -46,5 +46,5 @@ Pictures: Metropolitan Police (media use); sentencing remarks, OGL v3.0. Cards a
 ### Facebook Reels
 1. Why was her sister's murder in her Reminders app? Jennifer Abbott was found dead in her London flat in June 2025. Her sister's phone said "I am planning to kill my sister". The judge read it aloud, and still could not be sure that it was planned. Would you have been sure?
 2. Why did she say it was a robbery, when she had the Rolex herself? Jennifer Abbott was dead and her watch was gone. The police found it in her sister's bag. The judge did not think that it was a murder for gain. Why do you think she took it?
-3. Why did a neighbour break down a door because a dog was quiet? Jennifer Abbott walked her corgi every day in Camden. Then there was no barking for three days. The last visitor had been her own sister. Would you have knocked?
+3. Why did a neighbour break down a door because a dog was quiet? Jennifer Abbott regularly walked her corgi in Camden. Then there was no barking for three days. The last visitor had been her own sister. Would you have knocked?
 (each + "Full case on YouTube: Precinct Archive https://www.youtube.com/@precinctarchive" + #truecrime #truecrimeuk #london #crimestory)

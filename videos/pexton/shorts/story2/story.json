@@ -9,7 +9,7 @@
  "heads": [
   {
    "line": "1",
-   "text": "SHE SAID:|*ROBBERY*"
+   "text": "WHY SAY|*ROBBERY?*"
   },
   {
    "line": "5",
@@ -27,7 +27,7 @@
  "shots": {
   "1": [
    {
-    "src": "videos/pexton/assets/img/asis_rolex2.jpg",
+    "src": "videos/pexton/assets/img/asis_rolexz.jpg",
     "c": [
      0.5,
      0.46
@@ -36,8 +36,7 @@
      1.0,
      1.08
     ],
-    "tag": "Metropolitan Police",
-    "w": 1.2
+    "tag": "Metropolitan Police"
    },
    {
     "src": "videos/pexton/assets/img/asis_t_rob.jpg",
@@ -65,17 +64,16 @@
   ],
   "2": [
    {
-    "src": "videos/pexton/assets/img/place_street.jpg",
+    "src": "videos/pexton/assets/img/place_tree.jpg",
     "c": [
-     0.3,
-     0.5
+     0.5,
+     0.45
     ],
     "z": [
      1.0,
-     1.15
+     1.14
     ],
-    "tag": "Mornington Place, Camden",
-    "w": 1
+    "tag": "Mornington Place, Camden"
    },
    {
     "src": "videos/pexton/assets/img/asis_t_dead2.jpg",
@@ -89,15 +87,16 @@
     ]
    },
    {
-    "src": "videos/pexton/assets/img/asis_t_gone.jpg",
+    "src": "videos/pexton/assets/img/asis_rolex.jpg",
     "c": [
      0.5,
      0.46
     ],
     "z": [
-     1.08,
-     1.0
-    ]
+     1.0,
+     1.08
+    ],
+    "tag": "Metropolitan Police"
    },
    {
     "src": "videos/pexton/assets/img/asis_rolexs.jpg",
@@ -114,30 +113,6 @@
   ],
   "3": [
    {
-    "src": "videos/pexton/assets/img/asis_face2.jpg",
-    "c": [
-     0.5,
-     0.46
-    ],
-    "z": [
-     1.0,
-     1.08
-    ],
-    "tag": "Metropolitan Police"
-   },
-   {
-    "src": "videos/pexton/assets/img/asis_p_gain.jpg",
-    "c": [
-     0.5,
-     0.46
-    ],
-    "z": [
-     1.0,
-     1.08
-    ],
-    "tag": "the judge's sentencing remarks"
-   },
-   {
     "src": "videos/pexton/assets/img/asis_t_gone.jpg",
     "c": [
      0.5,
@@ -147,21 +122,43 @@
      1.0,
      1.08
     ]
-   }
-  ],
-  "4": [
+   },
    {
-    "src": "videos/pexton/assets/img/crescent_sign.jpg",
+    "src": "videos/pexton/assets/img/bailey_sign.jpg",
     "c": [
-     0.55,
+     0.5,
      0.5
     ],
     "z": [
      1.0,
-     1.12
+     1.14
     ],
-    "tag": "round the corner",
-    "w": 1
+    "tag": "the Old Bailey"
+   },
+   {
+    "src": "videos/pexton/assets/img/bailey_roof.jpg",
+    "c": [
+     0.6,
+     0.45
+    ],
+    "z": [
+     1.0,
+     1.14
+    ],
+    "tag": "the Old Bailey"
+   }
+  ],
+  "4": [
+   {
+    "src": "videos/pexton/assets/img/asis_t_rob.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
    },
    {
     "src": "videos/pexton/assets/img/asis_p_rob.jpg",
@@ -325,17 +322,16 @@
   ],
   "8": [
    {
-    "src": "videos/pexton/assets/img/bailey_roof.jpg",
+    "src": "videos/pexton/assets/img/asis_p_life.jpg",
     "c": [
-     0.6,
-     0.45
+     0.5,
+     0.46
     ],
     "z": [
      1.0,
-     1.15
+     1.08
     ],
-    "tag": "the Old Bailey",
-    "w": 1
+    "tag": "the judge's sentencing remarks"
    },
    {
     "src": "videos/pexton/assets/img/asis_t_22.jpg",
@@ -349,7 +345,18 @@
     ]
    },
    {
-    "src": "videos/pexton/assets/img/asis_face2.jpg",
+    "src": "videos/pexton/assets/img/asis_t_jealous.jpg",
+    "c": [
+     0.5,
+     0.46
+    ],
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "src": "videos/pexton/assets/img/asis_p_jealous.jpg",
     "c": [
      0.5,
      0.46
@@ -358,7 +365,7 @@
      1.0,
      1.08
     ],
-    "tag": "Metropolitan Police"
+    "tag": "the judge's sentencing remarks"
    },
    {
     "src": "videos/pexton/assets/img/asis_rolex.jpg",
