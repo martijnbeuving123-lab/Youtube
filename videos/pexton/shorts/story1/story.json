@@ -98,15 +98,16 @@
     "w": 1
    },
    {
-    "src": "videos/pexton/assets/img/asis_t_last.jpg",
+    "src": "videos/pexton/assets/img/crescent.jpg",
     "c": [
-     0.5,
-     0.46
+     0.4,
+     0.5
     ],
     "z": [
      1.0,
-     1.08
-    ]
+     1.12
+    ],
+    "tag": "Mornington Crescent, Camden"
    }
   ],
   "3": [

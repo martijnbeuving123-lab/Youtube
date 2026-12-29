@@ -111,15 +111,16 @@
   ],
   "3": [
    {
-    "src": "videos/pexton/assets/img/asis_t_last.jpg",
+    "src": "videos/pexton/assets/img/crescent_sign.jpg",
     "c": [
      0.5,
-     0.46
+     0.5
     ],
     "z": [
      1.0,
-     1.08
-    ]
+     1.12
+    ],
+    "tag": "round the corner"
    },
    {
     "src": "videos/pexton/assets/img/crescent.jpg",
@@ -232,17 +233,16 @@
     ]
    },
    {
-    "src": "videos/pexton/assets/img/crescent_sign.jpg",
+    "src": "videos/pexton/assets/img/place_tree.jpg",
     "c": [
-     0.55,
-     0.5
+     0.5,
+     0.6
     ],
     "z": [
-     1.0,
-     1.12
+     1.2,
+     1.35
     ],
-    "tag": "round the corner",
-    "w": 1
+    "tag": "Mornington Place, Camden"
    },
    {
     "src": "videos/pexton/assets/img/asis_t_sis.jpg",
