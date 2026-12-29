@@ -210,7 +210,8 @@ def main():
     def clip(i):  # scratch copy: reuse a finished beat when its edit and length are unchanged
         b, tl = beats[i], timeline[i]
         dd = tl["vis"] + (X if i < len(beats) - 1 or outro else 0)
-        key = hashlib.sha1(json.dumps([b, round(dd, 2)], sort_keys=True).encode()).hexdigest(); mk = f"{work}/clip_{b['id']}.key"; o = f"{work}/clip_{b['id']}.mp4"
+        vf_ = [f"{vdir}/{v}" for v in [b["visual"], b.get("visual2")] + (b.get("shots") or []) if isinstance(v, str)]   # 29 Dec: a changed picture file also makes the beat new
+        key = hashlib.sha1(json.dumps([b, round(dd, 2), [os.stat(v).st_mtime_ns for v in vf_ if os.path.exists(v)]], sort_keys=True).encode()).hexdigest(); mk = f"{work}/clip_{b['id']}.key"; o = f"{work}/clip_{b['id']}.mp4"
         if os.path.exists(o) and os.path.exists(mk) and open(mk).read() == key and os.path.exists(mk + ".clk"):
             ck = json.load(open(mk + ".clk"))
             if ck: anim_clicks[b["id"]] = ck

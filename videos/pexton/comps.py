@@ -151,6 +151,7 @@ def clock(time, what, marks=("7.36", "11.36", "12.45", "about 13.45")):
     return fr
 def rows(head, items, back="l", foot="", at=None, say=None, at_s=None):
     """items: (left text, right text, colour key)"""
+    if at_s: at_s = [min(at_s[0], 1.0)] + list(at_s[1:])   # never an empty list on screen
     B = bg(back).copy(); d0 = ImageDraw.Draw(B); dark = back != "l"; d0.text((130, 86), head, font=F("a", 92), fill=WHITE if dark else INK); src(d0, foot, GREY if dark else (92, 102, 120)); n = len(items); st = min(230, 700 // n); fs = min(96, int(st * .46))
     while any(F("b", fs).getlength(i[0]) + F("b", fs).getlength(i[1]) > W - 400 for i in items): fs -= 2
     C = {"r": (255, 96, 88) if dark else RED, "g": (96, 214, 150) if dark else (22, 130, 84), "b": BLUE, "y": YEL, "n": WHITE if dark else INK, "": (92, 102, 120) if not dark else GREY}
