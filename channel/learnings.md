@@ -815,6 +815,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P146 (29 Dec): a `pgrep -f` wait loop matched itself again (P105). Write the pattern as `[w]ord_times`.
 - P147 (29 Dec): the spoken text of a Short is checked by its judge AFTER the voice; two lines were wrong ("He knocked", "every day"). Let the judge read the three scripts before the voice.
 
+- Time 29 Dec (Amsterdam): 09:50 start; case chosen 09:57; Gate A passed 10:10; voice 10:10-10:52; preview 11:15; film ready 11:55, then two repairs; final film 12:47; long video uploaded and scheduled 12:49; Shorts and Reels 12:51.
+- vidIQ credits 29 Dec: analytics 5 + user_videos 5 + comments 5 + read-back 5 = 20. Composio: no cost reported.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
