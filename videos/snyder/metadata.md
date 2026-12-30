@@ -31,6 +31,17 @@ She said that a stranger had done it. Her lover, it seemed, was nearly three hun
 Watch next: https://youtu.be/H8o6p5gbD6E
 
 CHAPTERS
+0:00 The man in the dark
+1:59 The wife who was tied up
+3:41 The alibi in room 743
+5:33 Ruth Snyder, Judd Gray and Albert
+7:52 The first attempt
+9:07 The night of the murder
+11:55 The policeman at the bus stop
+13:48 Has he confessed?
+14:58 The train to Poughkeepsie
+16:30 The trial and the pin
+18:38 The boat called Jessie G.
 
 Research and method
 Every quotation in the film comes from the printed record of People v. Ruth Snyder and Henry Judd Gray (Queens County, April and May 1927) or from newspapers of the time. Where the two of them disagree, we say who swore what. Both blamed the other, and the jury believed neither. Dialogue is quoted from testimony, sometimes shortened.
