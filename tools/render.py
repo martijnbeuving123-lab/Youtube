@@ -195,6 +195,8 @@ def main():
         """The visuals of one beat, each with its share of the beat (v2: a new picture every ~4-7 s)."""
         vs = [v for v in (b.get("shots") or [b["visual"]] + ([b["visual2"]] if b.get("visual2") else []))
               if isinstance(v, dict) or os.path.exists(f"{vdir}/{v}")]
+        if live and b.get("at") and len(b["at"]) == len(vs) > 1:
+            return vs
         if not vs:
             vs = [b["visual"]]
         if not live:
@@ -233,7 +235,11 @@ def main():
             return one_clip(c, dur, b["id"])
         x = 0.08 if b.get("pace") == "fast" else X   # hard cuts in action, soft dissolves elsewhere
         n = len(vs); d = (dur + x * (n - 1)) / n
-        parts = []
+        ds = [d] * n
+        if b.get("at") and len(b["at"]) == n:      # "at": the second of the beat at which each shot comes in (30 Dec 2026)
+            st = [0.0] + [a + (LEAD if i == 0 else 0) for a in b["at"][1:]] + [dur]
+            ds = [max(0.4, st[j + 1] - st[j]) + (x if j < n - 1 else 0) for j in range(n)]
+        parts, cum = [], 0.0
         for j, v in enumerate(vs):
             c = {k: val for k, val in b.items() if k not in ("caption",)}
             c["visual"] = v
@@ -243,17 +249,17 @@ def main():
                 c["caption"] = b["caption2"]
             elif isinstance(v, str) and v in b.get("captions", {}) and v not in [x for x in vs[:j]]:
                 c["caption"] = b["captions"][v]
-            c["_offset"] = j * (d - x)
+            c["_offset"] = cum; cum += ds[j] - x
             c["motion"] = b.get("motion", "in") if j == 0 else MOVES[(MOVES.index(b.get("motion", "in")) + j) % 4]
             c["_seed"] = j
             c["_focus"] = (0.5, 0.4) if j % 2 == 0 else (0.5, 0.25)
-            parts.append(one_clip(c, d, f"{b['id']}{chr(97 + j)}"))
+            parts.append(one_clip(c, ds[j], f"{b['id']}{chr(97 + j)}"))
         out = f"{work}/clip_{b['id']}.mp4"
         ins, fc, last, off = [], [], "0:v", 0.0
         for c in parts:
             ins += ["-i", c]
         for j in range(1, n):
-            off += d - x
+            off += ds[j - 1] - x
             tr = "fade" if vs[j] != vs[j - 1] or x < X else "fadeblack"
             fc.append(f"[{last}][{j}:v]xfade=transition={tr}:duration={x}:offset={off:.3f}[y{j}]"); last = f"y{j}"
         sh(["ffmpeg", "-y", *ins, "-filter_complex", ";".join(fc), "-map", f"[{last}]",

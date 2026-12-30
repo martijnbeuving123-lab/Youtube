@@ -1,5 +1,5 @@
 """edit.json: every picture of every beat, chosen for the sentence that is spoken."""
-import json, os
+import difflib, json, math, os, re
 D = os.path.dirname(os.path.abspath(__file__)); BE = json.load(open(D + "/beats.json"))
 def f(n):
     if isinstance(n, dict): return n
@@ -95,14 +95,36 @@ E = {  # id: (shots, options)
 "68": (["p_albert_boat", "rec_boat", "p_albert_fish", "p_albert_smile"], dict(mood="sorrow", amb="water", breathe=3.5, pause_before=1.0, **{"break": "none"})),
 "69": (["p_eyes_judd", "p_eyes_ruth", "p_pair", "p_ruth_wide"], dict(mood="tension", amb="none")),
 }
-seen, out = set(), []
+exec(open(D + "/cues.py").read()); n_ = lambda s: re.sub(r"[^a-z0-9]", "", s.lower()); Q = D + "/assets/audio/qwen/"
+JB = {j["id"]: j for j in json.load(open(Q + "jobs.json"))} if os.path.exists(Q + "jobs.json") else {}; WD = json.load(open(Q + "words.json")) if os.path.exists(Q + "words.json") else {}
+TL = {t["id"]: t for t in json.load(open(D + "/out/clock.json"))} if os.path.exists(D + "/out/clock.json") else {}
+def when(b):
+    """second at which every word of the script starts (faster-whisper; between known words: by letters)"""
+    T = [m.start() for m in re.finditer(r"\S+", b["text"])]; A = [n_(x) for x in b["text"].split()]; w = WD.get(JB.get(b["id"], {}).get("file"), []); K = {}
+    end = w[-1][2] if w else len(b["text"]) / 17.5
+    for o, i1, i2, j1, j2 in difflib.SequenceMatcher(None, A, [n_(x[0]) for x in w], autojunk=False).get_opcodes():
+        if o == "equal" or i2 - i1 == j2 - j1: K.update({T[i1 + k]: w[j1 + k][1] for k in range(i2 - i1)})
+    K.setdefault(0, 0.0); K[len(b["text"])] = end; ks = sorted(K)
+    def f(c):
+        a = max(k for k in ks if k <= c); z = min(k for k in ks if k >= c); return K[a] if a == z else K[a] + (K[z] - K[a]) * (c - a) / (z - a)
+    return f
+BIG = {"BIG": big("J. G."), "BIG2": big("NOT A PIN")}; seen, out = set(), []
 for b in BE:
-    S, o = E[b["id"]]; S = [s for s in S if isinstance(s, dict) or not s.startswith("v:") or os.path.exists(f"{D}/assets/footage/{s[2:]}.mp4")]; caps = {}
+    _, o = E[b["id"]]; at = when(b); S, T, pos = [], [], 0
+    for c in CUES[b["id"]].split("|"):
+        s, _, p = c.strip().partition("@"); q = b["text"].index(p, pos) if p else 0; pos = q; t = round(max(0, at(q) - .12), 2) if p else 0.0; s = BIG.get(s, s)
+        if T and t - T[-1] < .85: t = round(T[-1] + .85, 2)
+        S.append(s); T.append(t)
+    fast = b.get("scene") == "action" or b["id"] in ("07", "08", "09"); lim = 3.0 if fast else 7.5; dur = TL.get(b["id"], {}).get("vis", at(len(b["text"])) + .45); e = {"id": b["id"]}; S2, T2 = [], []
+    for k, (s, t) in enumerate(zip(S, T)):                       # a long hold becomes a second framing of the same picture
+        z = T[k + 1] if k + 1 < len(T) else dur; m = 1 if isinstance(s, dict) or s[:2] in ("c:", "v:") else max(1, math.ceil((z - t) / lim - .12))
+        if k + 1 == len(T) and o.get("breathe") and m > 1: m = max(1, m - 1)
+        for q in range(m): S2.append(s); T2.append(round(t + (z - t) * q / m, 2))
+    caps = {}
     for s in S:
         if isinstance(s, str) and s in CAP and s not in seen: caps[f(s)] = CAP[s]; seen.add(s)
-    vis = [s for s in S if isinstance(s, str)][0]; e = {"id": b["id"], "visual": f(vis), "shots": [f(s) for s in S], "captions": caps, **o}
-    if b.get("scene") == "action": e["pace"] = "fast"
-    if b["id"] in ("07", "08", "09"): e["pace"] = "fast"
+    e.update(visual=f([s for s in S if isinstance(s, str)][0]), shots=[f(s) for s in S2], at=T2, captions=caps, **o)
+    if fast: e["pace"] = "fast"
     out.append(e)
 J = {"tone": "silver", "paper": "printed", "music_db": -17, "cta": [{"beat": "09"}], "beats": out,
      "chapters": {"01": "The man in the dark", "10": "The wife who was tied up", "16": "The alibi in room 743", "23": "Ruth Snyder, Judd Gray and Albert", "30": "The first attempt", "35": "The night of the murder", "45": "The policeman at the bus stop", "51": "Has he confessed?", "55": "The train to Poughkeepsie", "61": "The trial and the pin", "68": "The boat called Jessie G."}}
