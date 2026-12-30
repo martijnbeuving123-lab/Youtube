@@ -14,3 +14,4 @@
 - 2026-12-27: still 1 comment on the channel (@ThePaperTrail1828, Burke & Hare, 17 Dec), unanswered: vidiq_comment_reply_permission says canReply false (YouTube verification, owner action). Replies: 0.
 - 2026-12-28: still 1 comment on the channel (@ThePaperTrail1828, Burke & Hare, 17 Dec), unanswered: vidiq_comment_reply_permission says canReply false (YouTube verification, owner action). Replies: 0.
 - 2026-12-29: still 1 comment on the channel (@ThePaperTrail1828, Burke & Hare, 17 Dec); unanswered: vidiq_comment_reply_permission says canReply false (YouTube verification, owner action). Replies: 0.
+- 2026-12-30: still 1 comment on the channel (@ThePaperTrail1828, Burke & Hare, 17 Dec), unanswered: vidiq_comment_reply_permission says canReply false (YouTube verification, owner action). Replies: 0.
