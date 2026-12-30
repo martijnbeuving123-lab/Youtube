@@ -1,0 +1,572 @@
+{
+ "speed": 1.12,
+ "cta": "3",
+ "hits": [
+  "1",
+  "9",
+  "11"
+ ],
+ "heads": [
+  {
+   "line": "1",
+   "text": "WHY HIDE|THE *JEWELS?*"
+  },
+  {
+   "line": "9",
+   "text": "HER ONE|*QUESTION*"
+  },
+  {
+   "line": "10",
+   "text": "WHO *LIED?*"
+  }
+ ],
+ "shots": {
+  "1": [
+   {
+    "src": "videos/snyder/assets/img/asis_mattress.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1,
+     1.12
+    ],
+    "w": 1.5,
+    "tag": "1928 catalogue, illustrative"
+   },
+   {
+    "src": "videos/snyder/assets/img/p_albert.jpg",
+    "c": [
+     0.5,
+     0.4
+    ],
+    "z": [
+     1,
+     1.15
+    ],
+    "w": 1,
+    "tag": "Albert Snyder"
+   },
+   {
+    "src": "videos/snyder/assets/img/asis_ring.jpg",
+    "c": [
+     0.5,
+     0.52
+    ],
+    "z": [
+     1.05,
+     1.25
+    ],
+    "w": 1.2,
+    "tag": "illustrative"
+   }
+  ],
+  "2": [
+   {
+    "src": "videos/snyder/assets/img/p_house.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1,
+     1.18
+    ],
+    "w": 1,
+    "tag": "the Snyder house, 1927"
+   },
+   {
+    "src": "videos/snyder/assets/img/p_albert_smile.jpg",
+    "c": [
+     0.5,
+     0.45
+    ],
+    "z": [
+     1,
+     1.12
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/snyder/assets/img/ruth_studio.jpg",
+    "c": [
+     0.45,
+     0.3
+    ],
+    "z": [
+     1.15,
+     1.35
+    ],
+    "w": 1,
+    "tag": "Ruth Snyder"
+   },
+   {
+    "src": "videos/snyder/assets/img/f0322.jpg",
+    "c": [
+     0.2,
+     0.55
+    ],
+    "z": [
+     1.0,
+     1.2
+    ],
+    "w": 1,
+    "tag": "22 March 1927"
+   },
+   {
+    "src": "videos/snyder/assets/img/p_ruth_eyes.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1,
+     1.12
+    ],
+    "w": 1
+   }
+  ],
+  "3": [
+   {
+    "src": "videos/snyder/assets/img/p_ruth_cell.jpg",
+    "c": [
+     0.4,
+     0.3
+    ],
+    "z": [
+     1.1,
+     1.35
+    ],
+    "w": 1,
+    "tag": "Ruth Snyder under arrest"
+   },
+   {
+    "src": "videos/snyder/assets/img/p_crowd_cam.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1,
+     1.15
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/snyder/assets/img/p_ruth_hand.jpg",
+    "c": [
+     0.4,
+     0.4
+    ],
+    "z": [
+     1,
+     1.2
+    ],
+    "w": 1
+   }
+  ],
+  "4": [
+   {
+    "src": "videos/snyder/assets/img/rec_loose.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.0,
+     1.1
+    ],
+    "w": 1,
+    "tag": "the trial record"
+   },
+   {
+    "src": "videos/snyder/assets/img/p_house_door.jpg",
+    "c": [
+     0.35,
+     0.45
+    ],
+    "z": [
+     1,
+     1.2
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/snyder/assets/img/asis_ring.jpg",
+    "c": [
+     0.6,
+     0.7
+    ],
+    "z": [
+     1.4,
+     1.15
+    ],
+    "w": 1,
+    "tag": "illustrative"
+   }
+  ],
+  "5": [
+   {
+    "src": "videos/snyder/assets/img/p_pair_ruth.jpg",
+    "c": [
+     0.5,
+     0.4
+    ],
+    "z": [
+     1.05,
+     1.2
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/snyder/assets/img/p_judd_studio.jpg",
+    "c": [
+     0.45,
+     0.35
+    ],
+    "z": [
+     1,
+     1.18
+    ],
+    "w": 1,
+    "tag": "Judd Gray"
+   },
+   {
+    "src": "videos/snyder/assets/img/p_eyes_judd.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1,
+     1.1
+    ],
+    "w": 1
+   }
+  ],
+  "6": [
+   {
+    "src": "videos/snyder/assets/img/p_clinton.jpg",
+    "c": [
+     0.7,
+     0.5
+    ],
+    "z": [
+     1,
+     1.15
+    ],
+    "w": 1,
+    "tag": "Syracuse, 1905"
+   },
+   {
+    "src": "videos/snyder/assets/img/p_haddon_face.jpg",
+    "c": [
+     0.45,
+     0.4
+    ],
+    "z": [
+     1,
+     1.12
+    ],
+    "w": 1,
+    "tag": "his friend, Haddon Gray"
+   },
+   {
+    "src": "videos/snyder/assets/img/story_door.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1,
+     1.1
+    ],
+    "w": 1,
+    "tag": "our drawing"
+   }
+  ],
+  "7": [
+   {
+    "src": "videos/snyder/assets/img/o_phone.jpg",
+    "c": [
+     0.4,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.2
+    ],
+    "w": 1,
+    "tag": "illustrative"
+   },
+   {
+    "src": "videos/snyder/assets/img/p_yard.jpg",
+    "c": [
+     0.6,
+     0.55
+    ],
+    "z": [
+     1,
+     1.2
+    ],
+    "w": 1,
+    "tag": "New York, 1907"
+   },
+   {
+    "src": "videos/snyder/assets/img/o_chloro.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1,
+     1.2
+    ],
+    "w": 1,
+    "tag": "illustrative"
+   }
+  ],
+  "8": [
+   {
+    "src": "videos/snyder/assets/img/n_stair.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1,
+     1.2
+    ],
+    "w": 1,
+    "tag": "illustrative"
+   },
+   {
+    "src": "videos/snyder/assets/img/p_albert_boat.jpg",
+    "c": [
+     0.5,
+     0.4
+    ],
+    "z": [
+     1,
+     1.15
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/snyder/assets/img/p_gray_star.jpg",
+    "c": [
+     0.5,
+     0.3
+    ],
+    "z": [
+     1,
+     1.15
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/snyder/assets/img/rec_ex90.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1,
+     1.12
+    ],
+    "w": 1,
+    "tag": "in her own handwriting"
+   }
+  ],
+  "9": [
+   {
+    "src": "videos/snyder/assets/img/p_ruth_leaves.jpg",
+    "c": [
+     0.5,
+     0.3
+    ],
+    "z": [
+     1,
+     1.2
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/snyder/assets/img/p_ruth_glare2.jpg",
+    "c": [
+     0.5,
+     0.4
+    ],
+    "z": [
+     1,
+     1.12
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/snyder/assets/img/rec_slip.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1,
+     1.1
+    ],
+    "w": 1,
+    "tag": "the trial record"
+   },
+   {
+    "src": "videos/snyder/assets/img/ruth_wide.jpg",
+    "c": [
+     0.5,
+     0.45
+    ],
+    "z": [
+     1,
+     1.15
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/snyder/assets/img/rec_party.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.2
+    ],
+    "w": 1.4,
+    "tag": "the trial record"
+   }
+  ],
+  "10": [
+   {
+    "src": "videos/snyder/assets/img/p_gray_det.jpg",
+    "c": [
+     0.6,
+     0.3
+    ],
+    "z": [
+     1,
+     1.15
+    ],
+    "w": 1,
+    "tag": "Judd Gray, arrested"
+   },
+   {
+    "src": "videos/snyder/assets/img/p_pair_judd.jpg",
+    "c": [
+     0.5,
+     0.4
+    ],
+    "z": [
+     1,
+     1.15
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/snyder/assets/img/o_sash.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1,
+     1.15
+    ],
+    "w": 1,
+    "tag": "illustrative"
+   },
+   {
+    "src": "videos/snyder/assets/img/p_ruth_chin.jpg",
+    "c": [
+     0.5,
+     0.4
+    ],
+    "z": [
+     1,
+     1.15
+    ],
+    "w": 1
+   }
+  ],
+  "11": [
+   {
+    "src": "videos/snyder/assets/img/p_crowd_night.jpg",
+    "c": [
+     0.3,
+     0.5
+    ],
+    "z": [
+     1,
+     1.12
+    ],
+    "w": 1,
+    "tag": "outside Sing Sing, 1928"
+   },
+   {
+    "src": "videos/snyder/assets/img/p_ruth_eyes.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.2
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/snyder/assets/img/p_judd_eyes.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.2
+    ],
+    "w": 1
+   }
+  ]
+ },
+ "moods": {
+  "1": "tension",
+  "4": "dread",
+  "5": "tension",
+  "7": "chase",
+  "9": "silence",
+  "10": "reveal"
+ },
+ "amb": {
+  "2": "crowd",
+  "4": "room",
+  "7": "train",
+  "9": "room"
+ },
+ "fx": {
+  "1": [
+   {
+    "at": 0.1,
+    "kind": "door"
+   }
+  ],
+  "6": [
+   {
+    "at": 3.4,
+    "kind": "door"
+   }
+  ],
+  "9": [
+   {
+    "at": 3.2,
+    "kind": "paper"
+   }
+  ]
+ }
+}
