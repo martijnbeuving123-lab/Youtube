@@ -31,9 +31,8 @@
   },
   {
    "id": "02",
-   "visual": "assets/img/c_o_table.jpg",
+   "visual": "assets/img/c_o_pillow.jpg",
    "shots": [
-    "assets/img/c_o_table.jpg",
     "assets/img/c_o_pillow.jpg",
     "assets/img/c_o_plier.jpg",
     "assets/img/c_o_bottle.jpg",
@@ -42,7 +41,6 @@
    ],
    "at": [
     0.0,
-    1.4,
     2.54,
     3.8,
     5.0,
@@ -371,7 +369,7 @@
    ],
    "captions": {
     "assets/img/c_o_boiler.jpg": "A house boiler, Sears catalogue, 1928 · illustrative",
-    "assets/img/c_p_hanson.jpg": "Dr Harry Hanson examined Ruth Snyder that morning and found no marks",
+    "assets/img/c_p_hanson.jpg": "Dr Harry Hanson examined Ruth Snyder that day and found no marks",
     "assets/img/c_rec_noneatall.jpg": "The trial record: Mrs Mulhauser"
    },
    "mood": "calm"
@@ -384,7 +382,7 @@
     "assets/img/c_p_ruth_seated2.jpg",
     "assets/img/c_o_pillow.jpg",
     "assets/img/c_p_ruth_finger.jpg",
-    "assets/img/c_p_albert.jpg",
+    "assets/img/c_p_albert_fish2.jpg",
     "assets/img/c_rec_tears.jpg"
    ],
    "at": [
@@ -396,7 +394,6 @@
     17.3
    ],
    "captions": {
-    "assets/img/c_p_albert.jpg": "Albert Snyder · Washington Times, 22 March 1927",
     "assets/img/c_rec_tears.jpg": "The trial record: Commissioner McLaughlin"
    },
    "mood": "dread"
@@ -573,6 +570,7 @@
    ],
    "captions": {
     "assets/img/c_p_yard.jpg": "Railway yards, New York, 1907 · Library of Congress",
+    "assets/img/c_n_street.jpg": "Long Island City, 1927 · darkened, illustrative",
     "assets/footage/tunnel1.mp4": "New York subway, 1905 · Library of Congress"
    },
    "mood": "chase",
@@ -655,6 +653,7 @@
     18.42
    ],
    "captions": {
+    "assets/img/c_p_albert.jpg": "Albert Snyder · Washington Times, 22 March 1927",
     "assets/img/c_p_albert_fish.jpg": "Albert Snyder · Washington Times, 22 March 1927",
     "assets/img/c_l_palm.jpg": "A New York dining room, 1902 · illustrative · Library of Congress",
     "assets/img/c_p_mrs_gray.jpg": "Mrs Gray · Washington Times, 23 March 1927",
@@ -1123,7 +1122,7 @@
     "assets/img/c_p_pair_judd.jpg",
     "assets/img/c_o_sash.jpg",
     "assets/img/c_p_pair_ruth.jpg",
-    "assets/img/c_p_ruth_hand.jpg",
+    "assets/img/c_p_ruth_glare.jpg",
     "assets/img/c_rec_nohand.jpg"
    ],
    "at": [
@@ -1176,7 +1175,7 @@
     "assets/img/c_p_ruth_profile.jpg",
     "assets/img/c_p_gray_star.jpg",
     "assets/img/c_o_ring.jpg",
-    "assets/img/c_p_ruth_hand.jpg",
+    "assets/img/c_p_ruth_pony2.jpg",
     "assets/img/c_o_mattress.jpg",
     "assets/img/c_o_mattress.jpg",
     "assets/img/c_n_gable.jpg",
