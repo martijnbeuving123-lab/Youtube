@@ -27,7 +27,12 @@ def tone(im):
     g = im.astype(np.float32).mean(-1); lo, hi = np.percentile(g, (1, 99)); g = np.clip((g - lo) / max(1, hi - lo), 0, 1) ** .9; return np.array([26, 22, 24.]) + (np.array([246, 238, 224.]) - np.array([26, 22, 24.])) * g[..., None]
 def pr(name, col, box=None, side=None):
     z = zlib.crc32(name.encode()); im = rgb(I + name + ".jpg"); h, w = im.shape[:2]
-    if name[:4] == "rec_":
+    DB = {"rec_pullman": (140, 205, 1780, 624), "rec_hello": (500, 215, 1920, 770), "rec_athouse": (0, 300, 1640, 840)}
+    if name in DB:
+        x0, y0, x1, y1 = DB[name]; im = im.astype(np.float32)
+        if name == "rec_athouse": im[604:662, 0:250] *= np.array([1.06, .86, .22])          # "night.": the last word of the sentence stands on the next line
+        im = im[y0:y1, x0:x1]; s = 1.14 if im.mean() < 200 else 1; im = fit((im * s).clip(0, 255), 1720, 900)
+    elif name[:4] == "rec_":
         q = im.astype(np.int16); m = ((q[..., 0] - q[..., 2] > 95) & (q[..., 0] > 170)).astype(np.uint8); ys, xs = np.nonzero(cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((9, 9), np.uint8)))
         cx, cy, hw = (xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2, xs.max() - xs.min(); cw = int(max(1330, hw + 300)); cw = min(cw, w); ch = int(cw * .46); x0 = int(np.clip(cx - cw / 2, 0, w - cw)); y0 = int(np.clip(cy - ch / 2, 0, max(0, h - ch)))
         im = im[y0:y0 + ch, x0:x0 + cw].astype(np.float32); s = 1.14 if im.mean() < 200 else 1; im = (im * s).clip(0, 255); im = fit(im, 1720, 900)
@@ -49,6 +54,22 @@ def ob(name, src, box, wipe=(), size=.72, at=(.5, .5), r=640, rot=0, seed=1):
             mm = np.zeros(B.shape, np.uint8); cv2.ellipse(mm, (cx, cy), (rx, ry), 0, 0, 360, 1, -1); cv2.ellipse(mm, (cx, cy - 8), (ix, iy), 0, 0, 360, 0, -1); q = (slice(cy - ry - 8, cy + ry + 8), slice(cx - rx - 8, cx + rx + 8))
             g = cv2.resize(B[q], None, fx=k, fy=k, interpolation=cv2.INTER_CUBIC); mm = cv2.resize(mm[q].astype(np.float32), (g.shape[1], g.shape[0])); t = np.clip((g - 60) / 150, 0, 1)[..., None]; L.append((np.array((128, 76, 8.)) * (1 - t) + np.array((255, 212, 84.)) * t, mm, x, y, a))
         return compose(name, paper("night", 5, (W / 2, H / 2, (150, 132, 96))), L)
+    POLYS = {"plier": ("x_pl2", [(36, 118), (125, 61), (225, 62), (242, 69), (270, 64), (330, 84), (480, 74), (600, 49), (700, 51), (800, 66), (895, 64), (898, 91), (830, 93), (700, 91), (640, 89), (490, 101), (380, 111), (306, 131), (380, 149), (490, 179), (620, 190), (700, 205), (830, 194), (896, 206), (896, 221), (830, 223), (700, 229), (540, 219), (400, 181), (330, 172), (270, 189), (245, 200), (225, 206), (110, 206), (36, 150)]),
+             "gl": ("x_gl2", [(625, 114), (655, 142), (773, 300), (766, 314), (655, 393), (630, 428), (510, 503), (420, 533), (335, 652), (305, 648), (294, 617), (255, 627), (237, 607), (242, 582), (214, 567), (211, 542), (262, 492), (234, 488), (227, 457), (270, 402), (430, 292), (520, 222)]),
+             "gr": ("x_gl2", [(909, 113), (1000, 113), (1050, 141), (1163, 307), (1040, 403), (1010, 448), (940, 483), (850, 533), (725, 673), (690, 671), (681, 643), (640, 643), (627, 617), (634, 592), (604, 572), (601, 542), (645, 507), (611, 497), (609, 467), (650, 417), (905, 222)])}
+    def part(key, body, k):
+        f, P = POLYS[key]; P = np.array(P); g = cv2.imread(O + f + ".jpg", 0).astype(np.float32); mm = np.zeros(g.shape, np.uint8); cv2.fillPoly(mm, [P], 1); (a, b), (c, d) = P.min(0) - 6, P.max(0) + 6; a, b = max(a, 0), max(b, 0); g, mm = g[b:d, a:c], mm[b:d, a:c].astype(np.float32)
+        g = cv2.resize(g, None, fx=k, fy=k, interpolation=cv2.INTER_CUBIC); mm = cv2.GaussianBlur(cv2.resize(mm, (g.shape[1], g.shape[0])), (0, 0), 1.3); t = np.clip((g - 30) / 200, 0, 1)[..., None]; q = np.array(body, np.float32); return (q * .16 + q * .84 * t + 20 * t).clip(0, 255), mm
+    lampbg = lambda sd: paper("night", sd, (W / 2, H / 2, (150, 132, 96)))
+    if n == "plier": i_, m_ = part("plier", (186, 194, 204), 1.62); return compose(name, lampbg(3), [(i_, m_, W / 2, H / 2, 9)])
+    if n == "glove": i_, m_ = part("gr", (176, 104, 56), 1.5); return compose(name, lampbg(4), [(i_, m_, W / 2, H / 2, -4)])
+    if n == "gloves": A_, B_ = part("gl", (176, 104, 56), 1.42), part("gr", (176, 104, 56), 1.42); return compose(name, lampbg(6), [(*A_, 730, 600, 0), (*B_, 1330, 610, 4)])
+    if n == "sash":                                                     # our own drawing: a cast-iron sash weight with its eye for the cord
+        w_, h_ = 1360, 190; yy, xx = np.mgrid[0:h_, 0:w_].astype(np.float32); r = np.random.default_rng(3); v = np.clip(1 - ((yy - h_ / 2) / (h_ / 2)) ** 2, 0, 1) ** .5; sh_ = .28 + .72 * np.exp(-((yy - h_ * .3) / (h_ * .17)) ** 2)
+        rough = cv2.GaussianBlur(r.standard_normal((h_, w_)).astype(np.float32), (0, 0), 2.2) * 26 + cv2.GaussianBlur(r.standard_normal((h_, w_)).astype(np.float32), (0, 0), .7) * 9; g = (150 * sh_ * (.35 + .65 * v) + rough * (.3 + .7 * v) * .8)[..., None] * np.array([1.0, .98, .98]) + np.array([14, 8, 4])
+        mm = np.zeros((h_, w_), np.uint8); cv2.rectangle(mm, (150, 0), (w_ - 26, h_), 1, -1); cv2.ellipse(mm, (w_ - 26, h_ // 2), (24, h_ // 2), 0, 0, 360, 1, -1); cv2.fillPoly(mm, [np.array([(150, 0), (90, 30), (24, 52), (4, 80), (4, 110), (24, 138), (90, 160), (150, 190)])], 1); cv2.ellipse(mm, (66, h_ // 2), (32, 22), 0, 0, 360, 0, -1); edge = cv2.GaussianBlur(mm.astype(np.float32), (0, 0), 7)[..., None]; g = g * (.25 + .75 * np.clip((edge - .5) * 2, 0, 1))
+        L = [(g.clip(0, 255), cv2.GaussianBlur(mm.astype(np.float32), (0, 0), 1.1), W / 2 + 30, H / 2 + 20, 7)]; c_ = np.zeros((420, 420, 3), np.float32) + np.array([196, 172, 128]); cm = np.zeros((420, 420), np.uint8); pts = np.array([(400, 330), (330, 300), (250, 330), (170, 280), (150, 190), (90, 120), (10, 90)], np.int32)
+        cv2.polylines(cm, [np.stack([np.interp(np.linspace(0, 6, 90), range(7), pts[:, 0]), np.interp(np.linspace(0, 6, 90), range(7), pts[:, 1])], -1).astype(np.int32)], False, 1, 13, cv2.LINE_AA); return compose(name, lampbg(8), L + [(c_ * (.8 + .2 * np.sin(np.mgrid[0:420, 0:420].sum(0) / 3)[..., None]), cm.astype(np.float32), 330, 588, 0)])
     if n == "mattress":                                                 # the tufted mattress of page 892
         k = 729 / 440; P = (np.array([(50, 40), (60, 36), (280, -4), (300, -2), (660, 195), (673, 206), (669, 262), (485, 361), (477, 362), (45, 98), (37, 88)]) * k).astype(np.int32); g = np.clip((cv2.imread(O + "x_matt3.jpg", 0).astype(np.float32) - 40) * 1.45, 0, 255); mm = np.zeros(g.shape, np.uint8); cv2.fillPoly(mm, [P], 1)
         t = np.clip((g - 40) / 190, 0, 1)[..., None]; c = np.array(BODY[n], np.float32); q = 1.2; t2 = cv2.resize(c * .2 + c * .8 * t, None, fx=q, fy=q); return compose(name, paper("night", 7, (W / 2, H / 2, (150, 132, 96))), [(t2, cv2.resize(cv2.GaussianBlur(mm.astype(np.float32), (0, 0), 1.4), (t2.shape[1], t2.shape[0])), W / 2 + 40, H / 2 + 60, 0)])

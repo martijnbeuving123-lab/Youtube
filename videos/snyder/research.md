@@ -46,3 +46,4 @@
 - Gray left Syracuse with the chloroform, waste, gauze, blue handkerchief and picture wire in his brief case (his statement read back to him, record fol. 7023; the bottle was in his pocket in the house, about fol. 7296).
 - Ruth Snyder told the Commissioner "that she had not told the truth, and that she now wanted to tell the truth" (McLaughlin's testimony, the lines just before the slip of paper, about fol. 3953).
 - Syracuse to New York by the New York Central: about 290 miles by rail (hence "nearly three hundred").
+- Dr Harry B. Hansen (Hanson in the papers) examined Ruth Snyder on 20 March and found no marks, bruises or lacerations on her head, limbs or body (trial record p. 1478, fol. 4433-4434).

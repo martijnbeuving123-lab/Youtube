@@ -2,6 +2,7 @@
  "tone": "silver",
  "paper": "printed",
  "music_db": -17,
+ "outro_img": "",
  "cta": [
   {
    "beat": "09"
@@ -47,19 +48,21 @@
     5.0,
     7.59
    ],
-   "captions": {},
+   "captions": {
+    "assets/img/c_o_sash.jpg": "A sash weight · our drawing"
+   },
    "pace": "fast"
   },
   {
    "id": "03",
-   "visual": "assets/img/c_o_chloro.jpg",
+   "visual": "assets/img/c_o_bottle.jpg",
    "shots": [
-    "assets/img/c_o_chloro.jpg",
+    "assets/img/c_o_bottle.jpg",
     "assets/cards/plan2.mp4",
     "assets/img/c_n_cars.jpg",
     "assets/img/c_n_porch.jpg",
     "assets/img/c_n_rail.jpg",
-    "assets/img/c_n_street.jpg"
+    "assets/img/c_n_gable.jpg"
    ],
    "at": [
     0.0,
@@ -72,11 +75,23 @@
    "captions": {},
    "fx": [
     {
-     "at": 6.2,
+     "at": 3.6,
      "kind": "step"
     },
     {
-     "at": 13.0,
+     "at": 4.2,
+     "kind": "step"
+    },
+    {
+     "at": 9.9,
+     "kind": "step"
+    },
+    {
+     "at": 10.3,
+     "kind": "step"
+    },
+    {
+     "at": 10.7,
      "kind": "step"
     }
    ],
@@ -99,6 +114,14 @@
    ],
    "captions": {},
    "fx": [
+    {
+     "at": 6.0,
+     "kind": "step"
+    },
+    {
+     "at": 6.6,
+     "kind": "step"
+    },
     {
      "at": 9.0,
      "kind": "step"
@@ -132,12 +155,24 @@
    },
    "fx": [
     {
-     "at": 6.5,
+     "at": 6.3,
      "kind": "step"
     },
     {
-     "at": 11.6,
+     "at": 6.9,
      "kind": "step"
+    },
+    {
+     "at": 9.6,
+     "kind": "step"
+    },
+    {
+     "at": 10.3,
+     "kind": "step"
+    },
+    {
+     "at": 12.2,
+     "kind": "door"
     }
    ],
    "pace": "fast"
@@ -178,7 +213,7 @@
     "assets/img/c_stair2.jpg",
     "assets/img/c_stair2.jpg",
     "assets/img/c_o_mattress.jpg",
-    "assets/img/c_p_albert.jpg",
+    "assets/img/c_p_albert_boat.jpg",
     "assets/img/c_p_ruth_chin2.jpg",
     "assets/img/c_o_hats.jpg"
    ],
@@ -193,7 +228,8 @@
    ],
    "captions": {
     "assets/img/c_p_house.jpg": "The Snyder house, Queens Village · Washington Times, 22 March 1927",
-    "assets/img/c_p_albert.jpg": "Albert Snyder · Washington Times, 22 March 1927"
+    "assets/img/c_stair2.jpg": "A staircase, 1913 · illustrative · Library of Congress",
+    "assets/img/c_p_albert_boat.jpg": "Albert Snyder on his boat · Washington Times, 12 January 1928"
    },
    "mood": "dread",
    "amb": "room",
@@ -296,7 +332,7 @@
     "assets/img/c_o_mattress.jpg",
     "assets/img/c_o_mattress.jpg",
     "assets/img/c_p_harriet.jpg",
-    "assets/img/c_p_albert_smile.jpg",
+    "assets/img/c_p_albert_boat2.jpg",
     "assets/img/c_rec_dead.jpg"
    ],
    "at": [
@@ -309,6 +345,7 @@
     14.2
    ],
    "captions": {
+    "assets/img/c_stair.jpg": "A New York hall, 1923 · illustrative · Library of Congress",
     "assets/img/c_rec_dead.jpg": "The trial record: Louis Mulhauser"
    },
    "breathe": 2.4,
@@ -334,7 +371,7 @@
    ],
    "captions": {
     "assets/img/c_o_boiler.jpg": "A house boiler, Sears catalogue, 1928 · illustrative",
-    "assets/img/c_p_hanson.jpg": "Dr Harry Hanson examined her that morning, and found no wound",
+    "assets/img/c_p_hanson.jpg": "Dr Harry Hanson examined Ruth Snyder that morning and found no marks",
     "assets/img/c_rec_noneatall.jpg": "The trial record: Mrs Mulhauser"
    },
    "mood": "calm"
@@ -359,6 +396,7 @@
     17.3
    ],
    "captions": {
+    "assets/img/c_p_albert.jpg": "Albert Snyder · Washington Times, 22 March 1927",
     "assets/img/c_rec_tears.jpg": "The trial record: Commissioner McLaughlin"
    },
    "mood": "dread"
@@ -473,11 +511,15 @@
    "amb": "room",
    "fx": [
     {
-     "at": 2.4,
+     "at": 1.6,
      "kind": "door"
     },
     {
-     "at": 16.5,
+     "at": 12.6,
+     "kind": "paper"
+    },
+    {
+     "at": 14.4,
      "kind": "paper"
     }
    ]
@@ -515,9 +557,9 @@
    "visual": "assets/cards/map1.mp4",
    "shots": [
     "assets/cards/map1.mp4",
-    "assets/img/c_p_crowd_street.jpg",
-    "assets/img/c_n_street2.jpg",
-    "assets/img/c_n_street2.jpg",
+    "assets/img/c_p_yard.jpg",
+    "assets/img/c_n_street.jpg",
+    "assets/img/c_n_street.jpg",
     "assets/cards/map2.mp4",
     "assets/footage/tunnel1.mp4"
    ],
@@ -530,6 +572,7 @@
     16.9
    ],
    "captions": {
+    "assets/img/c_p_yard.jpg": "Railway yards, New York, 1907 · Library of Congress",
     "assets/footage/tunnel1.mp4": "New York subway, 1905 · Library of Congress"
    },
    "mood": "chase",
@@ -545,8 +588,7 @@
     "assets/img/c_p_haddon_stand.jpg",
     "assets/img/c_o_pillow.jpg",
     "assets/img/c_p_haddon_det.jpg",
-    "assets/img/c_o_paper.jpg",
-    "assets/img/c_o_paper.jpg",
+    "assets/img/c_p_haddon_det.jpg",
     "assets/img/c_rec_note.jpg"
    ],
    "at": [
@@ -555,9 +597,8 @@
     5.49,
     7.18,
     8.12,
-    10.84,
-    13.11,
-    15.38
+    10.37,
+    12.62
    ],
    "captions": {
     "assets/img/c_p_haddon_det.jpg": "Haddon Gray with a detective, May 1927",
@@ -568,11 +609,11 @@
    "breathe": 2.6,
    "fx": [
     {
-     "at": 0.8,
+     "at": 1.0,
      "kind": "door"
     },
     {
-     "at": 13.5,
+     "at": 12.6,
      "kind": "paper"
     }
    ],
@@ -632,7 +673,7 @@
     "assets/img/c_o_paper.jpg",
     "assets/img/c_p_ruth_leaves2.jpg",
     "assets/img/c_p_gray_star2.jpg",
-    "assets/img/c_rec_blank.jpg",
+    "assets/img/c_p_ruth_seated2.jpg",
     "assets/img/c_p_ruth_profile.jpg"
    ],
    "at": [
@@ -643,9 +684,7 @@
     10.64,
     12.8
    ],
-   "captions": {
-    "assets/img/c_rec_blank.jpg": "The trial record: the insurance agent"
-   },
+   "captions": {},
    "mood": "calm",
    "amb": "street"
   },
@@ -665,6 +704,7 @@
     13.78
    ],
    "captions": {
+    "assets/img/c_rec_blank.jpg": "The trial record: the insurance agent",
     "assets/img/c_p_newcombe.jpg": "District Attorney Richard Newcombe"
    },
    "mood": "dread",
@@ -692,7 +732,7 @@
    },
    "fx": [
     {
-     "at": 9,
+     "at": 11.4,
      "kind": "paper"
     }
    ]
@@ -730,7 +770,7 @@
     "assets/img/c_p_albert_boat.jpg",
     "assets/img/c_p_ruth_pony2.jpg",
     "assets/img/c_o_bottle.jpg",
-    "assets/img/c_p_albert_smile.jpg",
+    "assets/img/c_n_win.jpg",
     "assets/img/c_rec_hiccough.jpg"
    ],
    "at": [
@@ -741,7 +781,6 @@
     13.8
    ],
    "captions": {
-    "assets/img/c_p_albert_boat.jpg": "Albert Snyder on his boat · Washington Times, 12 January 1928",
     "assets/img/c_rec_hiccough.jpg": "The trial record: Judd Gray"
    },
    "mood": "dread"
@@ -771,18 +810,22 @@
    "amb_gain": 0.5,
    "fx": [
     {
-     "at": 15,
+     "at": 11.0,
+     "kind": "paper"
+    },
+    {
+     "at": 16.5,
      "kind": "paper"
     }
    ]
   },
   {
    "id": "30",
-   "visual": "assets/img/c_f0427.jpg",
+   "visual": "assets/img/c_n_house.jpg",
    "shots": [
-    "assets/img/c_f0427.jpg",
-    "assets/img/c_n_street2.jpg",
-    "assets/img/c_n_street2.jpg",
+    "assets/img/c_n_house.jpg",
+    "assets/img/c_n_street.jpg",
+    "assets/img/c_n_street.jpg",
     "assets/img/c_p_gray_walk.jpg",
     "assets/img/c_n_gable.jpg",
     "assets/img/c_o_window.jpg"
@@ -832,7 +875,7 @@
     "assets/img/c_n_porch.jpg",
     "assets/img/c_o_window.jpg",
     "assets/img/c_p_ruth_blonde.jpg",
-    "assets/img/c_o_bottle.jpg",
+    "assets/img/c_p_ruth_blonde.jpg",
     "assets/img/c_p_ruth_eyes.jpg"
    ],
    "at": [
@@ -842,12 +885,10 @@
     6.04,
     7.5,
     10.38,
-    13.34,
+    12.92,
     15.46
    ],
-   "captions": {
-    "assets/img/c_p_yard.jpg": "Railway yards, New York, 1903 · Library of Congress"
-   },
+   "captions": {},
    "mood": "chase",
    "pace": "fast"
   },
@@ -872,7 +913,9 @@
     9.74,
     13.06
    ],
-   "captions": {},
+   "captions": {
+    "assets/footage/diamond.mp4": "An express train, 1900 · illustrative · Library of Congress"
+   },
    "mood": "reveal",
    "breathe": 2.0,
    "pace": "fast"
@@ -954,7 +997,7 @@
    "amb": "night",
    "fx": [
     {
-     "at": 1.8,
+     "at": 3.1,
      "kind": "door"
     }
    ],
@@ -1002,11 +1045,11 @@
    "amb": "room",
    "fx": [
     {
-     "at": 15.5,
+     "at": 13.6,
      "kind": "step"
     },
     {
-     "at": 16.2,
+     "at": 14.2,
      "kind": "step"
     }
    ],
@@ -1033,10 +1076,10 @@
   },
   {
    "id": "40",
-   "visual": "assets/img/c_o_watch.jpg",
+   "visual": "assets/img/c_n_porch.jpg",
    "shots": [
-    "assets/img/c_o_watch.jpg",
-    "assets/img/c_p_ruth_hand.jpg"
+    "assets/img/c_n_porch.jpg",
+    "assets/img/c_p_pair.jpg"
    ],
    "at": [
     0.0,
@@ -1053,19 +1096,17 @@
    "visual": "assets/img/c_p_jurors_a.jpg",
    "shots": [
     "assets/img/c_p_jurors_a.jpg",
-    "assets/img/c_n_house.jpg",
-    "assets/img/c_n_house.jpg",
-    "assets/img/c_p_albert_smile.jpg",
-    "assets/img/c_p_albert_smile.jpg",
+    "assets/img/c_n_roof.jpg",
+    "assets/img/c_n_roof.jpg",
+    "assets/img/c_n_roof.jpg",
     "assets/img/c_p_judd_eyes.jpg",
     "assets/img/c_rec_mommie.jpg"
    ],
    "at": [
     0.0,
     1.82,
-    3.88,
-    5.94,
-    7.91,
+    4.51,
+    7.19,
     9.88,
     12.12
    ],
@@ -1166,11 +1207,11 @@
   },
   {
    "id": "45",
-   "visual": "assets/img/c_p_crowd_street.jpg",
+   "visual": "assets/img/c_n_street.jpg",
    "shots": [
-    "assets/img/c_p_crowd_street.jpg",
-    "assets/img/c_p_crowd_street.jpg",
-    "assets/img/c_p_bagman.jpg",
+    "assets/img/c_n_street.jpg",
+    "assets/img/c_n_street.jpg",
+    "assets/img/c_p_gray_a.jpg",
     "assets/img/c_p_house_cars.jpg",
     "assets/img/c_p_willis.jpg",
     "assets/img/c_p_willis.jpg"
@@ -1184,7 +1225,6 @@
     8.5
    ],
    "captions": {
-    "assets/img/c_p_bagman.jpg": "The county detective with the exhibits, April 1927",
     "assets/img/c_p_willis.jpg": "Nathaniel Willis, who waited for the same bus · Washington Times, 29 April 1927"
    },
    "mood": "chase",
@@ -1199,17 +1239,17 @@
    "shots": [
     "assets/img/c_p_willis.jpg",
     "assets/img/c_o_bottle.jpg",
-    "assets/img/c_n_street2.jpg",
-    "assets/img/c_n_street2.jpg",
-    "assets/img/c_o_chloro.jpg",
+    "assets/img/c_o_bottle.jpg",
+    "assets/img/c_p_willis.jpg",
+    "assets/img/c_o_bottle.jpg",
     "assets/img/c_p_gray_c.jpg",
     "assets/img/c_rec_hell.jpg"
    ],
    "at": [
     0.0,
     3.04,
-    4.22,
-    6.83,
+    4.81,
+    6.58,
     9.44,
     12.52,
     14.62
@@ -1262,8 +1302,8 @@
     "assets/img/c_rec_remember.jpg",
     "assets/footage/rails.mp4",
     "assets/cards/map3.mp4",
-    "assets/img/c_p_bagman.jpg",
-    "assets/img/c_p_bagman.jpg"
+    "assets/img/c_p_sig2.jpg",
+    "assets/img/c_p_sig2.jpg"
    ],
    "at": [
     0.0,
@@ -1367,7 +1407,6 @@
     "assets/img/c_p_ruth_leaves.jpg",
     "assets/img/c_p_ruth_table2.jpg",
     "assets/img/c_p_ruth_table2.jpg",
-    "assets/img/c_p_crowd_street.jpg",
     "assets/img/c_rec_policeman.jpg"
    ],
    "at": [
@@ -1375,8 +1414,7 @@
     2.92,
     5.18,
     7.66,
-    10.14,
-    13.28
+    10.14
    ],
    "captions": {
     "assets/img/c_rec_policeman.jpg": "The trial record: Commissioner McLaughlin"
@@ -1408,11 +1446,11 @@
    "mood": "chase",
    "fx": [
     {
-     "at": 9.5,
+     "at": 9.6,
      "kind": "door"
     },
     {
-     "at": 16.5,
+     "at": 13.8,
      "kind": "door"
     }
    ],
@@ -1445,7 +1483,7 @@
    "breathe": 2.8,
    "fx": [
     {
-     "at": 7.5,
+     "at": 7.9,
      "kind": "paper"
     }
    ],
@@ -1478,7 +1516,7 @@
    "pause_before": 1.4,
    "fx": [
     {
-     "at": 6.0,
+     "at": 5.4,
      "kind": "door"
     }
    ],
@@ -1489,7 +1527,7 @@
    "visual": "assets/img/c_l_diner.jpg",
    "shots": [
     "assets/img/c_l_diner.jpg",
-    "assets/img/c_f0322.jpg",
+    "assets/img/c_p_ruth_crowd.jpg",
     "assets/img/c_p_gray_star.jpg",
     "assets/img/c_p_judd_studio.jpg",
     "assets/img/c_p_gray_big.jpg",
@@ -1512,24 +1550,24 @@
   },
   {
    "id": "57",
-   "visual": "assets/img/c_p_gray_walk.jpg",
+   "visual": "assets/img/c_p_gray_specs.jpg",
    "shots": [
-    "assets/img/c_p_gray_walk.jpg",
-    "assets/img/c_o_paper.jpg",
-    "assets/img/c_o_paper.jpg",
+    "assets/img/c_p_gray_specs.jpg",
+    "assets/img/c_rec_basket.jpg",
     "assets/img/c_p_sig2.jpg",
     "assets/img/c_p_judd_eyes.jpg",
-    "assets/img/c_p_gray_specs.jpg",
-    "assets/img/c_rec_basket.jpg"
+    "assets/img/c_p_gray_b.jpg",
+    "assets/img/c_p_ruth_glare.jpg",
+    "assets/img/c_p_ruth_glare.jpg"
    ],
    "at": [
     0.0,
     2.36,
-    4.27,
     6.18,
     8.2,
     11.26,
-    13.58
+    13.58,
+    16.04
    ],
    "captions": {
     "assets/img/c_rec_basket.jpg": "The trial record: Lieutenant McDermott"
@@ -1541,7 +1579,7 @@
    "visual": "assets/cards/map4.mp4",
    "shots": [
     "assets/cards/map4.mp4",
-    "assets/img/c_p_gates.jpg",
+    "assets/img/c_p_gray_walk.jpg",
     "assets/footage/rails.mp4",
     "assets/img/c_p_eyes_judd.jpg",
     "assets/img/c_p_eyes_judd.jpg",
@@ -1633,7 +1671,7 @@
      "kind": "shutter"
     },
     {
-     "at": 4.0,
+     "at": 9.3,
      "kind": "shutter"
     }
    ],
@@ -1739,7 +1777,7 @@
    "mood": "reveal",
    "fx": [
     {
-     "at": 1.6,
+     "at": 2.0,
      "kind": "paper"
     }
    ]

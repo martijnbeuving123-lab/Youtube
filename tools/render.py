@@ -356,7 +356,8 @@ def main():
         import cards as CA
         card, oc = f"{work}/outro.png", f"{work}/clip_outro.mp4"
         # modern cases: no photo here, police pictures are shown whole and never as decoration
-        CA.outro(card, f"{vdir}/{lastimg}" if lastimg and not modern else "")
+        oi = edit.get("outro_img", lastimg)      # "outro_img": "" = a neutral card without a picture of this case
+        CA.outro(card, f"{vdir}/{oi}" if oi and not modern else "")
         sh(["ffmpeg", "-y", "-loop", "1", "-framerate", str(FPS), "-t", f"{outro:.3f}", "-i", card,
             "-vf", "format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", oc])
         clips.append(oc)
