@@ -11,3 +11,6 @@
 **Look:** silver, high contrast, press flash. Documents printed. **Sound:** rain in Manhattan (Gray: "It started to rain"), night outside the house, the train, the courtroom. **Music:** its own score; nothing at all when Ruth takes his hand and when he says "I was at that house that night".
 
 **What we do not show:** the execution photograph, the body, the child's face large. We say so.
+
+## Look, changed after the preview (30 Dec, 08:40)
+The first preview was too dark and too grey, and the yellow highlights were lost. New look for the whole film (`colour.py`): real press photographs and court pages lie as prints on coloured paper. The two clocks have their own colour: **red is the house in Queens, blue is the hotel in Syracuse**; amber is Ruth and the money, green is Albert, cream is the police and the trial. Night scenes are the same photographs in deep blue, objects are 1928 catalogue engravings in their own colours under a lamp. Print and paper move at different speeds. Every picture comes in on the word it belongs to (`cues.py`).
