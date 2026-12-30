@@ -823,6 +823,15 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - Time 29 Dec (Amsterdam): 09:50 start; case chosen 09:57; Gate A passed 10:10; voice 10:10-10:52; preview 11:15; film ready 11:55, then two repairs; final film 12:47; long video uploaded and scheduled 12:49; Shorts and Reels 12:51.
 - vidIQ credits 29 Dec: analytics 5 + user_videos 5 + comments 5 + read-back 5 = 20. Composio: no cost reported.
 
+- P148 (30 Dec): the first preview was dark and grey: the "silver" toning had removed the yellow highlights and the faces. New look for this film: `videos/snyder/colour.py` + `render_print()` in `tools/motion.py` (print and paper move apart, true colours). It also renders faster than the depth shots. Look at a contact sheet of the PLATES before the first preview.
+- P149 (30 Dec): pictures were divided evenly over a beat, so many stood on the wrong words. `"at"` in edit.json (seconds per shot) now places each picture on its word; `cues.py` + faster-whisper word times make the list. Picture-to-voice went from 6 to 8 with the judge's list.
+- P150 (30 Dec): a Short was started twice in the background and overwrote its own file; the judge found the damage. Write to a new file name and decode the whole file before anyone judges it.
+- P151 (30 Dec): objects cut out automatically from the catalogue looked ragged; a hand-drawn outline (20 points) takes a minute and looks right. Do that from the start.
+- P152 (30 Dec): the full render, the second render and the third cost 60 + 40 + 27 minutes, because the machine also made the Short and the plates. One heavy job at a time.
+- P153 (30 Dec): a page of the trial record showed the confession 12 seconds before it was spoken. Read every line around the highlight.
+- Time 30 Dec (Amsterdam): start 05:34; case 05:55; gate A done 06:10; voice ready 06:58; preview 07:36, look changed; first full film 08:45; Gate B 1 08:50; Gate B 2 09:35; final film 10:03; everything scheduled 10:20.
+- vidIQ credits 30 Dec: user_videos 5 + analytics 5 + comments 5 + read-back 2 x 5 = 25. Composio: no cost reported.
+
 ## Audience
 - 0 comments on every public video and Short (1 Dec). No requests yet.
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
@@ -881,6 +890,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **29 Dec:** modern cases: count at least 8 DIFFERENT pictures of the case itself (people, evidence, scene, CCTV); court pages and street views come on top and do not count. If that is impossible, allow a 10 to 12 minute film for a modern case.
 - **29 Dec:** `tools/case_media.py --search-police` should also read the `medias` tab.
 - **29 Dec:** gate A should include the three Shorts scripts.
+
+- **30 Dec:** step 6: use `"at"` (pictures on the word) and a sheet of all plates before the preview (P148, P149). Give the judge the finished film instead of a preview when there is time: seven of the ten blocking points came after the opening.
+- **30 Dec, technical (Wednesday):** a small free tool `tools/cutout.py`: click or type an outline once, keep it in a shared library of period objects (gloves, watch, hat, mattress, pliers, lamp) with colour, shadow and a slow 3D turn, so every film can show evidence as clean, lit objects. Sources are public-domain catalogues.
 
 ## Week scores
 | Week | Videos | Median views 7 d | Median CTR | Median % viewed | Subs gained | Best / worst and why |

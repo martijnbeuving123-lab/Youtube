@@ -71,3 +71,7 @@ Judd swore that she struck Albert. Ruth swore that she tried to stop it. Which o
 ## Gates
 Originality gate: passed — angle: the case told through two clocks (the house in Queens, the hotel room in Syracuse) and a check of the famous "J. G." pin against the sworn trial record; own floor plans and maps; own reading of six volumes of testimony.
 Gate A (three rounds, independent judge; final): opening 8.5 (bar 9), script 8, case 8, title 8, thumbnail A 7 / B 6, description 8, Short hook 8.5 (bar 9), Short script 8. Facts, ethics, originality, licences PASS.
+Gate B round 1 (whole film): opening 7, pacing 8, picture-to-voice 6, legibility 7, look 7, ending 8; facts FAIL on four captions/plates; ten blocking points, all repaired. Round 2: opening 8 (bar 9), the rest 8; facts, ethics, originality PASS; no blocking point left. Afterwards the table, watches, hat, one caption and one portrait were redone (not re-scored).
+Short judge: round 1 hook 7 / 7 / 8 / 7 / 7 / 8; round 2 hook 8, rest 8; round 3 hook 9, rest 8, PASS.
+Weakest minutes repaired: 0:09-1:03 (objects recut), 11:55-13:08 (bus stop, briefcase), 15:16-16:22 (the train).
+Published: YouTube Ud1w3udOLUk 30 Dec 18:00; Short oaUEfgCnHOs 31 Dec 12:00.
