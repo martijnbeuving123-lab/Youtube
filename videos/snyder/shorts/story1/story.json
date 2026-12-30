@@ -9,7 +9,7 @@
  "heads": [
   {
    "line": "1",
-   "text": "WHY HIDE|THE *JEWELS?*"
+   "text": "KILLED HIM.|HID THE *JEWELS?*"
   },
   {
    "line": "9",
@@ -26,7 +26,7 @@
     "src": "videos/snyder/assets/img/asis_mattress.jpg",
     "c": [
      0.5,
-     0.5
+     0.56
     ],
     "z": [
      1,
@@ -52,11 +52,11 @@
     "src": "videos/snyder/assets/img/asis_ring.jpg",
     "c": [
      0.5,
-     0.52
+     0.58
     ],
     "z": [
-     1.05,
-     1.25
+     1,
+     1.1
     ],
     "w": 1.2,
     "tag": "illustrative"
@@ -73,7 +73,7 @@
      1,
      1.08
     ],
-    "w": 1,
+    "w": 1.1,
     "tag": "the Snyder house, 1927"
    },
    {
@@ -86,7 +86,7 @@
      1,
      1.08
     ],
-    "w": 1,
+    "w": 1.6,
     "tag": "Albert Snyder on his boat"
    },
    {
@@ -99,7 +99,7 @@
      1,
      1.08
     ],
-    "w": 1,
+    "w": 1.2,
     "tag": "Ruth Snyder"
    },
    {
@@ -130,7 +130,7 @@
   ],
   "3": [
    {
-    "src": "videos/snyder/assets/img/asis_s_p_ruth_cell.jpg",
+    "src": "videos/snyder/assets/img/asis_s_p_ruth_profile.jpg",
     "c": [
      0.5,
      0.56
@@ -140,7 +140,7 @@
      1.08
     ],
     "w": 1,
-    "tag": "Ruth Snyder under arrest"
+    "tag": "Ruth Snyder, March 1927"
    },
    {
     "src": "videos/snyder/assets/img/asis_s_p_crowd_cam.jpg",
@@ -261,6 +261,21 @@
     "tag": "Syracuse, 1905"
    },
    {
+    "src": "videos/snyder/assets/img/story_door.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1,
+     1.04
+    ],
+    "w": 1.2,
+    "tag": "our drawing"
+   }
+  ],
+  "7": [
+   {
     "src": "videos/snyder/assets/img/asis_s_p_haddon_face.jpg",
     "c": [
      0.5,
@@ -273,21 +288,6 @@
     "w": 1,
     "tag": "his friend, Haddon Gray"
    },
-   {
-    "src": "videos/snyder/assets/img/story_door.jpg",
-    "c": [
-     0.5,
-     0.5
-    ],
-    "z": [
-     1,
-     1.1
-    ],
-    "w": 1,
-    "tag": "our drawing"
-   }
-  ],
-  "7": [
    {
     "src": "videos/snyder/assets/img/asis_s_o_phone.jpg",
     "c": [

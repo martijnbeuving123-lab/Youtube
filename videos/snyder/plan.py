@@ -76,13 +76,13 @@ def door(out, dur, sign_at=0.0, z=(1.0, 1.18)):
     a = 74 + g * .5; a = np.where(((x < 520) | (x > 1400)), 44, a); im = Image.fromarray(a.clip(0, 255).astype(np.uint8)).convert("RGB"); d = ImageDraw.Draw(im)
     for bx in ((600, 90, 1320, 470), (600, 560, 1320, 1160)):
         d.rectangle(bx, outline=(38, 38, 38), width=10); d.line((bx[0], bx[3], bx[2], bx[3]), fill=(120, 120, 120), width=4); d.line((bx[2], bx[1], bx[2], bx[3]), fill=(112, 112, 112), width=4)
-    d.rectangle((512, 0, 524, H), fill=(20, 20, 20)); d.rectangle((1396, 0, 1408, H), fill=(20, 20, 20)); f = F("b", 120); d.text((960 - d.textlength("743", font=f) / 2, 200), "743", font=f, fill=(214, 206, 180)); d.ellipse((1290, 610, 1372, 692), fill=(176, 170, 150), outline=(30, 30, 30), width=5)
-    v = np.clip(1.25 - np.hypot((x - 1080) / 900, (y - 560) / 640) ** 1.6, .06, 1)[..., None]; base = Image.fromarray((np.asarray(im, np.float32) * v).clip(0, 255).astype(np.uint8))
+    d.rectangle((512, 0, 524, H), fill=(20, 20, 20)); d.rectangle((1396, 0, 1408, H), fill=(20, 20, 20)); f = F("b", 120); d.text((960 - d.textlength("743", font=f) / 2, 200), "743", font=f, fill=(214, 206, 180)); d.ellipse((1290, 350, 1372, 432), fill=(176, 170, 150), outline=(30, 30, 30), width=5)
+    v = np.clip(1.25 - np.hypot((x - 1080) / 900, (y - 560) / 640) ** 1.6, .06, 1)[..., None]; base = Image.fromarray((np.asarray(im, np.float32) * v * np.where(np.asarray(im, np.float32).max(-1, keepdims=True) > 150, 1, np.array([.80, 1.42, 1.95]))).clip(0, 255).astype(np.uint8))
     s = Image.new("RGBA", (430, 520), (0, 0, 0, 0)); q = ImageDraw.Draw(s); q.line((215, 0, 95, 130), fill=(210, 204, 186, 255), width=5); q.line((215, 0, 335, 130), fill=(210, 204, 186, 255), width=5); q.rounded_rectangle((40, 126, 390, 500), 14, fill=(232, 226, 206, 255)); q.rounded_rectangle((56, 142, 374, 484), 8, outline=(60, 50, 44, 255), width=4)
     for i, w in enumerate(("PLEASE", "DO NOT", "DISTURB")): ff = F("b", 50 if i == 0 else 98); q.text((215 - q.textlength(w, font=ff) / 2, (160, 222, 336)[i]), w, font=ff, fill=(44, 34, 30, 255))
     def fr(t, u):
         im = base.copy()
-        if t >= sign_at: tt = t - sign_at; ang = 16 * math.exp(-tt * 1.5) * math.cos(tt * 6.5); k = s.rotate(ang, center=(215, 0), resample=Image.BICUBIC, expand=False); im.paste(k, (1331 - 215, 648), k)
+        if t >= sign_at: tt = t - sign_at; ang = 8 * math.exp(-tt * 1.5) * math.cos(tt * 6.5); k = s.rotate(ang, center=(215, 0), resample=Image.BICUBIC, expand=False); im.paste(k, (1331 - 215, 388), k)
         return zoomed(im, z[0] + (z[1] - z[0]) * ease(u), 1180, 640)
     write(out, dur, fr)
 def fronts():
@@ -102,7 +102,7 @@ J = {"plan1": lambda: plan("plan1", 6, [(RED, "HE WAITS", [MAN, MAN], 0, 1, 0)],
      "map3": lambda: route("map3", 8, .06, .30, (1.5, 2.3), ((41.2, -74.0), (41.6, -73.9)), ("POUGHKEEPSIE",), True),
      "map4": lambda: route("map4", 8, .50, .735, (1.3, 2.2), ((42.2, -74.1), (41.75, -73.95)), ("POUGHKEEPSIE",)),
      "map5": lambda: route("map5", 6, .0, .0, (1.0, 1.5), ((41.9, -74.6), (42.6, -75.4)), ("SYRACUSE", "QUEENS VILLAGE")),
-     "door1": lambda: door("door1", 7, 1.2), "door2": lambda: door("door2", 6, 0, (1.35, 1.1)), "door3": lambda: door("door3", 6, 0, (1.0, 1.5)), "fronts": fronts}
+     "door1": lambda: door("door1", 7, 1.2), "door2": lambda: door("door2", 6, 0, (1.25, 1.05)), "door3": lambda: door("door3", 6, 0, (1.0, 1.2)), "fronts": fronts}
 def run(k): J[k](); return k
 if __name__ == "__main__":
     K = sys.argv[2].split(",") if len(sys.argv) > 2 else list(J)

@@ -49,12 +49,16 @@ def ob(name, src, box, wipe=(), size=.72, at=(.5, .5), r=640, rot=0, seed=1):
             mm = np.zeros(B.shape, np.uint8); cv2.ellipse(mm, (cx, cy), (rx, ry), 0, 0, 360, 1, -1); cv2.ellipse(mm, (cx, cy - 8), (ix, iy), 0, 0, 360, 0, -1); q = (slice(cy - ry - 8, cy + ry + 8), slice(cx - rx - 8, cx + rx + 8))
             g = cv2.resize(B[q], None, fx=k, fy=k, interpolation=cv2.INTER_CUBIC); mm = cv2.resize(mm[q].astype(np.float32), (g.shape[1], g.shape[0])); t = np.clip((g - 60) / 150, 0, 1)[..., None]; L.append((np.array((128, 76, 8.)) * (1 - t) + np.array((255, 212, 84.)) * t, mm, x, y, a))
         return compose(name, paper("night", 5, (W / 2, H / 2, (150, 132, 96))), L)
+    if n == "mattress":                                                 # the tufted mattress of page 892
+        k = 729 / 440; P = (np.array([(50, 40), (60, 36), (280, -4), (300, -2), (660, 195), (673, 206), (669, 262), (485, 361), (477, 362), (45, 98), (37, 88)]) * k).astype(np.int32); g = np.clip((cv2.imread(O + "x_matt3.jpg", 0).astype(np.float32) - 40) * 1.45, 0, 255); mm = np.zeros(g.shape, np.uint8); cv2.fillPoly(mm, [P], 1)
+        t = np.clip((g - 40) / 190, 0, 1)[..., None]; c = np.array(BODY[n], np.float32); q = 1.2; t2 = cv2.resize(c * .2 + c * .8 * t, None, fx=q, fy=q); return compose(name, paper("night", 7, (W / 2, H / 2, (150, 132, 96))), [(t2, cv2.resize(cv2.GaussianBlur(mm.astype(np.float32), (0, 0), 1.4), (t2.shape[1], t2.shape[0])), W / 2 + 40, H / 2 + 60, 0)])
     im = cv2.imread(O + src + ".jpg", 0); h, w = im.shape; im = im.copy()
     for a, b, c, e in wipe: im[int(b * h):int(e * h), int(a * w):int(c * w)] = 255
     im = im[int(box[1] * h):int(box[3] * h), int(box[0] * w):int(box[2] * w)]
     k = 1000 / max(im.shape); im = cv2.resize(im, None, fx=k, fy=k, interpolation=cv2.INTER_AREA if k < 1 else cv2.INTER_CUBIC); im = cv2.copyMakeBorder(im, 40, 40, 40, 40, cv2.BORDER_CONSTANT, value=255); im = cv2.GaussianBlur(im, (0, 0), .8)
     ink = cv2.morphologyEx((im < 170).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((21, 21), np.uint8)); cs, _ = cv2.findContours(ink, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE); big = max(cv2.contourArea(c) for c in cs); m = np.zeros(im.shape, np.uint8); cv2.drawContours(m, [c for c in cs if cv2.contourArea(c) > .12 * big], -1, 1, -1); m = cv2.erode(m, np.ones((3, 3), np.uint8)); m = cv2.GaussianBlur(m.astype(np.float32), (0, 0), 1.2)
     if n == "pillow": m = np.zeros(im.shape, np.uint8); cv2.fillConvexPoly(m, cv2.convexHull(np.vstack([c for c in cs if cv2.contourArea(c) > .12 * big])), 1); m = m.astype(np.float32)
+    if n == "chloro": q = np.nonzero(m.max(1) > .5)[0]; m[int(q[0] + .905 * (q[-1] - q[0])):] = 0
     ys, xs = np.nonzero(m > .5); im, m = im[ys.min():ys.max() + 1, xs.min():xs.max() + 1], m[ys.min():ys.max() + 1, xs.min():xs.max() + 1]; s = min(1420 / im.shape[1], 900 / im.shape[0]); im = cv2.resize(im, None, fx=s, fy=s, interpolation=cv2.INTER_CUBIC); m = cv2.resize(m, (im.shape[1], im.shape[0]))
     t = np.clip((im.astype(np.float32) - 40) / 190, 0, 1)[..., None]; c = np.array(BODY[n], np.float32); body = c * .2 + c * .8 * t + 14 * t
     z = zlib.crc32(name.encode()); compose(name, paper("night", z % 9999, (W / 2, H / 2, (150, 132, 96))), [(body, m, W / 2, H / 2, rot)])

@@ -44,3 +44,12 @@ save(pg, "asis_ring")
 S = np.asarray(Image.open(O + "sash.jpg").convert("L"), np.float32); h, w = S.shape; S = S[int(.40 * h):int(.485 * h), int(.33 * w):int(.715 * w)]
 pg = paper(5, (196, 84, 66)); m = cv2.morphologyEx((S < 150).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((19, 19), np.uint8)); cs, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE); m = np.zeros(S.shape, np.uint8); cv2.drawContours(m, [max(cs, key=cv2.contourArea)], -1, 1, -1)
 put(pg, *item(S, m.astype(np.float32), 1150 / S.shape[1], 24), 650, 1250, (30, 30, 34), (190, 196, 204), (40, 18, 26)); save(pg, "asis_sash")
+# the mattress of the hook (catalogue page 892), lifted, with the jewels under it
+K = 729 / 440; PM = (np.array([(50, 40), (60, 36), (280, -4), (300, -2), (660, 195), (673, 206), (669, 262), (485, 361), (477, 362), (45, 98), (37, 88)]) * K).astype(np.int32)
+Mt = np.asarray(Image.open(O + "x_matt3.jpg").convert("L"), np.float32); Mt = np.clip((Mt - 40) * 1.45, 0, 255); mk = np.zeros(Mt.shape, np.uint8); cv2.fillPoly(mk, [PM], 1); mk = cv2.GaussianBlur(mk.astype(np.float32), (0, 0), 1.5)
+def hook(name, rings, s, cx, cy, rot, seed):
+    pg = paper(seed, (240, 214, 170))
+    for r, x, y, k, a, c in rings: put(pg, *item(*r, k, a), x, y, INK, c)
+    put(pg, *item(Mt, mk, s, rot), cx, cy, (22, 40, 74), (142, 190, 226), (56, 0, 30)); save(pg, name)
+hook("asis_mattress", ((R2, 500, 1330, 1.7, 14, G2), (R1, 250, 1390, 1.7, -12, GOLD), (R1, 800, 1530, 1.8, 10, G2), (R2, 430, 1590, 1.7, -6, GOLD), (R2, 1100, 1660, 1.5, -18, GOLD)), 1.3, 700, 1110, 3, 1)
+hook("asis_ring", ((R1, 330, 1400, 2.9, 12, GOLD), (R2, 830, 1690, 2.7, -10, G2)), 2.1, 1130, 1130, 3, 2)

@@ -41,3 +41,8 @@
 - Closing: Millard "like a poisonous serpent" (f. 7820-21); Wallace "sandwiched in between two prosecutors" (f. 7907).
 - Verdict 9 May: Ruth on the first ballot, Gray's ballot repeated after a misunderstanding (Washington Times 10 May). Sentenced 13 May. Both executed at Sing Sing 12 January 1928.
 - Last words, Washington Times 13 January 1928: "Forgive them, Father, for they know not what they do." Gray: "I am glad she has forgiven me."
+
+## Added after the judge's question (30 Dec)
+- Gray left Syracuse with the chloroform, waste, gauze, blue handkerchief and picture wire in his brief case (his statement read back to him, record fol. 7023; the bottle was in his pocket in the house, about fol. 7296).
+- Ruth Snyder told the Commissioner "that she had not told the truth, and that she now wanted to tell the truth" (McLaughlin's testimony, the lines just before the slip of paper, about fol. 3953).
+- Syracuse to New York by the New York Central: about 290 miles by rail (hence "nearly three hundred").
