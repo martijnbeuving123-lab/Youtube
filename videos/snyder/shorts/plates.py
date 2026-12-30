@@ -36,8 +36,11 @@ def ringsrc(cx, cy, rx, ry, ix, iy, dy):
 R1 = ringsrc(389, 383, 128, 96, 101, 66, -8); R2 = ringsrc(866, 384, 124, 93, 98, 63, -8)
 INK, GOLD, G2 = (128, 76, 8), (255, 208, 74), (255, 230, 140)
 pg = paper(1, (240, 214, 170))
-for r, x, y, s, a, c in ((R1, 250, 1150, 1.7, 8, GOLD), (R2, 1010, 990, 1.6, -14, G2), (R2, 640, 1270, 1.9, 4, G2), (R1, 1000, 1330, 1.5, 22, GOLD), (R1, 380, 1450, 1.3, -20, G2)): put(pg, *item(*r, s, a), x, y, INK, c)
-put(pg, *item(A, mm, 1.28, 6), 700, 760, (24, 34, 52), (128, 172, 204), (46, 10, 26)); save(pg, "asis_mattress")
+for r, x, y, s, a, c in ((R1, 250, 1370, 1.7, 8, GOLD), (R2, 1010, 1220, 1.6, -14, G2), (R2, 640, 1500, 1.9, 4, G2), (R1, 1010, 1560, 1.5, 22, GOLD), (R1, 330, 1690, 1.3, -20, G2)): put(pg, *item(*r, s, a), x, y, INK, c)
+put(pg, *item(A, mm, 1.28, 6), 700, 985, (24, 34, 52), (128, 172, 204), (46, 10, 26)); save(pg, "asis_mattress")
 pg = paper(2, (128, 172, 204))
 for r, x, y, s, a, c in ((R1, 600, 1080, 3.9, 10, GOLD), (R2, 820, 1560, 2.6, -16, G2)): put(pg, *item(*r, s, a), x, y, INK, c, (30, 16, 20))
 save(pg, "asis_ring")
+S = np.asarray(Image.open(O + "sash.jpg").convert("L"), np.float32); h, w = S.shape; S = S[int(.40 * h):int(.485 * h), int(.33 * w):int(.715 * w)]
+pg = paper(5, (196, 84, 66)); m = cv2.morphologyEx((S < 150).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((19, 19), np.uint8)); cs, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE); m = np.zeros(S.shape, np.uint8); cv2.drawContours(m, [max(cs, key=cv2.contourArea)], -1, 1, -1)
+put(pg, *item(S, m.astype(np.float32), 1150 / S.shape[1], 24), 650, 1250, (30, 30, 34), (190, 196, 204), (40, 18, 26)); save(pg, "asis_sash")
