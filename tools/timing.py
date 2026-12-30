@@ -31,6 +31,7 @@ def shot_count(b, dur):
     if b.get("cuts"): return int(b["cuts"])
     vs = b.get("shots") or [v for v in (b.get("visual"), b.get("visual2")) if v]
     n = max(1, len(vs))
+    if n > 1 and len(b.get("at") or []) == n: return n          # shots placed on the word
     if n == 1 and vs and (isinstance(vs[0], dict) or vs[0].startswith("assets/cards")): return 1
     if b.get("pace") == "fast": return max(n, min(math.ceil(dur / 2.4), int(dur // 1.4) or 1))
     return max(n, min(int(dur // 6.5) + 1 if dur > 7.5 else 1, max(1, int(dur // 3.2))))

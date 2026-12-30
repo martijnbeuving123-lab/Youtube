@@ -13,14 +13,12 @@
    "visual": "assets/img/n_house.jpg",
    "shots": [
     "assets/img/n_house.jpg",
-    "assets/img/n_win.jpg",
     "assets/cards/plan1.mp4",
     "assets/img/o_gloves.jpg"
    ],
    "at": [
     0.0,
-    2.92,
-    3.84,
+    2.72,
     5.76
    ],
    "captions": {
@@ -47,7 +45,7 @@
     2.54,
     3.8,
     5.0,
-    7.32
+    7.59
    ],
    "captions": {},
    "pace": "fast"
@@ -57,7 +55,6 @@
    "visual": "assets/img/o_chloro.jpg",
    "shots": [
     "assets/img/o_chloro.jpg",
-    "assets/img/n_stair.jpg",
     "assets/cards/plan2.mp4",
     "assets/img/n_cars.jpg",
     "assets/img/n_porch.jpg",
@@ -67,15 +64,12 @@
    "at": [
     0.0,
     2.84,
-    4.9,
     6.04,
     8.52,
     9.44,
     11.5
    ],
-   "captions": {
-    "assets/img/n_stair.jpg": "A New York staircase, 1923 · illustrative · Library of Congress"
-   },
+   "captions": {},
    "fx": [
     {
      "at": 6.2,
@@ -93,7 +87,6 @@
    "visual": "assets/img/o_glove.jpg",
    "shots": [
     "assets/img/o_glove.jpg",
-    "assets/img/n_stair2.jpg",
     "assets/cards/plan3.mp4",
     "assets/img/n_cars.jpg",
     "assets/img/n_porch.jpg"
@@ -101,7 +94,6 @@
    "at": [
     0.0,
     3.34,
-    5.16,
     6.6,
     8.36
    ],
@@ -135,7 +127,9 @@
     5.82,
     8.74
    ],
-   "captions": {},
+   "captions": {
+    "assets/img/n_stair.jpg": "A New York staircase, 1923 · illustrative · Library of Congress"
+   },
    "fx": [
     {
      "at": 6.5,
@@ -235,7 +229,6 @@
    "visual": "assets/img/f0322.jpg",
    "shots": [
     "assets/img/f0322.jpg",
-    "assets/img/f0322.jpg",
     {
      "anim": {
       "kind": "big",
@@ -249,21 +242,20 @@
     "assets/img/p_ruth_table2.jpg",
     "assets/img/p_crowd_cam.jpg",
     "assets/img/p_house_roof.jpg",
-    "assets/img/p_house_roof.jpg",
+    "assets/img/p_pair.jpg",
     "assets/img/p_pair.jpg"
    ],
    "at": [
     0.0,
-    1.71,
-    3.42,
-    5.25,
-    8.05,
-    9.94,
-    11.82,
-    14.79,
-    16.45,
-    18.28,
-    20.11
+    3.06,
+    5.14,
+    7.5,
+    9.19,
+    10.88,
+    13.38,
+    15.46,
+    18.82,
+    20.67
    ],
    "captions": {
     "assets/img/p_crowd_cam.jpg": "Outside the courthouse, Long Island City, April 1927"
@@ -335,10 +327,10 @@
    ],
    "at": [
     0.0,
-    2.51,
-    7.82,
-    10.74,
-    16.68
+    2.26,
+    7.0,
+    10.1,
+    16.38
    ],
    "captions": {
     "assets/img/o_boiler.jpg": "A house boiler, Sears catalogue, 1928 · illustrative",
@@ -360,11 +352,11 @@
    ],
    "at": [
     0.0,
-    4.28,
-    8.91,
-    11.14,
-    14.62,
-    17.14
+    4.86,
+    9.7,
+    11.88,
+    15.22,
+    17.3
    ],
    "captions": {
     "assets/img/rec_tears.jpg": "The trial record: Commissioner McLaughlin"
@@ -401,7 +393,7 @@
    ],
    "at": [
     0.0,
-    5.22,
+    3.82,
     6.2,
     8.42
    ],
@@ -502,10 +494,10 @@
    ],
    "at": [
     0.0,
-    4.05,
-    5.59,
-    11.02,
-    15.59
+    4.54,
+    6.28,
+    11.44,
+    15.44
    ],
    "captions": {
     "assets/img/rec_hello.jpg": "People's Exhibit 69, the letter from Syracuse",
@@ -523,25 +515,19 @@
    "visual": "assets/cards/map1.mp4",
    "shots": [
     "assets/cards/map1.mp4",
-    "assets/img/n_street.jpg",
     "assets/img/p_crowd_street.jpg",
     "assets/img/n_street2.jpg",
     "assets/img/n_street2.jpg",
-    "assets/img/p_gray_walk.jpg",
-    "assets/img/n_cars.jpg",
     "assets/cards/map2.mp4",
     "assets/footage/tunnel1.mp4"
    ],
    "at": [
     0.0,
-    3.42,
-    4.79,
-    7.88,
-    10.62,
-    13.37,
-    15.25,
-    16.1,
-    17.48
+    5.1,
+    8.12,
+    10.5,
+    12.88,
+    16.9
    ],
    "captions": {
     "assets/footage/tunnel1.mp4": "New York subway, 1905 · Library of Congress"
@@ -565,13 +551,13 @@
    ],
    "at": [
     0.0,
-    3.59,
-    5.3,
-    7.02,
-    8.28,
-    10.62,
-    12.68,
-    14.74
+    3.8,
+    5.49,
+    7.18,
+    8.12,
+    10.84,
+    13.11,
+    15.38
    ],
    "captions": {
     "assets/img/p_haddon_det.jpg": "Haddon Gray with a detective, May 1927",
@@ -620,12 +606,12 @@
    ],
    "at": [
     0.0,
-    2.45,
-    4.17,
-    6.79,
-    9.42,
-    14.68,
-    17.19
+    2.82,
+    4.98,
+    7.62,
+    10.14,
+    15.72,
+    18.42
    ],
    "captions": {
     "assets/img/p_albert_fish.jpg": "Albert Snyder · Washington Times, 22 March 1927",
@@ -651,11 +637,11 @@
    ],
    "at": [
     0.0,
-    1.94,
-    5.14,
-    8.62,
-    10.85,
-    14.17
+    1.36,
+    5.06,
+    8.3,
+    10.64,
+    12.8
    ],
    "captions": {
     "assets/img/rec_blank.jpg": "The trial record: the insurance agent"
@@ -669,14 +655,18 @@
    "shots": [
     "assets/img/p_albert_fish2.jpg",
     "assets/img/rec_blank.jpg",
+    "assets/img/p_newcombe.jpg",
     "assets/img/rec_blank.jpg"
    ],
    "at": [
     0.0,
     5.5,
-    10.97
+    9.94,
+    13.78
    ],
-   "captions": {},
+   "captions": {
+    "assets/img/p_newcombe.jpg": "District Attorney Richard Newcombe"
+   },
    "mood": "dread",
    "amb": "none"
   },
@@ -692,10 +682,10 @@
    ],
    "at": [
     0.0,
-    4.85,
-    6.97,
-    10.28,
-    13.82
+    5.3,
+    7.04,
+    10.72,
+    13.56
    ],
    "captions": {
     "assets/img/rec_ex90.jpg": "People's Exhibit 90, in Ruth Snyder's handwriting (as printed)"
@@ -720,11 +710,11 @@
    ],
    "at": [
     0.0,
-    6.28,
-    7.54,
-    13.19,
-    17.88,
-    21.54
+    6.18,
+    7.8,
+    13.1,
+    17.28,
+    20.26
    ],
    "captions": {
     "assets/img/o_heater.jpg": "A gas heater, Sears catalogue, 1928 · illustrative"
@@ -745,10 +735,10 @@
    ],
    "at": [
     0.0,
-    3.88,
-    7.14,
-    9.54,
-    13.99
+    3.52,
+    6.5,
+    9.32,
+    13.8
    ],
    "captions": {
     "assets/img/p_albert_boat.jpg": "Albert Snyder on his boat · Washington Times, 12 January 1928",
@@ -769,11 +759,11 @@
    ],
    "at": [
     0.0,
-    3.42,
-    7.42,
-    9.54,
-    11.48,
-    14.28
+    3.24,
+    7.54,
+    9.4,
+    11.6,
+    14.44
    ],
    "captions": {},
    "mood": "calm",
@@ -847,13 +837,13 @@
    ],
    "at": [
     0.0,
-    1.48,
-    4.05,
-    5.48,
-    7.48,
-    10.62,
-    13.25,
-    15.54
+    2.02,
+    4.76,
+    6.04,
+    7.5,
+    10.38,
+    13.34,
+    15.46
    ],
    "captions": {
     "assets/img/p_yard.jpg": "Railway yards, New York, 1903 · Library of Congress"
@@ -950,14 +940,14 @@
    ],
    "at": [
     0.0,
-    2.39,
-    5.14,
-    6.34,
-    8.22,
-    10.22,
-    12.39,
-    14.57,
-    16.28
+    2.36,
+    5.32,
+    6.26,
+    8.14,
+    10.02,
+    11.96,
+    13.9,
+    15.48
    ],
    "captions": {},
    "mood": "tension",
@@ -1029,15 +1019,13 @@
     "assets/img/p_ruth_glare2.jpg",
     "assets/img/p_fidgeon2.jpg",
     "assets/img/p_ruth_hat.jpg",
-    "assets/img/p_gray_c.jpg",
     "assets/img/rec_try.jpg"
    ],
    "at": [
     0.0,
     2.1,
     6.58,
-    10.24,
-    12.68
+    10.24
    ],
    "captions": {
     "assets/img/rec_try.jpg": "The trial record: Judd Gray"
@@ -1119,16 +1107,18 @@
     "assets/img/p_bag.jpg",
     "assets/img/o_sash.jpg",
     "assets/img/p_exhibit.jpg",
+    "assets/img/o_hats.jpg",
     "assets/img/o_hats.jpg"
    ],
    "at": [
     0.0,
-    2.34,
-    5.54,
-    9.08,
-    11.77,
-    17.42,
-    20.74
+    2.58,
+    5.22,
+    8.62,
+    11.46,
+    16.38,
+    19.78,
+    24.31
    ],
    "captions": {
     "assets/img/p_exhibit.jpg": "The county detective with the exhibits, April 1927"
@@ -1150,19 +1140,21 @@
     "assets/img/o_mattress.jpg",
     "assets/img/n_gable.jpg",
     "assets/img/p_gray_star2.jpg",
+    "assets/img/p_gray_star2.jpg",
     "assets/img/rec_years.jpg"
    ],
    "at": [
     0.0,
-    1.94,
-    3.88,
-    5.08,
-    8.05,
-    10.74,
-    12.59,
-    14.45,
-    15.71,
-    18.85
+    1.77,
+    3.54,
+    4.74,
+    7.22,
+    10.18,
+    11.9,
+    13.62,
+    15.22,
+    16.91,
+    18.6
    ],
    "captions": {
     "assets/img/rec_years.jpg": "The trial record: Judd Gray"
@@ -1180,6 +1172,7 @@
     "assets/img/p_crowd_street.jpg",
     "assets/img/p_bagman.jpg",
     "assets/img/p_house_cars.jpg",
+    "assets/img/p_willis.jpg",
     "assets/img/p_willis.jpg"
    ],
    "at": [
@@ -1187,7 +1180,8 @@
     1.75,
     3.5,
     5.9,
-    6.76
+    6.76,
+    8.5
    ],
    "captions": {
     "assets/img/p_bagman.jpg": "The county detective with the exhibits, April 1927",
@@ -1209,18 +1203,16 @@
     "assets/img/n_street2.jpg",
     "assets/img/o_chloro.jpg",
     "assets/img/p_gray_c.jpg",
-    "assets/img/rec_hell.jpg",
     "assets/img/rec_hell.jpg"
    ],
    "at": [
     0.0,
-    2.97,
-    4.68,
-    7.2,
-    9.71,
-    12.51,
-    14.79,
-    17.16
+    3.04,
+    4.22,
+    6.83,
+    9.44,
+    12.52,
+    14.62
    ],
    "captions": {
     "assets/img/rec_hell.jpg": "The trial record: Nathaniel Willis"
@@ -1244,15 +1236,15 @@
    ],
    "at": [
     0.0,
-    2.28,
-    4.17,
-    5.65,
-    7.54,
-    9.88,
-    12.62,
-    15.71,
-    17.83,
-    19.94
+    2.46,
+    4.72,
+    6.0,
+    7.84,
+    10.5,
+    13.8,
+    16.7,
+    18.75,
+    20.8
    ],
    "captions": {
     "assets/footage/el1.mp4": "New York, elevated railway, 1899 · Library of Congress",
@@ -1268,19 +1260,19 @@
     "assets/footage/empire2.mp4",
     "assets/img/p_gray_b.jpg",
     "assets/img/rec_remember.jpg",
-    "assets/img/rec_remember.jpg",
     "assets/footage/rails.mp4",
     "assets/cards/map3.mp4",
+    "assets/img/p_bagman.jpg",
     "assets/img/p_bagman.jpg"
    ],
    "at": [
     0.0,
     1.54,
     4.14,
-    5.85,
     7.56,
     9.44,
-    13.84
+    13.84,
+    17.41
    ],
    "captions": {
     "assets/footage/empire2.mp4": "The Empire State Express, 1905 · Library of Congress",
@@ -1327,15 +1319,15 @@
    ],
    "at": [
     0.0,
-    2.85,
-    5.25,
-    7.48,
-    10.74,
-    13.37,
-    16.05,
-    22.11,
-    23.82,
-    26.79
+    2.66,
+    5.24,
+    7.46,
+    10.62,
+    13.22,
+    16.02,
+    21.32,
+    22.9,
+    26.08
    ],
    "captions": {
     "assets/img/p_gray_det.jpg": "Under arrest · Washington Times, 22 March 1927"
@@ -1354,11 +1346,11 @@
    ],
    "at": [
     0.0,
-    4.45,
-    7.65,
-    9.37,
-    13.02,
-    14.91
+    4.5,
+    7.11,
+    10.08,
+    13.62,
+    15.58
    ],
    "captions": {
     "assets/img/p_ruth_crowd.jpg": "Ruth Snyder at the courthouse, March 1927"
@@ -1401,18 +1393,16 @@
     "assets/img/p_ruth_cell.jpg",
     "assets/img/p_ruth_cell.jpg",
     "assets/img/o_watch.jpg",
-    "assets/img/o_watch.jpg",
     "assets/img/p_ruth_crowd.jpg"
    ],
    "at": [
     0.0,
-    2.39,
-    5.59,
-    6.62,
-    9.45,
-    12.28,
-    14.05,
-    15.82
+    2.78,
+    5.84,
+    7.3,
+    9.88,
+    12.46,
+    15.8
    ],
    "captions": {},
    "mood": "chase",
@@ -1436,7 +1426,7 @@
     "assets/img/p_ruth_chin2.jpg",
     "assets/img/p_ruth_chin2.jpg",
     "assets/img/p_ruth_table.jpg",
-    "assets/img/p_ruth_wide.jpg",
+    "assets/img/p_ruth_table.jpg",
     "assets/img/rec_party.jpg"
    ],
    "at": [
@@ -1444,8 +1434,8 @@
     2.1,
     4.33,
     6.56,
-    9.32,
-    10.17
+    8.31,
+    10.06
    ],
    "captions": {
     "assets/img/p_ruth_table.jpg": "Ruth Snyder with her lawyers, April 1927",
@@ -1474,11 +1464,11 @@
    ],
    "at": [
     0.0,
-    4.51,
-    7.37,
-    9.31,
-    12.05,
-    14.62
+    4.66,
+    7.9,
+    9.76,
+    12.6,
+    14.4
    ],
    "captions": {
     "assets/img/p_gray_sig.jpg": "Judd Gray is shown his own signature, March 1927"
@@ -1507,11 +1497,11 @@
    ],
    "at": [
     0.0,
-    4.79,
-    10.11,
-    13.71,
-    15.54,
-    20.91
+    4.94,
+    9.24,
+    13.28,
+    15.24,
+    20.14
    ],
    "captions": {
     "assets/img/l_diner.jpg": "A dining car, 1905 · illustrative · Library of Congress"
@@ -1530,18 +1520,16 @@
     "assets/img/p_sig2.jpg",
     "assets/img/p_judd_eyes.jpg",
     "assets/img/p_gray_specs.jpg",
-    "assets/img/rec_basket.jpg",
     "assets/img/rec_basket.jpg"
    ],
    "at": [
     0.0,
-    1.88,
-    3.96,
-    6.05,
-    7.42,
-    10.11,
-    11.82,
-    14.56
+    2.36,
+    4.27,
+    6.18,
+    8.2,
+    11.26,
+    13.58
    ],
    "captions": {
     "assets/img/rec_basket.jpg": "The trial record: Lieutenant McDermott"
@@ -1553,23 +1541,19 @@
    "visual": "assets/cards/map4.mp4",
    "shots": [
     "assets/cards/map4.mp4",
-    "assets/img/l_diner.jpg",
     "assets/img/p_gates.jpg",
     "assets/footage/rails.mp4",
     "assets/img/p_eyes_judd.jpg",
     "assets/img/p_eyes_judd.jpg",
-    "assets/img/rec_pullman.jpg",
     "assets/img/rec_pullman.jpg"
    ],
    "at": [
     0.0,
-    1.77,
-    4.22,
-    6.57,
-    9.88,
-    11.6,
-    13.31,
-    15.68
+    3.62,
+    6.5,
+    9.46,
+    11.23,
+    13.0
    ],
    "captions": {
     "assets/img/rec_pullman.jpg": "The trial record: Lieutenant McDermott"
@@ -1626,19 +1610,18 @@
    ],
    "at": [
     0.0,
-    2.85,
-    4.85,
-    7.31,
-    10.68,
-    13.99,
-    18.05,
-    20.05
+    1.96,
+    4.0,
+    6.2,
+    8.54,
+    12.28,
+    16.68,
+    18.76
    ],
    "captions": {
     "assets/img/rec_serpent.jpg": "The trial record: Gray's lawyer",
     "assets/img/rec_sand.jpg": "The trial record: Snyder's lawyer",
     "assets/img/p_scudder.jpg": "Justice Townsend Scudder",
-    "assets/img/p_newcombe.jpg": "District Attorney Richard Newcombe",
     "assets/img/rec_notone.jpg": "The trial record: Lorraine Snyder's evidence"
    },
    "mood": "reveal",
@@ -1669,7 +1652,7 @@
    "at": [
     0.0,
     5.3,
-    7.4,
+    6.15,
     8.74,
     11.6
    ],
@@ -1693,12 +1676,12 @@
    ],
    "at": [
     0.0,
-    1.37,
-    3.88,
-    8.11,
-    14.91,
-    17.77,
-    23.59
+    1.52,
+    4.16,
+    9.4,
+    15.58,
+    18.26,
+    23.12
    ],
    "captions": {
     "assets/img/p_hazelton.jpg": "Her lawyers, Dana Wallace and Edgar Hazelton",
@@ -1743,12 +1726,12 @@
    ],
    "at": [
     0.0,
-    2.11,
-    5.77,
-    9.48,
-    10.51,
-    17.88,
-    19.31
+    2.0,
+    5.0,
+    8.96,
+    10.48,
+    18.16,
+    20.42
    ],
    "captions": {
     "assets/img/rec_slip.jpg": "The trial record: Commissioner McLaughlin"
@@ -1775,12 +1758,12 @@
    ],
    "at": [
     0.0,
-    1.71,
-    4.68,
-    8.74,
-    13.94,
-    16.28,
-    17.19
+    1.84,
+    4.66,
+    8.6,
+    13.74,
+    14.92,
+    16.96
    ],
    "captions": {
     "assets/img/p_jurors_walk.jpg": "The jury · Washington Times, 30 April 1927"
@@ -1793,7 +1776,6 @@
    "shots": [
     "assets/img/p_jurors12.jpg",
     "assets/img/f0513.jpg",
-    "assets/img/p_verdict3.jpg",
     "assets/img/l_singsing.jpg",
     "assets/img/p_crowd_night.jpg",
     "assets/img/f0113.jpg",
@@ -1801,15 +1783,13 @@
    ],
    "at": [
     0.0,
-    1.31,
-    2.16,
-    3.01,
-    6.39,
-    7.48,
-    11.65
+    1.12,
+    2.7,
+    6.38,
+    7.74,
+    11.02
    ],
    "captions": {
-    "assets/img/p_verdict3.jpg": "Judd Gray and his lawyers, waiting for the verdict, 9 May 1927",
     "assets/img/l_singsing.jpg": "Sing Sing · Library of Congress",
     "assets/img/p_crowd_night.jpg": "Outside Sing Sing, 12 January 1928"
    },
@@ -1833,9 +1813,9 @@
    ],
    "at": [
     0.0,
-    4.45,
-    6.11,
-    10.85
+    2.54,
+    6.2,
+    10.8
    ],
    "captions": {
     "assets/img/rec_boat.jpg": "The trial record: Ruth Snyder"
@@ -1854,14 +1834,16 @@
     "assets/img/p_eyes_ruth.jpg",
     "assets/img/p_pair.jpg",
     "assets/img/p_ruth_wide.jpg",
+    "assets/img/p_house_roof.jpg",
     "assets/img/p_house_roof.jpg"
    ],
    "at": [
     0.0,
-    3.59,
-    5.77,
-    9.31,
-    10.22
+    3.38,
+    5.26,
+    8.76,
+    10.02,
+    14.49
    ],
    "captions": {},
    "mood": "tension",

@@ -97,7 +97,8 @@ E = {  # id: (shots, options)
 }
 exec(open(D + "/cues.py").read()); n_ = lambda s: re.sub(r"[^a-z0-9]", "", s.lower()); Q = D + "/assets/audio/qwen/"
 JB = {j["id"]: j for j in json.load(open(Q + "jobs.json"))} if os.path.exists(Q + "jobs.json") else {}; WD = json.load(open(Q + "words.json")) if os.path.exists(Q + "words.json") else {}
-TL = {t["id"]: t for t in json.load(open(D + "/out/clock.json"))} if os.path.exists(D + "/out/clock.json") else {}
+PT = json.load(open(D + "/audio.json"))["parts"] if os.path.exists(D + "/audio.json") else []; SP = [z - a for p in PT for a, z in zip(p["starts"], p["starts"][1:] + [p["end"]])]
+TL = {b["id"]: {"vis": SP[i] + (.45 if i < len(BE) - 1 else 4) + E[b["id"]][1].get("breathe", 0) + (E[BE[i + 1]["id"]][1].get("pause_before", 0) if i < len(BE) - 1 else 0)} for i, b in enumerate(BE)} if len(SP) == len(BE) else {}
 def when(b):
     """second at which every word of the script starts (faster-whisper; between known words: by letters)"""
     T = [m.start() for m in re.finditer(r"\S+", b["text"])]; A = [n_(x) for x in b["text"].split()]; w = WD.get(JB.get(b["id"], {}).get("file"), []); K = {}
@@ -117,7 +118,7 @@ for b in BE:
         S.append(s); T.append(t)
     fast = b.get("scene") == "action" or b["id"] in ("07", "08", "09"); lim = 3.0 if fast else 7.5; dur = TL.get(b["id"], {}).get("vis", at(len(b["text"])) + .45); e = {"id": b["id"]}; S2, T2 = [], []
     for k, (s, t) in enumerate(zip(S, T)):                       # a long hold becomes a second framing of the same picture
-        z = T[k + 1] if k + 1 < len(T) else dur; m = 1 if isinstance(s, dict) or s[:2] in ("c:", "v:") else max(1, math.ceil((z - t) / lim - .12))
+        z = T[k + 1] if k + 1 < len(T) else dur; m = 1 if isinstance(s, dict) or s[:2] in ("c:", "v:") else max(1, math.ceil((z - t) / (7.5 if s[:4] == "rec_" else lim) - .12))
         if k + 1 == len(T) and o.get("breathe") and m > 1: m = max(1, m - 1)
         for q in range(m): S2.append(s); T2.append(round(t + (z - t) * q / m, 2))
     caps = {}
