@@ -29,7 +29,9 @@ def one(n):
     if b in C: d, p = C[b]; return ("Press photograph (%s), " % b.replace("_", " ") + WT % (d, p), LCN % d, PD, "International Newsreel and others", "Library of Congress")
 J = {}; bad = []
 for f in sorted(glob.glob(I + "*.jpg")):
-    n = os.path.basename(f)[:-4]; c = one(n)
+    n = os.path.basename(f)[:-4]
+    if ".bg" in n or n.startswith("asis_"): continue
+    c = one(n[2:] if n[:2] == "c_" else "o_x" if n == "story_door" else n)
     if c: J[n] = dict(zip(("title", "page", "license", "artist", "credit"), c))
     else: bad.append(n)
 FT = {"tunnel": ("Interior, New York subway, 14th Street to 42nd Street, 1905", "00694394"), "empire1": ("Empire State Express, 1896", "mp73013300"), "el": ("104th Street curve, New York, elevated railway, 1899", "00694262"), "empire2": ("Empire State Express, 1905", "2021604051"), "diamond": ("Black Diamond Express, 1900 (illustrative)", "00694259")}

@@ -46,7 +46,7 @@ CUES = {
 "44": "p_ruth_profile | p_gray_star@He said he | o_ring@Then there | p_ruth_hand@offered it | o_mattress@She swore | n_gable@It was getting | p_gray_star2@He tied | rec_years@It may be",
 "45": "p_crowd_street | p_bagman@with the briefcase | p_house_cars@The bus | p_willis@And across",
 "46": "p_willis | o_bottle@He has stood | n_street2@against a sign | o_chloro@So Smith | p_gray_c@And a stranger | rec_hell@I would hate",
-"47": "v:el1 | p_house_cars@so he takes | p_gray_a@He has a ten | p_mathis@and the driver | o_case@so he pays | rec_tip@and the tip | p_mathis@that the driver | p_gray_specs@to see what | p_jurors_b@He knew",
+"47": "v:el1 | p_house_cars@so he takes | p_gray_a@He has a ten | p_mathis@and the driver | p_gray_star2@so he pays | rec_tip@and the tip | p_mathis@that the driver | p_gray_specs@to see what | p_jurors_b@He knew",
 "48": "v:empire2 | p_gray_b@The conductor | rec_remember@Wherever | v:rails@A little later | c:map3@the line runs | p_bagman@and throws",
 "49": "c:door3 | o_pillow@The bed | rec_perfect@and on the table",
 "50": "p_haddon_det | p_gray_star@and Judd told | p_clinton@The dinner | p_house_door@A telegram | n_win@and while he | o_corset@He had hidden | o_hats@They had reached | p_albert_fish@and he bent | p_gray_det@and that was how | p_haddon_sit@Haddon helped",
@@ -66,7 +66,7 @@ CUES = {
 "64": "f0505 | p_albert_fish@The dead | p_pair_judd@and it is the dead",
 "65": "p_newcombe2 | f0426@He read out | p_crowd_cam@about the thing | BIG2@It was not | rec_slip@It was a slip | p_mrs_gray@East Orange | p_gray_det@Henry Judd",
 "66": "rec_jg | rec_slip@and the man | p_jurors_walk@In his | p_jury_return@But it is his | p_house@What the record | rec_loose@instead of | rec_pullman@and a train",
-"67": "p_jurors12 | f0513@guilty | l_singsing@In January | p_crowd_night@on the same | f0113@A photographer | p_gates@is the reason",
+"67": "p_jurors_a | f0513@guilty | l_singsing@In January | p_crowd_night@on the same | f0113@A photographer | p_gates@is the reason",
 "68": "p_albert_boat | rec_boat@and the boat was called | p_albert_boat2@A month or | p_albert_smile@But he",
 "69": "p_eyes_judd | p_eyes_ruth@Ruth swore | p_pair@One of them | p_ruth_wide@Write it | p_house_roof@Tomorrow",
 }

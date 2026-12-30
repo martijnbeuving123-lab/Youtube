@@ -77,16 +77,17 @@
     "tag": "the Snyder house, 1927"
    },
    {
-    "src": "videos/snyder/assets/img/p_albert.jpg",
+    "src": "videos/snyder/assets/img/asis_s_p_albert_boat.jpg",
     "c": [
      0.5,
-     0.45
+     0.56
     ],
     "z": [
      1,
-     1.12
+     1.08
     ],
-    "w": 1
+    "w": 1,
+    "tag": "Albert Snyder on his boat"
    },
    {
     "src": "videos/snyder/assets/img/asis_s_ruth_studio.jpg",
@@ -288,14 +289,14 @@
   ],
   "7": [
    {
-    "src": "videos/snyder/assets/img/o_phone.jpg",
+    "src": "videos/snyder/assets/img/asis_s_o_phone.jpg",
     "c": [
-     0.4,
-     0.5
+     0.5,
+     0.56
     ],
     "z": [
-     1.05,
-     1.2
+     1,
+     1.08
     ],
     "w": 1,
     "tag": "illustrative"
@@ -314,14 +315,14 @@
     "tag": "New York, 1907"
    },
    {
-    "src": "videos/snyder/assets/img/o_chloro.jpg",
+    "src": "videos/snyder/assets/img/asis_s_o_chloro.jpg",
     "c": [
      0.5,
-     0.5
+     0.56
     ],
     "z": [
      1,
-     1.2
+     1.08
     ],
     "w": 1,
     "tag": "illustrative"
@@ -376,7 +377,7 @@
      1.08
     ],
     "w": 1,
-    "tag": "in her own handwriting"
+    "tag": "her sums, as printed in the record"
    }
   ],
   "9": [

@@ -5,7 +5,7 @@ def f(n):
     if isinstance(n, dict): return n
     if n[:2] == "c:": return f"assets/cards/{n[2:]}.mp4"
     if n[:2] == "v:": return f"assets/footage/{n[2:]}.mp4"
-    return f"assets/img/{n}.jpg"
+    return f"assets/img/c_{n}.jpg"
 big = lambda t, s="": {"anim": {"kind": "big", "text": t, "sub": s}}
 WT = "Washington Times, "
 CAP = {"p_house": "The Snyder house, Queens Village · " + WT + "22 March 1927", "o_gloves": "Objects from a Sears catalogue, 1928 · illustrative", "p_ruth_wide": "Ruth Snyder", "p_albert": "Albert Snyder · " + WT + "22 March 1927",

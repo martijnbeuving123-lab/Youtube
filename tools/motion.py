@@ -134,8 +134,28 @@ class Grade:
         return np.clip(f, 0, 255).astype(np.uint8)
 
 
+def render_print(src, out, dur, move, W, H, fps, seed):
+    """A print on coloured paper (videos/snyder/colour.py, 30 Dec 2026): <name>.bg.jpg and <name>.fg.png move at different speeds; true colours."""
+    two = os.path.exists(src[:-4] + ".fg.png"); bg = cv2.imread(src[:-4] + ".bg.jpg" if two else src); fg = cv2.imread(src[:-4] + ".fg.png", -1) if two else None
+    rng = np.random.default_rng(seed); n = max(1, int(dur * fps)); gr = [cv2.resize(rng.integers(0, 9, (H // 2, W // 2, 1), np.uint8), (W, H), interpolation=cv2.INTER_LINEAR) for _ in range(6)]; gr = [cv2.merge([g, g, g]) for g in gr]
+    a = fg[..., 3:].astype(np.float32) / 255 if two else None; pm = np.dstack([fg[..., :3].astype(np.float32) * a, a * 255]) if two else None      # premultiplied, so edges stay clean
+    h, w = bg.shape[:2]; k = W / 1920; spin = (1 if seed % 2 else -1) * .5; long = min(1.0, dur / 5); dirx, diry = {"left": (1, 0), "right": (-1, 0), "up": (0, -1)}.get(move, (0, 0))
+    def M(z, dx, dy, r): m = cv2.getRotationMatrix2D((w / 2, h / 2), r, z * max(W / w, H / h)); m[0, 2] += W / 2 - w / 2 + dx; m[1, 2] += H / 2 - h / 2 + dy; return m
+    p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    for i in range(n):
+        t = i / max(1, n - 1); t = t if dur < 3 else .5 * t + .5 * ease(t); q = t if move != "out" else 1 - t; s = (t - .5) * long
+        f = cv2.warpAffine(bg, M(1.045 + .05 * q * long, dirx * 26 * k * s, diry * 18 * k * s, 0), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        if two:
+            g = cv2.warpAffine(pm, M(1.0 + .09 * q * long, dirx * 80 * k * s, diry * 50 * k * s, spin * s), (W, H), flags=cv2.INTER_LINEAR); al = 1 - g[..., 3:] / 255
+            f = cv2.convertScaleAbs(f * al + g[..., :3])
+        p.stdin.write(cv2.subtract(cv2.add(f, gr[i % 6]), (4, 4, 4, 0)).tobytes())
+    p.stdin.close(); p.wait()
+    return "print"
+
+
 def render(src, out, dur=6.0, mode="auto", move="in", focus=(0.5, 0.4), fog=0.0, W=1920, H=1080, fps=25, sepia=True, seed=1, side="right", clean=False):
     """clean=True (modern cases): true colours, a plain slow move, no grain, vignette, fog or cut-outs."""
+    if os.path.basename(src).startswith("c_"): return render_print(src, out, dur, move, W, H, fps, seed)
     if clean:
         sepia, mode, fog = False, "flat", 0.0
     img = cv2.imread(src)
