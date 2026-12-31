@@ -727,6 +727,13 @@
   "artist": "Truecrimenoirwithalyssa",
   "credit": "Wikimedia Commons"
  },
+ "c_dup_side": {
+  "title": "The Judd house in Phoenix, 2025 (also darkened, with lit windows)",
+  "page": "https://commons.wikimedia.org/wiki/File:Winnie_Ruth_Judd_Duplex_in_2025.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Truecrimenoirwithalyssa",
+  "credit": "Wikimedia Commons"
+ },
  "c_dup_z": {
   "title": "The Judd house in Phoenix, 2025 (also darkened, with lit windows)",
   "page": "https://commons.wikimedia.org/wiki/File:Winnie_Ruth_Judd_Duplex_in_2025.jpg",
@@ -866,6 +873,41 @@
   "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
   "artist": "International News Photos, Associated Press, NEA, United Press",
   "credit": "Library of Congress"
+ },
+ "c_hospital": {
+  "title": "Arizona State Hospital building, Phoenix, 1900 (detail, toned)",
+  "page": "https://commons.wikimedia.org/wiki/File:Phoenix-Arizona_State_Hospital_Building-1900.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Tony the Marine (Marine 69-71)",
+  "credit": "Wikimedia Commons"
+ },
+ "c_hospital_d": {
+  "title": "Arizona State Hospital building, Phoenix, 1900 (detail, toned)",
+  "page": "https://commons.wikimedia.org/wiki/File:Phoenix-Arizona_State_Hospital_Building-1900.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Tony the Marine (Marine 69-71)",
+  "credit": "Wikimedia Commons"
+ },
+ "c_hospital_n": {
+  "title": "Arizona State Hospital building, Phoenix, 1900 (detail, toned)",
+  "page": "https://commons.wikimedia.org/wiki/File:Phoenix-Arizona_State_Hospital_Building-1900.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Tony the Marine (Marine 69-71)",
+  "credit": "Wikimedia Commons"
+ },
+ "c_hospital_nw": {
+  "title": "Arizona State Hospital building, Phoenix, 1900 (detail, toned)",
+  "page": "https://commons.wikimedia.org/wiki/File:Phoenix-Arizona_State_Hospital_Building-1900.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Tony the Marine (Marine 69-71)",
+  "credit": "Wikimedia Commons"
+ },
+ "c_hospital_w": {
+  "title": "Arizona State Hospital building, Phoenix, 1900 (detail, toned)",
+  "page": "https://commons.wikimedia.org/wiki/File:Phoenix-Arizona_State_Hospital_Building-1900.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Tony the Marine (Marine 69-71)",
+  "credit": "Wikimedia Commons"
  },
  "c_house": {
   "title": "Press photograph, Daily Alaska Empire, 1931-11-02",
@@ -1021,6 +1063,13 @@
   "artist": "International News Photos, Associated Press, NEA, United Press",
   "credit": "Library of Congress"
  },
+ "c_prints": {
+  "title": "Press photograph, Washington Times, 1931-10-30",
+  "page": "https://www.loc.gov/item/sn84026749/1931-10-30/ed-1/",
+  "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
+  "artist": "International News Photos, Associated Press, NEA, United Press",
+  "credit": "Library of Congress"
+ },
  "c_rails": {
   "title": "Phoenix Union Station (detail, darkened)",
   "page": "https://commons.wikimedia.org/wiki/File:Phoenix-Phoenix_Union_Station-1923-2.JPG",
@@ -1050,8 +1099,8 @@
   "credit": "Library of Congress"
  },
  "c_sammy_f": {
-  "title": "Press photograph, Brownsville Herald, 1931-10-25",
-  "page": "https://www.loc.gov/item/sn86063730/1931-10-25/ed-1/",
+  "title": "Press photograph, Evening Star (Washington, D.C.), 1931-10-22",
+  "page": "https://www.loc.gov/item/sn83045462/1931-10-22/ed-1/",
   "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
   "artist": "International News Photos, Associated Press, NEA, United Press",
   "credit": "Library of Congress"
@@ -1409,6 +1458,13 @@
  "c_t_slight": {
   "title": "Cutting with our highlight, Washington Times, 1931-10-20",
   "page": "https://www.loc.gov/item/sn84026749/1931-10-20/ed-1/",
+  "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
+  "artist": "",
+  "credit": "Library of Congress"
+ },
+ "c_t_sorry": {
+  "title": "Cutting with our highlight, Evening Star (Washington, D.C.), 1931-10-21",
+  "page": "https://www.loc.gov/item/sn83045462/1931-10-21/ed-1/",
   "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
   "artist": "",
   "credit": "Library of Congress"
@@ -1867,6 +1923,13 @@
   "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
   "artist": "International News Photos, Associated Press, NEA, United Press",
   "credit": "Library of Congress"
+ },
+ "p_hospital": {
+  "title": "Arizona State Hospital building, Phoenix, 1900 (detail, toned)",
+  "page": "https://commons.wikimedia.org/wiki/File:Phoenix-Arizona_State_Hospital_Building-1900.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Tony the Marine (Marine 69-71)",
+  "credit": "Wikimedia Commons"
  },
  "p_house": {
   "title": "Press photograph, Daily Alaska Empire, 1931-11-02",
@@ -2480,6 +2543,13 @@
  "t_slight": {
   "title": "Cutting with our highlight, Washington Times, 1931-10-20",
   "page": "https://www.loc.gov/item/sn84026749/1931-10-20/ed-1/",
+  "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
+  "artist": "",
+  "credit": "Library of Congress"
+ },
+ "t_sorry": {
+  "title": "Cutting with our highlight, Evening Star (Washington, D.C.), 1931-10-21",
+  "page": "https://www.loc.gov/item/sn83045462/1931-10-21/ed-1/",
   "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
   "artist": "",
   "credit": "Library of Congress"
