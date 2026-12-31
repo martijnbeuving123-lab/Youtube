@@ -27,12 +27,13 @@ def words(im,rows,x,y,size,cols,st=0):
 INK=(22,16,18); RED=(204,16,22)
 def a():
     """the whole trial photograph in its own greys; its plain wall is carried on to the left for the words"""
-    g=person('p_closeup',1130,(0.0,.012,.985,1)); h,w=g.shape; X=W-w+6; can=np.zeros((H,W),np.float32); sm=cv2.GaussianBlur(g,(0,0),3); col=np.median(sm[60:330,12:70]); n=np.random.default_rng(2).normal(0,.045,(H//2,W//2)).astype(np.float32); can[:]=col+cv2.resize(cv2.GaussianBlur(n,(0,0),1),(W,H))*2
+    g=person('p_closeup',1130,(0.0,.012,.985,1)); h,w=g.shape; X=W-w+46; can=np.zeros((H,W),np.float32); sm=cv2.GaussianBlur(g,(0,0),3); col=np.median(sm[60:330,12:70]); n=np.random.default_rng(2).normal(0,.045,(H//2,W//2)).astype(np.float32); can[:]=col+cv2.resize(cv2.GaussianBlur(n,(0,0),1),(W,H))*2
     k=poly('p_closeup',(1147,int(1147*.695)))[13:13+h,:w] if False else np.ones((h,w),np.float32); r=np.linspace(0,1,150)[None]; k[:,:150]=r**1.2
-    p=poly('p_closeup',(int(1130/.988),int(w/.985)))[int(1130/.988*.012):][:h,:w]; p=cv2.resize(p,(w,h)); p[:,:70]*=np.linspace(0,1,70)[None]; k=np.maximum(k,p)
+    p=poly('p_closeup',(int(1130/.988),int(w/.985)))[int(1130/.988*.012):][:h,:w]; p=cv2.resize(p,(w,h)); p[:,:70]*=np.linspace(0,1,70)[None]; k=np.ones((h,w),np.float32)
     can[:,X:]=can[:,X:]*(1-k[:H,:W-X])+g[:H,:W-X]*k[:H,:W-X]
     G=np.clip(can,0,1)**.92; im=np.clip(tint(G,(24,20,22),(250,240,222)),0,255); im=Image.fromarray(im.astype(np.uint8)).filter(ImageFilter.UnsharpMask(2,50,2))
-    words(im,['STAY MAD','OR HANG'],34,206,166,[INK,RED],0); im.save(D+'/thumbs/a.jpg',quality=93)
+    d=ImageDraw.Draw(im); e=X; d.rectangle((0,0,e,H),fill=(255,205,40)); d.rectangle((e,0,e+9,H),fill=INK)
+    words(im,['STAY','MAD','OR HANG'],38,84,156,[INK,INK,RED],0); im.save(D+'/thumbs/a.jpg',quality=93)
 def c():
     """the two real baggage tags"""
     g=cv2.imread(I+'p_tag1.jpg',0).astype(np.float32)/255; g=cv2.resize(g,(1330,int(g.shape[0]*1330/g.shape[1])))[:,:1280]; can=np.full((H,W),.03,np.float32); y=(H-g.shape[0])//2; can[max(0,y):y+g.shape[0]]=g[max(0,-y):][:H]

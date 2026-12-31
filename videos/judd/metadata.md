@@ -34,6 +34,15 @@ A grand jury once believed that she had killed in self-defence. Her letter says 
 ▶ Watch next: the Parkman murder at Harvard, 1849 https://www.youtube.com/watch?v=kd4mpuv8ZvU
 
 CHAPTERS
+0:00 The leaking trunk
+2:00 The dark house in Phoenix
+4:05 The hunt for Winnie Ruth Judd
+6:29 The trial and the wrong hand
+8:42 A date with the gallows
+11:39 The Arizona State Hospital
+11:55 Seven escapes
+16:45 The letter her lawyer hid
+17:56 Anne LeRoi and Hedvig Samuelson
 
 Research and method
 We read some sixty newspaper pages from 1931 to 1962. Quotations come from those pages, sometimes shortened. Where witnesses disagree, or a story was only told later, the film says so. J. J. Halloran was accused by Ruth Judd, and in January 1933 a judge cleared him. The letter of 6 April 1933 was published by the Phoenix journalist Robrt L. Pela. We have not seen the original, and at least one author who wrote about her does not take it as the last word.

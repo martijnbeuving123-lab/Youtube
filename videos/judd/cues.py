@@ -73,7 +73,7 @@ CUES={
 "71":"moods | d_ruth39@In June | bnf_n@She is sixty | counsel@Now she fights | rails@Three days | judd33_f@and she goes",
 "72":"t_surrender | rocker@Sammy had | c:cal6@But on | deathcell@she sat in | hands_n@She called",
 "73":"c:box_open | anne_f@She had planned | dup_n@She waited | sammy_f@She had never | anne_sammy@But Sammy | o_trunks_n@And afterwards",
-"74":"d_court | c:key_plain@He locked | deathcell_r@and he did",
+"74":"cell_f | c:key_plain@He locked | deathcell_r@and he did",
 "75":"c:box_shut | cell_f@and asked | hospital_d@She was afraid | d_bnf2@Ruth Judd died | c:box_open@A few years",
 "76":"d_anne | d_sammy@Hedvig | t_notinsane@She's not | t_shame@It's a | anne_sammy@And nobody",
 "77":"c:torn | cell_f@A man who | d_judd33@She was fifteen | hallo_f2@If it is true | c:lightsoff@If it is false | dup_n@what happened",

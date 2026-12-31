@@ -513,7 +513,7 @@
 17:19.4  7.7s [o_trunks_n]  | And afterwards, nobody helped her, she says. Not with the bodies and not with the trunks.
 
 ## beat 74  mood=tension amb= fx=['door'] silence_after=0
-17:27.1  5.8s [d_court]  | Richardson had just asked for a new trial, and he had asked for it on her other story. He read this one.
+17:27.1  5.8s [cell_f]  | Richardson had just asked for a new trial, and he had asked for it on her other story. He read this one.
 17:32.9  2.1s [key_plain]  | He locked it in a safe deposit box,
 17:35.1  2.3s [deathcell_r]  | and he did not tell the court.
 
