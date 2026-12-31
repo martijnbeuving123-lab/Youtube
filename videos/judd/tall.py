@@ -28,4 +28,4 @@ def grab(card,t,n,q=.42):
 if __name__=='__main__':
     for a in L: tall(*a)
     for n,s,t in R: tall(n,s,t,(.03,.1,.97,.9),raw=True)
-    objs(); [grab(*g) for g in [(f'n{i}',2.4,f'd{i}') for i in range(2,7)]+[('n1',.3,'doorshut'),('n1',2.4,'dooropen'),('n7',2.4,'door7'),('key_ward',2.5,'key',.72),('box_open',3.6,'box')] if os.path.exists(D+f'/assets/cards/{g[0]}.mp4')]
+    objs(); [grab(*g) for g in [(f'n{i}',2.4,f'd{i}') for i in range(2,7)]+[('n1',.3,'doorshut'),('door_knock',3.14,'knock'),('n1',2.4,'dooropen'),('n7',2.4,'door7'),('key_ward',2.5,'key',.72),('box_open',3.6,'box')] if os.path.exists(D+f'/assets/cards/{g[0]}.mp4')]

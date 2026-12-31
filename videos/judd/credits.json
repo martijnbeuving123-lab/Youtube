@@ -20,12 +20,54 @@
   "artist": "Agence Mondial",
   "credit": "Bibliotheque nationale de France, btv1b9050830k, via Wikimedia Commons"
  },
+ "asis_s_box": {
+  "title": "Our own drawing",
+  "page": "",
+  "license": "Own work",
+  "artist": "Precinct Archive",
+  "credit": ""
+ },
  "asis_s_cell": {
   "title": "Press photograph, Evening Star (Washington, D.C.), 1933-04-07",
   "page": "https://www.loc.gov/item/sn83045462/1933-04-07/ed-1/",
   "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
   "artist": "International News Photos, Associated Press, NEA, United Press",
   "credit": "Library of Congress"
+ },
+ "asis_s_d2": {
+  "title": "Our own drawing",
+  "page": "",
+  "license": "Own work",
+  "artist": "Precinct Archive",
+  "credit": ""
+ },
+ "asis_s_d3": {
+  "title": "Our own drawing",
+  "page": "",
+  "license": "Own work",
+  "artist": "Precinct Archive",
+  "credit": ""
+ },
+ "asis_s_d4": {
+  "title": "Our own drawing",
+  "page": "",
+  "license": "Own work",
+  "artist": "Precinct Archive",
+  "credit": ""
+ },
+ "asis_s_d5": {
+  "title": "Our own drawing",
+  "page": "",
+  "license": "Own work",
+  "artist": "Precinct Archive",
+  "credit": ""
+ },
+ "asis_s_d6": {
+  "title": "Our own drawing",
+  "page": "",
+  "license": "Own work",
+  "artist": "Precinct Archive",
+  "credit": ""
  },
  "asis_s_door": {
   "title": "Press photograph, Evening Star (Washington, D.C.), 1939-10-31",
@@ -118,6 +160,13 @@
   "artist": "Precinct Archive",
   "credit": ""
  },
+ "asis_s_knock": {
+  "title": "Our own drawing",
+  "page": "",
+  "license": "Own work",
+  "artist": "Precinct Archive",
+  "credit": ""
+ },
  "asis_s_lawyers": {
   "title": "Press photograph, Washington Times, 1932-01-22",
   "page": "https://www.loc.gov/item/sn84026749/1932-01-22/ed-1/",
@@ -200,6 +249,13 @@
   "page": "https://www.loc.gov/item/sn84026749/1933-01-20/ed-1/",
   "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
   "artist": "International News Photos, Associated Press, NEA, United Press",
+  "credit": "Library of Congress"
+ },
+ "asis_s_t_back": {
+  "title": "Cutting with our highlight, Ohio Daily Express, 1952-02-08",
+  "page": "https://www.loc.gov/item/sn88077225/1952-02-08/ed-1/",
+  "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
+  "artist": "",
   "credit": "Library of Congress"
  },
  "asis_s_t_bed": {
@@ -1224,6 +1280,13 @@
   "artist": "",
   "credit": "Library of Congress"
  },
+ "c_t_fence": {
+  "title": "Cutting with our highlight, Evening Star (Washington, D.C.), 1962-10-10",
+  "page": "https://www.loc.gov/item/sn83045462/1962-10-10/ed-1/",
+  "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
+  "artist": "",
+  "credit": "Library of Congress"
+ },
  "c_t_fifteen": {
   "title": "Cutting with our highlight, Washington Daily News, 1939-10-26",
   "page": "https://www.loc.gov/item/sn82016181/1939-10-26/ed-1/",
@@ -1241,6 +1304,13 @@
  "c_t_fourth": {
   "title": "Cutting with our highlight, Evening Star (Washington, D.C.), 1951-11-30",
   "page": "https://www.loc.gov/item/sn83045462/1951-11-30/ed-1/",
+  "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
+  "artist": "",
+  "credit": "Library of Congress"
+ },
+ "c_t_friends": {
+  "title": "Cutting with our highlight, Evening Star (Washington, D.C.), 1952-11-28",
+  "page": "https://www.loc.gov/item/sn83045462/1952-11-28/ed-1/",
   "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
   "artist": "",
   "credit": "Library of Congress"
@@ -1332,6 +1402,13 @@
  "c_t_keys": {
   "title": "Cutting with our highlight, Daily Alaska Empire, 1931-12-23",
   "page": "https://www.loc.gov/item/sn83045499/1931-12-23/ed-1/",
+  "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
+  "artist": "",
+  "credit": "Library of Congress"
+ },
+ "c_t_knew": {
+  "title": "Cutting with our highlight, Washington Times, 1931-10-20",
+  "page": "https://www.loc.gov/item/sn84026749/1931-10-20/ed-1/",
   "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
   "artist": "",
   "credit": "Library of Congress"
@@ -2309,6 +2386,13 @@
   "artist": "",
   "credit": "Library of Congress"
  },
+ "t_fence": {
+  "title": "Cutting with our highlight, Evening Star (Washington, D.C.), 1962-10-10",
+  "page": "https://www.loc.gov/item/sn83045462/1962-10-10/ed-1/",
+  "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
+  "artist": "",
+  "credit": "Library of Congress"
+ },
  "t_fifteen": {
   "title": "Cutting with our highlight, Washington Daily News, 1939-10-26",
   "page": "https://www.loc.gov/item/sn82016181/1939-10-26/ed-1/",
@@ -2326,6 +2410,13 @@
  "t_fourth": {
   "title": "Cutting with our highlight, Evening Star (Washington, D.C.), 1951-11-30",
   "page": "https://www.loc.gov/item/sn83045462/1951-11-30/ed-1/",
+  "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
+  "artist": "",
+  "credit": "Library of Congress"
+ },
+ "t_friends": {
+  "title": "Cutting with our highlight, Evening Star (Washington, D.C.), 1952-11-28",
+  "page": "https://www.loc.gov/item/sn83045462/1952-11-28/ed-1/",
   "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
   "artist": "",
   "credit": "Library of Congress"
@@ -2417,6 +2508,13 @@
  "t_keys": {
   "title": "Cutting with our highlight, Daily Alaska Empire, 1931-12-23",
   "page": "https://www.loc.gov/item/sn83045499/1931-12-23/ed-1/",
+  "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
+  "artist": "",
+  "credit": "Library of Congress"
+ },
+ "t_knew": {
+  "title": "Cutting with our highlight, Washington Times, 1931-10-20",
+  "page": "https://www.loc.gov/item/sn84026749/1931-10-20/ed-1/",
   "license": "Library of Congress, Chronicling America: the Library believes these newspapers to be in the public domain or to have no known copyright restrictions",
   "artist": "",
   "credit": "Library of Congress"

@@ -22,7 +22,7 @@ def leak():
     import drawn
     bg,F,A=scene('x','sand',[('trunk3',.74,.88,.34),('trunk',.36,.92,.46)],save=False); im=cv2.resize(bg*(1-A[...,None])+F,(1920,1080)); a=cv2.resize(A,(1920,1080)); r=np.random.default_rng(2); yy,xx=np.mgrid[0:1080,0:1920].astype(np.float32); nz=cv2.resize(r.standard_normal((12,20)).astype(np.float32),(1920,1080),interpolation=cv2.INTER_CUBIC)
     def fr(s):
-        k=drawn.ease(s/4.5); d=((xx-740)/(60+520*k))**2+((yy-1010)/(12+66*k))**2+nz*.28; m=np.clip((1-d)*3,0,1)*(1-a*.9); g=np.clip(1-abs((yy-990+nz*10)/7),0,1)*.35; o=im*(1-m[...,None]*.78)+np.array((30,14,12))*m[...,None]*.5+(m*g)[...,None]*150; return drawn.push(o,s,.10,6)
+        k=drawn.ease(s/4.5); d=((xx-740)/(170+640*k))**2+((yy-1010)/(22+84*k))**2+nz*.28; m=np.clip((1-d)*3,0,1)*(1-a*.9); g=np.clip(1-abs((yy-990+nz*10)/7),0,1)*.6; o=im*(1-m[...,None]*.88)+np.array((96,16,14))*m[...,None]*.75+(m*g)[...,None]*150; return drawn.push(o,s,.10,6)
     drawn.write('leak',7,fr)
 if __name__=='__main__':
     for n,(t,i) in S.items(): scene(n,t,i)

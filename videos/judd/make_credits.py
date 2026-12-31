@@ -21,7 +21,7 @@ def src(n):
         if s in SP: return SP[s]
         v=PG[s]; a,u=paper(v['page'],v['date']); return (f'Press photograph, {a}, {v["date"]}',u,LIC,'International News Photos, Associated Press, NEA, United Press','Library of Congress')
 J={}; bad=[]
-al={'here':'hereiam_face','door':'hereiam','face':'closeup','trunkpic':'police_trunk','tag':'tag1','ruth':'after','annesammy':'anne_sammy','oval':'judd_oval','cell':'deathcell_ruth','stand':'stand_face','hands':'closeup_hands','moodc':'mood_c','smile':'mood_smile','yard':'yard_face'}
+al={'here':'hereiam_face','door':'hereiam','face':'closeup','trunkpic':'police_trunk','tag':'tag1','ruth':'after','annesammy':'anne_sammy','oval':'judd_oval','cell':'deathcell_ruth','stand':'stand_face','hands':'closeup_hands','moodc':'mood_c','smile':'mood_smile','yard':'yard_face','t_back':'t_imback'}
 for f in sorted(glob.glob(I+'*.jpg')):
     n=os.path.basename(f)[:-4]
     if '.bg' in n or re.search(r'_r[23]$',n): continue
@@ -32,7 +32,7 @@ for f in sorted(glob.glob(I+'*.jpg')):
         b=b[2:] if b[:2]=='p_' else b
     elif n[:7]=='asis_s_': b=al.get(n[7:],n[7:]); 
     elif n[:2]=='p_': b=n[2:]
-    c=OW if b in ('box','key','door7','dooropen','doorshut') else src(b)
+    c=OW if b in ('knock','d2','d3','d4','d5','d6','box','key','door7','dooropen','doorshut') else src(b)
     if c: J[n]=dict(zip(('title','page','license','artist','credit'),c))
     else: bad.append(n)
 J['mail']=dict(title='Train taking up mail bag, U.S.P.O. (1903), film, 45-54 s',page='https://www.loc.gov/item/00564551/',license='No known restrictions on publication (Library of Congress)',artist='American Mutoscope & Biograph',credit='Library of Congress',kind='footage')
