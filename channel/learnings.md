@@ -842,6 +842,8 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P157 (31 Dec): a whole newspaper page can carry a racist cartoon of its time. Look at the entire page before it is shown, or show only the cutting.
 - P158 (31 Dec): two cuttings from one column were swapped and one highlight marked the wrong words. Read each cutting beside the sentence it belongs to before rendering.
 - P159 (31 Dec): speech recognition to check the voice is not installed (`~/wvenv` with faster-whisper was made today); once it reported a repeated sentence that was not there.
+- P162 (31 Dec): stopping a render with pkill left its ffmpeg child writing to the same file; a second render ran beside it and memory ran out. Stop the ffmpeg child too and check `pgrep -af ffmpeg` before starting again.
+- P163 (31 Dec): a wider crop of a cutting put a line on screen that we had decided not to show. After every new crop, read all of the text in the frame.
 - P161 (31 Dec): the owner's new intro rule reached the branch while the film was finished; `git fetch` before the full render, and again before the upload.
 - P160 (31 Dec): a photo of 'her lawyers' under a sentence about one lawyer hiding a letter points at people we cannot identify. Use a drawing when the person is not certain.
 - Time 30 Dec (Amsterdam): start 05:34; case 05:55; gate A done 06:10; voice ready 06:58; preview 07:36, look changed; first full film 08:45; Gate B 1 08:50; Gate B 2 09:35; final film 10:03; everything scheduled 10:20.
