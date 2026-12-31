@@ -14,21 +14,22 @@
    "visual": "assets/cards/leak.mp4",
    "shots": [
     "assets/cards/leak.mp4",
+    "assets/footage/mail.mp4",
     "assets/img/c_o_trunks.jpg",
-    "assets/img/c_o_trunks.jpg",
-    "assets/img/c_o_trunks.jpg",
+    "assets/img/c_trunk_n.jpg",
     "assets/img/c_o_trunk.jpg",
     "assets/img/c_tag1.jpg"
    ],
    "at": [
     0.0,
-    1.25,
-    3.56,
-    5.86,
-    8.17,
-    9.02
+    1.78,
+    3.52,
+    6.1,
+    8.58,
+    9.72
    ],
    "captions": {
+    "assets/footage/mail.mp4": "A mail train, 1903 · illustrative · Library of Congress",
     "assets/img/c_o_trunks.jpg": "Trunks from a Sears catalogue, 1928 · illustrative",
     "assets/img/c_tag1.jpg": "The real baggage tags · Daily Alaska Empire, 31 Oct 1931"
    },
@@ -47,8 +48,8 @@
    ],
    "at": [
     0.0,
-    2.79,
-    4.62
+    3.32,
+    5.34
    ],
    "captions": {},
    "fx": [
@@ -71,9 +72,9 @@
    ],
    "at": [
     0.0,
-    2.85,
-    4.74,
-    7.54
+    2.82,
+    5.24,
+    8.02
    ],
    "captions": {
     "assets/img/c_face_f.jpg": "Winnie Ruth Judd · Washington Times, 26 Oct 1931",
@@ -109,9 +110,9 @@
    ],
    "at": [
     0.0,
-    0.91,
-    3.71,
-    5.77
+    1.42,
+    4.34,
+    6.46
    ],
    "captions": {},
    "pace": "fast"
@@ -127,9 +128,9 @@
    ],
    "at": [
     0.0,
-    2.79,
-    5.19,
-    6.51
+    2.5,
+    4.8,
+    6.5
    ],
    "captions": {
     "assets/img/c_kin.jpg": "Her husband, his sister and her brother · 22 Oct 1931"
@@ -161,17 +162,17 @@
     "assets/img/c_d_brother.jpg",
     "assets/img/c_t_ocean.jpg",
     "assets/img/c_d_standing.jpg",
-    "assets/img/c_d_standing.jpg",
+    "assets/img/c_d_standing_r2.jpg",
     "assets/img/c_t_student.jpg",
     "assets/img/c_brother_f.jpg"
    ],
    "at": [
     0.0,
-    1.88,
-    5.14,
-    7.2,
-    9.25,
-    12.45
+    2.24,
+    5.34,
+    7.37,
+    9.4,
+    12.12
    ],
    "captions": {},
    "mood": "chase",
@@ -184,16 +185,18 @@
    "shots": [
     "assets/img/c_tag1.jpg",
     "assets/img/c_o_trunks_n.jpg",
+    "assets/img/c_o_trunks_n_r2.jpg",
     "assets/img/c_trunk.jpg",
     "assets/img/c_trunk_n.jpg",
     "assets/img/c_clues.jpg"
    ],
    "at": [
     0.0,
-    2.11,
-    5.42,
-    7.25,
-    8.91
+    2.6,
+    4.53,
+    6.46,
+    8.82,
+    10.92
    ],
    "captions": {
     "assets/img/c_trunk.jpg": "Police with the trunk · October 1931",
@@ -216,16 +219,16 @@
    "shots": [
     "assets/img/c_trunk2.jpg",
     "assets/img/c_o_hatsuit.jpg",
-    "assets/img/c_o_hatsuit.jpg",
+    "assets/img/c_o_hatsuit_r2.jpg",
     "assets/img/c_o_hatbox.jpg",
     "assets/img/c_t_suit.jpg"
    ],
    "at": [
     0.0,
-    2.05,
-    4.2,
-    6.34,
-    7.37
+    1.86,
+    4.15,
+    6.44,
+    7.32
    ],
    "captions": {},
    "pace": "fast"
@@ -236,6 +239,7 @@
    "shots": [
     "assets/img/c_close_f.jpg",
     "assets/img/c_gallows2.jpg",
+    "assets/img/c_gallows2_r2.jpg",
     "assets/img/c_deathcell_r.jpg",
     "assets/cards/n1.mp4",
     "assets/cards/n5.mp4",
@@ -243,11 +247,12 @@
    ],
    "at": [
     0.0,
-    1.59,
-    4.85,
-    7.88,
-    8.73,
-    11.65
+    2.22,
+    4.02,
+    5.82,
+    8.74,
+    10.1,
+    12.68
    ],
    "captions": {
     "assets/img/c_here_f.jpg": "The night she came back · Evening Star, 31 Oct 1939"
@@ -271,16 +276,18 @@
     "assets/cards/cal6.mp4",
     "assets/cards/box_shut.mp4",
     "assets/img/c_bnf_two.jpg",
-    "assets/img/c_bnf_two.jpg",
-    "assets/img/c_d_close.jpg"
+    "assets/img/c_bnf_two_r2.jpg",
+    "assets/img/c_d_close.jpg",
+    "assets/img/c_d_close_r2.jpg"
    ],
    "at": [
     0.0,
-    0.85,
-    4.74,
-    6.28,
-    8.13,
-    9.99
+    1.16,
+    4.86,
+    6.64,
+    8.72,
+    10.8,
+    12.53
    ],
    "captions": {
     "assets/img/c_bnf_two.jpg": "Leaving court after the sentence, 1932 · Agence Mondial, BnF"
@@ -294,18 +301,18 @@
    "shots": [
     "assets/img/c_dup_n.jpg",
     "assets/img/c_o_trunk_n.jpg",
-    "assets/img/c_o_trunk_n.jpg",
+    "assets/img/c_o_trunk_n_r2.jpg",
     "assets/img/c_dup_nz.jpg",
     "assets/img/c_d_ruth39n.jpg",
     "assets/img/c_dup_n.jpg"
    ],
    "at": [
     0.0,
-    2.22,
-    4.11,
-    5.99,
-    7.37,
-    9.42
+    2.38,
+    4.45,
+    6.52,
+    7.6,
+    9.6
    ],
    "captions": {
     "assets/img/c_dup_n.jpg": "The house in Phoenix, photographed in 2025 · darkened"
@@ -318,20 +325,18 @@
   },
   {
    "id": "13",
-   "visual": "assets/img/c_dup_nz.jpg",
+   "visual": "assets/img/c_dup_side.jpg",
    "shots": [
-    "assets/img/c_dup_nz.jpg",
-    "assets/img/c_t_heavy.jpg",
+    "assets/img/c_dup_side.jpg",
+    "assets/img/c_t_sorry.jpg",
     "assets/img/c_dup_n.jpg"
    ],
    "at": [
     0.0,
-    1.94,
-    6.11
+    2.18,
+    6.92
    ],
-   "captions": {
-    "assets/img/c_t_heavy.jpg": "Evening Star, 21 October 1931"
-   },
+   "captions": {},
    "fx": [
     {
      "at": 0.5,
@@ -353,19 +358,21 @@
     "assets/img/c_o_trunk_n.jpg",
     "assets/img/c_t_heavy.jpg",
     "assets/img/c_trunk_n.jpg",
-    "assets/img/c_trunk_n.jpg",
+    "assets/img/c_trunk_n_r2.jpg",
     "assets/img/c_garage_n.jpg",
     "assets/img/c_o_trunk_n.jpg"
    ],
    "at": [
     0.0,
-    1.88,
-    5.54,
-    7.37,
-    9.19,
-    12.22
+    2.0,
+    5.58,
+    7.86,
+    10.14,
+    12.56
    ],
-   "captions": {},
+   "captions": {
+    "assets/img/c_t_heavy.jpg": "Evening Star, 21 October 1931"
+   },
    "mood": "tension",
    "pace": "fast"
   },
@@ -378,7 +385,7 @@
    ],
    "at": [
     0.0,
-    1.99
+    1.82
    ],
    "captions": {},
    "fx": [
@@ -392,10 +399,10 @@
   },
   {
    "id": "16",
-   "visual": "assets/img/c_dup_n.jpg",
+   "visual": "assets/img/c_dup_side.jpg",
    "shots": [
-    "assets/img/c_dup_n.jpg",
-    "assets/img/c_dup_n.jpg",
+    "assets/img/c_dup_side.jpg",
+    "assets/img/c_dup_side_r2.jpg",
     "assets/img/c_dup_nz.jpg",
     "assets/img/c_hands_n.jpg",
     "assets/cards/key_ward.mp4",
@@ -403,11 +410,11 @@
    ],
    "at": [
     0.0,
-    1.77,
-    3.54,
-    6.85,
-    9.08,
-    10.97
+    1.91,
+    3.82,
+    6.64,
+    8.3,
+    10.34
    ],
    "captions": {},
    "amb": "night",
@@ -454,15 +461,15 @@
     "assets/img/c_t_lights.jpg",
     "assets/cards/lightsoff.mp4",
     "assets/img/c_o_trunk_n.jpg",
-    "assets/img/c_o_trunk_n.jpg",
+    "assets/img/c_o_trunk_n_r2.jpg",
     "assets/img/c_house_n.jpg"
    ],
    "at": [
     0.0,
-    2.74,
-    8.05,
-    10.91,
-    13.77
+    3.1,
+    7.88,
+    10.54,
+    13.2
    ],
    "captions": {},
    "mood": "tension",
@@ -481,7 +488,7 @@
    "visual": "assets/img/c_o_set.jpg",
    "shots": [
     "assets/img/c_o_set.jpg",
-    "assets/img/c_o_set.jpg",
+    "assets/img/c_o_set_r2.jpg",
     "assets/img/c_rails.jpg",
     "assets/img/c_o_hatsuit.jpg",
     "assets/img/c_station_n.jpg",
@@ -489,11 +496,11 @@
    ],
    "at": [
     0.0,
-    2.08,
-    4.17,
-    6.51,
-    8.62,
-    11.02
+    2.05,
+    4.1,
+    6.3,
+    8.84,
+    11.24
    ],
    "captions": {
     "assets/img/c_rails.jpg": "Phoenix Union Station today"
@@ -515,10 +522,10 @@
    ],
    "at": [
     0.0,
-    4.45,
-    8.17,
-    12.91,
-    14.17
+    4.32,
+    8.38,
+    13.18,
+    14.74
    ],
    "captions": {
     "assets/img/c_anne_sammy.jpg": "Anne LeRoi and Hedvig Samuelson",
@@ -535,15 +542,15 @@
    "visual": "assets/img/c_house.jpg",
    "shots": [
     "assets/img/c_house.jpg",
-    "assets/img/c_dup_n.jpg",
+    "assets/img/c_house_n.jpg",
     "assets/img/c_clues.jpg",
     "assets/img/c_hands.jpg"
    ],
    "at": [
     0.0,
-    4.11,
-    6.91,
-    10.45
+    4.5,
+    7.36,
+    10.18
    ],
    "captions": {
     "assets/img/c_house.jpg": "The house, November 1931"
@@ -563,14 +570,13 @@
    ],
    "at": [
     0.0,
-    3.31,
-    5.37,
-    11.94,
-    16.51
+    4.22,
+    6.46,
+    13.0,
+    17.04
    ],
    "captions": {
-    "assets/img/c_facemap.jpg": "The papers \"read\" her face · Washington Times, 28 Oct 1931",
-    "assets/footage/mail.mp4": "A mail train, 1903 · illustrative · Library of Congress"
+    "assets/img/c_facemap.jpg": "The papers \"read\" her face · Washington Times, 28 Oct 1931"
    },
    "mood": "chase",
    "amb": "street",
@@ -584,16 +590,16 @@
    "shots": [
     "assets/img/c_d_ruth39n.jpg",
     "assets/img/c_d_table.jpg",
-    "assets/img/c_d_table.jpg",
+    "assets/img/c_d_table_r2.jpg",
     "assets/img/c_eyes_n.jpg",
-    "assets/img/c_eyes_n.jpg"
+    "assets/img/c_eyes_n_r2.jpg"
    ],
    "at": [
     0.0,
-    1.59,
-    3.99,
-    6.39,
-    8.42
+    2.06,
+    4.14,
+    6.22,
+    7.97
    ],
    "captions": {},
    "mood": "tension",
@@ -607,17 +613,17 @@
     "assets/img/c_t_dye.jpg",
     "assets/img/c_d_standing.jpg",
     "assets/img/c_hands.jpg",
-    "assets/img/c_hands.jpg",
+    "assets/img/c_hands_r2.jpg",
     "assets/img/c_d_yard.jpg",
-    "assets/img/c_d_yard.jpg"
+    "assets/img/c_d_yard_r2.jpg"
    ],
    "at": [
     0.0,
-    2.11,
-    4.74,
-    6.66,
-    8.57,
-    10.6
+    2.66,
+    5.38,
+    7.45,
+    9.52,
+    11.44
    ],
    "captions": {
     "assets/img/c_d_yard.jpg": "In the prison yard · January 1933"
@@ -631,23 +637,21 @@
    "visual": "assets/img/c_yard_f.jpg",
    "shots": [
     "assets/img/c_yard_f.jpg",
-    "assets/img/c_yard_f.jpg",
-    "assets/img/c_yard_f.jpg",
+    "assets/img/c_yard_f_r2.jpg",
     "assets/img/c_stretcher_f.jpg",
-    "assets/img/c_stretcher_f.jpg",
+    "assets/img/c_stretcher_f_r2.jpg",
     "assets/img/c_stretcher.jpg",
     "assets/img/c_booking.jpg",
     "assets/img/c_t_surrender.jpg"
    ],
    "at": [
     0.0,
-    2.21,
-    4.41,
-    6.62,
-    8.42,
-    10.22,
-    12.45,
-    14.57
+    3.19,
+    6.38,
+    8.27,
+    10.16,
+    11.86,
+    14.32
    ],
    "captions": {
     "assets/img/c_stretcher.jpg": "Her hand is treated · Washington Times, 24 Oct 1931",
@@ -667,8 +671,8 @@
    ],
    "at": [
     0.0,
-    4.97,
-    9.48
+    5.5,
+    9.38
    ],
    "captions": {},
    "fx": [
@@ -692,14 +696,16 @@
     "assets/img/c_d_husband.jpg",
     "assets/img/c_lawyers.jpg",
     "assets/img/c_kin.jpg",
-    "assets/img/c_d_ruth.jpg"
+    "assets/img/c_d_ruth.jpg",
+    "assets/img/c_d_ruth_r2.jpg"
    ],
    "at": [
     0.0,
-    1.82,
-    2.79,
-    4.74,
-    7.54
+    2.28,
+    3.13,
+    5.46,
+    7.9,
+    9.77
    ],
    "captions": {
     "assets/img/c_husb_f.jpg": "Dr William Judd",
@@ -722,14 +728,14 @@
    "shots": [
     "assets/img/c_surrender_w.jpg",
     "assets/img/c_lawyers.jpg",
-    "assets/img/c_lawyers.jpg",
+    "assets/img/c_lawyers_r2.jpg",
     "assets/img/c_d_booking.jpg"
    ],
    "at": [
     0.0,
-    2.51,
-    5.48,
-    8.45
+    2.42,
+    5.09,
+    7.76
    ],
    "captions": {
     "assets/img/c_surrender_w.jpg": "The surrender, 23 October 1931 · Evening Star"
@@ -743,22 +749,22 @@
    "shots": [
     "assets/img/c_surrender_w.jpg",
     "assets/img/c_surrender_f.jpg",
-    "assets/img/c_surrender_f.jpg",
+    "assets/img/c_surrender_f_r2.jpg",
     "assets/img/c_d_ruth.jpg",
-    "assets/img/c_d_ruth.jpg",
+    "assets/img/c_d_ruth_r2.jpg",
     "assets/img/c_bnf_h.jpg",
     "assets/img/c_d_ruth2.jpg",
-    "assets/img/c_d_ruth2.jpg"
+    "assets/img/c_d_ruth2_r2.jpg"
    ],
    "at": [
     0.0,
-    2.22,
-    4.34,
-    6.45,
-    8.22,
-    9.99,
-    11.42,
-    14.75
+    1.82,
+    3.77,
+    5.72,
+    8.37,
+    11.02,
+    12.6,
+    16.21
    ],
    "captions": {
     "assets/img/c_surrender_f.jpg": "Washington Times, 24 October 1931"
@@ -801,9 +807,9 @@
    ],
    "at": [
     0.0,
-    5.65,
-    7.99,
-    10.17
+    4.8,
+    7.66,
+    10.54
    ],
    "captions": {
     "assets/img/c_crowd.jpg": "Sightseers at the house, November 1931"
@@ -817,21 +823,21 @@
    "visual": "assets/img/c_house_z.jpg",
    "shots": [
     "assets/img/c_house_z.jpg",
-    "assets/img/c_house_z.jpg",
+    "assets/img/c_house_z_r2.jpg",
     "assets/img/c_t_mattress.jpg",
     "assets/img/c_garage.jpg",
-    "assets/img/c_garage.jpg",
+    "assets/img/c_garage_r2.jpg",
     "assets/img/c_garage_z.jpg",
     "assets/img/c_t_tracks.jpg"
    ],
    "at": [
     0.0,
-    2.17,
-    4.34,
-    8.68,
-    11.28,
-    13.88,
-    16.45
+    1.86,
+    3.72,
+    7.68,
+    10.07,
+    12.46,
+    14.54
    ],
    "captions": {
     "assets/img/c_garage.jpg": "Behind the house · Washington Times, 24 Oct 1931"
@@ -852,10 +858,10 @@
    ],
    "at": [
     0.0,
-    0.91,
-    7.42,
-    11.99,
-    14.51
+    1.28,
+    8.6,
+    13.02,
+    15.04
    ],
    "captions": {
     "assets/img/c_hallo_f2.jpg": "J. J. Halloran · cleared by a judge, January 1933"
@@ -876,9 +882,9 @@
    ],
    "at": [
     0.0,
-    2.34,
-    5.54,
-    8.05
+    2.24,
+    5.92,
+    8.24
    ],
    "captions": {
     "assets/img/c_hand_x.jpg": "In jail with a reporter · United Press, 1932",
@@ -892,15 +898,13 @@
     "assets/img/c_husb_f.jpg",
     "assets/img/c_t_slight.jpg",
     "assets/img/c_o_court.jpg",
-    "assets/img/c_alien.jpg",
     "assets/img/c_alien.jpg"
    ],
    "at": [
     0.0,
-    3.99,
-    7.54,
-    9.71,
-    13.97
+    3.58,
+    6.28,
+    8.62
    ],
    "captions": {
     "assets/img/c_alien.jpg": "The doctors at the trial · Evening Star, 29 Jan 1932"
@@ -912,23 +916,23 @@
    "visual": "assets/img/c_trial_h.jpg",
    "shots": [
     "assets/img/c_trial_h.jpg",
-    "assets/img/c_trial_h.jpg",
-    "assets/img/c_anne_f.jpg",
+    "assets/img/c_trial_h_r2.jpg",
+    "assets/img/c_d_anne.jpg",
     "assets/img/c_o_court.jpg",
     "assets/img/c_t_court.jpg",
     "assets/img/c_tag1z.jpg",
-    "assets/img/c_tag1z.jpg",
+    "assets/img/c_tag1z_r2.jpg",
     "assets/img/c_t_return.jpg"
    ],
    "at": [
     0.0,
-    2.11,
-    4.22,
-    5.07,
-    5.92,
-    7.14,
-    9.16,
-    11.19
+    2.12,
+    4.24,
+    5.09,
+    5.94,
+    7.16,
+    9.0,
+    10.84
    ],
    "captions": {
     "assets/img/c_trial_h.jpg": "With her husband at the trial · 19 January 1932"
@@ -947,15 +951,15 @@
     "assets/img/c_t_letter.jpg",
     "assets/img/c_sammy_f.jpg",
     "assets/img/c_anne_f.jpg",
-    "assets/img/c_anne_f.jpg"
+    "assets/img/c_anne_f_r2.jpg"
    ],
    "at": [
     0.0,
-    2.39,
-    4.28,
-    7.25,
-    10.22,
-    12.25
+    2.94,
+    4.8,
+    7.9,
+    10.88,
+    12.79
    ],
    "captions": {},
    "mood": "reveal",
@@ -988,7 +992,7 @@
    ],
    "at": [
     0.0,
-    5.42,
+    4.98,
     7.82
    ],
    "captions": {},
@@ -1007,10 +1011,10 @@
    ],
    "at": [
     0.0,
-    2.17,
-    6.97,
-    11.37,
-    14.39
+    2.66,
+    7.7,
+    11.48,
+    14.6
    ],
    "captions": {
     "assets/img/c_d_catton.jpg": "Dr Joseph Catton · Las Vegas Age, 26 Jan 1932"
@@ -1024,14 +1028,12 @@
    "shots": [
     "assets/img/c_d_halloran.jpg",
     "assets/img/c_t_indiscreet.jpg",
-    "assets/img/c_halloran_f.jpg",
-    "assets/img/c_hallo_f2.jpg"
+    "assets/img/c_halloran_f.jpg"
    ],
    "at": [
     0.0,
-    3.37,
-    6.62,
-    10.62
+    3.54,
+    6.56
    ],
    "captions": {},
    "mood": "calm"
@@ -1045,15 +1047,15 @@
     "assets/img/c_trial_h.jpg",
     "assets/img/c_eyes.jpg",
     "assets/img/c_d_close.jpg",
-    "assets/img/c_d_close.jpg"
+    "assets/img/c_d_close_r2.jpg"
    ],
    "at": [
     0.0,
-    2.79,
-    4.74,
-    6.74,
-    8.28,
-    11.62
+    3.02,
+    5.14,
+    7.08,
+    8.14,
+    11.59
    ],
    "captions": {
     "assets/img/c_jury.jpg": "The trial jury · Las Vegas Age, 26 Jan 1932"
@@ -1076,10 +1078,10 @@
    ],
    "at": [
     0.0,
-    2.28,
-    7.08,
-    8.79,
-    10.05
+    2.38,
+    7.36,
+    9.5,
+    10.96
    ],
    "captions": {
     "assets/img/c_gallows.jpg": "The trap at Florence · Washington Times, 11 Feb 1932",
@@ -1102,8 +1104,9 @@
    "visual": "assets/img/c_yard_f.jpg",
    "shots": [
     "assets/img/c_yard_f.jpg",
-    "assets/img/c_yard_f.jpg",
+    "assets/img/c_yard_f_r2.jpg",
     "assets/img/c_d_yard.jpg",
+    "assets/img/c_d_yard_r2.jpg",
     "assets/img/c_rocker.jpg",
     "assets/img/c_hallo_f2.jpg",
     "assets/img/c_d_rocker.jpg",
@@ -1111,12 +1114,13 @@
    ],
    "at": [
     0.0,
-    2.83,
-    5.65,
-    8.97,
-    11.37,
-    14.57,
-    17.82
+    2.82,
+    5.64,
+    7.49,
+    9.34,
+    11.6,
+    14.44,
+    17.56
    ],
    "captions": {
     "assets/img/c_d_rocker.jpg": "Washington Times, 3 January 1933"
@@ -1132,19 +1136,19 @@
     "assets/img/c_d_stand.jpg",
     "assets/img/c_halloran_f.jpg",
     "assets/img/c_stand_f.jpg",
-    "assets/img/c_hallo_f2.jpg",
-    "assets/img/c_hallo_f2.jpg",
+    "assets/img/c_d_halloran.jpg",
+    "assets/img/c_d_halloran_r2.jpg",
     "assets/img/c_d_stand2.jpg",
     "assets/img/c_t_prove.jpg"
    ],
    "at": [
     0.0,
-    1.65,
-    3.88,
-    5.71,
-    7.99,
-    10.28,
-    12.74
+    1.38,
+    3.98,
+    5.54,
+    7.66,
+    9.78,
+    12.05
    ],
    "captions": {
     "assets/img/c_d_stand.jpg": "On the witness stand · 20 January 1933"
@@ -1160,18 +1164,20 @@
    "shots": [
     "assets/img/c_t_print.jpg",
     "assets/img/c_house_z.jpg",
-    "assets/img/c_house_z.jpg",
+    "assets/img/c_house_z_r2.jpg",
     "assets/img/c_d_halloran.jpg",
-    "assets/img/c_d_halloran.jpg",
-    "assets/img/c_hallo_f2.jpg"
+    "assets/img/c_d_halloran_r2.jpg",
+    "assets/img/c_hallo_f2.jpg",
+    "assets/img/c_hallo_f2_r2.jpg"
    ],
    "at": [
     0.0,
-    5.19,
-    7.48,
-    9.77,
-    11.79,
-    13.82
+    5.06,
+    7.54,
+    10.02,
+    12.04,
+    14.06,
+    15.96
    ],
    "captions": {},
    "mood": "reveal",
@@ -1189,9 +1195,9 @@
    ],
    "at": [
     0.0,
-    1.77,
-    6.11,
-    12.91
+    1.92,
+    6.06,
+    11.98
    ],
    "captions": {},
    "mood": "sorrow"
@@ -1203,15 +1209,15 @@
     "assets/img/c_deathcell.jpg",
     "assets/img/c_t_ready.jpg",
     "assets/img/c_d_oval.jpg",
-    "assets/img/c_d_oval.jpg",
+    "assets/img/c_d_oval_r2.jpg",
     "assets/cards/cal21.mp4"
    ],
    "at": [
     0.0,
-    3.14,
-    6.57,
-    8.97,
-    11.37
+    3.2,
+    6.56,
+    8.73,
+    10.9
    ],
    "captions": {
     "assets/img/c_deathcell.jpg": "In her cell at Florence · Evening Star, 7 April 1933"
@@ -1232,10 +1238,10 @@
    ],
    "at": [
     0.0,
-    4.51,
-    9.71,
-    13.08,
-    16.51
+    4.98,
+    10.06,
+    13.94,
+    17.28
    ],
    "captions": {
     "assets/img/c_moods.jpg": "Daily Alaska Empire, 24 April 1933",
@@ -1255,8 +1261,8 @@
    ],
    "at": [
     0.0,
-    2.34,
-    7.02
+    3.0,
+    7.94
    ],
    "captions": {
     "assets/img/c_d_judd33.jpg": "Winnie Ruth Judd, January 1933"
@@ -1282,11 +1288,11 @@
    ],
    "at": [
     0.0,
-    3.25,
-    5.31,
-    8.05,
-    9.77,
-    13.37
+    3.2,
+    5.14,
+    7.28,
+    9.6,
+    13.52
    ],
    "captions": {
     "assets/img/c_d_hearing.jpg": "At the sanity hearing · Washington Times, 17 April 1933"
@@ -1324,11 +1330,11 @@
    ],
    "at": [
     0.0,
-    4.05,
-    6.68,
-    8.34,
-    13.71,
-    15.02
+    4.04,
+    6.92,
+    8.38,
+    13.62,
+    15.08
    ],
    "captions": {},
    "mood": "reveal",
@@ -1345,9 +1351,9 @@
    ],
    "at": [
     0.0,
-    3.59,
-    5.31,
-    8.79
+    3.08,
+    4.8,
+    7.32
    ],
    "captions": {},
    "mood": "dread",
@@ -1359,7 +1365,7 @@
    "visual": "assets/img/c_hospital.jpg",
    "shots": [
     "assets/img/c_hospital.jpg",
-    "assets/img/c_hospital.jpg",
+    "assets/img/c_hospital_r2.jpg",
     "assets/img/c_d_moodc.jpg",
     "assets/img/c_mood_smile.jpg",
     "assets/img/c_ruth39_f.jpg",
@@ -1367,11 +1373,11 @@
    ],
    "at": [
     0.0,
-    3.77,
-    7.54,
-    9.19,
-    11.08,
-    13.48
+    4.06,
+    8.12,
+    9.58,
+    11.44,
+    14.04
    ],
    "captions": {
     "assets/img/c_hospital.jpg": "The Arizona State Hospital building, photographed in 2014"
@@ -1387,22 +1393,20 @@
    "shots": [
     "assets/cards/n1.mp4",
     "assets/img/c_d_ruth39.jpg",
-    "assets/img/c_d_ruth39.jpg",
+    "assets/img/c_d_ruth39_r2.jpg",
     "assets/img/c_t_bed.jpg",
     "assets/img/c_hospital.jpg",
-    "assets/img/c_hospital.jpg",
     "assets/img/c_ruth39_f.jpg",
-    "assets/img/c_ruth39_f.jpg"
+    "assets/img/c_ruth39_f_r2.jpg"
    ],
    "at": [
     0.0,
-    2.11,
-    3.94,
-    5.77,
-    8.11,
-    9.94,
-    11.77,
-    14.22
+    2.24,
+    4.0,
+    5.76,
+    7.98,
+    11.28,
+    13.71
    ],
    "captions": {
     "assets/img/c_d_ruth39.jpg": "Washington Daily News, 26 October 1939"
@@ -1428,8 +1432,8 @@
    ],
    "at": [
     0.0,
-    3.14,
-    8.28
+    3.24,
+    7.94
    ],
    "captions": {},
    "mood": "chase",
@@ -1458,15 +1462,15 @@
    "visual": "assets/img/c_t_induce.jpg",
    "shots": [
     "assets/img/c_t_induce.jpg",
-    "assets/img/c_hospital.jpg",
+    "assets/img/c_hospital_d.jpg",
     "assets/img/c_d_ruth39.jpg",
     "assets/img/c_t_beauty.jpg"
    ],
    "at": [
     0.0,
-    4.68,
-    5.77,
-    8.22
+    4.7,
+    5.72,
+    7.88
    ],
    "captions": {},
    "mood": "calm",
@@ -1477,21 +1481,21 @@
    "visual": "assets/img/c_hospital_n.jpg",
    "shots": [
     "assets/img/c_hospital_n.jpg",
-    "assets/img/c_hospital_n.jpg",
+    "assets/img/c_hospital_n_r2.jpg",
     "assets/img/c_d_table.jpg",
-    "assets/img/c_d_table.jpg",
+    "assets/img/c_d_table_r2.jpg",
     "assets/img/c_d_ruth39n.jpg",
-    "assets/img/c_d_ruth39n.jpg",
+    "assets/img/c_d_ruth39n_r2.jpg",
     "assets/cards/n1.mp4"
    ],
    "at": [
     0.0,
-    1.77,
-    3.54,
-    5.74,
-    7.94,
-    10.11,
-    12.28
+    2.08,
+    4.16,
+    6.24,
+    8.32,
+    10.48,
+    12.64
    ],
    "captions": {},
    "mood": "dread",
@@ -1505,14 +1509,16 @@
    "shots": [
     "assets/cards/door_open.mp4",
     "assets/img/c_here_f.jpg",
+    "assets/img/c_here_f_r2.jpg",
     "assets/img/c_t_hereiam.jpg",
     "assets/img/c_d_here.jpg"
    ],
    "at": [
     0.0,
-    0.85,
-    3.48,
-    7.82
+    1.14,
+    3.06,
+    4.98,
+    9.28
    ],
    "captions": {},
    "mood": "reveal",
@@ -1532,14 +1538,14 @@
    "shots": [
     "assets/cards/n2.mp4",
     "assets/img/c_t_second.jpg",
-    "assets/img/c_hospital_n.jpg",
+    "assets/img/c_hospital_nw.jpg",
     "assets/img/c_mood_smile.jpg"
    ],
    "at": [
     0.0,
-    3.82,
-    7.71,
-    10.34
+    4.42,
+    7.96,
+    11.36
    ],
    "captions": {},
    "mood": "chase",
@@ -1564,9 +1570,9 @@
    ],
    "at": [
     0.0,
-    1.37,
-    5.14,
-    9.82
+    1.58,
+    5.26,
+    9.88
    ],
    "captions": {},
    "amb": "wind"
@@ -1576,6 +1582,7 @@
    "visual": "assets/img/c_t_joke.jpg",
    "shots": [
     "assets/img/c_t_joke.jpg",
+    "assets/img/c_t_joke_r2.jpg",
     "assets/img/c_moods.jpg",
     "assets/img/c_d_oval.jpg",
     "assets/img/c_t_joke2.jpg",
@@ -1583,10 +1590,11 @@
    ],
    "at": [
     0.0,
-    6.22,
-    7.07,
-    11.59,
-    13.31
+    3.75,
+    7.5,
+    8.35,
+    13.02,
+    15.0
    ],
    "captions": {
     "assets/img/c_t_joke.jpg": "Midland Journal, 19 January 1940"
@@ -1618,10 +1626,10 @@
    ],
    "at": [
     0.0,
-    3.59,
-    8.28,
-    11.19,
-    18.11
+    4.18,
+    8.5,
+    11.8,
+    18.62
    ],
    "captions": {},
    "mood": "tension",
@@ -1641,14 +1649,14 @@
    "shots": [
     "assets/img/c_d_moodc.jpg",
     "assets/img/c_bnf_h.jpg",
-    "assets/img/c_hospital.jpg",
+    "assets/img/c_hospital_w.jpg",
     "assets/img/c_d_white.jpg"
    ],
    "at": [
     0.0,
-    1.14,
-    2.39,
-    7.65
+    1.2,
+    2.92,
+    8.58
    ],
    "captions": {},
    "mood": "sorrow",
@@ -1660,18 +1668,16 @@
    "shots": [
     "assets/img/c_mood_c.jpg",
     "assets/img/c_t_mother.jpg",
-    "assets/img/c_t_mother.jpg",
+    "assets/img/c_t_mother_r2.jpg",
     "assets/cards/n4.mp4",
-    "assets/img/c_t_fourth.jpg",
     "assets/img/c_t_fourth.jpg"
    ],
    "at": [
     0.0,
-    0.85,
-    5.48,
-    10.11,
-    10.96,
-    13.99
+    0.86,
+    5.83,
+    10.8,
+    11.65
    ],
    "captions": {},
    "mood": "tension",
@@ -1696,9 +1702,9 @@
    ],
    "at": [
     0.0,
-    2.34,
-    10.51,
-    12.17
+    2.52,
+    11.64,
+    13.84
    ],
    "captions": {
     "assets/img/c_d_rope.jpg": "The rope · Evening Star, 4 February 1952"
@@ -1716,9 +1722,9 @@
   },
   {
    "id": "66",
-   "visual": "assets/img/c_hospital_n.jpg",
+   "visual": "assets/img/c_hospital_nw.jpg",
    "shots": [
-    "assets/img/c_hospital_n.jpg",
+    "assets/img/c_hospital_nw.jpg",
     "assets/img/c_t_rope.jpg",
     "assets/cards/n5.mp4",
     "assets/img/c_mood_c.jpg",
@@ -1726,10 +1732,10 @@
    ],
    "at": [
     0.0,
-    1.48,
-    3.71,
-    9.77,
-    12.34
+    2.02,
+    4.46,
+    10.12,
+    12.88
    ],
    "captions": {},
    "mood": "dread",
@@ -1748,10 +1754,10 @@
    ],
    "at": [
     0.0,
-    3.02,
-    9.71,
-    13.42,
-    15.48
+    2.72,
+    9.3,
+    13.44,
+    15.18
    ],
    "captions": {},
    "mood": "reveal",
@@ -1763,20 +1769,20 @@
    "shots": [
     "assets/img/c_t_sixth.jpg",
     "assets/img/c_d_moodc.jpg",
-    "assets/img/c_d_moodc.jpg",
+    "assets/img/c_d_moodc_r2.jpg",
     "assets/cards/n6.mp4",
     "assets/cards/screen.mp4",
     "assets/img/c_t_gum.jpg",
-    "assets/img/c_hospital.jpg"
+    "assets/img/c_hospital_w.jpg"
    ],
    "at": [
     0.0,
-    2.11,
-    4.08,
-    6.05,
-    8.91,
-    12.22,
-    15.14
+    1.96,
+    3.9,
+    5.84,
+    8.32,
+    10.52,
+    14.14
    ],
    "captions": {},
    "mood": "tension",
@@ -1792,16 +1798,14 @@
     "assets/img/c_t_seventh.jpg",
     "assets/cards/key_ward.mp4",
     "assets/img/c_hospital_n.jpg",
-    "assets/img/c_hospital_n.jpg",
     "assets/img/c_t_fled.jpg"
    ],
    "at": [
     0.0,
-    5.94,
-    8.79,
-    12.45,
-    14.33,
-    16.22
+    5.84,
+    8.7,
+    12.14,
+    15.14
    ],
    "captions": {},
    "mood": "chase",
@@ -1827,9 +1831,9 @@
    ],
    "at": [
     0.0,
-    6.39,
-    11.31,
-    13.31
+    6.74,
+    11.84,
+    14.0
    ],
    "captions": {},
    "mood": "calm",
@@ -1843,17 +1847,17 @@
     "assets/img/c_moods.jpg",
     "assets/img/c_d_ruth39.jpg",
     "assets/img/c_bnf_n.jpg",
-    "assets/img/c_lawyers.jpg",
+    "assets/img/c_counsel.jpg",
     "assets/img/c_dup.jpg",
-    "assets/img/c_dup.jpg"
+    "assets/img/c_dup_r2.jpg"
    ],
    "at": [
     0.0,
-    2.22,
-    7.94,
-    8.79,
-    10.85,
-    14.92
+    2.38,
+    8.86,
+    10.42,
+    12.18,
+    16.28
    ],
    "captions": {},
    "mood": "tension",
@@ -1871,10 +1875,10 @@
    ],
    "at": [
     0.0,
-    3.48,
-    6.97,
-    11.88,
-    15.94
+    4.1,
+    7.24,
+    12.08,
+    16.66
    ],
    "captions": {},
    "mood": "dread",
@@ -1895,11 +1899,11 @@
    ],
    "at": [
     0.0,
-    2.85,
-    5.94,
-    8.17,
-    10.39,
-    12.62
+    3.12,
+    6.4,
+    8.66,
+    11.24,
+    13.7
    ],
    "captions": {},
    "mood": "dread",
@@ -1923,8 +1927,8 @@
    ],
    "at": [
     0.0,
-    5.88,
-    7.94
+    5.8,
+    7.92
    ],
    "captions": {},
    "mood": "tension",
@@ -1941,17 +1945,17 @@
    "visual": "assets/cards/box_shut.mp4",
    "shots": [
     "assets/cards/box_shut.mp4",
-    "assets/img/c_hands.jpg",
-    "assets/img/c_hospital.jpg",
+    "assets/img/c_cell_f.jpg",
+    "assets/img/c_hospital_d.jpg",
     "assets/img/c_d_bnf2.jpg",
     "assets/cards/box_open.mp4"
    ],
    "at": [
     0.0,
-    3.08,
-    4.39,
-    9.19,
-    12.51
+    3.28,
+    5.42,
+    10.14,
+    13.9
    ],
    "captions": {},
    "mood": "sorrow"
@@ -1962,7 +1966,7 @@
    "shots": [
     "assets/img/c_d_anne.jpg",
     "assets/img/c_d_sammy.jpg",
-    "assets/img/c_d_sammy.jpg",
+    "assets/img/c_d_sammy_r2.jpg",
     "assets/img/c_t_shame.jpg",
     "assets/img/c_t_notinsane.jpg",
     "assets/img/c_anne_sammy.jpg"
@@ -1970,10 +1974,10 @@
    "at": [
     0.0,
     0.85,
-    5.73,
-    10.62,
-    15.08,
-    15.93
+    5.93,
+    11.02,
+    15.0,
+    15.85
    ],
    "captions": {},
    "mood": "sorrow",
@@ -1993,11 +1997,11 @@
    ],
    "at": [
     0.0,
-    1.48,
-    6.11,
-    11.54,
-    16.34,
-    18.74
+    2.14,
+    6.34,
+    10.86,
+    15.82,
+    17.8
    ],
    "captions": {},
    "mood": "dread"
@@ -2013,17 +2017,17 @@
     "assets/img/c_d_bnf.jpg",
     "assets/img/c_eyes.jpg",
     "assets/img/c_d_ruth2.jpg",
-    "assets/img/c_d_ruth2.jpg"
+    "assets/img/c_d_ruth2_r2.jpg"
    ],
    "at": [
     0.0,
-    1.71,
-    3.94,
-    5.19,
-    8.28,
-    11.14,
-    13.02,
-    17.11
+    2.14,
+    4.46,
+    6.16,
+    8.58,
+    10.78,
+    12.86,
+    16.87
    ],
    "captions": {
     "assets/img/c_d_bnf.jpg": "Leaving court, 1932 · Agence Mondial, BnF"

@@ -147,7 +147,7 @@ def box(out,opening):
     write(out,8,fr)
 J={**{f'n{i}':(number,i) for i in range(1,8)},'key_sand':(key,'key_sand','sand',61),'key_ward':(key,'key_ward','ward',62),'key_plain':(key,'key_plain','plain',63),'lights':(lights,),
  'map_la':(route,'map_la',['phx','mar','gila','wel','yum','nil','ind','ban','col','la'],[('phx','PHOENIX',-10,34,'rt'),('la','LOS ANGELES',20,-74,'lt'),('yum','YUMA',0,30,'mt')],7,(960,560),1.0,'Our map. The line runs from Phoenix to Los Angeles.'),
- 'map_yuma':(route,'map_yuma',['phx','mar','gila','wel','yum'],[('phx','PHOENIX',-10,30,'rt'),('yum','YUMA',0,30,'mt')],7,(1420,640),1.7,'Our map',True),
+ 'map_yuma':(route,'map_yuma',['phx','mar','gila','wel','yum'],[('phx','PHOENIX',-10,-96,'rt'),('yum','YUMA',0,30,'mt')],7,(1420,640),1.7,'Our map',True),
  'cal6':(cal,'cal6',[(6,(200,30,30)),(21,(200,30,30))],[]),'cal21':(cal,'cal21',[(21,(200,30,30))],[14]),'cal_feb':(cal,'cal_feb',[(17,(200,30,30))],[],'FEBRUARY 1933',3,28),'torn_r':(torn,'torn_r',True),'door_open':(number,0),'cal28':(cal,'cal28',[(28,(200,30,30))],[21]),'cal14':(cal,'cal14',[(21,(200,30,30)),(14,(40,60,120))],[]),'votes':(votes,),'rope':(rope,),'screen':(screen,),'torn':(torn,),'box_open':(box,'box_open',True),'box_shut':(box,'box_shut',False)}
 if __name__=='__main__':
     for n in sys.argv[1:] or list(J): f,*a=J[n]; f(*a); print(n,flush=True)

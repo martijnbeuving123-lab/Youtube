@@ -26,7 +26,7 @@ def when(b):
     k0.setdefault(0,0.0); k0[len(b['text'])]=end; ks=sorted(k0)
     def g(c): a=max(k for k in ks if k<=c); z=min(k for k in ks if k>=c); return k0[a] if a==z else k0[a]+(k0[z]-k0[a])*(c-a)/(z-a)
     return g
-seen,out=set(),[]
+seen,out,RF=set(),[],set()
 for i,b in enumerate(BE):
     o=O.get(b['id'],{}); at=when(b); S,T,pos=[],[],0
     for c in CUES[b['id']].split('|'):
@@ -40,7 +40,10 @@ for i,b in enumerate(BE):
     for k,(s,t) in enumerate(zip(S,T)):
         z=T[k+1] if k+1<len(T) else dur; L=lim if s[:2]!='t_' else max(lim,5); m=1 if s[:2] in ('c:','v:') else max(1,math.ceil((z-t)/L-.15))
         if k+1==len(T) and o.get('breathe') and m>1: m-=1
-        for q in range(m): S2.append(s); T2.append(round(t+(z-t)*q/m,2))
+        for q in range(m):
+            if q and s[:2] not in ('c:','v:'): S2.append(f'{s}_r{min(q+1,3)}'); RF.add((s,min(q+1,3)))
+            else: S2.append(s)
+            T2.append(round(t+(z-t)*q/m,2))
     caps={}
     for s in S:
         if s in CAP and s not in seen: caps[f(s)]=CAP[s]; seen.add(s)
@@ -49,6 +52,6 @@ for i,b in enumerate(BE):
     out.append(e)
 J=dict(tone='cold',paper='typed',music_db=-17,outro_img='',cta=[{'beat':'11'}],beats=out,chapters={'01':'The leaking trunk','12':'The dark house in Phoenix','22':'The hunt for Winnie Ruth Judd','32':'The trial and the wrong hand','41':'A date with the gallows','53':'The Arizona State Hospital','54':'Seven escapes','72':'The letter her lawyer hid','76':'Anne LeRoi and Hedvig Samuelson'})
 if __name__=='__main__':
-    json.dump(J,open(D+'/edit.json','w'),indent=1,ensure_ascii=False); A={s for e in out for s in e['shots']}; print(sum(len(e['shots']) for e in out),'shots; missing',sorted(s for s in A if not os.path.exists(D+'/'+s)))
+    json.dump(J,open(D+'/edit.json','w'),indent=1,ensure_ascii=False); json.dump(sorted(RF),open(D+'/reframe.json','w')); os.system(os.path.expanduser('~/kvenv/bin/python ')+D+'/reframe.py'); A={s for e in out for s in e['shots']}; print(sum(len(e['shots']) for e in out),'shots; missing',sorted(s for s in A if not os.path.exists(D+'/'+s)))
     from PIL import ImageFont; F=ImageFont.truetype('/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf',44); print('long',[c for c in CAP.values() if F.getlength(c)>1600]); import collections
     use=collections.Counter(s for e in out for s in dict.fromkeys(e['shots']) if 'assets/img' in s); print('over 4',[k for k,v in use.items() if v>4])

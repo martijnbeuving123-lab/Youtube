@@ -24,7 +24,7 @@ J={}; bad=[]
 al={'here':'hereiam_face','door':'hereiam','face':'closeup','trunkpic':'police_trunk','tag':'tag1','ruth':'after','annesammy':'anne_sammy','oval':'judd_oval','cell':'deathcell_ruth','stand':'stand_face','hands':'closeup_hands','moodc':'mood_c','smile':'mood_smile','yard':'yard_face'}
 for f in sorted(glob.glob(I+'*.jpg')):
     n=os.path.basename(f)[:-4]
-    if '.bg' in n: continue
+    if '.bg' in n or re.search(r'_r[23]$',n): continue
     b=n
     if n[:2]=='c_':
         b=n[2:]

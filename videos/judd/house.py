@@ -11,4 +11,4 @@ def make(n,c,mode):
                 m=np.zeros((H,W),np.float32); X=lambda f:int((f*1280-x0)/w*W); Y=lambda f:int((f*954-y0)/h*H); cv2.rectangle(m,(X(p),Y(q)),(X(r),Y(s)),1,-1); src=cv2.resize(g[int(y0):int(y0+h),int(x0):int(x0+w)],(W,H)).mean(-1)/255; gl=cv2.GaussianBlur(m,(0,0),60)
                 a+=np.array((255,206,104.))*(m*(.62+.7*src))[...,None]+np.array((255,176,80.))*(gl*.55)[...,None]
     look.save(n,a)
-wide=(0,70,1280); zoom=(330,250,760); make('dup',wide,'day'); make('dup_z',zoom,'day'); make('dup_n',wide,'n'); make('dup_nz',zoom,'n'); make('dup_lit',wide,'lit'); make('dup_litz',zoom,'lit')
+wide=(0,70,1280); zoom=(330,250,760); make('dup',wide,'day'); make('dup_z',zoom,'day'); make('dup_n',wide,'n'); make('dup_nz',zoom,'n'); make('dup_lit',wide,'lit'); make('dup_litz',zoom,'lit'); make('dup_side',(210,300,560),'n')
