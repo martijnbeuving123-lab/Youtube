@@ -36,7 +36,7 @@ one ordinary person walking into the moment:
 > of May, two young men will be dead because of it. No British jury had ever convicted anyone
 > of murder on the strength of a fingerprint.
 
-**Then the brand line, around 0:60:** "This is Precinct Archive."
+**Then the brand line, between 0:20 and 0:40:** "Welcome to Precinct Archive." (owner, 2026-12-31)
 
 **Context is explained as a mechanism, not decoration.** The narrator flags what matters:
 > There was one more habit in that shop that matters to this story. Every Monday morning,
@@ -106,7 +106,7 @@ Archive."
   The niche rewards long videos (25–50 min outliers); 20 min is the budget-conscious middle.
 - **Structure:**
   1. Cold open (0:00–1:00): date, time and place, the scene, a flash-forward, and the "first".
-  2. "This is Precinct Archive."
+  2. "Welcome to Precinct Archive." and the ask, at 0:20-1:00; then the scene goes on.
   3. Act 1, the crime and the setting. Ends on a planted warning ("Hold on to that…").
   4. Act 2, the investigation. Ends on an open question.
   5. Act 3, the break, the arrest and the trial.
@@ -116,9 +116,8 @@ Archive."
   "| Part N of 3". The moment is the one forensic first the case is remembered for.
 - **Visuals:** faceless — archive photos, newspaper front pages, maps, documents, under a
   low music bed. No presenter on camera. **(assumed — confirm)**
-- **Intro:** a cold open of about 60 seconds, then "This is Precinct Archive." No channel
-  intro. After the hook, at 0:25-1:00: the cliffhanger and one calm like + subscribe sentence
-  (owner, 2026-12-27; `channel/ceo-standard.md` section 3).
+- **Intro** (owner, 2026-12-31; `channel/ceo-standard.md` section 3): 20-30 seconds of scene, then "Welcome to Precinct Archive."
+  with the name on screen, then one calm like + subscribe sentence, all before 1:00.
 - **Close:** the fixed sign-off, once, at the end, after a question for the comments. No second ask in the middle.
 - **No swearing.** Calm, slow, even. The tension comes from facts, not from delivery.
 

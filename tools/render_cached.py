@@ -37,7 +37,7 @@ X = 0.7          # cross-dissolve length
 GAP = 0.45       # pause after every beat
 LEAD = 1.0       # silence before the first word
 TAIL = 4.0       # hold after the last word
-OUTRO = 20.0     # closing picture for YouTube's end screen, after the story (edit.json "outro": false = off)
+OUTRO = 20.0     # closing picture for YouTube's end screen, after the story (off since 31 Dec 2026, the owner makes the end screen; edit.json "outro": true = on)
 SR = 48000
 CAP_FONT = "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf"
 
@@ -171,7 +171,7 @@ def main():
         concat.append(seg)
         timeline.append({"id": b["id"], "start": round(t, 3), "speech": round(z - a, 3), "dur": round(dur, 3)})
         t += dur
-    outro = OUTRO if edit.get("outro", True) and not preview else 0.0
+    outro = OUTRO if edit.get("outro", False) and not preview else 0.0
     if outro:
         p = f"{work}/silence_outro.wav"
         sh(["ffmpeg", "-y", "-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono", "-t", str(outro), p])

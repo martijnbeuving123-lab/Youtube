@@ -1,3 +1,5 @@
+> **Stopped (owner's decision 2026-12-31):** the owner makes the end screens. Do not run this task.
+
 # End screens — task for the Claude desktop app
 
 YouTube offers no way to set end screens outside YouTube Studio, so the daily cloud task cannot do it. This task runs

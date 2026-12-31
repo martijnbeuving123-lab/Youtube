@@ -75,19 +75,24 @@ Then make title and thumbnail concepts for the winner. The script is written to 
 ### Stay, like, subscribe (owner's decision 2026-12-27; replaces every older "no call to action" line)
 Every long video and every Short asks for it, because the owner wants viewers to stay, like and subscribe.
 - **Order: hook first, then the ask.** Never ask in the first 15 seconds of a long video or the first line of a Short.
-- **Long video, between 1:20 and 2:30, straight after the first scene has paid off** (moved 29 Dec 2026 from 0:25-1:00: that is exactly
-  where most viewers leave, section 8), at most 30 words in all:
-  1. a **cliffhanger**: name one concrete, true thing that is only answered near the end ("Stay to the end, because one
-     line in a cash book decides this case."). Never "you won't believe". Note in `script.md` which beat answers it.
-  2. the **ask**, in one sentence with a reason: "If you want a new true case every day, like this video and subscribe."
-     Vary the words daily. Then "This is Precinct Archive."
+- **Long video (owner, 31 Dec 2026: "de hele intro mist"; replaces 1:20-2:30 and every other older timing, also in the task prompt):**
+  1. **0:00-0:30: a gripping scene of 20-30 seconds.** Cut on an open question.
+  2. **The intro, starting between 0:20 and 0:40:** the voice says "Welcome to Precinct Archive." and the name stands large on screen:
+     `{"anim": {"kind": "title", "text": "PRECINCT ARCHIVE", "sub": "<case, year>"}}` as the first of the beat's `"shots"`.
+  3. **The ask, straight after it and finished before 1:00**, one sentence with a reason: "If you want a new true case every day, like
+     this video and subscribe." Vary the words daily. The bar runs over a photograph, not over the title.
+  4. Then the opening scene goes on. The **cliffhanger** (one concrete, true thing that is only answered near the end) comes when that
+     scene has paid off, without a second ask. Never "you won't believe". Note in `script.md` which beat answers it.
+  - **Proof before every upload:** take frames from the finished file at the title and at both clicks of the bar, look at them, and put
+    the three times in the report. Not visible = not uploaded. An entry in `edit.json` is no proof.
   - **The bar (owner, 28 Dec 2026: the old button looked childish and AI-made):** the channel's real logo, name and handle, and a
     mouse pointer that clicks Like and then Subscribe (`tools/cta.py`). In `edit.json`: `"cta": [{"beat": "04"}]`, without a
     time: it finds the words itself. So that beat must contain the spoken words "like" and then "subscribe". Never go back
     to a cartoon button.
 - **Halfway:** one spoken line that reopens the cliffhanger. No second ask, no button.
 - **End:** answer the cliffhanger in the last fifth, then one real question with two defensible answers for the
-  comments, then one short subscribe line in the sign-off, then "Watch next".
+  comments, then one short subscribe line in the sign-off. No closing picture and no "the next film is waiting here": the
+  owner makes the end screen (31 Dec 2026).
 - **Short:** line 3 says it out loud and is the cliffhanger in one sentence: "Like and subscribe, and stay to the end, because
   he later wrote down what he did." (`"cta": "3"` in `story.json`; the pointer clicks on those words). The spoken ask is the
   owner's decision of 28 Dec 2026; keep it to these three words. The last lines answer the cliffhanger and ask the question.
@@ -192,7 +197,7 @@ the scripts, the hook ended there and biography began: "Pritchard was born in So
 loaded pistols under a lawyer's feet, came at beat 34. **So: the best scene goes first, and it keeps running through the first minute.**
 What the hits do: MrBallen opens on a farmer who hears an engine, runs out, jumps in his truck and finds nobody. Coffeehouse Crime opens on the arrest.
 
-- **0:00-1:20 is one scene.** One person, one place, moment by moment, verbs of movement, sentences of 12 words or fewer. The narrator does not summarise and
+- **0:00-1:20 is one scene**, interrupted once by the intro and the ask (section 3, owner 31 Dec 2026). One person, one place, moment by moment, verbs of movement, sentences of 12 words or fewer. The narrator does not summarise and
   does not explain. It ends on a reversal that raises the central question.
 - **No biography, setting or history before 2:30.** After that only in the moment the story needs it, one or two sentences at a time.
 - **At least four action sequences, together 30% of the film**, spread out: in every quarter one. Action means that something can still go wrong.

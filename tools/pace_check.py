@@ -21,6 +21,25 @@ YEAR = re.compile(r"\b(1[5-9]\d\d|20[0-3]\d|(?:fif|six|seven|eigh|nine)teen[ -](
 def mmss(t): return f"{int(t) // 60}:{int(t) % 60:02d}"
 
 
+def intro(rows, edit, script_only):
+    """Owner, 31 Dec 2026: 20-30 s of scene, "Welcome to Precinct Archive" with the name on screen, the ask with the bar before 1:00."""
+    out = []
+    w = next((r for r in rows if re.search(r"welcome to precinct archive", r["text"], re.I)), None)
+    a = next((r for r in rows if re.search(r"\blike\b.*\bsubscribe\b", r["text"], re.I)), None)
+    def at(r, pat): return r["start"] + r["dur"] * re.search(pat, r["text"], re.I).start() / len(r["text"])
+    if not w: out.append('no spoken "Welcome to Precinct Archive"')
+    elif not 18 <= (t := at(w, "welcome to")) <= 42: out.append(f"the intro comes at {mmss(t)}; it belongs between 0:20 and 0:40")
+    if not a: out.append('no spoken ask with "like" and then "subscribe"')
+    elif (t := at(a, r"\bsubscribe\b")) > 60: out.append(f'"subscribe" is spoken at {mmss(t)}; before 1:00')
+    elif w and at(w, "welcome to") > t: out.append("the ask comes before the intro; it belongs after it")
+    if script_only or not edit: return out
+    if w and not any(isinstance(s, dict) and s.get("anim", {}).get("kind") == "title" for s in (w.get("shots") or [w.get("visual")])) and not w.get("title_card"):
+        out.append(f'beat {w["id"]} says welcome without the name on screen: add the "title" anim to "shots" ("title_card": true if a ready-made clip holds it)')
+    if a and a["id"] not in [c["beat"] for c in edit.get("cta", [])]: out.append(f'the like + subscribe bar is not on beat {a["id"]}: "cta": [{{"beat": "{a["id"]}"}}]')
+    if edit.get("outro"): out.append('"outro" is on; the owner makes the end screen')
+    return out
+
+
 def check(vdir, script_only=False):
     _, edit, rows, total, measured = timing.load(vdir)
     bad, end = [], rows[-1]["start"] + rows[-1]["dur"]
@@ -36,6 +55,7 @@ def check(vdir, script_only=False):
     for a, z in zip(marks, marks[1:]):
         lim = 45 if a < 180 else 80
         if z - a > lim: bad.append(f"{mmss(a)}-{mmss(z)}: {z - a:.0f} s without a \"turn\"; {lim} at most")
+    bad += intro(rows, edit, script_only)
     runs = []                                                                # 3. action sequences
     for r in rows:
         if r.get("scene") == "action":

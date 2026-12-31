@@ -89,15 +89,15 @@ session can resume.
 8. Script and packaging as always, but the opening uses the modern moment (a call, a camera, a phone record). Put
    `modern` in the `case` notes of `channel/pipeline.md`, so the weekly review can compare modern with historical.
 
-## OWNER'S DECISION 2026-12-26: end screen and "Watch next" on every long video
-- `tools/render.py` adds a 20-second closing picture after the last word by itself (YouTube's end screen goes over it).
-  It is no part of the script: do not write narration for it. Check one frame of it in the QA. The film is 20 s longer.
+## OWNER'S DECISION 2026-12-31: intro back, no closing picture
+- **Every long video:** 20-30 s of a gripping scene, then "Welcome to Precinct Archive" with the name large on screen, then the like +
+  subscribe ask with the bar, all before 1:00 (`ceo-standard.md` section 3). Wins over every older timing in the repo and the task prompt.
+- `tools/pace_check.py` fails without it. **Before the upload** look at frames of the finished file: title, Like click, Subscribe click.
+- **No 20-second closing picture any more** (off by default in the render): the owner makes the end screen.
 - **Watch next link:** in every long video's description, directly after the opening paragraph(s) and before CHAPTERS:
   `▶ Watch next: <title of an earlier long video> https://www.youtube.com/watch?v=<id>`. Choose a long video that is
   **public now** (check with yt-dlp), closest in theme, and among equals the one with the best retention. Not the same
   one as in the previous 3 videos. Use it in the Facebook description too only if it fits.
-- The clickable end screen itself can only be set in YouTube Studio: a separate task in the owner's Claude desktop app
-  does that (`channel/endscreen-task.md`). Do not try it from the cloud and do not report it as done.
 
 ## 0. Check (5 min)
 - **vidIQ is used for the upload only** (owner's decision, 2026-11-27). Topic research, script,
@@ -179,11 +179,10 @@ Packaging and scripts also use the repo skills: `/yt-script` (hookscore.py), `/y
   beats in `beats.json` with `"scene": "action"` and `"turn": "<what is new>"`. Then
   `python3 tools/pace_check.py videos/<slug> --script` must say OK **before the voice is started**.
 - **v2 story rules (2026-12-13, research):**
-  - (the timings in this item are replaced by section 8: one running scene until about 1:20, the ask after it)
+  - (the timings in this item are replaced by section 8: one running scene until about 1:20, with the intro and the ask at 0:20-1:00, section 3)
     **Cold open, done by 40 s:** 0–8 s the most striking concrete moment told as a scene (the bag opened, the body
-    found, the arrest), 8–25 s the stakes and the central question, 25–40 s the promise of the payoff; then
-    the cliffhanger and the like + subscribe ask with the button (`ceo-standard.md` section 3, "Stay, like, subscribe";
-    0:25–1:00), then "This is Precinct Archive." at ~0:50–1:00. No date-time-place throat-clearing first.
+    found, the arrest), 8–25 s the stakes and the central question, then the intro "Welcome to Precinct Archive" and the like + subscribe
+    ask with the bar, before 1:00 (`ceo-standard.md` section 3). No date-time-place throat-clearing first.
   - **Lead with the human hook** (killer next door, wrongful conviction, poisoner, got away with it); the forensic
     "first" is the CLIMAX, not the intro lecture (research: forensic-first framing alone gets <100 views).
   - **Re-hook every 60–120 s**; every chapter ends on an open question; one protagonist per act with a want.

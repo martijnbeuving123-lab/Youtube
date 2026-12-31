@@ -21,7 +21,7 @@ def load(vdir):
         t += float(e.get("pause_before", 0))
         d = (speech[i] if speech else len(b["text"].split()) / WPS - GAP) + (GAP if i < len(beats) - 1 else TAIL) + float(e.get("breathe", 0))
         rows.append({**e, **b, "start": t, "dur": d}); t += d
-    if edit is None or edit.get("outro", True): t += OUTRO
+    if edit and edit.get("outro", False): t += OUTRO
     return beats, edit, rows, t, speech is not None
 
 

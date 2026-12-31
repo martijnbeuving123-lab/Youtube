@@ -55,7 +55,7 @@ rules and the independent judge, and wins over older lines on those subjects.
   sound differ per film. Rules: `channel/ceo-standard.md` section 9; gate: `tools/sameness_check.py`. The cadence stays daily.
 - **The owner polishes title, thumbnail and description himself** (2026-12-29): Claude makes the first version and never overwrites his.
 - **Stay, like, subscribe** (owner's decision 2026-12-27): every long video and Short has a true cliffhanger that is answered
-  at the end, and asks out loud to like and subscribe (long video between 1:20 and 2:30 since 2026-12-29, Short in line 3), with the logo bar and
+  at the end, and asks out loud to like and subscribe (long video straight after the intro, before 1:00; Short in line 3), with the logo bar and
   mouse click of `tools/cta.py` (owner, 2026-12-28).
   Rules: `channel/ceo-standard.md` section 3.
 - One case, one video, about 20 minutes (~3,000 words of narration). No multi-part series.
@@ -70,9 +70,11 @@ rules and the independent judge, and wins over older lines on those subjects.
 - **Two modern cases a week, Tuesday and Friday** (owner's decision 2026-12-26), preferably 2020-2023, in colour, with
   only real photos and video of that case from sources whose licence we can show: no stock, no AI pictures, nothing
   copied from news sites. Rules: `channel/daily-run.md`, "OWNER'S DECISIONS 2026-12-26".
-- **End screens** (owner's decision 2026-12-26): every long video ends with a 20-second closing picture and has a "Watch
-  next" link in the description (daily run); the clickable end screen is set in YouTube Studio by a task in the owner's
-  Claude desktop app (`channel/endscreen-task.md`), because no API can set it.
+- **Intro in every long video** (owner's decision 2026-12-31; wins over every older timing, also in the scheduled task's prompt):
+  a gripping scene of 20-30 s, then "Welcome to Precinct Archive" with the name large on screen, then straight away the spoken
+  like + subscribe ask with the bar, all before 1:00. `tools/pace_check.py` blocks a film without it. Check it in the finished file.
+- **End screens** (owner's decision 2026-12-31): the owner makes these in YouTube Studio. No closing picture after the last
+  word. The "Watch next" link in the description stays.
 - **vidIQ is for uploading and scheduling, plus reading the channel's own numbers for the look-back and weekly review** (owner's decisions 2026-11-27, 2026-12-02). Research, script, packaging and
   SEO use the repo skills; no other vidIQ tools.
 - Voice profile: `.claude/youtube/voice.md`. The yt-* skills read it from
