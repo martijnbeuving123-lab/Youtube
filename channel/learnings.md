@@ -334,6 +334,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **E19 (2026-12-28) — object-inventory opening** (Gillette): the title's question is asked in the first 15 seconds through the contents of a suitcase; no date, no place, the victim named at 0:30. Judge at 7 d (4 Jan) on views and AVD against E13–E17.
 - **E21 (2026-12-29) — evidence-photo opening, modern case** (Pexton): the first picture is the police photograph of the phone and its line is read aloud; no date, place or crime first. One variable against E19 (an object described) is the real exhibit on screen. Judge at 7 d (5 Jan) on views and AVD against E16-E19, and as the first modern case against the historical ones.
 - **E22 (2026-12-30) — the opening is told through the unnamed killer** (Snyder): a man waits on a dark bedroom floor; no name, date or place for the first 25 seconds, and the wife's line turns the scene. Judge at 7 d (6 Jan) on views and AVD against E19 and E21. The Short slot experiments (E18 and the 09:00/12:00/17:00 comparisons) are cancelled: one Short a day since 29 Dec.
+- **E23 (2026-12-31) — a statement title with a contradiction, and escapes as seven numbered doors** (Judd): the title is a plain statement that contradicts itself ("She Escaped 7 Times. Twice, She Knocked.") instead of a question or an object, and the middle of the film counts down through seven doors, so a viewer always knows what is still to come. Judge at 7 d (7 Jan) on views and on the share still watching at 12:00–16:00 against Parkman (36% half-way) and Snyder. Sample: one video, so a hypothesis at most.
 - E5–E8 opening experiments judged together on 24–27 Dec (AVD / % viewed at 7 d).
 
 - **E5–E8 and E11 judged (27 Dec, 6–10 d):** Thurtell E8 706 s / 60 % (5 engaged), Wainwright E5 509 s / 44 % (17), Blandy E11 485 s / 41 % (14), Pritchard E7 459 s / 37 % (26), Lefroy E6 357 s / 30 % (28). The order follows the number of engaged views almost exactly, so it says nothing certain about openings. Only the artefact opening (E6) is clearly at the bottom with a comparable sample.
@@ -835,6 +836,13 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P151 (30 Dec): objects cut out automatically from the catalogue looked ragged; a hand-drawn outline (20 points) takes a minute and looks right. Do that from the start.
 - P152 (30 Dec): the full render, the second render and the third cost 60 + 40 + 27 minutes, because the machine also made the Short and the plates. One heavy job at a time.
 - P153 (30 Dec): a page of the trial record showed the confession 12 seconds before it was spoken. Read every line around the highlight.
+- P154 (31 Dec): loc.gov refuses a plain or browser user agent (403/404); "Mozilla/5.0 (documentary research; contact via YouTube channel)" works for search, images and ALTO text. The word boxes in ALTO let `videos/judd/clips.py` cut and mark a quoted line automatically.
+- P155 (31 Dec): one heavy job at a time worked: voice 62 min, full render 46 min for 19 minutes of film.
+- P156 (31 Dec): the renderer loops an own-drawn card that is shorter than its shot; a door opened three times in the title's scene. Make every card at least 12 s, or freeze its last frame (`videos/judd/cards_fix.py`).
+- P157 (31 Dec): a whole newspaper page can carry a racist cartoon of its time. Look at the entire page before it is shown, or show only the cutting.
+- P158 (31 Dec): two cuttings from one column were swapped and one highlight marked the wrong words. Read each cutting beside the sentence it belongs to before rendering.
+- P159 (31 Dec): speech recognition to check the voice is not installed (`~/wvenv` with faster-whisper was made today); once it reported a repeated sentence that was not there.
+- P160 (31 Dec): a photo of 'her lawyers' under a sentence about one lawyer hiding a letter points at people we cannot identify. Use a drawing when the person is not certain.
 - Time 30 Dec (Amsterdam): start 05:34; case 05:55; gate A done 06:10; voice ready 06:58; preview 07:36, look changed; first full film 08:45; Gate B 1 08:50; Gate B 2 09:35; final film 10:03; everything scheduled 10:20.
 - vidIQ credits 30 Dec: user_videos 5 + analytics 5 + comments 5 + read-back 2 x 5 = 25. Composio: no cost reported.
 
