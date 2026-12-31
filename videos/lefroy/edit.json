@@ -1,0 +1,1568 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "Cold open",
+  "04": "The two o'clock express",
+  "13": "Preston Park",
+  "22": "The man who walked away",
+  "27": "A face in the paper",
+  "33": "Smith Street",
+  "38": "Maidstone",
+  "48": "Lewes",
+  "53": "What caught him"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/lefroy_face.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE DAILY TELEGRAPH \u00b7 1 JULY 1881",
+      "lines": [
+       "a drawing of one man's face",
+       "printed so a whole country could hunt him"
+      ],
+      "hi": "",
+      "circle": "one man's face",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lefroy_face.jpg",
+    "assets/img/station_porters.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_face.jpg": "Percy Lefroy Mapleton \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/station_porters.jpg": "porters on a railway platform \u00b7 wood engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/station_porters.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/station_porters.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PRESTON PARK \u00b7 27 JUNE 1881",
+      "lines": [
+       "\"he had placed it there for safety\""
+      ],
+      "hi": "for safety",
+      "circle": "",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/foxwood_tunnel.jpg"
+   ],
+   "captions": {
+    "assets/img/station_porters.jpg": "porters on a railway platform \u00b7 wood engraving \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/foxwood_tunnel.jpg": "a railway tunnel mouth \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/summit_tunnel.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/summit_tunnel.jpg",
+    "assets/img/lefroy_trial.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "The Brighton line \u00b7 1881"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/summit_tunnel.jpg": "a locomotive leaving a tunnel \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/lefroy_trial.jpg": "Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/croydon_train.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/footage/train_arrive.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LONDON, BRIGHTON AND SOUTH COAST RAILWAY",
+      "lines": [
+       "London Bridge \u00b7 East Croydon \u00b7 Merstham",
+       "Redhill \u00b7 Horley \u00b7 Three Bridges \u00b7 Balcombe",
+       "Hassocks \u00b7 Preston Park \u00b7 Brighton"
+      ],
+      "hi": "",
+      "circle": "Preston Park",
+      "foot": "our map card"
+     }
+    },
+    "assets/img/croydon_train.jpg"
+   ],
+   "captions": {
+    "assets/img/croydon_train.jpg": "a train on the London and Croydon Railway \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/footage/train_arrive.mp4": "a train arriving, 1897 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/southwark_bridge.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MONDAY 27 JUNE 1881",
+      "lines": [
+       "Mr Gold leaves home 8.05 a.m.",
+       "receives \u00a338 5s 6d",
+       "pays \u00a338 into the bank"
+      ],
+      "hi": "\u00a338 5s 6d",
+      "circle": "",
+      "foot": "our card \u00b7 Montagu Williams, Leaves of a Life (1890)"
+     }
+    },
+    "assets/img/southwark_bridge.jpg"
+   ],
+   "captions": {
+    "assets/img/southwark_bridge.jpg": "Southwark and London Bridge \u00b7 etching \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/pullman_interior.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/footage/train_pass.mp4",
+    "assets/img/pullman_interior.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ONE CARRIAGE",
+      "lines": [
+       "second \u00b7 first (smoking) \u00b7 first \u00b7 second"
+      ],
+      "hi": "",
+      "circle": "first (smoking)",
+      "foot": "our diagram"
+     }
+    },
+    "assets/img/carriage_sketch.jpg"
+   ],
+   "captions": {
+    "assets/img/pullman_interior.jpg": "a railway carriage interior, c. 1880 \u00b7 photograph \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/carriage_sketch.jpg": "'The Carriage' \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/footage/train_pass.mp4": "a passing train, 1898 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/lefroy_face.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/lefroy_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PERCY LEFROY MAPLETON",
+      "lines": [
+       "aged 21",
+       "called himself Arthur Lefroy",
+       "wrote stories for the magazines"
+      ],
+      "hi": "",
+      "circle": "Arthur Lefroy",
+      "foot": "our name card"
+     }
+    },
+    "assets/img/wentworth_st.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_face.jpg": "Percy Lefroy Mapleton \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/wentworth_st.jpg": "an East End street \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/pawnbroker.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/pawnbroker.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A REVOLVER",
+      "lines": [
+       "pawned for five shillings",
+       "name given: William Lee",
+       "redeemed Monday 27 June 1881"
+      ],
+      "hi": "William Lee",
+      "circle": "27 June 1881",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/pawnbroker.jpg": "a London pawnbroker's counter \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/two_trains.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE 2 P.M. EXPRESS",
+      "lines": [
+       "3 first-class tickets to Brighton",
+       "2 \u2192 a lady",
+       "1 \u2192 No. 3,181"
+      ],
+      "hi": "",
+      "circle": "No. 3,181",
+      "foot": "our card"
+     }
+    },
+    "assets/img/two_trains.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "No. 3,181",
+      "sub": "the third ticket"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/two_trains.jpg": "passenger trains \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/summit_tunnel.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/footage/tunnel.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MERSTHAM TUNNEL",
+      "lines": [
+       "four explosions\u2026",
+       "taken for fog signals"
+      ],
+      "hi": "four explosions",
+      "circle": "",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/summit_tunnel.jpg"
+   ],
+   "captions": {
+    "assets/img/summit_tunnel.jpg": "a locomotive leaving a tunnel \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/footage/tunnel.mp4": "a train in a tunnel, 1898 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/croydon_train.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/croydon_train.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NEAR HORLEY",
+      "lines": [
+       "\"two persons standing up",
+       "and struggling together\""
+      ],
+      "hi": "struggling together",
+      "circle": "",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/express_loco.jpg"
+   ],
+   "captions": {
+    "assets/img/croydon_train.jpg": "a train on the London and Croydon Railway \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/express_loco.jpg": "an express locomotive \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/foxwood_tunnel.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/footage/line.mp4",
+    "assets/img/foxwood_tunnel.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LINE SOUTH",
+      "lines": [
+       "Balcombe Tunnel",
+       "Preston Park"
+      ],
+      "hi": "",
+      "circle": "Preston Park",
+      "foot": "our map card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/foxwood_tunnel.jpg": "a railway tunnel mouth \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/footage/line.mp4": "a railway line, 1898 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/station_porters.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/station_porters.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PRESTON PARK",
+      "lines": [
+       "\"in a dishevelled condition,",
+       "and smothered with gore\""
+      ],
+      "hi": "smothered with gore",
+      "circle": "",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/lefroy_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/station_porters.jpg": "porters on a railway platform \u00b7 wood engraving \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/lefroy_dock.jpg": "Percy Lefroy Mapleton in the dock \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/lefroy_face.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LEFROY'S STORY",
+      "lines": [
+       "\"one of them an elderly man\u2026",
+       "the other a countryman of about fifty\"",
+       "\"he became insensible\""
+      ],
+      "hi": "countryman of about fifty",
+      "circle": "",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/lefroy_face.jpg",
+    "assets/img/summit_tunnel.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_face.jpg": "Percy Lefroy Mapleton \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/summit_tunnel.jpg": "a locomotive leaving a tunnel \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/lefroy_dock.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IN HIS SHOE",
+      "lines": [
+       "a watch chain",
+       "a watch \u00b7 white face \u00b7 Griffiths",
+       "No. 16,261"
+      ],
+      "hi": "",
+      "circle": "No. 16,261",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "A WATCH IN A SHOE",
+      "sub": "Preston Park \u00b7 27 June 1881"
+     }
+    },
+    "assets/img/lefroy_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_dock.jpg": "Percy Lefroy Mapleton in the dock \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/brighton_beach.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/brighton_beach.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BRIGHTON",
+      "lines": [
+       "the station master",
+       "the Town Hall: a formal complaint"
+      ],
+      "hi": "a formal complaint",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/station_porters.jpg"
+   ],
+   "captions": {
+    "assets/img/brighton_beach.jpg": "Brighton beach \u00b7 lithograph \u00b7 Wellcome Collection",
+    "assets/img/station_porters.jpg": "porters on a railway platform \u00b7 wood engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/mr_hall.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/mr_hall.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BRIGHTON \u00b7 THE SURGEON",
+      "lines": [
+       "wounds: superficial"
+      ],
+      "hi": "",
+      "circle": "superficial",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lefroy_face.jpg"
+   ],
+   "captions": {
+    "assets/img/mr_hall.jpg": "Mr Hall, surgeon \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/lefroy_face.jpg": "Percy Lefroy Mapleton \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/carriage_sketch.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "why was he believed?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT THEY SAW \u00b7 WHAT THEY HAD",
+      "lines": [
+       "saw: blood \u00b7 no collar \u00b7 chain in shoe",
+       "had: no body \u00b7 no one missing",
+       "had: a gentleman's story"
+      ],
+      "hi": "",
+      "circle": "no body",
+      "foot": "our summary"
+     }
+    },
+    "assets/img/carriage_sketch.jpg"
+   ],
+   "captions": {
+    "assets/img/carriage_sketch.jpg": "'The Carriage' \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/carriage_sketch.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/carriage_sketch.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CARRIAGE \u00b7 IN THE SIDING",
+      "lines": [
+       "blood on footboard, mat, door handle",
+       "marks like bullet holes",
+       "three Hanoverian medals"
+      ],
+      "hi": "blood on footboard",
+      "circle": "Hanoverian medals",
+      "foot": "our card"
+     }
+    },
+    "assets/img/two_trains.jpg"
+   ],
+   "captions": {
+    "assets/img/carriage_sketch.jpg": "'The Carriage' \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/two_trains.jpg": "passenger trains \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/foxwood_tunnel.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/footage/tunnel.mp4",
+    "assets/img/foxwood_tunnel.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BALCOMBE TUNNEL",
+      "lines": [
+       "about 3.45 \u2013 4 p.m.",
+       "a platelayer finds a man by the line"
+      ],
+      "hi": "",
+      "circle": "3.45 \u2013 4 p.m.",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/foxwood_tunnel.jpg": "a railway tunnel mouth \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/footage/tunnel.mp4": "a train in a tunnel, 1898 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/constables_telegraph.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TELEGRAM \u00b7 BALCOMBE",
+      "lines": [
+       "\"Man found dead this afternoon in tunnel here.",
+       "Name on papers 'I Gold'.",
+       "He is now lying here. Reply quick.\""
+      ],
+      "hi": "",
+      "circle": "I Gold",
+      "foot": "as quoted \u00b7 our typed card"
+     }
+    },
+    "assets/img/constables_telegraph.jpg"
+   ],
+   "captions": {
+    "assets/img/constables_telegraph.jpg": "police constables sending a telegraph report \u00b7 engraving \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/lefroy_face.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/lefroy_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BRIGHTON \u2192 WALLINGTON",
+      "lines": [
+       "home, by train, with a detective",
+       "Detective Sergeant George Holmes"
+      ],
+      "hi": "George Holmes",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/croydon_train.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_face.jpg": "Percy Lefroy Mapleton \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/croydon_train.jpg": "a train on the London and Croydon Railway \u00b7 lithograph \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/pullman_interior.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/pullman_interior.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ON THE WAY NORTH",
+      "lines": [
+       "\"a body had been found in the tunnel\""
+      ],
+      "hi": "a body had been found",
+      "circle": "",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/station_porters.jpg"
+   ],
+   "captions": {
+    "assets/img/pullman_interior.jpg": "a railway carriage interior, c. 1880 \u00b7 photograph \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/station_porters.jpg": "porters on a railway platform \u00b7 wood engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/wentworth_st.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/wentworth_st.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WALLINGTON",
+      "lines": [
+       "the watch: No. 16,261",
+       "the number Lefroy gave: wrong"
+      ],
+      "hi": "",
+      "circle": "wrong",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lefroy_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/wentworth_st.jpg": "an East End street \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/img/lefroy_dock.jpg": "Percy Lefroy Mapleton in the dock \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/wentworth_st.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SERVANT",
+      "lines": [
+       "\"he was going out in order",
+       "to visit a surgeon\""
+      ],
+      "hi": "visit a surgeon",
+      "circle": "",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/wentworth_st.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "GONE",
+      "sub": "Wallington \u00b7 27 June 1881"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/wentworth_st.jpg": "an East End street \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/defence.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "who let him go?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHO WAS TO BLAME?",
+      "lines": [
+       "the inquest: officers criticised",
+       "the defence: \"it would have been a mercy",
+       "\u2026 if Holmes had taken him\""
+      ],
+      "hi": "a mercy",
+      "circle": "",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/defence.jpg"
+   ],
+   "captions": {
+    "assets/img/defence.jpg": "Montagu Williams, for the defence \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/southwark_bridge.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/footage/london_carriage.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SCOTLAND YARD",
+      "lines": [
+       "C. E. Howard Vincent",
+       "Director of Criminal Investigation"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    "assets/img/southwark_bridge.jpg"
+   ],
+   "captions": {
+    "assets/img/southwark_bridge.jpg": "Southwark and London Bridge \u00b7 etching \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/footage/london_carriage.mp4": "a London street, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/lefroy_face.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DAILY TELEGRAPH \u00b7 1 JULY 1881",
+      "lines": [
+       "Age 22, middle height, very thin,",
+       "sickly appearance, scratches on throat,",
+       "wounds on head\u2026 teeth much discoloured"
+      ],
+      "hi": "very thin",
+      "circle": "wounds on head",
+      "foot": "as quoted \u00b7 our typed card"
+     }
+    },
+    "assets/img/lefroy_face.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_face.jpg": "Percy Lefroy Mapleton \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/lefroy_face.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "A FACE IN THE PAPER",
+      "sub": "1 July 1881"
+     }
+    },
+    "assets/img/lefroy_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LIKENESS",
+      "lines": [
+       "a drawing of the wanted man",
+       "made, later accounts say,",
+       "from a description"
+      ],
+      "hi": "a drawing",
+      "circle": "",
+      "foot": "our card \u00b7 the drawing itself is not shown"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/lefroy_face.jpg": "Percy Lefroy Mapleton \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/lefroy_trial.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A FIRST?",
+      "lines": [
+       "widely described as the first likeness",
+       "of a wanted man in a British newspaper",
+       "\u26a0 contested in detail"
+      ],
+      "hi": "",
+      "circle": "\u26a0 contested in detail",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lefroy_trial.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_trial.jpg": "Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/two_trains.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/footage/london_crowd.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SIGHTINGS",
+      "lines": [
+       "London \u00b7 the provinces",
+       "trains \u00b7 lodging houses",
+       "one town, then another 100 miles away"
+      ],
+      "hi": "100 miles away",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/two_trains.jpg"
+   ],
+   "captions": {
+    "assets/img/two_trains.jpg": "passenger trains \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/footage/london_crowd.mp4": "a London crowd, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   }
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/jury.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/jury.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE INQUEST ON ISAAC GOLD",
+      "lines": [
+       "coroner: Wynne Edwin Baxter",
+       "opened 29 June 1881",
+       "verdict: wilful murder \u00b7 against Lefroy"
+      ],
+      "hi": "",
+      "circle": "wilful murder",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/jury.jpg": "the jury \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/wentworth_st.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/footage/london_crowd.mp4",
+    "assets/img/wentworth_st.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SMITH STREET, STEPNEY",
+      "lines": [
+       "a room taken Thursday 30 June",
+       "a false name",
+       "the blind kept down"
+      ],
+      "hi": "the blind kept down",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/wentworth_st.jpg": "an East End street \u00b7 illustrative \u00b7 Wellcome Collection",
+    "assets/footage/london_crowd.mp4": "a London crowd, 1910 \u00b7 illustrative \u00b7 Library of Congress"
+   },
+   "pause_before": 1.4,
+   "fog": 0.5
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/constables_telegraph.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TELEGRAM \u00b7 TO MR SEAL, GRESHAM STREET",
+      "lines": [
+       "\"Please send my wages to-night",
+       "without fail about eight o'clock.\"",
+       "signed: Clarke"
+      ],
+      "hi": "without fail",
+      "circle": "wages",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/constables_telegraph.jpg"
+   ],
+   "captions": {
+    "assets/img/constables_telegraph.jpg": "police constables sending a telegraph report \u00b7 engraving \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/wentworth_st.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SCOTLAND YARD",
+      "lines": [
+       "Inspector Donald Swanson",
+       "the arrest \u00b7 Friday 8 July 1881"
+      ],
+      "hi": "8 July 1881",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    "assets/img/wentworth_st.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "SMITH STREET",
+      "sub": "8 July 1881"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/wentworth_st.jpg": "an East End street \u00b7 illustrative \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/lefroy_dock.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE ARREST",
+      "lines": [
+       "\"I am not obliged to say anything\u2026\"",
+       "\"I will qualify that by saying I am not guilty.\"",
+       "in the room: a false beard"
+      ],
+      "hi": "",
+      "circle": "a false beard",
+      "foot": "as reported \u00b7 our typed card"
+     }
+    },
+    "assets/img/lefroy_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_dock.jpg": "Percy Lefroy Mapleton in the dock \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/constables_telegraph.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what caught him?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT CAUGHT HIM?",
+      "lines": [
+       "the printed face: hundreds of false sightings",
+       "a telegram for wages: one address"
+      ],
+      "hi": "",
+      "circle": "one address",
+      "foot": "our summary"
+     }
+    },
+    "assets/img/constables_telegraph.jpg"
+   ],
+   "captions": {
+    "assets/img/constables_telegraph.jpg": "police constables sending a telegraph report \u00b7 engraving \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/court.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/court.jpg",
+    "assets/img/lefroy_trial.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "MAIDSTONE ASSIZES",
+      "sub": "November 1881"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/court.jpg": "the court at Maidstone \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/lefroy_trial.jpg": "Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/judge.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/judge.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE TRIAL",
+      "lines": [
+       "Lord Coleridge \u00b7 Lord Chief Justice",
+       "Sir Henry James \u00b7 Attorney-General",
+       "Montagu Williams \u00b7 for the defence"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our name card"
+     }
+    },
+    "assets/img/prosecution2.jpg",
+    "assets/img/defence.jpg"
+   ],
+   "captions": {
+    "assets/img/judge.jpg": "the judge, Lord Coleridge \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/prosecution2.jpg": "for the prosecution \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/defence.jpg": "Montagu Williams, for the defence \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/lefroy_dock.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/lefroy_dock.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IN THE DOCK",
+      "lines": [
+       "\"he made a low bow to the Chief Justice\"",
+       "\"a brand-new silk hat\""
+      ],
+      "hi": "a low bow",
+      "circle": "",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/court.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_dock.jpg": "Percy Lefroy Mapleton in the dock \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/court.jpg": "the court at Maidstone \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/lefroy_face.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/lefroy_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FOR THE ARTISTS",
+      "lines": [
+       "\"he suddenly brightened up, and\u2026",
+       "assumed a studied pose\""
+      ],
+      "hi": "a studied pose",
+      "circle": "",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/lefroy_trial.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_face.jpg": "Percy Lefroy Mapleton \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/lefroy_trial.jpg": "Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/prosecution.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CROWN'S EVIDENCE",
+      "lines": [
+       "watch No. 16,261 \u00b7 Mr Gold's",
+       "revolver redeemed 27 June",
+       "ticket No. 3,181",
+       "collar found on the line"
+      ],
+      "hi": "",
+      "circle": "16,261",
+      "foot": "our card"
+     }
+    },
+    "assets/img/prosecution.jpg",
+    "assets/img/carriage_sketch.jpg"
+   ],
+   "captions": {
+    "assets/img/prosecution.jpg": "for the prosecution \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/carriage_sketch.jpg": "'The Carriage' \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/mrs_gold.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/mrs_gold.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MRS GOLD",
+      "lines": [
+       "\"he left home in his usual health\"",
+       "\"a tall, powerful man\""
+      ],
+      "hi": "a tall, powerful man",
+      "circle": "",
+      "foot": "as summarised by the defence \u00b7 Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/defence.jpg"
+   ],
+   "captions": {
+    "assets/img/mrs_gold.jpg": "Mrs Gold, the widow, in the witness box \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/defence.jpg": "Montagu Williams, for the defence \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/defence.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "the picture in the witness box"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHICH HAT?",
+      "lines": [
+       "the ticket collector: \"a low felt hat\"",
+       "other witnesses: \"a high hat\""
+      ],
+      "hi": "",
+      "circle": "a low felt hat",
+      "foot": "our summary"
+     }
+    },
+    "assets/img/defence.jpg"
+   ],
+   "captions": {
+    "assets/img/defence.jpg": "Montagu Williams, for the defence \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/jury.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A LIKENESS",
+      "lines": [
+       "can find a man \u2014",
+       "and can shape what a witness remembers"
+      ],
+      "hi": "shape what a witness remembers",
+      "circle": "",
+      "foot": "our analysis"
+     }
+    },
+    "assets/img/jury.jpg",
+    "assets/img/lefroy_face.jpg"
+   ],
+   "captions": {
+    "assets/img/jury.jpg": "the jury \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/lefroy_face.jpg": "Percy Lefroy Mapleton \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/prosecution2.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/prosecution2.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LAST EVENING",
+      "lines": [
+       "\"You have won your verdict;",
+       "that fellow will be acquitted.\"",
+       "\"Lefroy is a doomed man.\""
+      ],
+      "hi": "a doomed man",
+      "circle": "",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/defence.jpg"
+   ],
+   "captions": {
+    "assets/img/prosecution2.jpg": "for the prosecution \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/defence.jpg": "Montagu Williams, for the defence \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/jury.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/jury.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE VERDICT",
+      "lines": [
+       "\"Some day you will learn, when too late,",
+       "that you have murdered me.\""
+      ],
+      "hi": "murdered me",
+      "circle": "",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/lefroy_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/jury.jpg": "the jury \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/lefroy_dock.jpg": "Percy Lefroy Mapleton in the dock \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/judge.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/judge.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LORD COLERIDGE",
+      "lines": [
+       "\"a murder perpetrated on a harmless old man,",
+       "who had done you no wrong\""
+      ],
+      "hi": "a harmless old man",
+      "circle": "",
+      "foot": "L. Forbes Winslow, Recollections of Forty Years (1910) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/newgate.jpg"
+   ],
+   "captions": {
+    "assets/img/judge.jpg": "the judge, Lord Coleridge \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/newgate.jpg": "a London gaol \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/lefroy_face.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A LETTER TO ANNIE",
+      "lines": [
+       "\"a saw file\u2026 in a common meat pie\"",
+       "\"Dear P., Captain Lefroy has returned.\""
+      ],
+      "hi": "",
+      "circle": "meat pie",
+      "foot": "Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/lefroy_face.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_face.jpg": "Percy Lefroy Mapleton \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/mr_hall.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "mad or bad?"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WAS HE SANE?",
+      "lines": [
+       "Forbes Winslow: \"not responsible for his actions\"",
+       "a petition \u00b7 about 2,000 names",
+       "the Home Office: no examination"
+      ],
+      "hi": "no examination",
+      "circle": "",
+      "foot": "our summary"
+     }
+    },
+    "assets/img/mr_hall.jpg"
+   ],
+   "captions": {
+    "assets/img/mr_hall.jpg": "Mr Hall, surgeon \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/lefroy_dock.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "STATEMENT \u00b7 BEFORE EXECUTION",
+      "lines": [
+       "looked into all the carriages\u2026 a lady",
+       "\"the finding of the jury was just and right\""
+      ],
+      "hi": "just and right",
+      "circle": "",
+      "foot": "as reported \u00b7 Montagu Williams, Leaves of a Life (1890) \u00b7 our typed transcription"
+     }
+    },
+    "assets/img/lefroy_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_dock.jpg": "Percy Lefroy Mapleton in the dock \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/newgate.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/newgate.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LEWES PRISON",
+      "lines": [
+       "Tuesday 29 November 1881",
+       "executioner: William Marwood"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "29 NOVEMBER 1881",
+      "sub": "Lewes"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/newgate.jpg": "a London gaol \u00b7 engraving \u00b7 illustrative \u00b7 Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/lefroy_trial.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT THE FACE DID",
+      "lines": [
+       "the face \u2192 false sightings \u00b7 a hat in a memory",
+       "the telegram \u2192 one address \u2192 arrest"
+      ],
+      "hi": "",
+      "circle": "one address",
+      "foot": "our diagram"
+     }
+    },
+    "assets/img/lefroy_trial.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_trial.jpg": "Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/lefroy_face.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    "assets/img/lefroy_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A FACE CAN FIND A MAN",
+      "lines": [
+       "and it can mislead an honest witness"
+      ],
+      "hi": "mislead an honest witness",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/court.jpg"
+   ],
+   "captions": {
+    "assets/img/lefroy_face.jpg": "Percy Lefroy Mapleton \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/court.jpg": "the court at Maidstone \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection"
+   }
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/mrs_gold.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lefroy_face.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ISAAC FREDERICK GOLD",
+      "lines": [
+       "aged 64",
+       "killed on the 2 o'clock express",
+       "27 June 1881"
+      ],
+      "hi": "",
+      "circle": "",
+      "foot": "in memory"
+     }
+    },
+    "assets/img/mrs_gold.jpg",
+    "assets/img/brighton_beach.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "in memory of Isaac Frederick Gold"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/mrs_gold.jpg": "Mrs Gold, the widow, in the witness box \u00b7 Brighton railway tragedy: notes in court, 1881 \u00b7 Wellcome Collection",
+    "assets/img/brighton_beach.jpg": "Brighton beach \u00b7 lithograph \u00b7 Wellcome Collection"
+   }
+  }
+ ]
+}

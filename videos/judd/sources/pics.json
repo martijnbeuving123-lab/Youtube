@@ -1,0 +1,618 @@
+{
+ "ruth_dress": {
+  "page": "service:ndnp:dlc:batch_dlc_beals_ver01:data:sn82016181:00529046170:1931102101:1102",
+  "date": "1931-10-21",
+  "paper": "['the washington daily news (washington, d.c.) 1921-1972']",
+  "box": [
+   0.407,
+   0.052500000000000005,
+   0.579,
+   0.274
+  ]
+ },
+ "husb_brother": {
+  "page": "service:ndnp:dlc:batch_dlc_beals_ver01:data:sn82016181:00529046170:1931102101:1102",
+  "date": "1931-10-21",
+  "paper": "['the washington daily news (washington, d.c.) 1921-1972']",
+  "box": [
+   0.244,
+   0.3219,
+   0.496,
+   0.4611
+  ]
+ },
+ "trio": {
+  "page": "service:ndnp:txdn:batch_txdn_marcus_ver01:data:sn86063730:00332893592:1931102201:0400",
+  "date": "1931-10-22",
+  "paper": "['brownsville herald (brownsville, tex.) 1910-current']",
+  "box": [
+   0.269,
+   0.2342,
+   0.734,
+   0.4162
+  ]
+ },
+ "sammy": {
+  "page": "service:ndnp:dlc:batch_dlc_quinne_ver01:data:sn83045462:00280600751:1931102201:0543",
+  "date": "1931-10-22",
+  "paper": "['evening star (washington, d.c.) 1854-1972']",
+  "box": [
+   0.285,
+   0.09029999999999999,
+   0.384,
+   0.1855
+  ]
+ },
+ "kin": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696453:1931102201:1284",
+  "date": "1931-10-22",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.27,
+   0.7605,
+   0.615,
+   0.9274
+  ]
+ },
+ "surrender_group": {
+  "page": "service:ndnp:dlc:batch_dlc_quinne_ver01:data:sn83045462:00280600751:1931102401:0653",
+  "date": "1931-10-24",
+  "paper": "['evening star (washington, d.c.) 1854-1972']",
+  "box": [
+   0.617,
+   0.7363999999999999,
+   0.857,
+   0.9377
+  ]
+ },
+ "garage": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696453:1931102401:1353",
+  "date": "1931-10-24",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.618,
+   0.10729999999999999,
+   0.968,
+   0.3531
+  ]
+ },
+ "surrender": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696453:1931102401:1353",
+  "date": "1931-10-24",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.27,
+   0.1105,
+   0.616,
+   0.5035999999999999
+  ]
+ },
+ "stretcher": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696453:1931102401:1353",
+  "date": "1931-10-24",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.736,
+   0.6969,
+   0.963,
+   0.903
+  ]
+ },
+ "ruth_steps": {
+  "page": "service:ndnp:txdn:batch_txdn_marcus_ver01:data:sn86063730:00332893592:1931102501:0444",
+  "date": "1931-10-25",
+  "paper": "['brownsville herald (brownsville, tex.) 1910-current']",
+  "box": [
+   0.262,
+   0.3514,
+   0.493,
+   0.5948
+  ]
+ },
+ "anne_sammy": {
+  "page": "service:ndnp:txdn:batch_txdn_marcus_ver01:data:sn86063730:00332893592:1931102501:0444",
+  "date": "1931-10-25",
+  "paper": "['brownsville herald (brownsville, tex.) 1910-current']",
+  "box": [
+   0.262,
+   0.6609,
+   0.494,
+   0.8807
+  ]
+ },
+ "booking": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696453:1931102601:1375",
+  "date": "1931-10-26",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.153,
+   0.1156,
+   0.963,
+   0.4081
+  ]
+ },
+ "face": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696453:1931102601:1375",
+  "date": "1931-10-26",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.156,
+   0.6062,
+   0.381,
+   0.916
+  ]
+ },
+ "arraign": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696453:1931102701:1396",
+  "date": "1931-10-27",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.16699999999999998,
+   0.6735,
+   0.507,
+   0.9245
+  ]
+ },
+ "facemap": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696453:1931102801:1422",
+  "date": "1931-10-28",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.618,
+   0.10919999999999999,
+   0.847,
+   0.3158
+  ]
+ },
+ "prints": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696453:1931103001:1478",
+  "date": "1931-10-30",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.612,
+   0.1076,
+   0.844,
+   0.3745
+  ]
+ },
+ "after_arrest": {
+  "page": "service:ndnp:ak:batch_ak_bowheadwhale_ver01:data:sn83045499:00514159610:1931103101:0423",
+  "date": "1931-10-31",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.162,
+   0.2253,
+   0.391,
+   0.5267000000000001
+  ]
+ },
+ "police_trunk": {
+  "page": "service:ndnp:ak:batch_ak_bowheadwhale_ver01:data:sn83045499:00514159610:1931103101:0423",
+  "date": "1931-10-31",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.514,
+   0.4662,
+   0.865,
+   0.7206
+  ]
+ },
+ "tags": {
+  "page": "service:ndnp:ak:batch_ak_bowheadwhale_ver01:data:sn83045499:00514159610:1931103101:0423",
+  "date": "1931-10-31",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.161,
+   0.5775,
+   0.392,
+   0.7651
+  ]
+ },
+ "phoenix_arrival": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696453:1931103101:1519",
+  "date": "1931-10-31",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.157,
+   0.1129,
+   0.501,
+   0.49970000000000003
+  ]
+ },
+ "eating": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696465:1931110201:0003",
+  "date": "1931-11-02",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.159,
+   0.6686,
+   0.386,
+   0.9175
+  ]
+ },
+ "cell_nov": {
+  "page": "service:ndnp:ak:batch_ak_bowheadwhale_ver01:data:sn83045499:00514159610:1931110201:0431",
+  "date": "1931-11-02",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.62,
+   0.2049,
+   0.854,
+   0.47200000000000003
+  ]
+ },
+ "clues": {
+  "page": "service:ndnp:ak:batch_ak_bowheadwhale_ver01:data:sn83045499:00514159610:1931110201:0431",
+  "date": "1931-11-02",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.13899999999999998,
+   0.3984,
+   0.617,
+   0.63
+  ]
+ },
+ "house": {
+  "page": "service:ndnp:ak:batch_ak_bowheadwhale_ver01:data:sn83045499:00514159610:1931110201:0431",
+  "date": "1931-11-02",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.611,
+   0.5367,
+   0.849,
+   0.675
+  ]
+ },
+ "arraign2": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696465:1931110601:0114",
+  "date": "1931-11-06",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.436,
+   0.7503,
+   0.73,
+   0.9123
+  ]
+ },
+ "table": {
+  "page": "service:ndnp:ak:batch_ak_bowheadwhale_ver01:data:sn83045499:00514159610:1931122301:0827",
+  "date": "1931-12-23",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.155,
+   0.2085,
+   0.389,
+   0.4333
+  ]
+ },
+ "trial_husband": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696477:1932011901:0331",
+  "date": "1932-01-19",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.145,
+   0.2696,
+   0.601,
+   0.5753
+  ]
+ },
+ "counsel": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696477:1932012001:0357",
+  "date": "1932-01-20",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.149,
+   0.2642,
+   0.502,
+   0.4993
+  ]
+ },
+ "lawyers": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696477:1932012201:0407",
+  "date": "1932-01-22",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.498,
+   0.2584,
+   0.842,
+   0.504
+  ]
+ },
+ "court_calm": {
+  "page": "service:ndnp:nvln:batch_nvln_unionville_ver02:data:sn86076141:00279553809:1932012301:0128",
+  "date": "1932-01-23",
+  "paper": "['las vegas age (las vegas, nev.) 1905-1947']",
+  "box": [
+   0.16799999999999998,
+   0.243,
+   0.619,
+   0.5142
+  ]
+ },
+ "jury": {
+  "page": "service:ndnp:nvln:batch_nvln_unionville_ver02:data:sn86076141:00279553809:1932012601:0140",
+  "date": "1932-01-26",
+  "paper": "['las vegas age (las vegas, nev.) 1905-1947']",
+  "box": [
+   0.151,
+   0.1766,
+   0.5,
+   0.48510000000000003
+  ]
+ },
+ "trial_dark": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696477:1932012801:0523",
+  "date": "1932-01-28",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.025,
+   0.1083,
+   0.257,
+   0.333
+  ]
+ },
+ "alienists": {
+  "page": "service:ndnp:dlc:batch_dlc_1arp_ver01:data:sn83045462:00280600957:1932012901:0088",
+  "date": "1932-01-29",
+  "paper": "['evening star (washington, d.c.) 1854-1972']",
+  "box": [
+   0.506,
+   0.0657,
+   0.846,
+   0.19720000000000001
+  ]
+ },
+ "closeup": {
+  "page": "service:ndnp:dlc:batch_dlc_1arp_ver01:data:sn83045462:00280600957:1932012901:0088",
+  "date": "1932-01-29",
+  "paper": "['evening star (washington, d.c.) 1854-1972']",
+  "box": [
+   0.623,
+   0.2128,
+   0.849,
+   0.4489
+  ]
+ },
+ "witness": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696477:1932020501:0721",
+  "date": "1932-02-05",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.73,
+   0.7195,
+   0.833,
+   0.8692
+  ]
+ },
+ "collage": {
+  "page": "service:ndnp:dlc:batch_dlc_1arp_ver01:data:sn83045462:00280600969:1932020901:0040",
+  "date": "1932-02-09",
+  "paper": "['evening star (washington, d.c.) 1854-1972']",
+  "box": [
+   0.518,
+   0.0593,
+   0.849,
+   0.2701
+  ]
+ },
+ "gallows": {
+  "page": "service:ndnp:dlc:batch_dlc_chinatown_ver01:data:sn84026749:00205696477:1932021101:0839",
+  "date": "1932-02-11",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.389,
+   0.1497,
+   0.855,
+   0.3626
+  ]
+ },
+ "hand_exam": {
+  "page": "service:ndnp:nvln:batch_nvln_unionville_ver02:data:sn86076141:00279553809:1932021301:0246",
+  "date": "1932-02-13",
+  "paper": "['las vegas age (las vegas, nev.) 1905-1947']",
+  "box": [
+   0.269,
+   0.0538,
+   0.507,
+   0.2294
+  ]
+ },
+ "plea": {
+  "page": "service:ndnp:ak:batch_ak_bowheadwhale_ver01:data:sn83045499:00514159622:1932022501:0387",
+  "date": "1932-02-25",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.156,
+   0.2107,
+   0.392,
+   0.4592
+  ]
+ },
+ "cell_dec": {
+  "page": "service:ndnp:ak:batch_ak_bowheadwhale_ver01:data:sn83045499:00514159646:1932123101:0867",
+  "date": "1932-12-31",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.615,
+   0.3214,
+   0.882,
+   0.5313
+  ]
+ },
+ "halloran": {
+  "page": "service:ndnp:ak:batch_ak_bowheadwhale_ver01:data:sn83045499:00514159646:1932123101:0867",
+  "date": "1932-12-31",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.526,
+   0.5708,
+   0.845,
+   0.8548
+  ]
+ },
+ "halloran2": {
+  "page": "service:ndnp:dlc:batch_dlc_deanwood_ver01:data:sn84026749:00205696520:1932123101:1409",
+  "date": "1932-12-31",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.158,
+   0.6234999999999999,
+   0.382,
+   0.9311
+  ]
+ },
+ "yard": {
+  "page": "service:ndnp:dlc:batch_dlc_deanwood_ver01:data:sn84026749:00205696532:1933010301:0001",
+  "date": "1933-01-03",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.614,
+   0.2792,
+   0.842,
+   0.6782
+  ]
+ },
+ "rocker": {
+  "page": "service:ndnp:dlc:batch_dlc_deanwood_ver01:data:sn84026749:00205696532:1933010301:0003",
+  "date": "1933-01-03",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.388,
+   0.152,
+   0.962,
+   0.5376
+  ]
+ },
+ "two_heads": {
+  "page": "service:ndnp:ak:batch_ak_commonraven_ver01:data:sn83045499:00514159658:1933011801:0116",
+  "date": "1933-01-18",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.732,
+   0.26,
+   0.85,
+   0.4639
+  ]
+ },
+ "stand": {
+  "page": "service:ndnp:dlc:batch_dlc_deanwood_ver01:data:sn84026749:00205696532:1933012001:0375",
+  "date": "1933-01-20",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.141,
+   0.6422,
+   0.371,
+   0.9006
+  ]
+ },
+ "stand2": {
+  "page": "service:ndnp:ak:batch_ak_commonraven_ver01:data:sn83045499:00514159658:1933012801:0187",
+  "date": "1933-01-28",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.618,
+   0.2878,
+   0.854,
+   0.5232
+  ]
+ },
+ "deathcell": {
+  "page": "service:ndnp:dlc:batch_dlc_1chagall_ver01:data:sn83045462:00280601020:1933040701:0332",
+  "date": "1933-04-07",
+  "paper": "['evening star (washington, d.c.) 1854-1972']",
+  "box": [
+   0.261,
+   0.0643,
+   0.614,
+   0.3012
+  ]
+ },
+ "standing": {
+  "page": "service:ndnp:dlc:batch_dlc_deanwood_ver01:data:sn84026749:00205696544:1933041001:0825",
+  "date": "1933-04-10",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.158,
+   0.1427,
+   0.277,
+   0.42210000000000003
+  ]
+ },
+ "yard2": {
+  "page": "service:ndnp:dlc:batch_dlc_deanwood_ver01:data:sn84026749:00205696544:1933041501:0961",
+  "date": "1933-04-15",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.155,
+   0.10629999999999999,
+   0.385,
+   0.5392
+  ]
+ },
+ "hearing": {
+  "page": "service:ndnp:dlc:batch_dlc_deanwood_ver01:data:sn84026749:00205696544:1933041701:0981",
+  "date": "1933-04-17",
+  "paper": "['the washington times (washington [d.c.]) 1902-1939']",
+  "box": [
+   0.15,
+   0.09799999999999999,
+   0.854,
+   0.3638
+  ]
+ },
+ "moods": {
+  "page": "service:ndnp:ak:batch_ak_commonraven_ver01:data:sn83045499:00514159658:1933042401:0764",
+  "date": "1933-04-24",
+  "paper": "['the daily alaska empire (juneau, alaska) 1926-1964']",
+  "box": [
+   0.49,
+   0.2957,
+   0.849,
+   0.5131
+  ]
+ },
+ "ruth39": {
+  "page": "service:ndnp:dlc:batch_dlc_kasebier_ver01:data:sn82016181:0051699972A:1939102601:1762",
+  "date": "1939-10-26",
+  "paper": "['the washington daily news (washington, d.c.) 1921-1972']",
+  "box": [
+   0.044000000000000004,
+   0.5703,
+   0.216,
+   0.843
+  ]
+ },
+ "ruth39b": {
+  "page": "service:ndnp:txdn:batch_txdn_dove_ver02:data:sn86089568:0051717676A:1939103001:0396",
+  "date": "1939-10-30",
+  "paper": "['the laredo times (laredo, tex.) 192?-1982']",
+  "box": [
+   0.151,
+   0.4586,
+   0.382,
+   0.6234
+  ]
+ },
+ "hereiam": {
+  "page": "service:ndnp:dlc:batch_dlc_1oldenburg_ver01:data:sn83045462:00280602103:1939103101:0780",
+  "date": "1939-10-31",
+  "paper": "['evening star (washington, d.c.) 1854-1972']",
+  "box": [
+   0.143,
+   0.023899999999999998,
+   0.382,
+   0.254
+  ]
+ },
+ "rope": {
+  "page": "service:ndnp:dlc:batch_dlc_2nevelson_ver01:data:sn83045462:00280605797:1952020401:0159",
+  "date": "1952-02-04",
+  "paper": "['evening star (washington, d.c.) 1854-1972']",
+  "box": [
+   0.334,
+   0.0334,
+   0.66,
+   0.2653
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+1. Why did five letters about dolls come home to women who had never written them? — 42 (The Question) — idea KEPT: it closes the cold open (beat 03, the letter "came back… She had never written it") and opens the "Return to sender" chapter (beat 29)
+2. In 1942 a New York doll dealer mailed Navy secrets to Buenos Aires, and the women whose names she forged turned her in. — 41 (unclassified: a summary, gives the ending away)
+3. The papers called her the war's number one woman spy, but she was sentenced for breaking censorship rules. — 36 (The Superlative) — KEPT as beat 05, the second question of the file
+4. A doll collector in Ohio thought the letter was a cruel joke. It was a report on a destroyer wrecked at Pearl Harbor. — 36
+5. A letter about a damaged Siamese doll, now repaired. Read it again: a torpedoed aircraft carrier, back in service. — 35 (unclassified) — used as the opening STRUCTURE (beats 01-02, the decode), unlike the last 10 openings (rule 3)
+Scorer: .claude/skills/yt-script/hookscore.py (rewards "you", which this channel avoids; judged on specificity, stakes and curiosity).

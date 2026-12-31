@@ -1,0 +1,19 @@
+{
+ "video": "defector-files/videos/mata-hari/out/mata-hari.mp4",
+ "captions": "defector-files/videos/mata-hari/out/captions.srt",
+ "start": 575.1,
+ "end": 613.6,
+ "hook": ["FRANCE SHOT HER", "AS GERMANY'S SPY."],
+ "hook_red": ["GERMANY MAY HAVE", "GIVEN HER AWAY."],
+ "end_card": ["WHY NAME", "YOUR OWN", "AGENT?"],
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "end_at": 35.0,
+ "shots": [
+  {"t0": 0, "t1": 8.0, "src": "defector-files/videos/mata-hari/assets/img/x_mug_front.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.4]},
+  {"t0": 8.0, "t1": 16.0, "src": "frame:579", "mode": "card", "box": [8, 25, 84, 50], "zoom": [1.0, 1.08]},
+  {"t0": 16.0, "t1": 23.0, "src": "defector-files/videos/mata-hari/assets/img/mh_lady_macleod.jpg", "mode": "fill", "sepia": true, "zoom": [1.0, 1.1], "center": [0.5, 0.35]},
+  {"t0": 23.0, "t1": 30.0, "src": "frame:597", "mode": "card", "box": [8, 25, 84, 50], "zoom": [1.0, 1.08]},
+  {"t0": 30.0, "t1": 35.0, "src": "defector-files/videos/mata-hari/assets/img/eiffel_wireless.jpg", "mode": "wide", "zoom": [1.2, 1.4], "pan": [0.2, 0.8]}
+ ],
+ "_note": "Short 1 for the Mata Hari video: beats 34-35 (the H-21 match; a code the enemy knew was broken). EXPERIMENT (week of 3 Dec): Short hook style = CONTRADICTION ('France shot her as Germany's spy / Germany may have given her away'). 5 hooks scored with hookscore.py: 39 question 'Why would Germany name its own spy on a radio channel France was listening to?' (not used: question style); 38 contradiction 'France shot Mata Hari as Germany's spy, but Germany may have given her away itself.' KEPT ('may have' because German intent is contested); 36 'The proof against Mata Hari was a message her own spymasters let the French read.'; 35 'Germany named its own agent in a code France could read, and France shot her for it.'; 30 'Executed as the deadliest spy of the war, yet no secret has ever been traced to her.' Long video title formula this week: person-centered."
+}

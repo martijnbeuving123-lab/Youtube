@@ -1,0 +1,322 @@
+{
+ "speed": 1.15,
+ "cta": "3",
+ "hits": [
+  "1",
+  "6",
+  "7"
+ ],
+ "heads": [
+  {
+   "line": "1",
+   "text": "WHY LEAVE|HER *HAT* BEHIND?"
+  },
+  {
+   "line": "7",
+   "text": "\"COME FOR *US*|TONIGHT\""
+  },
+  {
+   "line": "8",
+   "text": "DO *YOU*|BELIEVE HIM?"
+  }
+ ],
+ "shots": {
+  "1": [
+   {
+    "src": "videos/gillette/assets/img/tennisdress.jpg",
+    "c": [
+     0.62,
+     0.27
+    ],
+    "z": [
+     1.5,
+     1.75
+    ],
+    "tag": "a hat of the period, illustrative",
+    "w": 1.3
+   },
+   {
+    "src": "videos/gillette/assets/img/t_hatrack.jpg",
+    "c": [
+     0.33,
+     0.5
+    ],
+    "z": [
+     1.1,
+     1.3
+    ],
+    "w": 0.8
+   },
+   {
+    "src": "videos/gillette/assets/img/s_object.jpg",
+    "c": [
+     0.5,
+     0.62
+    ],
+    "z": [
+     1.0,
+     1.15
+    ],
+    "tag": "period objects, illustrative",
+    "w": 1
+   }
+  ],
+  "2": [
+   {
+    "src": "videos/gillette/assets/img/lily_boat.jpg",
+    "c": [
+     0.5,
+     0.45
+    ],
+    "z": [
+     1.05,
+     1.4
+    ],
+    "tag": "illustrative"
+   },
+   {
+    "src": "videos/gillette/assets/img/grace_ew.jpg",
+    "c": [
+     0.5,
+     0.35
+    ],
+    "z": [
+     1.0,
+     1.15
+    ],
+    "tag": "The Evening World, 1906"
+   },
+   {
+    "src": "videos/gillette/assets/img/grace_full.jpg",
+    "c": [
+     0.5,
+     0.4
+    ],
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  ],
+  "3": [
+   {
+    "src": "videos/gillette/assets/img/hotel_porch.jpg",
+    "c": [
+     0.4,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.4
+    ],
+    "tag": "the hotel, 1911"
+   },
+   {
+    "src": "videos/gillette/assets/img/glen2_lawn.jpg",
+    "c": [
+     0.75,
+     0.4
+    ],
+    "z": [
+     1.1,
+     1.5
+    ],
+    "tag": "the hotel, 1911"
+   }
+  ],
+  "4": [
+   {
+    "src": "videos/gillette/assets/img/t_register.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.2,
+     1.45
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/chester_f.jpg",
+    "c": [
+     0.5,
+     0.42
+    ],
+    "z": [
+     1.0,
+     1.15
+    ]
+   }
+  ],
+  "5": [
+   {
+    "src": "videos/gillette/assets/img/boathouse.jpg",
+    "c": [
+     0.75,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.35
+    ],
+    "tag": "Big Moose Lake, 1911"
+   },
+   {
+    "src": "videos/gillette/assets/img/case_real.jpg",
+    "c": [
+     0.3,
+     0.5
+    ],
+    "z": [
+     1.0,
+     1.25
+    ],
+    "tag": "illustrative"
+   },
+   {
+    "src": "videos/gillette/assets/img/panther_boats.jpg",
+    "c": [
+     0.72,
+     0.4
+    ],
+    "z": [
+     1.05,
+     1.4
+    ],
+    "tag": "illustrative"
+   }
+  ],
+  "6": [
+   {
+    "src": "videos/gillette/assets/img/lodge_woods.jpg",
+    "c": [
+     0.6,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.4
+    ],
+    "tag": "Big Moose Lake, 1911"
+   },
+   {
+    "src": "videos/gillette/assets/img/casesman.jpg",
+    "c": [
+     0.45,
+     0.5
+    ],
+    "z": [
+     1.0,
+     1.25
+    ],
+    "tag": "illustrative"
+   },
+   {
+    "src": "videos/gillette/assets/img/case_near.jpg",
+    "c": [
+     0.35,
+     0.55
+    ],
+    "z": [
+     1.1,
+     1.5
+    ],
+    "tag": "illustrative"
+   }
+  ],
+  "7": [
+   {
+    "src": "videos/gillette/assets/img/hotel_road.jpg",
+    "c": [
+     0.55,
+     0.6
+    ],
+    "z": [
+     1.1,
+     1.6
+    ],
+    "tag": "the hotel, 1911"
+   },
+   {
+    "src": "videos/gillette/assets/img/t_tonight.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.2,
+     1.45
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/grace_f.jpg",
+    "c": [
+     0.5,
+     0.45
+    ],
+    "z": [
+     1.05,
+     1.25
+    ]
+   }
+  ],
+  "8": [
+   {
+    "src": "videos/gillette/assets/img/lake_dock.jpg",
+    "c": [
+     0.8,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.4
+    ],
+    "tag": "Big Moose Lake, 1911"
+   },
+   {
+    "src": "videos/gillette/assets/img/t_end.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.2,
+     1.45
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/n_guilty.jpg",
+    "c": [
+     0.45,
+     0.4
+    ],
+    "z": [
+     1.0,
+     1.2
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/chester_f.jpg",
+    "c": [
+     0.5,
+     0.42
+    ],
+    "z": [
+     1.05,
+     1.3
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/grace_full.jpg",
+    "c": [
+     0.5,
+     0.4
+    ],
+    "z": [
+     1.0,
+     1.2
+    ]
+   }
+  ]
+ }
+}

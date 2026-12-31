@@ -1,0 +1,1903 @@
+{
+ "tone": "silver",
+ "paper": "printed",
+ "music_db": -17,
+ "outro_img": "",
+ "cta": [
+  {
+   "beat": "09"
+  }
+ ],
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/c_n_house.jpg",
+   "shots": [
+    "assets/img/c_n_house.jpg",
+    "assets/cards/plan1.mp4",
+    "assets/img/c_o_gloves.jpg"
+   ],
+   "at": [
+    0.0,
+    2.72,
+    5.76
+   ],
+   "captions": {
+    "assets/img/c_o_gloves.jpg": "Objects from a Sears catalogue, 1928 · illustrative"
+   },
+   "mood": "tension",
+   "amb": "night",
+   "pace": "fast"
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/c_o_pillow.jpg",
+   "shots": [
+    "assets/img/c_o_pillow.jpg",
+    "assets/img/c_o_plier.jpg",
+    "assets/img/c_o_bottle.jpg",
+    "assets/img/c_o_sash.jpg",
+    "assets/img/c_o_sash.jpg"
+   ],
+   "at": [
+    0.0,
+    2.54,
+    3.8,
+    5.0,
+    7.59
+   ],
+   "captions": {
+    "assets/img/c_o_sash.jpg": "A sash weight · our drawing"
+   },
+   "pace": "fast"
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/c_o_bottle.jpg",
+   "shots": [
+    "assets/img/c_o_bottle.jpg",
+    "assets/cards/plan2.mp4",
+    "assets/img/c_n_cars.jpg",
+    "assets/img/c_n_porch.jpg",
+    "assets/img/c_n_rail.jpg",
+    "assets/img/c_n_gable.jpg"
+   ],
+   "at": [
+    0.0,
+    2.84,
+    6.04,
+    8.52,
+    9.44,
+    11.5
+   ],
+   "captions": {},
+   "fx": [
+    {
+     "at": 3.6,
+     "kind": "step"
+    },
+    {
+     "at": 4.2,
+     "kind": "step"
+    },
+    {
+     "at": 9.9,
+     "kind": "step"
+    },
+    {
+     "at": 10.3,
+     "kind": "step"
+    },
+    {
+     "at": 10.7,
+     "kind": "step"
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/c_o_glove.jpg",
+   "shots": [
+    "assets/img/c_o_glove.jpg",
+    "assets/cards/plan3.mp4",
+    "assets/img/c_n_cars.jpg",
+    "assets/img/c_n_porch.jpg"
+   ],
+   "at": [
+    0.0,
+    3.34,
+    6.6,
+    8.36
+   ],
+   "captions": {},
+   "fx": [
+    {
+     "at": 6.0,
+     "kind": "step"
+    },
+    {
+     "at": 6.6,
+     "kind": "step"
+    },
+    {
+     "at": 9.0,
+     "kind": "step"
+    },
+    {
+     "at": 9.6,
+     "kind": "step"
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/c_n_roof.jpg",
+   "shots": [
+    "assets/img/c_n_roof.jpg",
+    "assets/img/c_o_watch.jpg",
+    "assets/img/c_o_wristw.jpg",
+    "assets/img/c_n_stair.jpg",
+    "assets/cards/plan4.mp4"
+   ],
+   "at": [
+    0.0,
+    3.02,
+    4.26,
+    5.82,
+    8.74
+   ],
+   "captions": {
+    "assets/img/c_n_stair.jpg": "A New York staircase, 1923 · illustrative · Library of Congress"
+   },
+   "fx": [
+    {
+     "at": 6.3,
+     "kind": "step"
+    },
+    {
+     "at": 6.9,
+     "kind": "step"
+    },
+    {
+     "at": 9.6,
+     "kind": "step"
+    },
+    {
+     "at": 10.3,
+     "kind": "step"
+    },
+    {
+     "at": 12.2,
+     "kind": "door"
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/c_n_gable.jpg",
+   "shots": [
+    "assets/img/c_n_gable.jpg",
+    "assets/img/c_o_glove.jpg",
+    "assets/img/c_p_ruth_eyes.jpg",
+    "assets/img/c_p_ruth_wide.jpg"
+   ],
+   "at": [
+    0.0,
+    1.6,
+    4.92,
+    6.76
+   ],
+   "captions": {
+    "assets/img/c_p_ruth_wide.jpg": "Ruth Snyder"
+   },
+   "mood": "silence",
+   "breathe": 2.2,
+   "fx": [
+    {
+     "at": 0.3,
+     "kind": "door"
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/c_p_house.jpg",
+   "shots": [
+    "assets/img/c_p_house.jpg",
+    "assets/img/c_stair2.jpg",
+    "assets/img/c_stair2.jpg",
+    "assets/img/c_o_mattress.jpg",
+    "assets/img/c_p_albert_boat.jpg",
+    "assets/img/c_p_ruth_chin2.jpg",
+    "assets/img/c_o_hats.jpg"
+   ],
+   "at": [
+    0.0,
+    2.02,
+    3.97,
+    5.92,
+    8.3,
+    10.54,
+    12.22
+   ],
+   "captions": {
+    "assets/img/c_p_house.jpg": "The Snyder house, Queens Village · Washington Times, 22 March 1927",
+    "assets/img/c_stair2.jpg": "A staircase, 1913 · illustrative · Library of Congress",
+    "assets/img/c_p_albert_boat.jpg": "Albert Snyder on his boat · Washington Times, 12 January 1928"
+   },
+   "mood": "dread",
+   "amb": "room",
+   "pause_before": 1.2,
+   "pace": "fast"
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/c_o_gloves.jpg",
+   "shots": [
+    "assets/img/c_o_gloves.jpg",
+    "assets/img/c_p_judd_studio.jpg",
+    "assets/img/c_p_harriet.jpg",
+    "assets/img/c_p_harriet.jpg",
+    "assets/img/c_rec_loose.jpg"
+   ],
+   "at": [
+    0.0,
+    2.28,
+    3.54,
+    6.49,
+    9.44
+   ],
+   "captions": {
+    "assets/img/c_p_judd_studio.jpg": "Henry Judd Gray",
+    "assets/img/c_p_harriet.jpg": "Harriet Mulhauser, the neighbour · Washington Times, 29 April 1927",
+    "assets/img/c_rec_loose.jpg": "The trial record, 1927: Mrs Mulhauser"
+   },
+   "pace": "fast"
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/c_f0322.jpg",
+   "shots": [
+    "assets/img/c_f0322.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "J. G.",
+      "sub": ""
+     }
+    },
+    "assets/img/c_p_ruth_glare2.jpg",
+    "assets/img/c_p_eyes_judd.jpg",
+    "assets/img/c_p_eyes_judd.jpg",
+    "assets/img/c_p_ruth_table2.jpg",
+    "assets/img/c_p_crowd_cam.jpg",
+    "assets/img/c_p_house_roof.jpg",
+    "assets/img/c_p_pair.jpg",
+    "assets/img/c_p_pair.jpg"
+   ],
+   "at": [
+    0.0,
+    3.06,
+    5.14,
+    7.5,
+    9.19,
+    10.88,
+    13.38,
+    15.46,
+    18.82,
+    20.67
+   ],
+   "captions": {
+    "assets/img/c_p_crowd_cam.jpg": "Outside the courthouse, Long Island City, April 1927"
+   },
+   "mood": "calm",
+   "pace": "fast"
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/c_n_house.jpg",
+   "shots": [
+    "assets/img/c_n_house.jpg",
+    "assets/img/c_o_phone.jpg",
+    "assets/img/c_p_house_cars.jpg",
+    "assets/img/c_p_neighbours.jpg",
+    "assets/img/c_p_house_door.jpg"
+   ],
+   "at": [
+    0.0,
+    2.54,
+    5.82,
+    8.1,
+    11.2
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "street",
+   "pause_before": 1.4,
+   "break": "low",
+   "pace": "fast"
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/c_stair.jpg",
+   "shots": [
+    "assets/img/c_stair.jpg",
+    "assets/img/c_n_win.jpg",
+    "assets/img/c_o_mattress.jpg",
+    "assets/img/c_o_mattress.jpg",
+    "assets/img/c_p_harriet.jpg",
+    "assets/img/c_p_albert_boat2.jpg",
+    "assets/img/c_rec_dead.jpg"
+   ],
+   "at": [
+    0.0,
+    1.58,
+    4.64,
+    7.51,
+    10.38,
+    12.04,
+    14.2
+   ],
+   "captions": {
+    "assets/img/c_stair.jpg": "A New York hall, 1923 · illustrative · Library of Congress",
+    "assets/img/c_rec_dead.jpg": "The trial record: Louis Mulhauser"
+   },
+   "breathe": 2.4,
+   "amb": "room",
+   "pace": "fast"
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/c_p_house.jpg",
+   "shots": [
+    "assets/img/c_p_house.jpg",
+    "assets/img/c_o_boiler.jpg",
+    "assets/img/c_n_door.jpg",
+    "assets/img/c_p_hanson.jpg",
+    "assets/img/c_rec_noneatall.jpg"
+   ],
+   "at": [
+    0.0,
+    2.26,
+    7.0,
+    10.1,
+    16.38
+   ],
+   "captions": {
+    "assets/img/c_o_boiler.jpg": "A house boiler, Sears catalogue, 1928 · illustrative",
+    "assets/img/c_p_hanson.jpg": "Dr Harry Hanson examined Ruth Snyder that day and found no marks",
+    "assets/img/c_rec_noneatall.jpg": "The trial record: Mrs Mulhauser"
+   },
+   "mood": "calm"
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/c_p_crowd_street.jpg",
+   "shots": [
+    "assets/img/c_p_crowd_street.jpg",
+    "assets/img/c_p_ruth_seated2.jpg",
+    "assets/img/c_o_pillow.jpg",
+    "assets/img/c_p_ruth_finger.jpg",
+    "assets/img/c_p_albert_fish2.jpg",
+    "assets/img/c_rec_tears.jpg"
+   ],
+   "at": [
+    0.0,
+    4.86,
+    9.7,
+    11.88,
+    15.22,
+    17.3
+   ],
+   "captions": {
+    "assets/img/c_rec_tears.jpg": "The trial record: Commissioner McLaughlin"
+   },
+   "mood": "dread"
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/c_o_wristw.jpg",
+   "shots": [
+    "assets/img/c_o_wristw.jpg",
+    "assets/img/c_p_house_roof.jpg",
+    "assets/img/c_o_ring.jpg",
+    "assets/img/c_o_mattress.jpg"
+   ],
+   "at": [
+    0.0,
+    1.92,
+    4.72,
+    6.3
+   ],
+   "captions": {},
+   "mood": "reveal",
+   "breathe": 1.8
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/c_p_ruth_cell.jpg",
+   "shots": [
+    "assets/img/c_p_ruth_cell.jpg",
+    "assets/cards/map5.mp4",
+    "assets/img/c_p_gray_a.jpg",
+    "assets/img/c_p_clinton.jpg"
+   ],
+   "at": [
+    0.0,
+    3.82,
+    6.2,
+    8.42
+   ],
+   "captions": {
+    "assets/img/c_p_ruth_cell.jpg": "Ruth Snyder on her way to her cell, March 1927",
+    "assets/img/c_p_clinton.jpg": "Syracuse, 1905 · Library of Congress"
+   },
+   "mood": "tension",
+   "amb": "street"
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/c_p_gray_a.jpg",
+   "shots": [
+    "assets/img/c_p_gray_a.jpg",
+    "assets/img/c_o_table.jpg",
+    "assets/img/c_p_haddon_sit.jpg",
+    "assets/img/c_p_haddon_face.jpg",
+    "assets/img/c_o_corset.jpg",
+    "assets/img/c_p_gray_b.jpg"
+   ],
+   "at": [
+    0.0,
+    1.78,
+    3.12,
+    8.22,
+    13.86,
+    14.98
+   ],
+   "captions": {
+    "assets/img/c_p_haddon_sit.jpg": "Haddon Gray · Washington Times, 28 April 1927"
+   },
+   "mood": "calm",
+   "amb": "crowd",
+   "amb_gain": 0.5,
+   "pause_before": 1.4,
+   "break": "none"
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/c_p_gray_c.jpg",
+   "shots": [
+    "assets/img/c_p_gray_c.jpg",
+    "assets/img/c_o_phone.jpg",
+    "assets/img/c_p_mrs_gray2.jpg",
+    "assets/img/c_p_haddon_face.jpg"
+   ],
+   "at": [
+    0.0,
+    4.38,
+    8.14,
+    9.54
+   ],
+   "captions": {
+    "assets/img/c_p_gray_c.jpg": "Judd Gray · Washington Times, 24 March 1927"
+   }
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/door1.mp4",
+   "shots": [
+    "assets/cards/door1.mp4",
+    "assets/img/c_o_wallphone.jpg",
+    "assets/img/c_p_haddon_stand.jpg",
+    "assets/img/c_o_paper.jpg"
+   ],
+   "at": [
+    0.0,
+    8.48,
+    10.38,
+    11.78
+   ],
+   "captions": {
+    "assets/cards/door1.mp4": "Our drawing"
+   },
+   "mood": "tension",
+   "amb": "room",
+   "fx": [
+    {
+     "at": 1.6,
+     "kind": "door"
+    },
+    {
+     "at": 12.6,
+     "kind": "paper"
+    },
+    {
+     "at": 14.4,
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/c_rec_hello.jpg",
+   "shots": [
+    "assets/img/c_rec_hello.jpg",
+    "assets/img/c_p_ruth_pony2.jpg",
+    "assets/img/c_rec_hello.jpg",
+    "assets/footage/empire1.mp4",
+    "assets/img/c_o_chloro.jpg"
+   ],
+   "at": [
+    0.0,
+    4.54,
+    6.28,
+    11.44,
+    15.44
+   ],
+   "captions": {
+    "assets/img/c_rec_hello.jpg": "People's Exhibit 69, the letter from Syracuse",
+    "assets/footage/empire1.mp4": "The Empire State Express, 1896 · Library of Congress"
+   },
+   "fx": [
+    {
+     "at": 0.6,
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/map1.mp4",
+   "shots": [
+    "assets/cards/map1.mp4",
+    "assets/img/c_p_yard.jpg",
+    "assets/img/c_n_street.jpg",
+    "assets/img/c_n_street.jpg",
+    "assets/cards/map2.mp4",
+    "assets/footage/tunnel1.mp4"
+   ],
+   "at": [
+    0.0,
+    5.1,
+    8.12,
+    10.5,
+    12.88,
+    16.9
+   ],
+   "captions": {
+    "assets/img/c_p_yard.jpg": "Railway yards, New York, 1907 · Library of Congress",
+    "assets/img/c_n_street.jpg": "Long Island City, 1927 · darkened, illustrative",
+    "assets/footage/tunnel1.mp4": "New York subway, 1905 · Library of Congress"
+   },
+   "mood": "chase",
+   "amb": "rain",
+   "pace": "fast"
+  },
+  {
+   "id": "21",
+   "visual": "assets/cards/door2.mp4",
+   "shots": [
+    "assets/cards/door2.mp4",
+    "assets/img/c_p_haddon_stand.jpg",
+    "assets/img/c_p_haddon_stand.jpg",
+    "assets/img/c_o_pillow.jpg",
+    "assets/img/c_p_haddon_det.jpg",
+    "assets/img/c_p_haddon_det.jpg",
+    "assets/img/c_rec_note.jpg"
+   ],
+   "at": [
+    0.0,
+    3.8,
+    5.49,
+    7.18,
+    8.12,
+    10.37,
+    12.62
+   ],
+   "captions": {
+    "assets/img/c_p_haddon_det.jpg": "Haddon Gray with a detective, May 1927",
+    "assets/img/c_rec_note.jpg": "People's Exhibit 71, the note in room 743"
+   },
+   "mood": "reveal",
+   "amb": "room",
+   "breathe": 2.6,
+   "fx": [
+    {
+     "at": 1.0,
+     "kind": "door"
+    },
+    {
+     "at": 12.6,
+     "kind": "paper"
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/c_p_albert_fish2.jpg",
+   "shots": [
+    "assets/img/c_p_albert_fish2.jpg",
+    "assets/img/c_p_haddon_sit.jpg"
+   ],
+   "at": [
+    0.0,
+    2.24
+   ],
+   "captions": {},
+   "mood": "sorrow"
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/c_p_albert.jpg",
+   "shots": [
+    "assets/img/c_p_albert.jpg",
+    "assets/img/c_p_albert_boat2.jpg",
+    "assets/img/c_p_albert_fish.jpg",
+    "assets/img/c_p_ruth_pony.jpg",
+    "assets/img/c_l_palm.jpg",
+    "assets/img/c_p_mrs_gray.jpg",
+    "assets/img/c_l_foyer.jpg"
+   ],
+   "at": [
+    0.0,
+    2.82,
+    4.98,
+    7.62,
+    10.14,
+    15.72,
+    18.42
+   ],
+   "captions": {
+    "assets/img/c_p_albert.jpg": "Albert Snyder · Washington Times, 22 March 1927",
+    "assets/img/c_p_albert_fish.jpg": "Albert Snyder · Washington Times, 22 March 1927",
+    "assets/img/c_l_palm.jpg": "A New York dining room, 1902 · illustrative · Library of Congress",
+    "assets/img/c_p_mrs_gray.jpg": "Mrs Gray · Washington Times, 23 March 1927",
+    "assets/img/c_l_foyer.jpg": "The Waldorf-Astoria, New York, 1902 · Library of Congress"
+   },
+   "amb": "water",
+   "amb_gain": 0.6,
+   "pause_before": 1.4,
+   "break": "low"
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/c_p_house_door.jpg",
+   "shots": [
+    "assets/img/c_p_house_door.jpg",
+    "assets/img/c_o_paper.jpg",
+    "assets/img/c_p_ruth_leaves2.jpg",
+    "assets/img/c_p_gray_star2.jpg",
+    "assets/img/c_p_ruth_seated2.jpg",
+    "assets/img/c_p_ruth_profile.jpg"
+   ],
+   "at": [
+    0.0,
+    1.36,
+    5.06,
+    8.3,
+    10.64,
+    12.8
+   ],
+   "captions": {},
+   "mood": "calm",
+   "amb": "street"
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/c_p_albert_fish2.jpg",
+   "shots": [
+    "assets/img/c_p_albert_fish2.jpg",
+    "assets/img/c_rec_blank.jpg",
+    "assets/img/c_p_newcombe.jpg",
+    "assets/img/c_rec_blank.jpg"
+   ],
+   "at": [
+    0.0,
+    5.5,
+    9.94,
+    13.78
+   ],
+   "captions": {
+    "assets/img/c_rec_blank.jpg": "The trial record: the insurance agent",
+    "assets/img/c_p_newcombe.jpg": "District Attorney Richard Newcombe"
+   },
+   "mood": "dread",
+   "amb": "none"
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/c_p_ruth_read2.jpg",
+   "shots": [
+    "assets/img/c_p_ruth_read2.jpg",
+    "assets/img/c_f0428.jpg",
+    "assets/img/c_o_porch.jpg",
+    "assets/img/c_p_ruth_seated2.jpg",
+    "assets/img/c_rec_ex90.jpg"
+   ],
+   "at": [
+    0.0,
+    5.3,
+    7.04,
+    10.72,
+    13.56
+   ],
+   "captions": {
+    "assets/img/c_rec_ex90.jpg": "People's Exhibit 90, in Ruth Snyder's handwriting (as printed)"
+   },
+   "fx": [
+    {
+     "at": 11.4,
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/c_p_gray_star2.jpg",
+   "shots": [
+    "assets/img/c_p_gray_star2.jpg",
+    "assets/img/c_p_ruth_glare.jpg",
+    "assets/img/c_o_heater.jpg",
+    "assets/img/c_p_house_door.jpg",
+    "assets/img/c_p_ruth_read.jpg",
+    "assets/img/c_o_radio.jpg"
+   ],
+   "at": [
+    0.0,
+    6.18,
+    7.8,
+    13.1,
+    17.28,
+    20.26
+   ],
+   "captions": {
+    "assets/img/c_o_heater.jpg": "A gas heater, Sears catalogue, 1928 · illustrative"
+   },
+   "mood": "tension",
+   "pause_before": 1.2,
+   "break": "none"
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/c_p_albert_boat.jpg",
+   "shots": [
+    "assets/img/c_p_albert_boat.jpg",
+    "assets/img/c_p_ruth_pony2.jpg",
+    "assets/img/c_o_bottle.jpg",
+    "assets/img/c_n_win.jpg",
+    "assets/img/c_rec_hiccough.jpg"
+   ],
+   "at": [
+    0.0,
+    3.52,
+    6.5,
+    9.32,
+    13.8
+   ],
+   "captions": {
+    "assets/img/c_rec_hiccough.jpg": "The trial record: Judd Gray"
+   },
+   "mood": "dread"
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/c_l_waldorf.jpg",
+   "shots": [
+    "assets/img/c_l_waldorf.jpg",
+    "assets/img/c_o_sash.jpg",
+    "assets/img/c_p_ruth_hat.jpg",
+    "assets/img/c_p_ruth_read.jpg",
+    "assets/img/c_p_ruth_hand.jpg",
+    "assets/img/c_p_gray_c.jpg"
+   ],
+   "at": [
+    0.0,
+    3.24,
+    7.54,
+    9.4,
+    11.6,
+    14.44
+   ],
+   "captions": {},
+   "mood": "calm",
+   "amb": "crowd",
+   "amb_gain": 0.5,
+   "fx": [
+    {
+     "at": 11.0,
+     "kind": "paper"
+    },
+    {
+     "at": 16.5,
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/c_n_house.jpg",
+   "shots": [
+    "assets/img/c_n_house.jpg",
+    "assets/img/c_n_street.jpg",
+    "assets/img/c_n_street.jpg",
+    "assets/img/c_p_gray_walk.jpg",
+    "assets/img/c_n_gable.jpg",
+    "assets/img/c_o_window.jpg"
+   ],
+   "at": [
+    0.0,
+    3.36,
+    5.35,
+    7.34,
+    9.48,
+    12.44
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "night",
+   "pause_before": 1.4,
+   "break": "riser",
+   "pace": "fast"
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/c_n_win.jpg",
+   "shots": [
+    "assets/img/c_n_win.jpg",
+    "assets/img/c_n_door.jpg",
+    "assets/img/c_n_street.jpg",
+    "assets/img/c_o_boiler2.jpg",
+    "assets/img/c_o_axe.jpg"
+   ],
+   "at": [
+    0.0,
+    1.6,
+    3.3,
+    4.64,
+    6.62
+   ],
+   "captions": {},
+   "pace": "fast"
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/c_o_watch.jpg",
+   "shots": [
+    "assets/img/c_o_watch.jpg",
+    "assets/img/c_p_yard.jpg",
+    "assets/img/c_o_watch2.jpg",
+    "assets/img/c_n_porch.jpg",
+    "assets/img/c_o_window.jpg",
+    "assets/img/c_p_ruth_blonde.jpg",
+    "assets/img/c_p_ruth_blonde.jpg",
+    "assets/img/c_p_ruth_eyes.jpg"
+   ],
+   "at": [
+    0.0,
+    2.02,
+    4.76,
+    6.04,
+    7.5,
+    10.38,
+    12.92,
+    15.46
+   ],
+   "captions": {},
+   "mood": "chase",
+   "pace": "fast"
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/c_p_gray_star.jpg",
+   "shots": [
+    "assets/img/c_p_gray_star.jpg",
+    "assets/img/c_p_gray_big.jpg",
+    "assets/footage/diamond.mp4",
+    "assets/img/c_p_ruth_read2.jpg",
+    "assets/img/c_p_ruth_read2.jpg",
+    "assets/img/c_o_axe.jpg",
+    "assets/img/c_p_albert_fish2.jpg"
+   ],
+   "at": [
+    0.0,
+    1.36,
+    3.4,
+    5.74,
+    7.74,
+    9.74,
+    13.06
+   ],
+   "captions": {
+    "assets/footage/diamond.mp4": "An express train, 1900 · illustrative · Library of Congress"
+   },
+   "mood": "reveal",
+   "breathe": 2.0,
+   "pace": "fast"
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/c_p_albert.jpg",
+   "shots": [
+    "assets/img/c_p_albert.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "J. G.",
+      "sub": ""
+     }
+    },
+    "assets/img/c_p_pair_judd.jpg"
+   ],
+   "at": [
+    0.0,
+    6.28,
+    9.66
+   ],
+   "captions": {},
+   "mood": "sorrow",
+   "amb": "none"
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/c_p_fidgeon.jpg",
+   "shots": [
+    "assets/img/c_p_fidgeon.jpg",
+    "assets/img/c_p_ruth_profile.jpg",
+    "assets/img/c_p_fidgeon2.jpg",
+    "assets/img/c_p_albert_boat2.jpg"
+   ],
+   "at": [
+    0.0,
+    3.72,
+    6.58,
+    8.16
+   ],
+   "captions": {
+    "assets/img/c_p_fidgeon.jpg": "Mr and Mrs Fidgeon, who gave the party · Washington Times, 27 April 1927"
+   },
+   "mood": "dread",
+   "amb": "crowd",
+   "amb_gain": 0.6,
+   "pause_before": 1.4,
+   "break": "low"
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/c_n_house.jpg",
+   "shots": [
+    "assets/img/c_n_house.jpg",
+    "assets/img/c_n_door.jpg",
+    "assets/img/c_o_stove.jpg",
+    "assets/img/c_o_table.jpg",
+    "assets/img/c_p_ruth_seated.jpg",
+    "assets/img/c_n_stair2.jpg",
+    "assets/img/c_n_stair2.jpg",
+    "assets/img/c_p_gray_big.jpg",
+    "assets/img/c_p_judd_eyes.jpg"
+   ],
+   "at": [
+    0.0,
+    2.36,
+    5.32,
+    6.26,
+    8.14,
+    10.02,
+    11.96,
+    13.9,
+    15.48
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "night",
+   "fx": [
+    {
+     "at": 3.1,
+     "kind": "door"
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/c_o_table.jpg",
+   "shots": [
+    "assets/img/c_o_table.jpg",
+    "assets/img/c_o_watch2.jpg",
+    "assets/img/c_p_sig2.jpg",
+    "assets/img/c_n_stair.jpg"
+   ],
+   "at": [
+    0.0,
+    2.24,
+    4.22,
+    6.94
+   ],
+   "captions": {},
+   "pace": "fast"
+  },
+  {
+   "id": "38",
+   "visual": "assets/cards/plan5.mp4",
+   "shots": [
+    "assets/cards/plan5.mp4",
+    "assets/img/c_p_ruth_chin2.jpg",
+    "assets/img/c_n_stair2.jpg",
+    "assets/img/c_p_albert_fish.jpg",
+    "assets/img/c_n_roof.jpg",
+    "assets/cards/plan6.mp4"
+   ],
+   "at": [
+    0.0,
+    3.58,
+    6.68,
+    8.52,
+    9.7,
+    12.5
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "room",
+   "fx": [
+    {
+     "at": 13.6,
+     "kind": "step"
+    },
+    {
+     "at": 14.2,
+     "kind": "step"
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/c_p_ruth_glare2.jpg",
+   "shots": [
+    "assets/img/c_p_ruth_glare2.jpg",
+    "assets/img/c_p_fidgeon2.jpg",
+    "assets/img/c_p_ruth_hat.jpg",
+    "assets/img/c_rec_try.jpg"
+   ],
+   "at": [
+    0.0,
+    2.1,
+    6.58,
+    10.24
+   ],
+   "captions": {
+    "assets/img/c_rec_try.jpg": "The trial record: Judd Gray"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/c_n_porch.jpg",
+   "shots": [
+    "assets/img/c_n_porch.jpg",
+    "assets/img/c_p_pair.jpg"
+   ],
+   "at": [
+    0.0,
+    1.96
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 1.8,
+   "pace": "fast"
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/c_p_jurors_a.jpg",
+   "shots": [
+    "assets/img/c_p_jurors_a.jpg",
+    "assets/img/c_n_roof.jpg",
+    "assets/img/c_n_roof.jpg",
+    "assets/img/c_n_roof.jpg",
+    "assets/img/c_p_judd_eyes.jpg",
+    "assets/img/c_rec_mommie.jpg"
+   ],
+   "at": [
+    0.0,
+    1.82,
+    4.51,
+    7.19,
+    9.88,
+    12.12
+   ],
+   "captions": {
+    "assets/img/c_rec_mommie.jpg": "The trial record: Judd Gray"
+   },
+   "breathe": 3.0,
+   "pace": "fast"
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/c_p_pair_judd.jpg",
+   "shots": [
+    "assets/img/c_p_pair_judd.jpg",
+    "assets/img/c_o_sash.jpg",
+    "assets/img/c_p_pair_ruth.jpg",
+    "assets/img/c_p_ruth_glare.jpg",
+    "assets/img/c_rec_nohand.jpg"
+   ],
+   "at": [
+    0.0,
+    1.74,
+    4.74,
+    7.76,
+    10.6
+   ],
+   "captions": {
+    "assets/img/c_rec_nohand.jpg": "The trial record: Ruth Snyder"
+   },
+   "mood": "sorrow"
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/c_o_wristw.jpg",
+   "shots": [
+    "assets/img/c_o_wristw.jpg",
+    "assets/img/c_o_boiler.jpg",
+    "assets/img/c_o_boiler2.jpg",
+    "assets/img/c_p_bag.jpg",
+    "assets/img/c_o_sash.jpg",
+    "assets/img/c_p_exhibit.jpg",
+    "assets/img/c_o_hats.jpg",
+    "assets/img/c_o_hats.jpg"
+   ],
+   "at": [
+    0.0,
+    2.58,
+    5.22,
+    8.62,
+    11.46,
+    16.38,
+    19.78,
+    24.31
+   ],
+   "captions": {
+    "assets/img/c_p_exhibit.jpg": "The county detective with the exhibits, April 1927"
+   },
+   "mood": "tension",
+   "amb": "fire",
+   "amb_gain": 0.8
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/c_p_ruth_profile.jpg",
+   "shots": [
+    "assets/img/c_p_ruth_profile.jpg",
+    "assets/img/c_p_ruth_profile.jpg",
+    "assets/img/c_p_gray_star.jpg",
+    "assets/img/c_o_ring.jpg",
+    "assets/img/c_p_ruth_pony2.jpg",
+    "assets/img/c_o_mattress.jpg",
+    "assets/img/c_o_mattress.jpg",
+    "assets/img/c_n_gable.jpg",
+    "assets/img/c_p_gray_star2.jpg",
+    "assets/img/c_p_gray_star2.jpg",
+    "assets/img/c_rec_years.jpg"
+   ],
+   "at": [
+    0.0,
+    1.77,
+    3.54,
+    4.74,
+    7.22,
+    10.18,
+    11.9,
+    13.62,
+    15.22,
+    16.91,
+    18.6
+   ],
+   "captions": {
+    "assets/img/c_rec_years.jpg": "The trial record: Judd Gray"
+   },
+   "mood": "dread",
+   "amb": "room",
+   "breathe": 2.0,
+   "pace": "fast"
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/c_n_street.jpg",
+   "shots": [
+    "assets/img/c_n_street.jpg",
+    "assets/img/c_n_street.jpg",
+    "assets/img/c_p_gray_a.jpg",
+    "assets/img/c_p_house_cars.jpg",
+    "assets/img/c_p_willis.jpg",
+    "assets/img/c_p_willis.jpg"
+   ],
+   "at": [
+    0.0,
+    1.75,
+    3.5,
+    5.9,
+    6.76,
+    8.5
+   ],
+   "captions": {
+    "assets/img/c_p_willis.jpg": "Nathaniel Willis, who waited for the same bus · Washington Times, 29 April 1927"
+   },
+   "mood": "chase",
+   "amb": "street",
+   "pause_before": 1.4,
+   "break": "hit",
+   "pace": "fast"
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/c_p_willis.jpg",
+   "shots": [
+    "assets/img/c_p_willis.jpg",
+    "assets/img/c_o_bottle.jpg",
+    "assets/img/c_o_bottle.jpg",
+    "assets/img/c_p_willis.jpg",
+    "assets/img/c_o_bottle.jpg",
+    "assets/img/c_p_gray_c.jpg",
+    "assets/img/c_rec_hell.jpg"
+   ],
+   "at": [
+    0.0,
+    3.04,
+    4.81,
+    6.58,
+    9.44,
+    12.52,
+    14.62
+   ],
+   "captions": {
+    "assets/img/c_rec_hell.jpg": "The trial record: Nathaniel Willis"
+   },
+   "pace": "fast"
+  },
+  {
+   "id": "47",
+   "visual": "assets/footage/el1.mp4",
+   "shots": [
+    "assets/footage/el1.mp4",
+    "assets/img/c_p_house_cars.jpg",
+    "assets/img/c_p_gray_a.jpg",
+    "assets/img/c_p_mathis.jpg",
+    "assets/img/c_p_gray_star2.jpg",
+    "assets/img/c_rec_tip.jpg",
+    "assets/img/c_p_mathis.jpg",
+    "assets/img/c_p_gray_specs.jpg",
+    "assets/img/c_p_gray_specs.jpg",
+    "assets/img/c_p_jurors_b.jpg"
+   ],
+   "at": [
+    0.0,
+    2.46,
+    4.72,
+    6.0,
+    7.84,
+    10.5,
+    13.8,
+    16.7,
+    18.75,
+    20.8
+   ],
+   "captions": {
+    "assets/footage/el1.mp4": "New York, elevated railway, 1899 · Library of Congress",
+    "assets/img/c_p_mathis.jpg": "Paul Mathis, taxi driver · Washington Times, 29 April 1927",
+    "assets/img/c_rec_tip.jpg": "The trial record: Paul Mathis"
+   },
+   "pace": "fast"
+  },
+  {
+   "id": "48",
+   "visual": "assets/footage/empire2.mp4",
+   "shots": [
+    "assets/footage/empire2.mp4",
+    "assets/img/c_p_gray_b.jpg",
+    "assets/img/c_rec_remember.jpg",
+    "assets/footage/rails.mp4",
+    "assets/cards/map3.mp4",
+    "assets/img/c_p_sig2.jpg",
+    "assets/img/c_p_sig2.jpg"
+   ],
+   "at": [
+    0.0,
+    1.54,
+    4.14,
+    7.56,
+    9.44,
+    13.84,
+    17.41
+   ],
+   "captions": {
+    "assets/footage/empire2.mp4": "The Empire State Express, 1905 · Library of Congress",
+    "assets/img/c_rec_remember.jpg": "The trial record: the conductor"
+   },
+   "mood": "chase",
+   "amb": "train",
+   "breathe": 2.6,
+   "pace": "fast"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/door3.mp4",
+   "shots": [
+    "assets/cards/door3.mp4",
+    "assets/img/c_o_pillow.jpg",
+    "assets/img/c_rec_perfect.jpg"
+   ],
+   "at": [
+    0.0,
+    2.98,
+    6.38
+   ],
+   "captions": {},
+   "mood": "calm",
+   "amb": "room",
+   "pause_before": 1.2,
+   "break": "none"
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/c_p_haddon_det.jpg",
+   "shots": [
+    "assets/img/c_p_haddon_det.jpg",
+    "assets/img/c_p_gray_star.jpg",
+    "assets/img/c_p_clinton.jpg",
+    "assets/img/c_p_house_door.jpg",
+    "assets/img/c_n_win.jpg",
+    "assets/img/c_o_corset.jpg",
+    "assets/img/c_o_hats.jpg",
+    "assets/img/c_p_albert_fish.jpg",
+    "assets/img/c_p_gray_det.jpg",
+    "assets/img/c_p_haddon_sit.jpg"
+   ],
+   "at": [
+    0.0,
+    2.66,
+    5.24,
+    7.46,
+    10.62,
+    13.22,
+    16.02,
+    21.32,
+    22.9,
+    26.08
+   ],
+   "captions": {
+    "assets/img/c_p_gray_det.jpg": "Under arrest · Washington Times, 22 March 1927"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/c_p_ruth_crowd.jpg",
+   "shots": [
+    "assets/img/c_p_ruth_crowd.jpg",
+    "assets/img/c_p_ruth_seated.jpg",
+    "assets/img/c_f0418.jpg",
+    "assets/img/c_p_ruth_read.jpg",
+    "assets/img/c_l_foyer.jpg",
+    "assets/img/c_p_ruth_finger.jpg"
+   ],
+   "at": [
+    0.0,
+    4.5,
+    7.11,
+    10.08,
+    13.62,
+    15.58
+   ],
+   "captions": {
+    "assets/img/c_p_ruth_crowd.jpg": "Ruth Snyder at the courthouse, March 1927"
+   },
+   "mood": "tension",
+   "pause_before": 1.4,
+   "break": "low"
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/c_p_ruth_glare2.jpg",
+   "shots": [
+    "assets/img/c_p_ruth_glare2.jpg",
+    "assets/img/c_p_ruth_leaves.jpg",
+    "assets/img/c_p_ruth_table2.jpg",
+    "assets/img/c_p_ruth_table2.jpg",
+    "assets/img/c_rec_policeman.jpg"
+   ],
+   "at": [
+    0.0,
+    2.92,
+    5.18,
+    7.66,
+    10.14
+   ],
+   "captions": {
+    "assets/img/c_rec_policeman.jpg": "The trial record: Commissioner McLaughlin"
+   },
+   "pace": "fast"
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/c_p_ruth_cell2.jpg",
+   "shots": [
+    "assets/img/c_p_ruth_cell2.jpg",
+    "assets/img/c_p_ruth_leaves.jpg",
+    "assets/img/c_p_ruth_chin.jpg",
+    "assets/img/c_p_ruth_cell.jpg",
+    "assets/img/c_p_ruth_cell.jpg",
+    "assets/img/c_o_watch.jpg",
+    "assets/img/c_p_ruth_crowd.jpg"
+   ],
+   "at": [
+    0.0,
+    2.78,
+    5.84,
+    7.3,
+    9.88,
+    12.46,
+    15.8
+   ],
+   "captions": {},
+   "mood": "chase",
+   "fx": [
+    {
+     "at": 9.6,
+     "kind": "door"
+    },
+    {
+     "at": 13.8,
+     "kind": "door"
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/c_p_hide2.jpg",
+   "shots": [
+    "assets/img/c_p_hide2.jpg",
+    "assets/img/c_p_ruth_chin2.jpg",
+    "assets/img/c_p_ruth_chin2.jpg",
+    "assets/img/c_p_ruth_table.jpg",
+    "assets/img/c_p_ruth_table.jpg",
+    "assets/img/c_rec_party.jpg"
+   ],
+   "at": [
+    0.0,
+    2.1,
+    4.33,
+    6.56,
+    8.31,
+    10.06
+   ],
+   "captions": {
+    "assets/img/c_p_ruth_table.jpg": "Ruth Snyder with her lawyers, April 1927",
+    "assets/img/c_rec_party.jpg": "The trial record: Commissioner McLaughlin"
+   },
+   "mood": "silence",
+   "breathe": 2.8,
+   "fx": [
+    {
+     "at": 7.9,
+     "kind": "paper"
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/c_p_clinton.jpg",
+   "shots": [
+    "assets/img/c_p_clinton.jpg",
+    "assets/cards/door2.mp4",
+    "assets/img/c_p_gray_det.jpg",
+    "assets/img/c_p_haddon_face.jpg",
+    "assets/img/c_p_gray_sig.jpg",
+    "assets/footage/tunnel2.mp4"
+   ],
+   "at": [
+    0.0,
+    4.66,
+    7.9,
+    9.76,
+    12.6,
+    14.4
+   ],
+   "captions": {
+    "assets/img/c_p_gray_sig.jpg": "Judd Gray is shown his own signature, March 1927"
+   },
+   "mood": "reveal",
+   "amb": "none",
+   "pause_before": 1.4,
+   "fx": [
+    {
+     "at": 5.4,
+     "kind": "door"
+    }
+   ],
+   "break": "none"
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/c_l_diner.jpg",
+   "shots": [
+    "assets/img/c_l_diner.jpg",
+    "assets/img/c_p_ruth_crowd.jpg",
+    "assets/img/c_p_gray_star.jpg",
+    "assets/img/c_p_judd_studio.jpg",
+    "assets/img/c_p_gray_big.jpg",
+    "assets/footage/empire1.mp4"
+   ],
+   "at": [
+    0.0,
+    4.94,
+    9.24,
+    13.28,
+    15.24,
+    20.14
+   ],
+   "captions": {
+    "assets/img/c_l_diner.jpg": "A dining car, 1905 · illustrative · Library of Congress"
+   },
+   "mood": "tension",
+   "amb": "train",
+   "amb_gain": 0.8
+  },
+  {
+   "id": "57",
+   "visual": "assets/img/c_p_gray_specs.jpg",
+   "shots": [
+    "assets/img/c_p_gray_specs.jpg",
+    "assets/img/c_rec_basket.jpg",
+    "assets/img/c_p_sig2.jpg",
+    "assets/img/c_p_judd_eyes.jpg",
+    "assets/img/c_p_gray_b.jpg",
+    "assets/img/c_p_ruth_glare.jpg",
+    "assets/img/c_p_ruth_glare.jpg"
+   ],
+   "at": [
+    0.0,
+    2.36,
+    6.18,
+    8.2,
+    11.26,
+    13.58,
+    16.04
+   ],
+   "captions": {
+    "assets/img/c_rec_basket.jpg": "The trial record: Lieutenant McDermott"
+   },
+   "pace": "fast"
+  },
+  {
+   "id": "58",
+   "visual": "assets/cards/map4.mp4",
+   "shots": [
+    "assets/cards/map4.mp4",
+    "assets/img/c_p_gray_walk.jpg",
+    "assets/footage/rails.mp4",
+    "assets/img/c_p_eyes_judd.jpg",
+    "assets/img/c_p_eyes_judd.jpg",
+    "assets/img/c_rec_pullman.jpg"
+   ],
+   "at": [
+    0.0,
+    3.62,
+    6.5,
+    9.46,
+    11.23,
+    13.0
+   ],
+   "captions": {
+    "assets/img/c_rec_pullman.jpg": "The trial record: Lieutenant McDermott"
+   },
+   "mood": "chase",
+   "pace": "fast"
+  },
+  {
+   "id": "59",
+   "visual": "assets/img/c_p_gray_specs.jpg",
+   "shots": [
+    "assets/img/c_p_gray_specs.jpg",
+    "assets/img/c_p_judd_eyes.jpg"
+   ],
+   "at": [
+    0.0,
+    3.12
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "train",
+   "amb_gain": 0.4,
+   "breathe": 1.5,
+   "pace": "fast"
+  },
+  {
+   "id": "60",
+   "visual": "assets/img/c_p_judd_studio.jpg",
+   "shots": [
+    "assets/img/c_p_judd_studio.jpg",
+    "assets/img/c_rec_athouse.jpg"
+   ],
+   "at": [
+    0.0,
+    1.58
+   ],
+   "captions": {
+    "assets/img/c_rec_athouse.jpg": "The trial record: Lieutenant McDermott"
+   },
+   "breathe": 3.0
+  },
+  {
+   "id": "61",
+   "visual": "assets/img/c_p_crowd_cam.jpg",
+   "shots": [
+    "assets/img/c_p_crowd_cam.jpg",
+    "assets/img/c_f0418.jpg",
+    "assets/img/c_rec_serpent.jpg",
+    "assets/img/c_rec_sand.jpg",
+    "assets/img/c_p_scudder.jpg",
+    "assets/img/c_p_house_cars.jpg",
+    "assets/img/c_p_newcombe.jpg",
+    "assets/img/c_rec_notone.jpg"
+   ],
+   "at": [
+    0.0,
+    1.96,
+    4.0,
+    6.2,
+    8.54,
+    12.28,
+    16.68,
+    18.76
+   ],
+   "captions": {
+    "assets/img/c_rec_serpent.jpg": "The trial record: Gray's lawyer",
+    "assets/img/c_rec_sand.jpg": "The trial record: Snyder's lawyer",
+    "assets/img/c_p_scudder.jpg": "Justice Townsend Scudder",
+    "assets/img/c_rec_notone.jpg": "The trial record: Lorraine Snyder's evidence"
+   },
+   "mood": "reveal",
+   "amb": "crowd",
+   "pause_before": 1.4,
+   "fx": [
+    {
+     "at": 2.2,
+     "kind": "shutter"
+    },
+    {
+     "at": 9.3,
+     "kind": "shutter"
+    }
+   ],
+   "break": "hit"
+  },
+  {
+   "id": "62",
+   "visual": "assets/img/c_p_haddon_det.jpg",
+   "shots": [
+    "assets/img/c_p_haddon_det.jpg",
+    "assets/img/c_p_gray_big.jpg",
+    "assets/img/c_rec_idid.jpg",
+    "assets/img/c_p_haddon_sit.jpg",
+    "assets/img/c_p_verdict_gray.jpg"
+   ],
+   "at": [
+    0.0,
+    5.3,
+    6.15,
+    8.74,
+    11.6
+   ],
+   "captions": {
+    "assets/img/c_rec_idid.jpg": "The trial record: Haddon Gray"
+   },
+   "mood": "sorrow",
+   "amb": "none"
+  },
+  {
+   "id": "63",
+   "visual": "assets/img/c_f0502.jpg",
+   "shots": [
+    "assets/img/c_f0502.jpg",
+    "assets/img/c_p_hazelton.jpg",
+    "assets/img/c_rec_jg.jpg",
+    "assets/img/c_o_ring.jpg",
+    "assets/img/c_rec_finest.jpg",
+    "assets/img/c_p_ruth_table.jpg",
+    "assets/img/c_p_ruth_chin.jpg"
+   ],
+   "at": [
+    0.0,
+    1.52,
+    4.16,
+    9.4,
+    15.58,
+    18.26,
+    23.12
+   ],
+   "captions": {
+    "assets/img/c_p_hazelton.jpg": "Her lawyers, Dana Wallace and Edgar Hazelton",
+    "assets/img/c_rec_jg.jpg": "The trial record: Ruth Snyder",
+    "assets/img/c_rec_finest.jpg": "The trial record: Ruth Snyder"
+   },
+   "mood": "tension",
+   "amb": "room"
+  },
+  {
+   "id": "64",
+   "visual": "assets/img/c_f0505.jpg",
+   "shots": [
+    "assets/img/c_f0505.jpg",
+    "assets/img/c_p_albert_fish.jpg",
+    "assets/img/c_p_pair_judd.jpg"
+   ],
+   "at": [
+    0.0,
+    2.82,
+    5.2
+   ],
+   "captions": {}
+  },
+  {
+   "id": "65",
+   "visual": "assets/img/c_p_newcombe2.jpg",
+   "shots": [
+    "assets/img/c_p_newcombe2.jpg",
+    "assets/img/c_f0426.jpg",
+    "assets/img/c_p_crowd_cam.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "NOT A PIN",
+      "sub": ""
+     }
+    },
+    "assets/img/c_rec_slip.jpg",
+    "assets/img/c_p_mrs_gray.jpg",
+    "assets/img/c_p_gray_det.jpg"
+   ],
+   "at": [
+    0.0,
+    2.0,
+    5.0,
+    8.96,
+    10.48,
+    18.16,
+    20.42
+   ],
+   "captions": {
+    "assets/img/c_rec_slip.jpg": "The trial record: Commissioner McLaughlin"
+   },
+   "mood": "reveal",
+   "fx": [
+    {
+     "at": 2.0,
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "id": "66",
+   "visual": "assets/img/c_rec_jg.jpg",
+   "shots": [
+    "assets/img/c_rec_jg.jpg",
+    "assets/img/c_rec_slip.jpg",
+    "assets/img/c_p_jurors_walk.jpg",
+    "assets/img/c_p_jury_return.jpg",
+    "assets/img/c_p_house.jpg",
+    "assets/img/c_rec_loose.jpg",
+    "assets/img/c_rec_pullman.jpg"
+   ],
+   "at": [
+    0.0,
+    1.84,
+    4.66,
+    8.6,
+    13.74,
+    14.92,
+    16.96
+   ],
+   "captions": {
+    "assets/img/c_p_jurors_walk.jpg": "The jury · Washington Times, 30 April 1927"
+   },
+   "mood": "calm"
+  },
+  {
+   "id": "67",
+   "visual": "assets/img/c_p_jurors_a.jpg",
+   "shots": [
+    "assets/img/c_p_jurors_a.jpg",
+    "assets/img/c_f0513.jpg",
+    "assets/img/c_l_singsing.jpg",
+    "assets/img/c_p_crowd_night.jpg",
+    "assets/img/c_f0113.jpg",
+    "assets/img/c_p_gates.jpg"
+   ],
+   "at": [
+    0.0,
+    1.12,
+    2.7,
+    6.38,
+    7.74,
+    11.02
+   ],
+   "captions": {
+    "assets/img/c_l_singsing.jpg": "Sing Sing · Library of Congress",
+    "assets/img/c_p_crowd_night.jpg": "Outside Sing Sing, 12 January 1928"
+   },
+   "mood": "dread",
+   "amb": "night",
+   "fx": [
+    {
+     "at": 11.5,
+     "kind": "shutter"
+    }
+   ]
+  },
+  {
+   "id": "68",
+   "visual": "assets/img/c_p_albert_boat.jpg",
+   "shots": [
+    "assets/img/c_p_albert_boat.jpg",
+    "assets/img/c_rec_boat.jpg",
+    "assets/img/c_p_albert_boat2.jpg",
+    "assets/img/c_p_albert_smile.jpg"
+   ],
+   "at": [
+    0.0,
+    2.54,
+    6.2,
+    10.8
+   ],
+   "captions": {
+    "assets/img/c_rec_boat.jpg": "The trial record: Ruth Snyder"
+   },
+   "mood": "sorrow",
+   "amb": "water",
+   "breathe": 3.5,
+   "pause_before": 1.0,
+   "break": "none"
+  },
+  {
+   "id": "69",
+   "visual": "assets/img/c_p_eyes_judd.jpg",
+   "shots": [
+    "assets/img/c_p_eyes_judd.jpg",
+    "assets/img/c_p_eyes_ruth.jpg",
+    "assets/img/c_p_pair.jpg",
+    "assets/img/c_p_ruth_wide.jpg",
+    "assets/img/c_p_house_roof.jpg",
+    "assets/img/c_p_house_roof.jpg"
+   ],
+   "at": [
+    0.0,
+    3.38,
+    5.26,
+    8.76,
+    10.02,
+    14.49
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "none"
+  }
+ ],
+ "chapters": {
+  "01": "The man in the dark",
+  "10": "The wife who was tied up",
+  "16": "The alibi in room 743",
+  "23": "Ruth Snyder, Judd Gray and Albert",
+  "30": "The first attempt",
+  "35": "The night of the murder",
+  "45": "The policeman at the bus stop",
+  "51": "Has he confessed?",
+  "55": "The train to Poughkeepsie",
+  "61": "The trial and the pin",
+  "68": "The boat called Jessie G."
+ }
+}

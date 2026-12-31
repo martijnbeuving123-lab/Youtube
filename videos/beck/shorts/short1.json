@@ -1,0 +1,207 @@
+{
+ "video": "videos/beck/out/beck.mp4",
+ "captions": "deliveries/beck/captions.srt",
+ "end_label": "FULL CASE: ADOLF BECK, 1896",
+ "start": 1.0,
+ "end": 45.8,
+ "hook": [
+  "2 MEN. 1 FACE.",
+  "16 WITNESSES…"
+ ],
+ "hook_red": [
+  "WHICH ONE",
+  "DID IT?"
+ ],
+ "end_card": [
+  "THE PROOF",
+  "WAS IN",
+  "HIS FILE."
+ ],
+ "end_at": 40.4,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 5.4,
+   "src": "videos/beck/assets/img/tall_pair.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 5.4,
+   "t1": 9.2,
+   "src": "videos/beck/assets/img/tall_beck.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 9.2,
+   "t1": 13.0,
+   "src": "videos/beck/assets/img/tall_smith.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 13.0,
+   "t1": 17.1,
+   "src": "videos/beck/assets/img/tall_side.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 17.1,
+   "t1": 21.0,
+   "src": "frame:21.3",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 21.0,
+   "t1": 25.6,
+   "src": "videos/beck/assets/img/fenchurch.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.45,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 25.6,
+   "t1": 30.6,
+   "src": "videos/beck/assets/img/tall_pair.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 30.6,
+   "t1": 34.4,
+   "src": "videos/beck/assets/img/prison_corridor.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 34.4,
+   "t1": 38.0,
+   "src": "videos/beck/assets/img/cell_man.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.6,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 38.0,
+   "t1": 40.4,
+   "src": "frame:42.4",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  }
+ ]
+}

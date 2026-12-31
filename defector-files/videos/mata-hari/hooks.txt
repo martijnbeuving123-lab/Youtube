@@ -1,0 +1,6 @@
+1. A radio message from Madrid to Berlin named an agent H twenty-one, and eight months later a famous dancer was shot at Vincennes. — 36 (kept: code-name opening)
+2. The Germans sent her code name in a cipher they knew France had broken, and France shot her for it. — 36
+3. France executed Mata Hari for costing fifty thousand lives, and no one has ever traced a single death to her. — 35
+4. She admitted taking twenty thousand francs from Germany, and the question is whether she ever gave Germany anything back. — 35
+5. The case against the most famous spy of the First World War rested on a code name in a German message the French could read. — 35
+(hookscore.py rewards "you"; this channel avoids it. Hook 2 states contested points as fact, so 1 is kept.)

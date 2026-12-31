@@ -1,0 +1,102 @@
+{
+ "video": "videos/mahon/out/mahon.mp4",
+ "captions": "deliveries/mahon/captions.srt",
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "start": 688.0,
+ "end": 725.8,
+ "hook": [
+  "2 TINY SPOTS",
+  "OF BLOOD."
+ ],
+ "hook_red": [
+  "NO AXE MARK",
+  "ON THE DOOR."
+ ],
+ "end_card": [
+  "WHAT DID",
+  "SPILSBURY",
+  "SAY?"
+ ],
+ "end_at": 37.8,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 7,
+   "src": "videos/mahon/assets/img/officers_house.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t0": 7,
+   "t1": 15,
+   "src": "frame:695",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 15,
+   "t1": 21,
+   "src": "frame:703",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 21,
+   "t1": 29,
+   "src": "videos/mahon/assets/img/bungalow_model_int.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t0": 29,
+   "t1": 37.8,
+   "src": "frame:721",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  }
+ ],
+ "_note": "Short 1 (slot 09:00, 14 Dec). Beats 34-35. Hook form: number-led statement (title '2 Tiny Spots of Blood. 1 Bent Leg\u2026 And No Axe Mark on the Door.'), hookscore 43 \u2014 the weakest hook goes to 09:00 (slot experiment)."
+}

@@ -1,0 +1,2061 @@
+{
+ "tone": "cold",
+ "paper": "typed",
+ "music_db": -17,
+ "outro_img": "",
+ "cta": [
+  {
+   "beat": "11"
+  }
+ ],
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/leak.mp4",
+   "shots": [
+    "assets/cards/leak.mp4",
+    "assets/footage/mail.mp4",
+    "assets/img/c_o_trunks.jpg",
+    "assets/img/c_trunk_n.jpg",
+    "assets/img/c_o_trunk.jpg",
+    "assets/img/c_tag1.jpg"
+   ],
+   "at": [
+    0.0,
+    1.78,
+    3.52,
+    6.1,
+    8.58,
+    9.72
+   ],
+   "captions": {
+    "assets/footage/mail.mp4": "A mail train, 1903 · illustrative · Library of Congress",
+    "assets/img/c_o_trunks.jpg": "Trunks from a Sears catalogue, 1928 · illustrative",
+    "assets/img/c_tag1.jpg": "The real baggage tags · Daily Alaska Empire, 31 Oct 1931"
+   },
+   "mood": "tension",
+   "amb": "crowd",
+   "amb_gain": 0.45,
+   "pace": "fast"
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/c_tag1z.jpg",
+   "shots": [
+    "assets/img/c_tag1z.jpg",
+    "assets/img/c_tag2.jpg",
+    "assets/cards/key_sand.mp4"
+   ],
+   "at": [
+    0.0,
+    3.32,
+    5.34
+   ],
+   "captions": {},
+   "fx": [
+    {
+     "at": 1.4,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/c_d_ruth.jpg",
+   "shots": [
+    "assets/img/c_d_ruth.jpg",
+    "assets/img/c_face_f.jpg",
+    "assets/img/c_d_brother.jpg",
+    "assets/img/c_tag2.jpg"
+   ],
+   "at": [
+    0.0,
+    2.82,
+    5.24,
+    8.02
+   ],
+   "captions": {
+    "assets/img/c_face_f.jpg": "Winnie Ruth Judd · Washington Times, 26 Oct 1931",
+    "assets/img/c_d_brother.jpg": "Burton McKinnell, her brother · October 1931"
+   },
+   "fx": [
+    {
+     "at": 0.6,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 1.2,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 1.8,
+     "kind": "step",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/c_o_trunk3.jpg",
+   "shots": [
+    "assets/img/c_o_trunk3.jpg",
+    "assets/img/c_t_return.jpg",
+    "assets/cards/key_sand.mp4",
+    "assets/img/c_t_keys.jpg"
+   ],
+   "at": [
+    0.0,
+    1.42,
+    4.34,
+    6.46
+   ],
+   "captions": {},
+   "pace": "fast"
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/c_brother_f.jpg",
+   "shots": [
+    "assets/img/c_brother_f.jpg",
+    "assets/img/c_kin.jpg",
+    "assets/img/c_o_trunk_n.jpg",
+    "assets/img/c_eyes_n.jpg"
+   ],
+   "at": [
+    0.0,
+    2.5,
+    4.8,
+    6.5
+   ],
+   "captions": {
+    "assets/img/c_kin.jpg": "Her husband, his sister and her brother · 22 Oct 1931"
+   },
+   "mood": "dread",
+   "pace": "fast"
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/c_t_bodies.jpg",
+   "shots": [
+    "assets/img/c_t_bodies.jpg"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 1.6,
+   "pace": "fast"
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/c_d_brother.jpg",
+   "shots": [
+    "assets/img/c_d_brother.jpg",
+    "assets/img/c_brother_f.jpg",
+    "assets/img/c_d_standing.jpg",
+    "assets/img/c_d_standing_r2.jpg",
+    "assets/img/c_t_knew.jpg",
+    "assets/img/c_kin.jpg"
+   ],
+   "at": [
+    0.0,
+    2.24,
+    5.34,
+    7.37,
+    9.4,
+    12.12
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "street",
+   "pace": "fast"
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/c_tag1.jpg",
+   "shots": [
+    "assets/img/c_tag1.jpg",
+    "assets/img/c_o_trunks_n.jpg",
+    "assets/img/c_o_trunks_n_r2.jpg",
+    "assets/img/c_trunk.jpg",
+    "assets/img/c_trunk_n.jpg",
+    "assets/img/c_clues.jpg"
+   ],
+   "at": [
+    0.0,
+    2.6,
+    4.53,
+    6.46,
+    8.82,
+    10.92
+   ],
+   "captions": {
+    "assets/img/c_trunk.jpg": "Police with the trunk · October 1931",
+    "assets/img/c_clues.jpg": "Searching for clues · November 1931"
+   },
+   "mood": "tension",
+   "amb": "room",
+   "fx": [
+    {
+     "at": 6.5,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/c_trunk2.jpg",
+   "shots": [
+    "assets/img/c_trunk2.jpg",
+    "assets/img/c_o_hatsuit.jpg",
+    "assets/img/c_o_hatsuit_r2.jpg",
+    "assets/img/c_o_hatbox.jpg",
+    "assets/img/c_t_suit.jpg"
+   ],
+   "at": [
+    0.0,
+    1.86,
+    4.15,
+    6.44,
+    7.32
+   ],
+   "captions": {},
+   "pace": "fast"
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/c_close_f.jpg",
+   "shots": [
+    "assets/img/c_close_f.jpg",
+    "assets/img/c_gallows2.jpg",
+    "assets/img/c_gallows2_r2.jpg",
+    "assets/img/c_deathcell_r.jpg",
+    "assets/cards/n1.mp4",
+    "assets/cards/n5.mp4",
+    "assets/img/c_here_f.jpg"
+   ],
+   "at": [
+    0.0,
+    2.22,
+    4.02,
+    5.82,
+    8.74,
+    10.1,
+    12.68
+   ],
+   "captions": {
+    "assets/img/c_here_f.jpg": "The night she came back · Evening Star, 31 Oct 1939"
+   },
+   "mood": "chase",
+   "amb": "none",
+   "fx": [
+    {
+     "at": 2.6,
+     "kind": "shutter",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/c_eyes.jpg",
+   "shots": [
+    "assets/img/c_eyes.jpg",
+    "assets/cards/cal6.mp4",
+    "assets/cards/box_shut.mp4",
+    "assets/img/c_bnf_two.jpg",
+    "assets/img/c_bnf_two_r2.jpg",
+    "assets/img/c_d_close.jpg",
+    "assets/img/c_d_close_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    1.16,
+    4.86,
+    6.64,
+    8.72,
+    10.8,
+    12.53
+   ],
+   "captions": {},
+   "mood": "calm",
+   "pace": "fast"
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/c_dup_n.jpg",
+   "shots": [
+    "assets/img/c_dup_n.jpg",
+    "assets/img/c_o_trunk_n.jpg",
+    "assets/img/c_o_trunk_n_r2.jpg",
+    "assets/img/c_dup_nz.jpg",
+    "assets/img/c_d_ruth39n.jpg",
+    "assets/img/c_dup_n.jpg"
+   ],
+   "at": [
+    0.0,
+    2.38,
+    4.45,
+    6.52,
+    7.6,
+    9.6
+   ],
+   "captions": {
+    "assets/img/c_dup_n.jpg": "The house in Phoenix, photographed in 2025 · darkened"
+   },
+   "mood": "dread",
+   "amb": "night",
+   "pause_before": 1.2,
+   "break": "low",
+   "pace": "fast"
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/c_dup_side.jpg",
+   "shots": [
+    "assets/img/c_dup_side.jpg",
+    "assets/img/c_t_sorry.jpg",
+    "assets/img/c_dup_n.jpg"
+   ],
+   "at": [
+    0.0,
+    2.18,
+    6.92
+   ],
+   "captions": {},
+   "fx": [
+    {
+     "at": 0.5,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 1.0,
+     "kind": "step",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/c_o_trunk_n.jpg",
+   "shots": [
+    "assets/img/c_o_trunk_n.jpg",
+    "assets/img/c_t_heavy.jpg",
+    "assets/img/c_trunk_n.jpg",
+    "assets/img/c_trunk_n_r2.jpg",
+    "assets/img/c_garage_n.jpg",
+    "assets/img/c_o_trunk_n.jpg"
+   ],
+   "at": [
+    0.0,
+    2.0,
+    5.58,
+    7.86,
+    10.14,
+    12.56
+   ],
+   "captions": {},
+   "mood": "tension",
+   "pace": "fast"
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/c_dup_nz.jpg",
+   "shots": [
+    "assets/img/c_dup_nz.jpg",
+    "assets/cards/key_sand.mp4"
+   ],
+   "at": [
+    0.0,
+    1.82
+   ],
+   "captions": {},
+   "fx": [
+    {
+     "at": 1.0,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/c_dup_side.jpg",
+   "shots": [
+    "assets/img/c_dup_side.jpg",
+    "assets/img/c_dup_side_r2.jpg",
+    "assets/img/c_dup_nz.jpg",
+    "assets/img/c_hands_n.jpg",
+    "assets/cards/key_ward.mp4",
+    "assets/img/c_eyes_n.jpg"
+   ],
+   "at": [
+    0.0,
+    1.91,
+    3.82,
+    6.64,
+    8.3,
+    10.34
+   ],
+   "captions": {},
+   "amb": "night",
+   "fx": [
+    {
+     "at": 6.2,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 6.7,
+     "kind": "step",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "17",
+   "visual": "assets/cards/lights.mp4",
+   "shots": [
+    "assets/cards/lights.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 2.4,
+   "fx": [
+    {
+     "at": 0.5,
+     "kind": "shutter",
+     "gain": 0.8
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/c_t_lights.jpg",
+   "shots": [
+    "assets/img/c_t_lights.jpg",
+    "assets/cards/lightsoff.mp4",
+    "assets/img/c_o_trunk_n.jpg",
+    "assets/img/c_o_trunk_n_r2.jpg",
+    "assets/img/c_house_n.jpg"
+   ],
+   "at": [
+    0.0,
+    3.1,
+    7.88,
+    10.54,
+    13.2
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "night",
+   "fx": [
+    {
+     "at": 4.2,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/c_o_set.jpg",
+   "shots": [
+    "assets/img/c_o_set.jpg",
+    "assets/img/c_o_set_r2.jpg",
+    "assets/img/c_rails.jpg",
+    "assets/img/c_o_hatsuit.jpg",
+    "assets/img/c_station_n.jpg",
+    "assets/cards/map_la.mp4"
+   ],
+   "at": [
+    0.0,
+    2.05,
+    4.1,
+    6.3,
+    8.84,
+    11.24
+   ],
+   "captions": {
+    "assets/img/c_rails.jpg": "Phoenix Union Station today"
+   },
+   "mood": "dread",
+   "amb": "train",
+   "breathe": 1.8,
+   "pace": "fast"
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/c_anne_sammy.jpg",
+   "shots": [
+    "assets/img/c_anne_sammy.jpg",
+    "assets/img/c_anne_f.jpg",
+    "assets/img/c_sammy_f.jpg",
+    "assets/img/c_d_sammy.jpg",
+    "assets/img/c_d_anne.jpg"
+   ],
+   "at": [
+    0.0,
+    4.32,
+    8.38,
+    13.18,
+    14.74
+   ],
+   "captions": {
+    "assets/img/c_anne_sammy.jpg": "Anne LeRoi and Hedvig Samuelson",
+    "assets/img/c_anne_f.jpg": "Anne LeRoi",
+    "assets/img/c_sammy_f.jpg": "Hedvig Samuelson"
+   },
+   "mood": "sorrow",
+   "amb": "none",
+   "pause_before": 0.8,
+   "break": "none"
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/c_house.jpg",
+   "shots": [
+    "assets/img/c_house.jpg",
+    "assets/img/c_house_n.jpg",
+    "assets/img/c_clues.jpg",
+    "assets/img/c_hands.jpg"
+   ],
+   "at": [
+    0.0,
+    4.5,
+    7.36,
+    10.18
+   ],
+   "captions": {
+    "assets/img/c_house.jpg": "The house, November 1931"
+   },
+   "mood": "dread",
+   "amb": "night"
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/c_d_face.jpg",
+   "shots": [
+    "assets/img/c_d_face.jpg",
+    "assets/img/c_d_face_r2.jpg",
+    "assets/img/c_facemap.jpg",
+    "assets/footage/mail.mp4",
+    "assets/img/c_t_widow.jpg",
+    "assets/img/c_face_f.jpg"
+   ],
+   "at": [
+    0.0,
+    2.11,
+    4.22,
+    6.46,
+    13.0,
+    17.04
+   ],
+   "captions": {
+    "assets/img/c_facemap.jpg": "The papers \"read\" her face · Washington Times, 28 Oct 1931"
+   },
+   "mood": "chase",
+   "amb": "street",
+   "pause_before": 1.2,
+   "break": "riser",
+   "pace": "fast"
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/c_d_ruth39n.jpg",
+   "shots": [
+    "assets/img/c_d_ruth39n.jpg",
+    "assets/img/c_d_table.jpg",
+    "assets/img/c_d_table_r2.jpg",
+    "assets/img/c_eyes_n.jpg",
+    "assets/img/c_eyes_n_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    2.06,
+    4.14,
+    6.22,
+    7.97
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "room",
+   "pace": "fast"
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/c_t_dye.jpg",
+   "shots": [
+    "assets/img/c_t_dye.jpg",
+    "assets/img/c_d_standing.jpg",
+    "assets/img/c_hands.jpg",
+    "assets/img/c_hands_r2.jpg",
+    "assets/img/c_d_yard.jpg",
+    "assets/img/c_d_yard_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    2.66,
+    5.38,
+    7.45,
+    9.52,
+    11.44
+   ],
+   "captions": {
+    "assets/img/c_d_yard.jpg": "In the prison yard · January 1933"
+   },
+   "amb": "water",
+   "amb_gain": 0.5,
+   "pace": "fast"
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/c_yard_f.jpg",
+   "shots": [
+    "assets/img/c_yard_f.jpg",
+    "assets/img/c_yard_f_r2.jpg",
+    "assets/img/c_stretcher_f.jpg",
+    "assets/img/c_stretcher_f_r2.jpg",
+    "assets/img/c_stretcher.jpg",
+    "assets/img/c_booking.jpg",
+    "assets/img/c_t_surrender.jpg"
+   ],
+   "at": [
+    0.0,
+    3.19,
+    6.38,
+    8.27,
+    10.16,
+    11.86,
+    14.32
+   ],
+   "captions": {
+    "assets/img/c_stretcher.jpg": "Her hand is treated · Washington Times, 24 Oct 1931",
+    "assets/img/c_booking.jpg": "Booked · Washington Times, 26 October 1931"
+   },
+   "mood": "dread",
+   "amb": "wind",
+   "pace": "fast"
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/c_hands_n.jpg",
+   "shots": [
+    "assets/img/c_hands_n.jpg",
+    "assets/cards/torn_r.mp4",
+    "assets/img/c_t_letter.jpg"
+   ],
+   "at": [
+    0.0,
+    5.5,
+    9.38
+   ],
+   "captions": {},
+   "fx": [
+    {
+     "at": 3.6,
+     "kind": "paper",
+     "gain": 0.6
+    },
+    {
+     "at": 4.1,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/c_husb_f.jpg",
+   "shots": [
+    "assets/img/c_husb_f.jpg",
+    "assets/img/c_d_husband.jpg",
+    "assets/img/c_lawyers.jpg",
+    "assets/img/c_kin.jpg",
+    "assets/img/c_d_ruth.jpg",
+    "assets/img/c_d_ruth_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    2.28,
+    3.13,
+    5.46,
+    7.9,
+    9.77
+   ],
+   "captions": {
+    "assets/img/c_husb_f.jpg": "Dr William Judd",
+    "assets/img/c_lawyers.jpg": "Her lawyers · Washington Times, 22 Jan 1932"
+   },
+   "mood": "tension",
+   "amb": "street",
+   "fx": [
+    {
+     "at": 5.4,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/c_surrender_w.jpg",
+   "shots": [
+    "assets/img/c_surrender_w.jpg",
+    "assets/img/c_lawyers.jpg",
+    "assets/img/c_lawyers_r2.jpg",
+    "assets/img/c_d_booking.jpg"
+   ],
+   "at": [
+    0.0,
+    2.42,
+    5.09,
+    7.76
+   ],
+   "captions": {
+    "assets/img/c_surrender_w.jpg": "The surrender, 23 October 1931 · Evening Star"
+   },
+   "mood": "chase",
+   "pace": "fast"
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/c_surrender_w.jpg",
+   "shots": [
+    "assets/img/c_surrender_w.jpg",
+    "assets/img/c_surrender_f.jpg",
+    "assets/img/c_surrender_f_r2.jpg",
+    "assets/img/c_d_ruth.jpg",
+    "assets/img/c_d_ruth_r2.jpg",
+    "assets/img/c_bnf_h.jpg",
+    "assets/img/c_d_ruth2.jpg",
+    "assets/img/c_d_ruth2_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    1.82,
+    3.77,
+    5.72,
+    8.37,
+    11.02,
+    12.6,
+    16.21
+   ],
+   "captions": {
+    "assets/img/c_surrender_f.jpg": "Washington Times, 24 October 1931"
+   },
+   "mood": "reveal",
+   "amb": "crowd",
+   "fx": [
+    {
+     "at": 1.6,
+     "kind": "shutter",
+     "gain": 0.6
+    },
+    {
+     "at": 2.1,
+     "kind": "shutter",
+     "gain": 0.6
+    },
+    {
+     "at": 2.9,
+     "kind": "shutter",
+     "gain": 0.6
+    },
+    {
+     "at": 3.3,
+     "kind": "shutter",
+     "gain": 0.6
+    }
+   ],
+   "breathe": 2.2,
+   "pace": "fast"
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/c_house.jpg",
+   "shots": [
+    "assets/img/c_house.jpg",
+    "assets/img/c_crowd.jpg",
+    "assets/img/c_house_z.jpg",
+    "assets/img/c_crowd.jpg"
+   ],
+   "at": [
+    0.0,
+    4.8,
+    7.66,
+    10.54
+   ],
+   "captions": {
+    "assets/img/c_crowd.jpg": "Sightseers at the house, November 1931"
+   },
+   "mood": "calm",
+   "amb": "crowd",
+   "amb_gain": 0.5
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/c_house_z.jpg",
+   "shots": [
+    "assets/img/c_house_z.jpg",
+    "assets/img/c_house_z_r2.jpg",
+    "assets/img/c_t_mattress.jpg",
+    "assets/img/c_garage.jpg",
+    "assets/img/c_garage_r2.jpg",
+    "assets/img/c_garage_z.jpg",
+    "assets/img/c_t_tracks.jpg"
+   ],
+   "at": [
+    0.0,
+    1.86,
+    3.72,
+    7.68,
+    10.07,
+    12.46,
+    14.54
+   ],
+   "captions": {
+    "assets/img/c_garage.jpg": "Behind the house · Washington Times, 24 Oct 1931"
+   },
+   "mood": "dread",
+   "amb": "wind",
+   "pace": "fast"
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/c_d_eating.jpg",
+   "shots": [
+    "assets/img/c_d_eating.jpg",
+    "assets/img/c_hallo_f2.jpg",
+    "assets/img/c_sammy_f.jpg",
+    "assets/img/c_anne_f.jpg",
+    "assets/img/c_stretcher_f.jpg"
+   ],
+   "at": [
+    0.0,
+    1.28,
+    8.6,
+    13.02,
+    15.04
+   ],
+   "captions": {
+    "assets/img/c_hallo_f2.jpg": "J. J. Halloran · cleared by a judge, January 1933"
+   },
+   "mood": "tension",
+   "amb": "room",
+   "pause_before": 1.2,
+   "break": "hit"
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/c_hand_x.jpg",
+   "shots": [
+    "assets/img/c_hand_x.jpg",
+    "assets/img/c_prints.jpg",
+    "assets/img/c_hands.jpg",
+    "assets/img/c_stretcher.jpg"
+   ],
+   "at": [
+    0.0,
+    2.24,
+    5.92,
+    8.24
+   ],
+   "captions": {
+    "assets/img/c_hand_x.jpg": "In jail with a reporter · United Press, 1932",
+    "assets/img/c_prints.jpg": "Fingerprints · Washington Times, 30 Oct 1931"
+   }
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/c_husb_f.jpg",
+   "shots": [
+    "assets/img/c_husb_f.jpg",
+    "assets/img/c_t_slight.jpg",
+    "assets/img/c_o_court.jpg",
+    "assets/img/c_alien.jpg"
+   ],
+   "at": [
+    0.0,
+    3.58,
+    6.28,
+    8.62
+   ],
+   "captions": {
+    "assets/img/c_alien.jpg": "The doctors at the trial · Evening Star, 29 Jan 1932"
+   },
+   "mood": "dread"
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/c_trial_h.jpg",
+   "shots": [
+    "assets/img/c_trial_h.jpg",
+    "assets/img/c_trial_h_r2.jpg",
+    "assets/img/c_d_anne.jpg",
+    "assets/img/c_o_court.jpg",
+    "assets/img/c_t_court.jpg",
+    "assets/img/c_tag1z.jpg",
+    "assets/img/c_tag1z_r2.jpg",
+    "assets/img/c_t_return.jpg"
+   ],
+   "at": [
+    0.0,
+    2.12,
+    4.24,
+    5.09,
+    5.94,
+    7.16,
+    9.0,
+    10.84
+   ],
+   "captions": {
+    "assets/img/c_trial_h.jpg": "With her husband at the trial · 19 January 1932"
+   },
+   "mood": "tension",
+   "amb": "crowd",
+   "amb_gain": 0.5,
+   "pace": "fast"
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/c_d_counsel.jpg",
+   "shots": [
+    "assets/img/c_d_counsel.jpg",
+    "assets/cards/torn.mp4",
+    "assets/img/c_t_letter.jpg",
+    "assets/img/c_sammy_f.jpg",
+    "assets/img/c_anne_f.jpg",
+    "assets/img/c_anne_f_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    2.94,
+    4.8,
+    7.9,
+    10.88,
+    12.79
+   ],
+   "captions": {},
+   "mood": "reveal",
+   "fx": [
+    {
+     "at": 0.8,
+     "kind": "paper",
+     "gain": 0.6
+    },
+    {
+     "at": 1.6,
+     "kind": "paper",
+     "gain": 0.6
+    },
+    {
+     "at": 2.4,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/c_hands.jpg",
+   "shots": [
+    "assets/img/c_hands.jpg",
+    "assets/img/c_counsel.jpg",
+    "assets/img/c_alien.jpg"
+   ],
+   "at": [
+    0.0,
+    4.98,
+    7.82
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "room"
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/c_d_catton.jpg",
+   "shots": [
+    "assets/img/c_d_catton.jpg",
+    "assets/img/c_t_chicken.jpg",
+    "assets/img/c_catton_f.jpg",
+    "assets/img/c_t_drank.jpg",
+    "assets/img/c_close_f.jpg"
+   ],
+   "at": [
+    0.0,
+    2.66,
+    7.7,
+    11.48,
+    14.6
+   ],
+   "captions": {
+    "assets/img/c_d_catton.jpg": "Dr Joseph Catton · Las Vegas Age, 26 Jan 1932"
+   },
+   "mood": "tension",
+   "breathe": 1.5
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/c_d_halloran.jpg",
+   "shots": [
+    "assets/img/c_d_halloran.jpg",
+    "assets/img/c_t_indiscreet.jpg",
+    "assets/img/c_halloran_f.jpg"
+   ],
+   "at": [
+    0.0,
+    3.54,
+    6.56
+   ],
+   "captions": {},
+   "mood": "calm"
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/c_jury.jpg",
+   "shots": [
+    "assets/img/c_jury.jpg",
+    "assets/img/c_t_gallows.jpg",
+    "assets/img/c_trial_h.jpg",
+    "assets/img/c_eyes.jpg",
+    "assets/img/c_d_close.jpg",
+    "assets/img/c_d_close_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    3.02,
+    5.14,
+    7.08,
+    8.14,
+    11.59
+   ],
+   "captions": {
+    "assets/img/c_jury.jpg": "The trial jury · Las Vegas Age, 26 Jan 1932"
+   },
+   "mood": "dread",
+   "amb": "clock",
+   "amb_gain": 0.5,
+   "breathe": 2.0,
+   "pace": "fast"
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/c_gallows.jpg",
+   "shots": [
+    "assets/img/c_gallows.jpg",
+    "assets/img/c_gallows2.jpg",
+    "assets/img/c_gallows_r.jpg",
+    "assets/img/c_bnf_two.jpg",
+    "assets/cards/cal_feb.mp4"
+   ],
+   "at": [
+    0.0,
+    2.38,
+    7.36,
+    9.5,
+    10.96
+   ],
+   "captions": {
+    "assets/img/c_gallows.jpg": "The trap at Florence · Washington Times, 11 Feb 1932",
+    "assets/img/c_bnf_two.jpg": "Leaving court after the sentence, 1932 · Agence Mondial, BnF"
+   },
+   "mood": "dread",
+   "amb": "wind",
+   "pause_before": 1.2,
+   "fx": [
+    {
+     "at": 1.4,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "break": "low"
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/c_yard_f.jpg",
+   "shots": [
+    "assets/img/c_yard_f.jpg",
+    "assets/img/c_yard_f_r2.jpg",
+    "assets/img/c_d_yard.jpg",
+    "assets/img/c_d_yard_r2.jpg",
+    "assets/img/c_rocker.jpg",
+    "assets/img/c_hallo_f2.jpg",
+    "assets/img/c_d_rocker.jpg",
+    "assets/img/c_halloran_f.jpg"
+   ],
+   "at": [
+    0.0,
+    2.82,
+    5.64,
+    7.49,
+    9.34,
+    11.6,
+    14.44,
+    17.56
+   ],
+   "captions": {
+    "assets/img/c_d_rocker.jpg": "Washington Times, 3 January 1933"
+   },
+   "mood": "tension",
+   "amb": "street",
+   "pace": "fast"
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/c_d_stand.jpg",
+   "shots": [
+    "assets/img/c_d_stand.jpg",
+    "assets/img/c_halloran_f.jpg",
+    "assets/img/c_stand_f.jpg",
+    "assets/img/c_d_halloran.jpg",
+    "assets/img/c_d_halloran_r2.jpg",
+    "assets/img/c_d_stand2.jpg",
+    "assets/img/c_t_prove.jpg"
+   ],
+   "at": [
+    0.0,
+    1.38,
+    3.98,
+    5.54,
+    7.66,
+    9.78,
+    12.05
+   ],
+   "captions": {
+    "assets/img/c_d_stand.jpg": "On the witness stand · 20 January 1933"
+   },
+   "mood": "chase",
+   "amb": "crowd",
+   "amb_gain": 0.5,
+   "pace": "fast"
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/c_t_print.jpg",
+   "shots": [
+    "assets/img/c_t_print.jpg",
+    "assets/img/c_house_z.jpg",
+    "assets/img/c_house_z_r2.jpg",
+    "assets/img/c_d_halloran.jpg",
+    "assets/img/c_d_halloran_r2.jpg",
+    "assets/img/c_hallo_f2.jpg",
+    "assets/img/c_hallo_f2_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    5.06,
+    7.54,
+    10.02,
+    12.04,
+    14.06,
+    15.96
+   ],
+   "captions": {},
+   "mood": "reveal",
+   "amb": "room",
+   "pace": "fast"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/cal14.mp4",
+   "shots": [
+    "assets/cards/cal14.mp4",
+    "assets/img/c_jury.jpg",
+    "assets/img/c_t_talk.jpg",
+    "assets/img/c_gallows2.jpg"
+   ],
+   "at": [
+    0.0,
+    1.92,
+    6.06,
+    11.98
+   ],
+   "captions": {},
+   "mood": "sorrow"
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/c_deathcell.jpg",
+   "shots": [
+    "assets/img/c_deathcell.jpg",
+    "assets/img/c_t_ready.jpg",
+    "assets/img/c_d_oval.jpg",
+    "assets/img/c_d_oval_r2.jpg",
+    "assets/cards/cal21.mp4"
+   ],
+   "at": [
+    0.0,
+    3.2,
+    6.56,
+    8.73,
+    10.9
+   ],
+   "captions": {
+    "assets/img/c_deathcell.jpg": "In her cell at Florence · Evening Star, 7 April 1933"
+   },
+   "mood": "chase",
+   "amb": "night",
+   "pace": "fast"
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/c_deathdoor.jpg",
+   "shots": [
+    "assets/img/c_deathdoor.jpg",
+    "assets/img/c_moods.jpg",
+    "assets/img/c_hearing3.jpg",
+    "assets/img/c_oval_f.jpg",
+    "assets/img/c_t_threefourths.jpg"
+   ],
+   "at": [
+    0.0,
+    4.98,
+    10.06,
+    13.94,
+    17.28
+   ],
+   "captions": {
+    "assets/img/c_deathdoor.jpg": "Her husband leaves the death house · 17 April 1933",
+    "assets/img/c_moods.jpg": "Daily Alaska Empire, 24 April 1933",
+    "assets/img/c_hearing3.jpg": "At the sanity hearing · 17 April 1933"
+   },
+   "mood": "tension",
+   "amb": "clock",
+   "amb_gain": 0.5
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/c_t_hearst.jpg",
+   "shots": [
+    "assets/img/c_t_hearst.jpg",
+    "assets/img/c_d_judd33.jpg",
+    "assets/img/c_deathcell_r.jpg"
+   ],
+   "at": [
+    0.0,
+    3.0,
+    7.94
+   ],
+   "captions": {
+    "assets/img/c_d_judd33.jpg": "Winnie Ruth Judd, January 1933"
+   },
+   "fx": [
+    {
+     "at": 1.0,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/c_hearing3.jpg",
+   "shots": [
+    "assets/img/c_hearing3.jpg",
+    "assets/img/c_hearing_f.jpg",
+    "assets/img/c_oval_f.jpg",
+    "assets/img/c_d_hearing.jpg",
+    "assets/cards/cal28.mp4",
+    "assets/img/c_d_deathdoor.jpg"
+   ],
+   "at": [
+    0.0,
+    3.2,
+    5.14,
+    7.28,
+    9.6,
+    13.52
+   ],
+   "captions": {
+    "assets/img/c_d_hearing.jpg": "At the sanity hearing · Washington Times, 17 April 1933"
+   },
+   "mood": "dread",
+   "amb": "crowd",
+   "amb_gain": 0.5,
+   "pace": "fast"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/votes.mp4",
+   "shots": [
+    "assets/cards/votes.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 2.0,
+   "pace": "fast"
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/c_t_cheer.jpg",
+   "shots": [
+    "assets/img/c_t_cheer.jpg",
+    "assets/img/c_d_hearing.jpg",
+    "assets/img/c_bnf_h.jpg",
+    "assets/img/c_t_remains.jpg",
+    "assets/img/c_d_judd33.jpg",
+    "assets/img/c_t_regain.jpg"
+   ],
+   "at": [
+    0.0,
+    4.04,
+    6.92,
+    8.38,
+    13.62,
+    15.08
+   ],
+   "captions": {},
+   "mood": "reveal",
+   "amb": "crowd"
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/c_d_deathdoor.jpg",
+   "shots": [
+    "assets/img/c_d_deathdoor.jpg",
+    "assets/cards/box_shut.mp4",
+    "assets/cards/cal6.mp4",
+    "assets/cards/key_plain.mp4"
+   ],
+   "at": [
+    0.0,
+    3.08,
+    4.8,
+    7.32
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "none",
+   "breathe": 1.5
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/c_hospital.jpg",
+   "shots": [
+    "assets/img/c_hospital.jpg",
+    "assets/img/c_hospital_r2.jpg",
+    "assets/img/c_d_moodc.jpg",
+    "assets/img/c_mood_smile.jpg",
+    "assets/img/c_ruth39_f.jpg",
+    "assets/img/c_hospital_n.jpg"
+   ],
+   "at": [
+    0.0,
+    4.06,
+    8.12,
+    9.58,
+    11.44,
+    14.04
+   ],
+   "captions": {
+    "assets/img/c_hospital.jpg": "The Arizona State Hospital building, photographed in 2014"
+   },
+   "mood": "sorrow",
+   "amb": "room",
+   "pause_before": 1.3,
+   "break": "none"
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/n1.mp4",
+   "shots": [
+    "assets/cards/n1.mp4",
+    "assets/img/c_d_ruth39.jpg",
+    "assets/img/c_d_ruth39_r2.jpg",
+    "assets/img/c_t_bed.jpg",
+    "assets/img/c_hospital.jpg",
+    "assets/img/c_ruth39_f.jpg",
+    "assets/img/c_ruth39_f_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    2.24,
+    4.0,
+    5.76,
+    7.98,
+    11.28,
+    13.71
+   ],
+   "captions": {
+    "assets/img/c_d_ruth39.jpg": "Washington Daily News, 26 October 1939"
+   },
+   "mood": "tension",
+   "amb": "night",
+   "fx": [
+    {
+     "at": 0.9,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/c_d_ruth39n.jpg",
+   "shots": [
+    "assets/img/c_d_ruth39n.jpg",
+    "assets/img/c_t_fifteen.jpg",
+    "assets/img/c_door_n.jpg"
+   ],
+   "at": [
+    0.0,
+    3.24,
+    7.94
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "night",
+   "fx": [
+    {
+     "at": 8.6,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 9.2,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 9.8,
+     "kind": "step",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/c_t_induce.jpg",
+   "shots": [
+    "assets/img/c_t_induce.jpg",
+    "assets/img/c_hospital_d.jpg",
+    "assets/img/c_d_ruth39.jpg",
+    "assets/img/c_t_beauty.jpg"
+   ],
+   "at": [
+    0.0,
+    4.7,
+    5.72,
+    7.88
+   ],
+   "captions": {},
+   "mood": "calm",
+   "amb": "none"
+  },
+  {
+   "id": "57",
+   "visual": "assets/img/c_hospital_n.jpg",
+   "shots": [
+    "assets/img/c_hospital_n.jpg",
+    "assets/img/c_hospital_n_r2.jpg",
+    "assets/img/c_d_table.jpg",
+    "assets/img/c_d_table_r2.jpg",
+    "assets/img/c_hospital_d.jpg",
+    "assets/img/c_hospital_d_r2.jpg",
+    "assets/cards/door_knock.mp4"
+   ],
+   "at": [
+    0.0,
+    2.08,
+    4.16,
+    6.24,
+    8.32,
+    10.48,
+    12.64
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "night",
+   "breathe": 2.4,
+   "fx": [
+    {
+     "at": 15.7,
+     "kind": "stamp",
+     "gain": 0.9
+    },
+    {
+     "at": 16.12,
+     "kind": "stamp",
+     "gain": 0.9
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "58",
+   "visual": "assets/cards/door_open.mp4",
+   "shots": [
+    "assets/cards/door_open.mp4",
+    "assets/img/c_here_f.jpg",
+    "assets/img/c_here_f_r2.jpg",
+    "assets/img/c_t_hereiam.jpg",
+    "assets/img/c_d_here.jpg"
+   ],
+   "at": [
+    0.0,
+    1.14,
+    3.06,
+    4.98,
+    9.28
+   ],
+   "captions": {},
+   "mood": "reveal",
+   "amb": "room",
+   "fx": [
+    {
+     "at": 0.7,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "59",
+   "visual": "assets/cards/n2.mp4",
+   "shots": [
+    "assets/cards/n2.mp4",
+    "assets/img/c_t_second.jpg",
+    "assets/img/c_hospital_nw.jpg",
+    "assets/img/c_mood_smile.jpg"
+   ],
+   "at": [
+    0.0,
+    4.42,
+    7.96,
+    11.36
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "night",
+   "fx": [
+    {
+     "at": 0.8,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "60",
+   "visual": "assets/img/c_t_jitters.jpg",
+   "shots": [
+    "assets/img/c_t_jitters.jpg",
+    "assets/img/c_d_smile.jpg",
+    "assets/cards/map_yuma.mp4",
+    "assets/img/c_ruth39_f.jpg"
+   ],
+   "at": [
+    0.0,
+    1.58,
+    5.26,
+    9.88
+   ],
+   "captions": {},
+   "amb": "wind"
+  },
+  {
+   "id": "61",
+   "visual": "assets/img/c_t_joke.jpg",
+   "shots": [
+    "assets/img/c_t_joke.jpg",
+    "assets/img/c_t_joke_r2.jpg",
+    "assets/img/c_moods.jpg",
+    "assets/img/c_d_oval.jpg",
+    "assets/img/c_t_joke2.jpg",
+    "assets/img/c_facemap.jpg"
+   ],
+   "at": [
+    0.0,
+    3.75,
+    7.5,
+    8.35,
+    13.02,
+    15.0
+   ],
+   "captions": {},
+   "mood": "calm",
+   "amb": "none",
+   "fx": [
+    {
+     "at": 2.0,
+     "kind": "stamp",
+     "gain": 0.4
+    },
+    {
+     "at": 6.0,
+     "kind": "stamp",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "62",
+   "visual": "assets/cards/n3.mp4",
+   "shots": [
+    "assets/cards/n3.mp4",
+    "assets/img/c_t_twodoors.jpg",
+    "assets/img/c_hospital_n.jpg",
+    "assets/cards/key_ward.mp4",
+    "assets/img/c_t_conniv.jpg"
+   ],
+   "at": [
+    0.0,
+    4.18,
+    8.5,
+    11.8,
+    18.62
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "night",
+   "fx": [
+    {
+     "at": 0.8,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "63",
+   "visual": "assets/img/c_d_moodc.jpg",
+   "shots": [
+    "assets/img/c_d_moodc.jpg",
+    "assets/img/c_bnf_h.jpg",
+    "assets/img/c_hospital_w.jpg",
+    "assets/img/c_d_white.jpg"
+   ],
+   "at": [
+    0.0,
+    1.2,
+    2.92,
+    8.58
+   ],
+   "captions": {},
+   "mood": "sorrow",
+   "amb": "room"
+  },
+  {
+   "id": "64",
+   "visual": "assets/img/c_mood_c.jpg",
+   "shots": [
+    "assets/img/c_mood_c.jpg",
+    "assets/img/c_t_mother.jpg",
+    "assets/img/c_t_mother_r2.jpg",
+    "assets/cards/n4.mp4",
+    "assets/img/c_t_fourth.jpg"
+   ],
+   "at": [
+    0.0,
+    0.86,
+    5.83,
+    10.8,
+    11.65
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "room",
+   "fx": [
+    {
+     "at": 9.0,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "65",
+   "visual": "assets/cards/n5.mp4",
+   "shots": [
+    "assets/cards/n5.mp4",
+    "assets/cards/rope.mp4",
+    "assets/img/c_d_rope.jpg",
+    "assets/img/c_rope_f.jpg"
+   ],
+   "at": [
+    0.0,
+    2.52,
+    11.64,
+    13.84
+   ],
+   "captions": {
+    "assets/img/c_d_rope.jpg": "A nurse with the rope · Evening Star, 4 February 1952"
+   },
+   "mood": "chase",
+   "amb": "wind",
+   "fx": [
+    {
+     "at": 0.8,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "66",
+   "visual": "assets/img/c_hospital_nw.jpg",
+   "shots": [
+    "assets/img/c_hospital_nw.jpg",
+    "assets/img/c_t_rope.jpg",
+    "assets/cards/door_shut.mp4",
+    "assets/img/c_d_judd33.jpg",
+    "assets/img/c_t_imback.jpg"
+   ],
+   "at": [
+    0.0,
+    2.02,
+    4.46,
+    10.12,
+    12.88
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "night",
+   "pace": "fast"
+  },
+  {
+   "id": "67",
+   "visual": "assets/img/c_d_white.jpg",
+   "shots": [
+    "assets/img/c_d_white.jpg",
+    "assets/img/c_hospital.jpg",
+    "assets/img/c_d_stand2.jpg",
+    "assets/img/c_t_commute.jpg",
+    "assets/img/c_bnf_face.jpg"
+   ],
+   "at": [
+    0.0,
+    2.72,
+    9.3,
+    13.44,
+    15.18
+   ],
+   "captions": {},
+   "mood": "reveal",
+   "amb": "none"
+  },
+  {
+   "id": "68",
+   "visual": "assets/img/c_t_friends.jpg",
+   "shots": [
+    "assets/img/c_t_friends.jpg",
+    "assets/img/c_d_moodc.jpg",
+    "assets/img/c_d_moodc_r2.jpg",
+    "assets/cards/n6.mp4",
+    "assets/cards/screen.mp4",
+    "assets/img/c_t_gum.jpg",
+    "assets/img/c_t_sixth.jpg",
+    "assets/img/c_hospital_w.jpg"
+   ],
+   "at": [
+    0.0,
+    1.96,
+    3.9,
+    5.84,
+    8.32,
+    10.52,
+    13.06,
+    14.96
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "water",
+   "amb_gain": 0.35,
+   "pace": "fast"
+  },
+  {
+   "id": "69",
+   "visual": "assets/img/c_hospital_nw.jpg",
+   "shots": [
+    "assets/img/c_hospital_nw.jpg",
+    "assets/cards/n7.mp4",
+    "assets/img/c_t_seventh.jpg",
+    "assets/cards/key_ward.mp4",
+    "assets/img/c_hospital_n.jpg",
+    "assets/img/c_t_fence.jpg"
+   ],
+   "at": [
+    0.0,
+    3.3,
+    5.84,
+    8.7,
+    12.14,
+    15.14
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "night",
+   "fx": [
+    {
+     "at": 0.8,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "breathe": 1.8,
+   "pace": "fast"
+  },
+  {
+   "id": "70",
+   "visual": "assets/img/c_bnf_n.jpg",
+   "shots": [
+    "assets/img/c_bnf_n.jpg",
+    "assets/img/c_mood_smile.jpg",
+    "assets/img/c_bnf_face.jpg",
+    "assets/img/c_d_smile.jpg"
+   ],
+   "at": [
+    0.0,
+    6.74,
+    11.84,
+    14.0
+   ],
+   "captions": {},
+   "mood": "calm",
+   "amb": "wind",
+   "amb_gain": 0.4
+  },
+  {
+   "id": "71",
+   "visual": "assets/img/c_moods.jpg",
+   "shots": [
+    "assets/img/c_moods.jpg",
+    "assets/img/c_d_ruth39.jpg",
+    "assets/img/c_bnf_n.jpg",
+    "assets/img/c_counsel.jpg",
+    "assets/img/c_rails.jpg",
+    "assets/img/c_judd33_f.jpg"
+   ],
+   "at": [
+    0.0,
+    2.38,
+    8.86,
+    10.42,
+    12.18,
+    16.26
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "none"
+  },
+  {
+   "id": "72",
+   "visual": "assets/img/c_t_surrender.jpg",
+   "shots": [
+    "assets/img/c_t_surrender.jpg",
+    "assets/img/c_rocker.jpg",
+    "assets/cards/cal6.mp4",
+    "assets/img/c_deathcell.jpg",
+    "assets/img/c_hands_n.jpg"
+   ],
+   "at": [
+    0.0,
+    4.1,
+    7.24,
+    12.08,
+    16.66
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "room",
+   "pause_before": 1.4,
+   "break": "low"
+  },
+  {
+   "id": "73",
+   "visual": "assets/cards/box_open.mp4",
+   "shots": [
+    "assets/cards/box_open.mp4",
+    "assets/img/c_anne_f.jpg",
+    "assets/img/c_dup_n.jpg",
+    "assets/img/c_sammy_f.jpg",
+    "assets/img/c_anne_sammy.jpg",
+    "assets/img/c_o_trunks_n.jpg"
+   ],
+   "at": [
+    0.0,
+    3.12,
+    6.4,
+    8.66,
+    11.24,
+    13.7
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "none",
+   "fx": [
+    {
+     "at": 1.7,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "breathe": 1.8
+  },
+  {
+   "id": "74",
+   "visual": "assets/img/c_d_court.jpg",
+   "shots": [
+    "assets/img/c_d_court.jpg",
+    "assets/cards/key_plain.mp4",
+    "assets/img/c_deathcell_r.jpg"
+   ],
+   "at": [
+    0.0,
+    5.8,
+    7.92
+   ],
+   "captions": {},
+   "mood": "tension",
+   "fx": [
+    {
+     "at": 7.0,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "75",
+   "visual": "assets/cards/box_shut.mp4",
+   "shots": [
+    "assets/cards/box_shut.mp4",
+    "assets/img/c_cell_f.jpg",
+    "assets/img/c_hospital_d.jpg",
+    "assets/img/c_d_bnf2.jpg",
+    "assets/cards/box_open.mp4"
+   ],
+   "at": [
+    0.0,
+    3.28,
+    5.42,
+    10.14,
+    13.9
+   ],
+   "captions": {},
+   "mood": "sorrow"
+  },
+  {
+   "id": "76",
+   "visual": "assets/img/c_d_anne.jpg",
+   "shots": [
+    "assets/img/c_d_anne.jpg",
+    "assets/img/c_d_sammy.jpg",
+    "assets/img/c_d_sammy_r2.jpg",
+    "assets/img/c_t_notinsane.jpg",
+    "assets/img/c_t_shame.jpg",
+    "assets/img/c_anne_sammy.jpg"
+   ],
+   "at": [
+    0.0,
+    0.85,
+    5.93,
+    11.02,
+    15.0,
+    15.85
+   ],
+   "captions": {},
+   "mood": "sorrow",
+   "amb": "wind",
+   "amb_gain": 0.4
+  },
+  {
+   "id": "77",
+   "visual": "assets/cards/torn.mp4",
+   "shots": [
+    "assets/cards/torn.mp4",
+    "assets/img/c_cell_f.jpg",
+    "assets/img/c_d_judd33.jpg",
+    "assets/img/c_hallo_f2.jpg",
+    "assets/cards/lightsoff.mp4",
+    "assets/img/c_dup_n.jpg"
+   ],
+   "at": [
+    0.0,
+    2.14,
+    6.34,
+    10.86,
+    15.82,
+    17.8
+   ],
+   "captions": {},
+   "mood": "dread"
+  },
+  {
+   "id": "78",
+   "visual": "assets/img/c_jury.jpg",
+   "shots": [
+    "assets/img/c_jury.jpg",
+    "assets/img/c_rocker.jpg",
+    "assets/img/c_hearing3.jpg",
+    "assets/cards/box_shut.mp4",
+    "assets/img/c_d_bnf.jpg",
+    "assets/img/c_eyes.jpg",
+    "assets/img/c_d_ruth2.jpg",
+    "assets/img/c_d_ruth2_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    2.14,
+    4.46,
+    6.16,
+    8.58,
+    10.78,
+    12.86,
+    16.87
+   ],
+   "captions": {
+    "assets/img/c_d_bnf.jpg": "Leaving court, 1932 · Agence Mondial, BnF"
+   },
+   "mood": "tension",
+   "amb": "none"
+  }
+ ],
+ "chapters": {
+  "01": "The leaking trunk",
+  "12": "The dark house in Phoenix",
+  "22": "The hunt for Winnie Ruth Judd",
+  "32": "The trial and the wrong hand",
+  "41": "A date with the gallows",
+  "53": "The Arizona State Hospital",
+  "54": "Seven escapes",
+  "72": "The letter her lawyer hid",
+  "76": "Anne LeRoi and Hedvig Samuelson"
+ }
+}

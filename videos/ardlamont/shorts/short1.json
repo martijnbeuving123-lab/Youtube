@@ -1,0 +1,166 @@
+{
+ "video": "videos/ardlamont/out/ardlamont.mp4",
+ "captions": "deliveries/ardlamont/captions.srt",
+ "end_label": "FULL CASE: THE ARDLAMONT MYSTERY",
+ "start": 326.9,
+ "end": 369.6,
+ "hook": [
+  "3 MEN. 2 GUNS.",
+  "1 SHOT…"
+ ],
+ "hook_red": [
+  "WHO",
+  "FIRED IT?"
+ ],
+ "end_card": [
+  "SO WHERE",
+  "WAS THE",
+  "GUN?"
+ ],
+ "end_at": 39.5,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 4.8,
+   "src": "videos/ardlamont/assets/img/wood_wide.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 4.8,
+   "t1": 10.3,
+   "src": "videos/ardlamont/assets/img/wood_dark.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 10.3,
+   "t1": 16,
+   "src": "videos/ardlamont/assets/img/house_left.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 16,
+   "t1": 19.2,
+   "src": "frame:344.9",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    44
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 19.2,
+   "t1": 26.4,
+   "src": "videos/ardlamont/assets/img/hambrough.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 26.4,
+   "t1": 33.4,
+   "src": "frame:361.9",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    52
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 33.4,
+   "t1": 36.2,
+   "src": "videos/ardlamont/assets/img/wood_stones.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 36.2,
+   "t1": 39.5,
+   "src": "frame:365.8",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    44
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "video": "videos/blandy/out/blandy.mp4",
+ "captions": "deliveries/blandy/captions.srt",
+ "end_label": "FULL CASE: MARY BLANDY, 1752",
+ "start": 406.7,
+ "end": 442.7,
+ "hook": [
+  "1 PAN. 2 MAIDS.",
+  "WHITE AND GRITTY\u2026"
+ ],
+ "hook_red": [
+  "WHO DO",
+  "YOU TELL?"
+ ],
+ "end_card": [
+  "SHE",
+  "STIRRED HIS",
+  "GRUEL."
+ ],
+ "end_at": 33.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 5.5,
+   "src": "frame:412.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 5.5,
+   "t1": 12.5,
+   "src": "videos/blandy/assets/img/apothecary_shop.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.35
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 12.5,
+   "t1": 18,
+   "src": "videos/blandy/assets/img/gaol_tea.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.45,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.45
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 18,
+   "t1": 26,
+   "src": "frame:431.5",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 26,
+   "t1": 33,
+   "src": "frame:438",
+   "mode": "card",
+   "box": [
+    20,
+    30,
+    60,
+    40
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  }
+ ],
+ "_note": "Short 1 (slot 09:00, 22 Dec). Beats 22-23. Hook form: number/tally (R2, E9 day 1), hookscore 52."
+}

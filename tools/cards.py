@@ -2,9 +2,10 @@
 """Generate 1920x1080 text cards for Precinct Archive videos.
 
     python3 tools/cards.py title  out.png "PRECINCT ARCHIVE" "Case file: Crippen, 1910"
-    python3 tools/cards.py telegram out.png "message text" ["header line"]
+    python3 tools/cards.py telegram out.png "message text" ["header line"] ["sub line, e.g. S.S. MONTROSE  ·  JULY 1910"]
     python3 tools/cards.py quote  out.png "quoted words" "attribution"
     python3 tools/cards.py text   out.png "big line" ["small line"]
+    python3 tools/cards.py outro  out.png [photo]          # closing picture; tools/render.py adds it by itself
 """
 import random, sys, textwrap
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -71,6 +72,40 @@ def text(out, big, small=""):
     vignette(grain(img)).save(out)
 
 
+def outro(out, photo="", sepia=True):
+    """The 20-second closing picture behind YouTube's end screen (owner's decision 2026-12-26).
+
+    The next-video element goes over the picture frame (left 1032, top 300, 768x432) and the subscribe element over
+    the round seal (centre 450,516, diameter 300). Both are drawn in, so the card is also complete without them.
+    """
+    from PIL import ImageOps
+    img = Image.new("RGB", (W, H), BG)
+    if photo:
+        im = ImageOps.exif_transpose(Image.open(photo)).convert("RGB")
+        if sepia:
+            im = ImageOps.colorize(ImageOps.grayscale(im), black=(12, 10, 8), white=(238, 226, 200), mid=(126, 108, 86))
+        img = Image.blend(ImageOps.fit(im, (W, H)).filter(ImageFilter.GaussianBlur(28)), img, 0.72)
+    img = vignette(grain(img))
+    d = ImageDraw.Draw(img)
+    x, y, w, h = 1032, 300, 768, 432
+    d.rectangle((x - 6, y - 6, x + w + 6, y + h + 6), fill=INK)
+    if photo:
+        img.paste(ImageOps.fit(im, (w, h), centering=(0.5, 0.35)), (x, y))
+    else:
+        d.rectangle((x, y, x + w, y + h), fill=BG)
+        d.text((x + w / 2, y + h / 2), "More case files on the channel", font=font(SERIF_I, 46), fill=INK, anchor="mm")
+    cx, cy, r = 450, 516, 150
+    d.ellipse((cx - r - 6, cy - r - 6, cx + r + 6, cy + r + 6), fill=INK)
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=ACCENT)
+    f = font(SERIF_B, 130)
+    d.text((cx, cy), "PA", font=f, fill=INK, anchor="mm")
+    d.text((x + w / 2, 235), "THE NEXT CASE FILE", font=font(SERIF_B, 58), fill=INK, anchor="mm")
+    d.text((cx, 235), "PRECINCT ARCHIVE", font=font(SERIF_B, 58), fill=INK, anchor="mm")
+    d.line((W / 2 - 260, 860, W / 2 + 260, 860), fill=ACCENT, width=3)
+    d.text((W / 2, 920), "A new case file every day", font=font(SERIF_I, 52), fill=DIM, anchor="mm")
+    img.save(out)
+
+
 def quote(out, words, who=""):
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
@@ -84,7 +119,7 @@ def quote(out, words, who=""):
     vignette(grain(img)).save(out)
 
 
-def telegram(out, msg, header="WIRELESS MESSAGE", sub="S.S. MONTROSE  \u00b7  JULY 1910", foot="Text as recorded  \u00b7  reconstruction"):
+def telegram(out, msg, header="WIRELESS MESSAGE", sub="", foot="Text as recorded  \u00b7  reconstruction"):
     img = Image.new("RGB", (W, H), BG)
     paper = Image.new("RGB", (1500, 720), (226, 214, 184))
     pd = ImageDraw.Draw(paper)
@@ -93,7 +128,8 @@ def telegram(out, msg, header="WIRELESS MESSAGE", sub="S.S. MONTROSE  \u00b7  JU
         pd.line((0, i, 1500, i), fill=(c, c - 12, c - 40))
     pd.rectangle((30, 30, 1470, 690), outline=(120, 90, 60), width=3)
     pd.text((70, 60), header, font=font(SERIF_B, 40), fill=(90, 50, 35))
-    pd.text((70, 115), sub, font=font(SERIF, 30), fill=(110, 80, 55))
+    if sub:
+        pd.text((70, 115), sub, font=font(SERIF, 30), fill=(110, 80, 55))
     pd.line((70, 170, 1430, 170), fill=(120, 90, 60), width=2)
     y = 220
     for ln in textwrap.wrap(msg.upper(), 46):

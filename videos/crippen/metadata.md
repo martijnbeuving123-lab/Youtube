@@ -55,3 +55,13 @@ dr crippen, hawley harvey crippen, crippen case, dr crippen documentary, cora cr
 - Altered or synthetic content: **Yes**. The narration is an AI voice. YouTube asks you to
   disclose realistic synthetic voices.
 - Category: Education. Not made for kids.
+
+## Live versions and originality (weekly review 2026-11-29)
+- **Two videos of this case exist.** Public: zfbMUna7tSM (16:20, older version, not the script in
+  this folder). Private: LBPAjuWjXI8 (the version made from this folder's script). Rule 8 of
+  `channel/originality-rules.md`: only one may be public; the owner chooses (see the weekly report).
+- zfbMUna7tSM title changed 2026-11-29: "The 1910 Murder Case That Used New Technology to Catch
+  a Killer" → "Dr Crippen: The Wireless Chase Across the Atlantic (1910)" (audit fix; see
+  `channel/packaging-log.md`). The title above stays for the private version.
+- Originality gate for zfbMUna7tSM: not fully checkable (its script is not in the repo); its
+  opening and thumbnail differ from the later videos.

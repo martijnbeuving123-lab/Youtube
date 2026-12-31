@@ -1,0 +1,528 @@
+
+## beat 01  mood=tension amb=night fx=[] silence_after=0
+0:01.0  2.7s [n_house]  | A man is sitting on a bedroom floor in the dark.
+0:03.7  3.0s [plan1]  | It is somebody else's bedroom in somebody else's house.
+0:06.8  2.2s [o_gloves] caption: Objects from a Sears catalogue, 1928 · illustrative  | He has kept his gloves on.
+
+## beat 02  mood= amb= fx=[] silence_after=0
+0:09.0  2.5s [o_pillow]  | Three things have been left for him under the pillow.
+0:11.5  1.3s [o_plier]  | A pair of pliers,
+0:12.8  1.2s [o_bottle]  | a small bottle,
+0:14.0  2.6s [o_sash] caption: A sash weight · our drawing  | and five pounds of solid iron, the kind of weight
+0:16.6  2.6s [o_sash] caption: A sash weight · our drawing  | that hangs inside a window frame.
+
+## beat 03  mood= amb= fx=['step', 'step', 'step', 'step', 'step'] silence_after=0
+0:19.1  2.8s [o_bottle]  | He empties the bottle. He finds the whiskey,
+0:22.0  3.2s [plan2]  | then he starts down the stairs, and he is almost at the bottom when
+0:25.2  2.5s [n_cars]  | he hears a car and sees its lights outside the
+0:27.7  0.9s [n_porch]  | front door.
+0:28.6  2.1s [n_rail]  | He turns round and runs back up.
+0:30.6  2.8s [n_gable]  | It is not the car he is waiting for.
+
+## beat 04  mood= amb= fx=['step', 'step', 'step', 'step'] silence_after=0
+0:33.5  3.3s [o_glove]  | He drinks some more and he changes his mind.
+0:36.8  3.3s [plan3]  | He is going to leave this house. He gets as far as the stairs
+0:40.1  1.8s [n_cars]  | and now it is the right car
+0:41.8  3.0s [n_porch]  | and there are feet on the front steps.
+
+## beat 05  mood= amb= fx=['step', 'step', 'step', 'step', 'door'] silence_after=0
+0:44.8  3.0s [n_roof]  | He gets back to the bedroom and down on the floor.
+0:47.8  1.2s [o_watch]  | He tries to read his watch
+0:49.0  1.6s [o_wristw]  | and it is too dark.
+0:50.6  2.9s [n_stair] caption: A New York staircase, 1923 · illustrative · Library of Congress  | A child comes upstairs and goes into her room.
+0:53.5  4.7s [plan4]  | Somebody else walks on along the hall and turns in at his door.
+
+## beat 06  mood=silence amb= fx=['door'] silence_after=2.2
+0:58.2  1.6s [n_gable]  | It is the child's mother.
+0:59.8  3.3s [o_glove]  | There is a man on her floor in the dark with his gloves on.
+1:03.1  1.8s [p_ruth_eyes]  | She does not scream, she says,
+1:05.0  5.1s [p_ruth_wide] caption: Ruth Snyder  | are you there, dear?
+
+## beat 07  mood=dread amb=room fx=[] silence_after=0
+1:10.1  2.0s [p_house] caption: The Snyder house, Queens Village · Washington Times, 22 March 1927  | Before 8, the next morning that woman
+1:12.1  2.0s [stair2] caption: A staircase, 1913 · illustrative · Library of Congress  | is lying at the top of the stairs,
+1:14.1  1.9s [stair2] caption: A staircase, 1913 · illustrative · Library of Congress  | with a rope around her ankles.
+1:16.0  2.4s [o_mattress]  | The drawers have been emptied over the floors.
+1:18.4  2.2s [p_albert_boat] caption: Albert Snyder on his boat · Washington Times, 12 January 1928  | Her husband has been killed in his bed.
+1:20.6  1.7s [p_ruth_chin2]  | She says that a stranger did it,
+1:22.3  2.8s [o_hats]  | a big man with a black moustache.
+
+## beat 08  mood= amb= fx=[] silence_after=0
+1:25.2  2.3s [o_gloves]  | She does not mention the man with the gloves,
+1:27.4  1.3s [p_judd_studio] caption: Henry Judd Gray  | who is her lover,
+1:28.7  3.0s [p_harriet] caption: Harriet Mulhauser, the neighbour · Washington Times, 29 April 1927  | and a neighbor, who has come running, looks down at
+1:31.7  2.9s [p_harriet] caption: Harriet Mulhauser, the neighbour · Washington Times, 29 April 1927  | the rope. In court they will ask her if it was tight.
+1:34.6  2.2s [rec_loose] caption: The trial record, 1927: Mrs Mulhauser  | Very loose, she says.
+
+## beat 09  mood=calm amb= fx=[] silence_after=0
+1:36.8  3.1s [f0322]  | If you have heard of this case, you have heard about the pin.
+1:39.9  2.1s [CARD 'J. G.']  | It had two letters on it, JG.
+1:42.0  2.4s [p_ruth_glare2]  | The story goes that the police showed it to her.
+1:44.3  1.7s [p_eyes_judd]  | She thought of her lover, Judd Gray,
+1:46.0  1.7s [p_eyes_judd]  | and she gave them both away.
+1:47.7  2.5s [p_ruth_table2]  | The man who questioned her swore to something else,
+1:50.2  2.1s [p_crowd_cam] caption: Outside the courthouse, Long Island City, April 1927  | and that comes near the end.
+1:52.3  3.4s [p_house_roof]  | If you want a new case every day, like this film and subscribe.
+1:55.7  1.9s [p_pair]  | This is Precinct Archive.
+1:57.5  1.8s [p_pair]  | 
+
+## beat 10  mood=tension amb=street fx=[] silence_after=0
+1:59.4  2.5s [n_house]  | half past seven on a Sunday morning.
+2:01.9  3.3s [o_phone]  | A nine year old girl called Lorraine picks up the telephone and
+2:05.2  2.3s [p_house_cars]  | rings the family across the street.
+2:07.5  3.1s [p_neighbours]  | Harriet Mulhouser hurries over then. Her husband Louis comes
+2:10.6  3.3s [p_house_door]  | and he goes to look for Lorraine's father.
+
+## beat 11  mood= amb=room fx=[] silence_after=2.4
+2:13.9  1.6s [stair] caption: A New York hall, 1923 · illustrative · Library of Congress  | The bedroom door is half closed
+2:15.4  3.1s [n_win]  | and all he can see is a heap of bedding.
+2:18.5  2.9s [o_mattress]  | He puts an arm in and touches something hard.
+2:21.4  2.9s [o_mattress]  | He pulls down the sheet, then he draws it up again and
+2:24.2  1.7s [p_harriet]  | goes back out to his wife.
+2:25.9  2.2s [p_albert_boat2]  | How is Mr. Snyder, she asks him.
+2:28.1  4.5s [rec_dead] caption: The trial record: Louis Mulhauser  | Dead, he says.
+
+## beat 12  mood=calm amb= fx=[] silence_after=0
+2:32.6  2.3s [p_house]  | The police go through the house room by room.
+2:34.8  4.7s [o_boiler] caption: A house boiler, Sears catalogue, 1928 · illustrative  | It is very hot in there for a March morning. Somebody has been at the furnace in the night.
+2:39.6  3.1s [n_door]  | The windows have not been forced, not one of them.
+2:42.7  6.3s [p_hanson] caption: Dr Harry Hanson examined Ruth Snyder that day and found no marks  | And Ruth Snyder says she was hit on the head, so Mrs. Muhlhauser parts her hair and looks for the bruise.
+2:49.0  2.0s [rec_noneatall] caption: The trial record: Mrs Mulhauser  | She cannot find one.
+
+## beat 13  mood=dread amb= fx=[] silence_after=0
+2:50.9  4.9s [p_crowd_street]  | Before noon, George McLaughlin walks in, the police commissioner of New York.
+2:55.8  4.8s [p_ruth_seated2]  | Ruth has been put to bed in her daughter's room. He asks her about the revolver.
+3:00.6  2.2s [o_pillow]  | Her husband kept one under his pillow.
+3:02.8  3.3s [p_ruth_finger]  | Why had she not called out to him? She could not explain it.
+3:06.2  2.1s [p_albert_fish2]  | Then he told her that her husband was dead.
+3:08.2  6.4s [rec_tears] caption: The trial record: Commissioner McLaughlin  | She shed a few tears, McLaughlin said later for a minute or so, and then she went on answering his questions.
+
+## beat 14  mood=reveal amb= fx=[] silence_after=1.8
+3:14.7  1.9s [o_wristw]  | And there was the matter of the jewelry.
+3:16.6  2.8s [p_house_roof]  | The burglar had killed a man and turned out his house,
+3:19.4  1.6s [o_ring]  | and he had not taken it.
+3:21.0  5.2s [o_mattress]  | It was still in the bedroom, under a mattress.
+
+## beat 15  mood=tension amb=street fx=[] silence_after=0
+3:26.1  3.8s [p_ruth_cell] caption: Ruth Snyder on her way to her cell, March 1927  | That evening, the police took Ruth Snyder to the station in Jamaica.
+3:30.0  2.4s [map5]  | At about the same time, in Syracuse,
+3:32.3  2.2s [p_gray_a]  | Judd Gray was having a drink with friends.
+3:34.6  7.3s [p_clinton] caption: Syracuse, 1905 · Library of Congress  | He was nearly 300 miles from that house, and he could prove that he had been there all weekend.
+
+## beat 16  mood=calm amb=crowd fx=[] silence_after=0
+3:41.9  1.8s [p_gray_a]  | He had arranged the proof on the Saturday
+3:43.6  1.3s [o_table]  | over lunch.
+3:45.0  5.1s [p_haddon_sit] caption: Haddon Gray · Washington Times, 28 April 1927  | The man across the table was an old school friend who sold insurance in Syracuse.
+3:50.1  5.6s [p_haddon_face]  | He was called Gray as well, Haddon Gray, so let us call them Judd and Haddon.
+3:55.7  1.1s [o_corset]  | Judd sold corsets
+3:56.8  2.3s [p_gray_b]  | and he needed a favor.
+
+## beat 17  mood= amb= fx=[] silence_after=0
+3:59.2  4.4s [p_gray_c] caption: Judd Gray · Washington Times, 24 March 1927  | He was slipping away for the night, Judd said to have dinner with a lady in Albany.
+4:03.5  3.8s [o_phone]  | The trouble was the telephone. His firm might call the hotel,
+4:07.3  1.4s [p_mrs_gray2]  | or his wife might.
+4:08.7  3.1s [p_haddon_face]  | Could Haddon make it look as though he had never gone out?
+
+## beat 18  mood=tension amb=room fx=['door', 'paper', 'paper'] silence_after=0
+4:11.8  8.5s [door1] caption: Our drawing  | So on Saturday evening, Haddon lets himself into Judd's room, number 743. He hangs the sign on the door, do not disturb.
+4:20.3  1.9s [o_wallphone]  | He rings down to the desk and says
+4:22.2  1.4s [p_haddon_stand]  | he is not feeling well.
+4:23.6  4.8s [o_paper]  | Then he takes the letters that Judd has left for him and drops them into the mail shoot.
+
+## beat 19  mood= amb= fx=['paper'] silence_after=0
+4:28.4  4.5s [rec_hello] caption: People's Exhibit 69, the letter from Syracuse  | One of those letters became an exhibit. It is headed Saturday, 6 PM,
+4:33.0  1.7s [p_ruth_pony2]  | and it is written to Ruth.
+4:34.7  5.2s [rec_hello] caption: People's Exhibit 69, the letter from Syracuse  | How the dickens are you this bright, beautiful day anyway? Well, old dear, I haven't much news.
+4:39.9  4.0s [empire1] caption: The Empire State Express, 1896 · Library of Congress  | By 6 o 'clock that Saturday, the man who wrote it was on the train to New York,
+4:43.9  3.2s [o_chloro]  | with a bottle of chloroform in his briefcase.
+
+## beat 20  mood=chase amb=rain fx=[] silence_after=0
+4:47.1  5.1s [map1]  | He came out of Grand Central at about half past ten at night, and it started to rain.
+4:52.2  3.0s [p_yard] caption: Railway yards, New York, 1907 · Library of Congress  | She had told him to take a bus, he could not find it.
+4:55.2  2.4s [n_street] caption: Long Island City, 1927 · darkened, illustrative  | He walked down to 33rd Street to catch it
+4:57.6  2.4s [n_street] caption: Long Island City, 1927 · darkened, illustrative  | there, and he could not find it there either.
+4:59.9  4.0s [map2]  | So he crossed Manhattan on foot, in the rain on his way to kill a man,
+5:04.0  1.9s [tunnel1] caption: New York subway, 1905 · Library of Congress  | and took the train.
+
+## beat 21  mood=reveal amb=room fx=['door', 'paper'] silence_after=2.6
+5:05.9  3.8s [door2]  | At eight on Sunday morning, Haddon goes up to the room once more.
+5:09.7  1.7s [p_haddon_stand]  | He pulls back the covers of a bed
+5:11.4  1.7s [p_haddon_stand]  | that nobody has slept in.
+5:13.0  0.9s [o_pillow]  | He rumbles the pillow
+5:14.0  2.2s [p_haddon_det] caption: Haddon Gray with a detective, May 1927  | and drops a towel on the bathroom floor.
+5:16.2  2.2s [p_haddon_det] caption: Haddon Gray with a detective, May 1927  | Then he takes a sheet of hotel paper
+5:18.5  7.8s [rec_note] caption: People's Exhibit 71, the note in room 743  | and leaves a note for his friend. Bud, perfect call when you're ready.
+
+## beat 22  mood=sorrow amb= fx=[] silence_after=0
+5:26.3  2.2s [p_albert_fish2]  | Albert Snyder had been dead for five hours
+5:28.5  5.2s [p_haddon_sit]  | as far as Haddon knew he was covering up a dinner.
+
+## beat 23  mood= amb=water fx=[] silence_after=0
+5:33.8  2.8s [p_albert] caption: Albert Snyder · Washington Times, 22 March 1927  | Albert was 44, and the art editor of
+5:36.6  2.2s [p_albert_boat2]  | a magazine about motorboats.
+5:38.8  2.6s [p_albert_fish] caption: Albert Snyder · Washington Times, 22 March 1927  | He liked to fish, and he liked to be at home.
+5:41.4  2.5s [p_ruth_pony]  | Ruth was 31, and she liked to go out.
+5:43.9  5.6s [l_palm] caption: A New York dining room, 1902 · illustrative · Library of Congress  | In 1925, a friend introduced her to Judd Gray. In a restaurant in Manhattan,
+5:49.5  2.7s [p_mrs_gray] caption: Mrs Gray · Washington Times, 23 March 1927  | he had a wife and a daughter in New Jersey.
+5:52.2  5.5s [l_foyer] caption: The Waldorf-Astoria, New York, 1902 · Library of Congress  | Soon, the two of them were signing in at the Waldorf Astoria, as Mr. and Mrs. Gray.
+
+## beat 24  mood=calm amb=street fx=[] silence_after=0
+5:57.7  1.4s [p_house_door]  | The postman could have told Albert
+5:59.1  3.7s [o_paper]  | letters kept arriving at the house for a Mrs. Jane Grey.
+6:02.8  3.2s [p_ruth_leaves2]  | Ruth had asked him to give those to her in person. They
+6:06.0  2.3s [p_gray_star2]  | were from one of her boyfriends, she said.
+6:08.4  2.2s [p_ruth_seated2]  | And there was one other kind of letter that he had to
+6:10.5  5.4s [p_ruth_profile]  | put straight into her hand. Anything from the Prudential Life Insurance Company.
+
+## beat 25  mood=dread amb=none fx=[] silence_after=0
+6:15.9  5.5s [p_albert_fish2]  | Albert had asked for a small policy, $1 ,000. He signed the form for it.
+6:21.4  4.4s [rec_blank] caption: The trial record: the insurance agent  | The agent gave him a second form and he signed that as well, and it was blank.
+6:25.9  3.8s [p_newcombe] caption: District Attorney Richard Newcombe  | Did you tell him what the blank one was? Asked the prosecutor.
+6:29.7  3.2s [rec_blank] caption: The trial record: the insurance agent  | No, said the agent. I did not.
+
+## beat 26  mood= amb= fx=['paper'] silence_after=0
+6:32.9  5.3s [p_ruth_read2]  | Ruth and the agent filled it in later. If Albert died in an accident, it would pay
+6:38.2  1.7s [f0428]  | her close to $100 ,000,
+6:39.9  3.7s [o_porch]  | and being killed by a burglar would count as an accident.
+6:43.6  2.8s [p_ruth_seated2]  | There is a slip of paper in the evidence in her handwriting
+6:46.4  6.5s [rec_ex90] caption: People's Exhibit 90, in Ruth Snyder's handwriting (as printed)  | where she works out what that would bring in. $78 a week.
+
+## beat 27  mood=tension amb= fx=[] silence_after=0
+6:52.9  6.2s [p_gray_star2]  | Judd told the jury that she had been trying for months. That is his word and he had every reason to blame her.
+6:59.1  1.6s [p_ruth_glare]  | She denied all of it.
+7:00.7  5.3s [o_heater] caption: A gas heater, Sears catalogue, 1928 · illustrative  | He said that she had told him about the gas Albert asleep on the couch and the hose off its tap.
+7:06.0  4.2s [p_house_door]  | When she came home, he was out in the street walking up and down to get some air.
+7:10.2  3.0s [p_ruth_read]  | Ruth's answer was that she had stepped on the pipe by accident,
+7:13.2  2.2s [o_radio]  | reaching for the radio.
+
+## beat 28  mood=dread amb= fx=[] silence_after=0
+7:15.4  3.5s [p_albert_boat]  | and he told them about the hiccups. Albert could not get rid of them,
+7:18.9  3.0s [p_ruth_pony2]  | so his wife gave him something. According to Judd,
+7:21.9  2.8s [o_bottle]  | it was bichloride of mercury, which is a poison.
+7:24.7  4.5s [n_win]  | Albert was sick fifteen or sixteen times that night, and the hiccups stopped.
+7:29.2  4.4s [rec_hiccough] caption: The trial record: Judd Gray  | I told her, said Judd, that it was a hell of a way to cure hiccups.
+
+## beat 29  mood=calm amb=crowd fx=['paper', 'paper'] silence_after=0
+7:33.5  3.2s [l_waldorf]  | On the 5th of March, the two of them had lunch in Manhattan,
+7:36.8  4.3s [o_sash]  | and Judd put a parcel down on a chair. The iron weight was incited,
+7:41.1  1.9s [p_ruth_hat]  | but Ruth had brought Lorraine along,
+7:42.9  2.2s [p_ruth_read]  | so they talked about it on paper.
+7:45.1  2.8s [p_ruth_hand]  | She wrote him a question over the child's head,
+7:48.0  4.9s [p_gray_c]  | and he wrote the answer, and then he tore the paper up.
+
+## beat 30  mood=tension amb=night fx=[] silence_after=0
+7:52.9  3.4s [n_house]  | The first date they had picked was a Monday, March 7th.
+7:56.3  2.0s [n_street]  | That night, Judd Gray is walking up
+7:58.2  2.0s [n_street]  | and down her street in the dark.
+8:00.2  2.1s [p_gray_walk]  | He has most of a quart of whiskey inside him,
+8:02.4  3.0s [n_gable]  | and he is looking for a light. If Albert is asleep,
+8:05.3  3.2s [o_window]  | there will be a lamp in the window upstairs.
+
+## beat 31  mood= amb= fx=[] silence_after=0
+8:08.5  1.6s [n_win]  | There is no lamp upstairs.
+8:10.1  1.7s [n_door]  | There is a light on in the cellar.
+8:11.8  1.3s [n_street]  | He walks around once more
+8:13.2  2.0s [o_boiler2]  | and the cellar is still lit.
+8:15.2  3.1s [o_axe]  | Albert Snyder is down there chopping wood.
+
+## beat 32  mood=chase amb= fx=[] silence_after=0
+8:18.3  2.0s [o_watch]  | This goes on for two hours.
+8:20.3  2.7s [p_yard]  | Judd has a sleeper to catch before midnight.
+8:23.0  1.3s [o_watch2]  | At a quarter past 11,
+8:24.3  1.5s [n_porch]  | he is passing the house again
+8:25.8  2.9s [o_window]  | when somebody knocks on the kitchen window from the inside.
+8:28.7  2.5s [p_ruth_blonde]  | It is Ruth in her nightgown. She
+8:31.2  2.5s [p_ruth_blonde]  | kisses him and gives him what is left in a bottle.
+8:33.7  2.6s [p_ruth_eyes]  | Will he do it tonight? She asks.
+
+## beat 33  mood=reveal amb= fx=[] silence_after=2.0
+8:36.3  1.4s [p_gray_star]  | No, he says,
+8:37.7  2.0s [p_gray_big]  | I do not think I can go through with it,
+8:39.7  2.3s [diamond] caption: An express train, 1900 · illustrative · Library of Congress  | and he runs for his train.
+8:42.1  2.0s [p_ruth_read2]  | Ruth wrote to him that week, it was
+8:44.1  2.0s [p_ruth_read2]  | too bad, she said, that the old man
+8:46.1  3.3s [o_axe]  | had been down in the cellar so late, chopping wood.
+8:49.4  4.5s [p_albert_fish2]  | Albert had 12 more days.
+
+## beat 34  mood=sorrow amb=none fx=[] silence_after=0
+8:53.9  6.3s [p_albert]  | On every one of those days, he wore his pin. This part of the famous story is true. There was a pin,
+9:00.2  3.4s [CARD 'J. G.']  | and it did say JG, but it was older than his marriage,
+9:03.5  4.3s [p_pair_judd]  | and it had nothing to do with Judd Gray.
+
+## beat 35  mood=dread amb=crowd fx=[] silence_after=0
+9:07.9  3.7s [p_fidgeon] caption: Mr and Mrs Fidgeon, who gave the party · Washington Times, 27 April 1927  | On Saturday the 19th, the Snyder's took their daughter to a party.
+9:11.6  2.9s [p_ruth_profile]  | By her own account, Ruth was careful not to drink too much.
+9:14.5  1.6s [p_fidgeon2]  | When a glass came round for her,
+9:16.0  3.2s [p_albert_boat2]  | she had them give it to Albert's.
+
+## beat 36  mood=tension amb=night fx=['door'] silence_after=0
+9:19.3  2.4s [n_house]  | Shortly after midnight, Judd lets himself in
+9:21.6  3.0s [n_door]  | through the side door, which she has left open.
+9:24.6  0.9s [o_stove]  | On the kitchen table,
+9:25.5  1.9s [o_table]  | there is a packet of cigarettes.
+9:27.4  1.9s [p_ruth_seated]  | Ruth has put it there as a signal,
+9:29.3  1.9s [n_stair2]  | if the packet is on the table he must go
+9:31.2  1.9s [n_stair2]  | up, and if it is not he must wait,
+9:33.2  1.6s [p_gray_big]  | or is it the other way round?
+9:34.7  2.0s [p_judd_eyes]  | He cannot remember.
+
+## beat 37  mood= amb= fx=[] silence_after=0
+9:36.8  2.2s [o_table]  | He stands in that kitchen for 10 or 15 minutes
+9:39.0  2.0s [o_watch2]  | listening with a murder to commit,
+9:41.0  2.7s [p_sig2]  | trying to remember what the cigarettes mean.
+9:43.7  3.2s [n_stair]  | In the end, he picks them up and goes upstairs.
+
+## beat 38  mood=dread amb=room fx=['step', 'step'] silence_after=0
+9:46.9  3.6s [plan5]  | That is how he came to be on the floor when she opened the door.
+9:50.5  3.1s [p_ruth_chin2]  | Wait quietly, she told him, and I will be back shortly.
+9:53.6  1.8s [n_stair2]  | She put Lorraine to bed.
+9:55.4  1.2s [p_albert_fish]  | Albert came up and washed,
+9:56.6  2.8s [n_roof]  | and she lay down beside him until he was asleep.
+9:59.4  2.8s [plan6]  | Then she got up again and went along the hall.
+
+## beat 39  mood= amb= fx=[] silence_after=0
+10:02.2  2.1s [p_ruth_glare2]  | She told Judd something funny.
+10:04.3  4.5s [p_fidgeon2]  | A man at the party had said that if the old crab didn't treat her better, he would kill him.
+10:08.8  3.7s [p_ruth_hat]  | And then she asked, you're going through with it tonight, are you not?
+10:12.5  4.4s [rec_try] caption: The trial record: Judd Gray  | I don't know whether I can or not, said Judd, I will try. Bye.
+
+## beat 40  mood=silence amb=none fx=[] silence_after=1.8
+10:16.8  2.0s [n_porch]  | They waited until after three.
+10:18.8  4.1s [p_pair]  | Then she took him by the hand.
+
+## beat 41  mood= amb= fx=[] silence_after=3.0
+10:22.9  1.8s [p_jurors_a]  | The jury heard every minute of what followed
+10:24.7  2.7s [n_roof]  | and we do not need to. The first blow did
+10:27.4  2.7s [n_roof]  | not kill him. Albert Snyder woke up
+10:30.1  2.7s [n_roof]  | and fought and he got hold of Judd by the necktie.
+10:32.7  2.2s [p_judd_eyes]  | And it was Judd who called for help.
+10:35.0  8.9s [rec_mommie] caption: The trial record: Judd Gray  | Mommy, he shouted, that was his name for her. Mommy, for God's sake help me.
+
+## beat 42  mood=sorrow amb= fx=[] silence_after=0
+10:43.8  1.7s [p_pair_judd]  | Judd swore that she came,
+10:45.6  3.0s [o_sash]  | that she picked up the weight and struck her husband with it.
+10:48.6  3.0s [p_pair_ruth]  | Ruth swore that she was in the bathroom when she heard a thud,
+10:51.6  2.8s [p_ruth_glare]  | and that she ran in and tried to pull Judd away.
+10:54.4  3.7s [rec_nohand] caption: The trial record: Ruth Snyder  | Then she fainted, she said, and when she came round it was over.
+
+## beat 43  mood=tension amb=fire fx=[] silence_after=0
+10:58.2  2.6s [o_wristw]  | They had three hours left before daylight.
+11:00.7  2.6s [o_boiler]  | His shirt and her nightgown were burned in the furnace,
+11:03.4  3.4s [o_boiler2]  | and Judd put on more coal, which is why the house was so hot.
+11:06.8  2.8s [p_bag]  | The iron weight went into a box in the cellar.
+11:09.6  4.9s [o_sash]  | Judd sprinkled it with ashes, so that it would look as if it had been lying there for a long time.
+11:14.5  3.4s [p_exhibit] caption: The county detective with the exhibits, April 1927  | And beside the bed lay the pages of an Italian newspaper.
+11:17.9  4.5s [o_hats]  | When Ruth came to describe the burglar, he looked like an Italian.
+11:22.5  4.5s [o_hats]  | 
+
+## beat 44  mood=dread amb=room fx=[] silence_after=2.0
+11:27.0  1.8s [p_ruth_profile]  | She asked Judd to hit her on the
+11:28.8  1.8s [p_ruth_profile]  | head so that there would be a mark.
+11:30.5  1.2s [p_gray_star]  | He said he couldn't.
+11:31.7  2.5s [o_ring]  | Then there was the jewelry. He swore that she
+11:34.2  3.0s [p_ruth_pony2]  | had offered it to him, and he told her to hide it.
+11:37.2  1.7s [o_mattress]  | She swore that he had demanded it,
+11:38.9  1.7s [o_mattress]  | and that she hid it from him.
+11:40.6  1.6s [n_gable]  | It was getting light.
+11:42.2  1.7s [p_gray_star2]  | He tied her up, and not
+11:43.9  1.7s [p_gray_star2]  | very tightly. And he told her,
+11:45.6  9.7s [rec_years] caption: The trial record: Judd Gray  | it may be two months, it may be a year, and it may be never before you see me again.
+
+## beat 45  mood=chase amb=street fx=[] silence_after=0
+11:55.3  1.8s [n_street]  | At six in the morning, he is waiting
+11:57.1  1.8s [n_street]  | at a bus stop on Hillside Avenue
+11:58.8  2.4s [p_gray_a]  | with the briefcase in his hand.
+12:01.2  0.9s [p_house_cars]  | The bus is late
+12:02.1  1.7s [p_willis] caption: Nathaniel Willis, who waited for the same bus · Washington Times, 29 April 1927  | and across the road a
+12:03.8  1.7s [p_willis] caption: Nathaniel Willis, who waited for the same bus · Washington Times, 29 April 1927  | policeman is shooting.
+
+## beat 46  mood= amb= fx=[] silence_after=0
+12:05.6  3.0s [p_willis]  | Officer Charles Smith is at the end of a night shift.
+12:08.6  1.8s [o_bottle]  | He has stood a few bottles up against a
+12:10.4  1.8s [o_bottle]  | sign and he is missing them.
+12:12.1  2.9s [p_willis]  | An old man at the bus stop teases him about it.
+12:15.0  3.1s [o_bottle]  | So Smith puts up three more and hits all three.
+12:18.1  2.1s [p_gray_c]  | And a stranger beside the old man says,
+12:20.2  3.8s [rec_hell] caption: The trial record: Nathaniel Willis  | I would hate like hell to stand in front of him and have him shoot at me.
+
+## beat 47  mood= amb= fx=[] silence_after=0
+12:24.0  2.5s [el1] caption: New York, elevated railway, 1899 · Library of Congress  | At Jamaica Station there is no train yet,
+12:26.5  2.3s [p_house_cars]  | so he takes a taxi to Manhattan.
+12:28.7  1.3s [p_gray_a]  | He has a $10 bill
+12:30.0  1.8s [p_mathis] caption: Paul Mathis, taxi driver · Washington Times, 29 April 1927  | and the driver cannot change it,
+12:31.9  2.7s [p_gray_star2]  | so he pays with what small money he has,
+12:34.5  3.3s [rec_tip] caption: The trial record: Paul Mathis  | and the tip comes to five cents. It is so small
+12:37.8  2.9s [p_mathis] caption: Paul Mathis, taxi driver · Washington Times, 29 April 1927  | that the driver, Paul Mathis, looks up from the coins
+12:40.7  2.1s [p_gray_specs]  | to see what kind of man this is,
+12:42.8  2.1s [p_gray_specs]  | and whether he had done something wrong.
+12:44.8  2.5s [p_jurors_b]  | He knew that face again in court.
+
+## beat 48  mood=chase amb=train fx=[] silence_after=2.6
+12:47.4  1.5s [empire2] caption: The Empire State Express, 1905 · Library of Congress  | Then the train north.
+12:48.9  2.6s [p_gray_b]  | The conductor takes his ticket and tells him,
+12:51.5  3.4s [rec_remember] caption: The trial record: the conductor  | wherever you are on this train, I will remember you.
+12:54.9  1.9s [rails]  | A little later near Pokipzi,
+12:56.8  4.4s [map3]  | the line runs close beside the Hudson. Judd goes to the door at the end of the carriage
+13:01.2  3.6s [p_sig2]  | and throws his briefcase into the river.
+13:04.8  3.6s [p_sig2]  | 
+
+## beat 49  mood=calm amb=room fx=[] silence_after=0
+13:08.3  3.0s [door3]  | That afternoon he was back in room 743.
+13:11.3  3.4s [o_pillow]  | The bed looked slept in and there was a towel on the bathroom floor
+13:14.7  3.9s [rec_perfect]  | and on the table he found the note that said perfect.
+
+## beat 50  mood= amb= fx=[] silence_after=0
+13:18.6  2.7s [p_haddon_det]  | In the evening Haddon came to fetch him for supper,
+13:21.2  2.6s [p_gray_star]  | and Judd told him that he was in trouble.
+13:23.8  2.2s [p_clinton]  | The dinner in Albany had not happened.
+13:26.0  3.2s [p_house_door]  | A telegram had sent him on to the lady's house, he said.
+13:29.2  2.6s [n_win]  | And while he was there, two burglars broke in.
+13:31.8  2.8s [o_corset]  | He had hidden in a closet behind the dresses.
+13:34.6  5.3s [o_hats]  | They had reached right over his head, looking for something on the shelf. When it was quiet, he crept out,
+13:39.9  1.6s [p_albert_fish]  | and he bent over the husband,
+13:41.5  3.2s [p_gray_det] caption: Under arrest · Washington Times, 22 March 1927  | and that was how he came to have blood on his vest.
+13:44.7  3.8s [p_haddon_sit]  | Haddon helped him to hide the clothes.
+
+## beat 51  mood=tension amb= fx=[] silence_after=0
+13:48.5  4.5s [p_ruth_crowd] caption: Ruth Snyder at the courthouse, March 1927  | In the police station in Jamaica, McLaughlin was asking Ruth about her friends.
+13:53.0  2.6s [p_ruth_seated]  | She had been away for a week the year before, who
+13:55.6  3.0s [f0418]  | with Mr. and Mrs. Kehoe, she said,
+13:58.5  3.5s [p_ruth_read]  | and what did Mr. Kehoe do for a living? She was not able to say.
+14:02.1  2.0s [l_foyer]  | Which hotels had they stayed in?
+14:04.0  2.9s [p_ruth_finger]  | She could not remember all of those either.
+
+## beat 52  mood= amb= fx=[] silence_after=0
+14:07.0  2.9s [p_ruth_glare2]  | and the other nights when she had not come home.
+14:09.9  2.3s [p_ruth_leaves]  | Those she had spent with a friend called Ethel,
+14:12.2  2.5s [p_ruth_table2]  | who was married to a policeman, she even gave
+14:14.6  2.5s [p_ruth_table2]  | them his name, Pearson.
+14:17.1  5.6s [rec_policeman] caption: The trial record: Commissioner McLaughlin  | That was a mistake. McLaughlin was the police commissioner he sent for Pearson.
+
+## beat 53  mood=chase amb= fx=['door', 'door'] silence_after=0
+14:22.7  2.8s [p_ruth_cell2]  | Patrolman Pearson is brought into the room.
+14:25.5  3.1s [p_ruth_leaves]  | McLaughlin asks Ruth whether this is the man she means,
+14:28.5  1.5s [p_ruth_chin]  | and she says yes.
+14:30.0  2.6s [p_ruth_cell]  | Then would you take a seat outside, he says to her,
+14:32.6  2.6s [p_ruth_cell]  | while I ask him a few questions? She goes out,
+14:35.1  3.3s [o_watch]  | two or three minutes later, somebody comes in with a message.
+14:38.5  2.5s [p_ruth_crowd]  | Mrs. Snyder would like to come back.
+
+## beat 54  mood=silence amb= fx=['paper'] silence_after=2.8
+14:41.0  2.1s [p_hide2]  | She has a handkerchief to her eyes.
+14:43.1  2.2s [p_ruth_chin2]  | She says that she has not told the truth and
+14:45.3  2.2s [p_ruth_chin2]  | that now she wants to.
+14:47.6  1.8s [p_ruth_table] caption: Ruth Snyder with her lawyers, April 1927  | McLaughlin is holding something and he
+14:49.3  1.8s [p_ruth_table] caption: Ruth Snyder with her lawyers, April 1927  | hands it to her. She looks at
+14:51.1  7.7s [rec_party] caption: The trial record: Commissioner McLaughlin  | it, that is the party, she says. Has he confessed?
+
+## beat 55  mood=reveal amb=none fx=['door'] silence_after=0
+14:58.8  4.7s [p_clinton]  | Now they had a name, and by half past two in the morning, they had a room number.
+15:03.5  3.2s [door2]  | Three detectives knocked on the door in Syracuse.
+15:06.7  1.9s [p_gray_det]  | Judd told them about his weekend,
+15:08.6  2.8s [p_haddon_face]  | lunch with Haddon a few letters early to bed.
+15:11.4  1.8s [p_gray_sig] caption: Judd Gray is shown his own signature, March 1927  | He told it again to the New York detectives
+15:13.2  3.4s [tunnel2]  | and again on the evening train that took him back.
+
+## beat 56  mood=tension amb=train fx=[] silence_after=0
+15:16.6  4.9s [l_diner] caption: A dining car, 1905 · illustrative · Library of Congress  | He had paid for a private compartment himself, and he ordered dinner for all of them.
+15:21.6  4.3s [p_ruth_crowd]  | Lieutenant McDermott showed him the newspaper where it said that Ruth Snyder had named him.
+15:25.9  4.0s [p_gray_star]  | He asked why this woman should pick him out of all other men.
+15:29.9  2.0s [p_judd_studio]  | Judd said that he did not know.
+15:31.9  4.9s [p_gray_big]  | Judd's own account is harsher. He swore that in Syracuse they would not let him see a lawyer,
+15:36.8  2.7s [empire1]  | and that on the train they grilled him.
+
+## beat 57  mood= amb= fx=[] silence_after=0
+15:39.4  2.4s [p_gray_specs]  | So McDermott tried something else.
+15:41.8  3.8s [rec_basket] caption: The trial record: Lieutenant McDermott  | Do you know, Judd, that we have the contents of your waste paper basket?
+15:45.6  2.0s [p_sig2]  | There was a long pause.
+15:47.6  3.1s [p_judd_eyes]  | Mac, he said, what did you find in the basket?
+15:50.7  2.3s [p_gray_b]  | McDermott would not tell him.
+15:53.0  2.5s [p_ruth_glare]  | They had found an envelope with a postmark from
+15:55.5  2.5s [p_ruth_glare]  | Queens from the night of the murder.
+
+## beat 58  mood=chase amb= fx=[] silence_after=0
+15:57.9  3.6s [map4]  | At Albany, three more men got on, and they set up a table in the compartment
+16:01.5  2.9s [p_gray_walk]  | and sat down around him and took turns.
+16:04.4  3.0s [rails]  | The train was running down beside the Hudson in the dark.
+16:07.4  1.8s [p_eyes_judd]  | They were close to Poughkeepsie when McDermott
+16:09.1  1.8s [p_eyes_judd]  | spoke again.
+16:10.9  4.1s [rec_pullman] caption: The trial record: Lieutenant McDermott  | Do you know, Judd, that we have the Pullman ticket that you went back on?
+
+## beat 59  mood=silence amb=train fx=[] silence_after=1.5
+16:15.0  3.1s [p_gray_specs]  | He made no answer and nobody else said anything.
+16:18.1  3.8s [p_judd_eyes]  | They all sat and watched him.
+
+## beat 60  mood= amb= fx=[] silence_after=3.0
+16:22.0  1.6s [p_judd_studio]  | Well, gentlemen, he said,
+16:23.5  7.1s [rec_athouse] caption: The trial record: Lieutenant McDermott  | I was at that house that night.
+
+## beat 61  mood=reveal amb=crowd fx=['shutter', 'shutter'] silence_after=0
+16:30.6  2.0s [p_crowd_cam]  | They were tried together a month after the
+16:32.6  2.0s [f0418]  | murder and each of them blamed the other.
+16:34.6  2.2s [rec_serpent] caption: The trial record: Gray's lawyer  | His lawyer called her a poisonous serpent.
+16:36.8  2.3s [rec_sand] caption: The trial record: Snyder's lawyer  | Hers said that she was sandwiched between two prosecutors
+16:39.2  3.7s [p_scudder] caption: Justice Townsend Scudder  | and they put Lorraine on the witness stand. She was nine.
+16:42.9  4.4s [p_house_cars]  | Was it daylight or dark? When your mother called you, light, she said.
+16:47.3  2.1s [p_newcombe]  | Then the district attorney got up.
+16:49.4  3.2s [rec_notone] caption: The trial record: Lorraine Snyder's evidence  | Not one question, he said, and he let her go.
+
+## beat 62  mood=sorrow amb=none fx=[] silence_after=0
+16:52.6  5.3s [p_haddon_det]  | Haddon came down from Syracuse, and he told the court how he had visited Judd in the jail.
+16:57.9  0.9s [p_gray_big]  | He had asked him
+16:58.7  2.6s [rec_idid] caption: The trial record: Haddon Gray  | if he had done this thing. I did, said Judd,
+17:01.3  2.9s [p_haddon_sit]  | and Haddon had said, Bud, why did you do it?
+17:04.2  2.3s [p_verdict_gray]  | I do not know, said Judd.
+
+## beat 63  mood=tension amb=room fx=[] silence_after=0
+17:06.4  1.5s [f0502]  | Then Ruth took the stand,
+17:08.0  2.6s [p_hazelton] caption: Her lawyers, Dana Wallace and Edgar Hazelton  | and her own lawyer asked her about the pin.
+17:10.6  5.2s [rec_jg] caption: The trial record: Ruth Snyder  | Had her husband always worn a pin with the initials JG? Yes, she said.
+17:15.8  6.2s [o_ring]  | They stood for Jesse, the woman he had been engaged to who had died before he married Ruth. He used to tell his wife
+17:22.0  2.7s [rec_finest] caption: The trial record: Ruth Snyder  | that Jesse was the finest woman he had ever met.
+17:24.7  4.9s [p_ruth_table]  | And that is the pin the lawyer said that the commissioner put in front of you before you confessed.
+17:29.6  2.1s [p_ruth_chin]  | Yes, said Ruth.
+
+## beat 64  mood= amb= fx=[] silence_after=0
+17:31.7  2.8s [f0505]  | You can see why people have repeated it ever since.
+17:34.5  2.4s [p_albert_fish]  | The dead woman and the lover have the same initials,
+17:36.9  3.4s [p_pair_judd]  | and it is the dead woman who gives the lover away.
+
+## beat 65  mood=reveal amb= fx=['paper'] silence_after=0
+17:40.2  2.0s [p_newcombe2]  | But the prosecutor had the transcript.
+17:42.2  3.0s [f0426]  | He read out to her what McLaughlin had sworn a few days before
+17:45.2  4.0s [p_crowd_cam]  | about the thing he was holding when she came back into the room.
+17:49.2  1.5s [CARD 'NOT A PIN']  | It was not a pin,
+17:50.7  7.7s [rec_slip] caption: The trial record: Commissioner McLaughlin  | it was a slip of paper with a name and address that had come from one of his detectives, HJ Gray, 37 Wayne Avenue,
+17:58.4  2.3s [p_mrs_gray]  | East Orange, New Jersey.
+18:00.7  2.1s [p_gray_det]  | Henry Judd Gray.
+
+## beat 66  mood=calm amb= fx=[] silence_after=0
+18:02.8  1.8s [rec_jg]  | So Ruth said that it was a pin,
+18:04.6  2.8s [rec_slip]  | and the man who had held it said that it was paper.
+18:07.5  3.9s [p_jurors_walk] caption: The jury · Washington Times, 30 April 1927  | In his testimony, there is no pin at all. That does not make him right,
+18:11.4  5.1s [p_jury_return]  | but it is his evidence that the jury heard under oath, and the famous story leaves it out.
+18:16.5  1.2s [p_house]  | What the record has,
+18:17.7  2.0s [rec_loose]  | instead of a ghost, is a loose rope
+18:19.8  2.0s [rec_pullman]  | and a train ticket.
+
+## beat 67  mood=dread amb=night fx=['shutter'] silence_after=0
+18:21.7  1.1s [p_jurors_a]  | The jury found them
+18:22.8  1.6s [f0513]  | both guilty of murder.
+18:24.4  3.7s [l_singsing] caption: Sing Sing · Library of Congress  | In January 1928, they were put to death at Sing Sing
+18:28.1  1.4s [p_crowd_night] caption: Outside Sing Sing, 12 January 1928  | on the same night.
+18:29.5  3.3s [f0113]  | A photographer had smuggled in a camera and the picture he took of
+18:32.7  5.4s [p_gates]  | Ruth is the reason that many people know her name. We have left it out.
+
+## beat 68  mood=sorrow amb=water fx=[] silence_after=3.5
+18:38.2  2.5s [p_albert_boat]  | When Albert Snyder got married, he had a boat,
+18:40.7  3.7s [rec_boat] caption: The trial record: Ruth Snyder  | and the boat was called Jessie G. Ruth asked him to change it,
+18:44.4  4.6s [p_albert_boat2]  | a month or so after the wedding he did, and from then on the boat was called Ruth.
+18:49.0  5.8s [p_albert_smile]  | But he went on wearing the pin.
+
+## beat 69  mood=tension amb=none fx=[] silence_after=0
+18:54.8  3.4s [p_eyes_judd]  | Judd swore that she picked up the weight and struck her husband.
+18:58.2  1.9s [p_eyes_ruth]  | Ruth swore that she tried to stop it.
+19:00.1  3.5s [p_pair]  | One of them was lying. Which of them do you believe and why?
+19:03.6  1.3s [p_ruth_wide]  | Write it below.
+19:04.8  4.5s [p_house_roof]  | Tomorrow there is another case. So subscribe if you want to hear it. And the next film is waiting here.
+19:09.3  4.5s [p_house_roof]  | 

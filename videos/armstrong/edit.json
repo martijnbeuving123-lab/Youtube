@@ -1,0 +1,459 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "One tea in twenty",
+  "06": "Hay, on the border",
+  "12": "Her illness",
+  "20": "Two solicitors, one sale",
+  "27": "The sample bottle",
+  "34": "The arrest and the grave",
+  "41": "Hereford, April 1922",
+  "52": "Verdict and appeal",
+  "55": "Afterwards"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/c01_tally.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png"
+  },
+  {
+   "id": "02",
+   "visual": "assets/cards/m02_broad.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Herbert Rowse Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/armstrong_portrait.jpg"
+  },
+  {
+   "id": "03",
+   "caption": "Katharine Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual": "assets/img/katharine_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c03_cert.png"
+  },
+  {
+   "id": "04",
+   "visual": "assets/cards/c04_time.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Hereford and the Wye bridge \u00b7 photochrom c.1890\u20131900, Library of Congress",
+   "visual2": "assets/img/hereford_wye.jpg"
+  },
+  {
+   "id": "05",
+   "visual": "assets/cards/c05_score0.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/t05_title.png"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/m06_wye.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "A Hay dispensing chemist's label, Castle Street (date unknown) \u00b7 Wellcome Collection",
+   "visual2": "assets/img/hay_label.jpg",
+   "pause_before": 1.4
+  },
+  {
+   "id": "07",
+   "caption": "Katharine Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual": "assets/img/katharine_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c07_kath.png"
+  },
+  {
+   "id": "08",
+   "visual": "assets/cards/c08_men.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Herbert Rowse Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/armstrong_portrait.jpg"
+  },
+  {
+   "id": "09",
+   "visual": "assets/cards/m09_broad.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c06_who.png"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/c10_wills.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Katharine Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/katharine_portrait.jpg"
+  },
+  {
+   "id": "11",
+   "caption": "Arsenic sold as a household product, c.1896 \u00b7 Wellcome Collection",
+   "visual": "assets/img/arsenical_soap.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c11_poison.png"
+  },
+  {
+   "id": "12",
+   "visual": "assets/cards/c12_ill.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Katharine Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/katharine_portrait.jpg",
+   "pause_before": 1.4
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/c13_letter.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c13_time.png"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/c14_gait.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "A period poison bottle \u00b7 Wellcome Collection (CC BY 4.0)",
+   "visual2": "assets/img/poison_bottle.jpg"
+  },
+  {
+   "id": "15",
+   "visual": "assets/cards/c15_feb.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Katharine Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/katharine_portrait.jpg"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/q16_nurse.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png"
+  },
+  {
+   "id": "17",
+   "visual": "assets/cards/c03_cert.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c17_hincks.png"
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/c18_1921.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Herbert Rowse Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/armstrong_portrait.jpg"
+  },
+  {
+   "id": "19",
+   "caption": "Dandelion, root and leaves \u00b7 watercolour, Wellcome Collection",
+   "visual": "assets/img/dandelion.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c19_dand.png"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/c20_estate.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/m02_broad.png",
+   "pause_before": 1.4
+  },
+  {
+   "id": "21",
+   "visual": "assets/cards/c21_martin.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c21_time.png"
+  },
+  {
+   "id": "22",
+   "visual": "assets/cards/c22_choc.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png"
+  },
+  {
+   "id": "23",
+   "visual": "assets/cards/c23_plan.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/q23_fingers.png"
+  },
+  {
+   "id": "24",
+   "visual": "assets/cards/c24_split.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Herbert Rowse Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/armstrong_portrait.jpg"
+  },
+  {
+   "id": "25",
+   "visual": "assets/cards/c25_night.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "A period chemist's poison label \u00b7 Wellcome Collection",
+   "visual2": "assets/img/poison_label.jpg"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/c26_calls.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/m09_broad.png"
+  },
+  {
+   "id": "27",
+   "caption": "A period chemist's shop, London (not Hay) \u00b7 Wellcome Collection",
+   "visual": "assets/img/chemist_shop.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c27_sample.png",
+   "pause_before": 1.4
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/c28_grain.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "James Marsh, 'Separation of arsenic', 1836 \u00b7 Wellcome Collection",
+   "visual2": "assets/img/marsh_page.jpg"
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/c29_analysis.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "A chemist demonstrates arsenic \u00b7 period lithograph, illustrative \u00b7 Wellcome",
+   "visual2": "assets/img/chemist_demo.jpg"
+  },
+  {
+   "id": "30",
+   "visual": "assets/cards/c30_wait.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "A period poison bottle \u00b7 Wellcome Collection (CC BY 4.0)",
+   "visual2": "assets/img/poison_bottle.jpg"
+  },
+  {
+   "id": "31",
+   "visual": "assets/cards/q31_cruel.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Herbert Rowse Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/armstrong_portrait.jpg"
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/m32_tea.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/q32_wait.png"
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/c33_tea.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c33_scones.png"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/c34_arrest.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c34_stmt.png",
+   "pause_before": 1.4
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/c35_charge.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Herbert Rowse Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/armstrong_portrait.jpg"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/c36_exh.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Processing arsenic \u00b7 period etching, illustrative \u00b7 Wellcome Collection",
+   "visual2": "assets/img/arsenic_furnace.jpg"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/c37_packet.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "A period chemist's poison label \u00b7 Wellcome Collection",
+   "visual2": "assets/img/poison_label.jpg"
+  },
+  {
+   "id": "38",
+   "caption": "Marsh's apparatus for detecting arsenic, 1836 \u00b7 Wellcome Collection",
+   "visual": "assets/img/marsh_apparatus.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c38_bars.png"
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/c39_when.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c39_tonic.png"
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/c40_score1.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/q40_innocent.png"
+  },
+  {
+   "id": "41",
+   "caption": "Hereford and the Wye bridge \u00b7 photochrom c.1890\u20131900, Library of Congress",
+   "visual": "assets/img/hereford_wye.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Mr Justice Darling \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/darling_portrait.jpg",
+   "pause_before": 1.4
+  },
+  {
+   "id": "42",
+   "caption": "Sir Henry Curtis-Bennett KC \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual": "assets/img/curtis_bennett.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/q42_cb.png"
+  },
+  {
+   "id": "43",
+   "caption": "Mr Justice Darling \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual": "assets/img/darling_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/q43_appeal.png"
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/c44_cols.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Katharine Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/katharine_portrait.jpg"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/c45_bureau.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c45_qa.png"
+  },
+  {
+   "id": "46",
+   "caption": "Herbert Rowse Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual": "assets/img/armstrong_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c46_packets.png"
+  },
+  {
+   "id": "47",
+   "caption": "Sir Ernest Pollock, Attorney-General \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual": "assets/img/pollock_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c47_qa.png"
+  },
+  {
+   "id": "48",
+   "caption": "Mr Justice Darling \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual": "assets/img/darling_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c48_qa.png"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/c49_qa.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Dandelion, root and leaves \u00b7 watercolour, Wellcome Collection",
+   "visual2": "assets/img/dandelion.jpg"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/c50_chain.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Arsenic sold as a household product, c.1896 \u00b7 Wellcome Collection",
+   "visual2": "assets/img/arsenical_soap.jpg"
+  },
+  {
+   "id": "51",
+   "visual": "assets/cards/q51_sum.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Mr Justice Darling \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/darling_portrait.jpg"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/c52_verdict.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Hereford and the Wye bridge \u00b7 photochrom c.1890\u20131900, Library of Congress",
+   "visual2": "assets/img/hereford_wye.jpg",
+   "pause_before": 1.4
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/c53_appeal.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c53_end.png"
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/c54_score2.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Herbert Rowse Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/armstrong_portrait.jpg"
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/c55_later.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "caption2": "Sir Henry Curtis-Bennett KC \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual2": "assets/img/curtis_bennett.jpg",
+   "pause_before": 1.4
+  },
+  {
+   "id": "56",
+   "caption": "Katharine Armstrong \u00b7 Trial of H. R. Armstrong, NBT 1927",
+   "visual": "assets/img/katharine_portrait.jpg",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/c56_kath.png"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/m57_dusk.png",
+   "motion": "in",
+   "fallback": "assets/cards/c01_tally.png",
+   "visual2": "assets/cards/t57_end.png"
+  }
+ ]
+}

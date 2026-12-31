@@ -1,0 +1,163 @@
+{
+ "video": "videos/lamson/out/lamson.mp4",
+ "captions": "deliveries/lamson/captions.srt",
+ "end_label": "FULL CASE: DR LAMSON, 1881",
+ "start": 812.7,
+ "end": 850.2,
+ "hook": [
+  "HOW DO YOU PROVE",
+  "A POISON IN 1881…"
+ ],
+ "hook_red": [
+  "WHEN THERE IS",
+  "NO TEST?"
+ ],
+ "end_card": [
+  "ONE POISON",
+  "TASTES",
+  "LIKE THIS."
+ ],
+ "end_at": 33.6,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 4.6,
+   "src": "videos/lamson/assets/img/stevenson_tall.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 4.6,
+   "t1": 9.4,
+   "src": "frame:820.8",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 9.4,
+   "t1": 13.0,
+   "src": "videos/lamson/assets/img/stevenson_bench.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.35,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 13.0,
+   "t1": 16.6,
+   "src": "frame:828.6",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 16.6,
+   "t1": 20.6,
+   "src": "frame:831.0",
+   "mode": "card",
+   "box": [
+    14,
+    32,
+    72,
+    36
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 20.6,
+   "t1": 25.6,
+   "src": "videos/lamson/assets/img/stevenson_tall.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.55,
+    0.6
+   ],
+   "to": [
+    0.55,
+    0.6
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 25.6,
+   "t1": 29.6,
+   "src": "frame:841.5",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    50
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 29.6,
+   "t1": 33.6,
+   "src": "videos/lamson/assets/img/aconite_col.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.35
+   ],
+   "sepia": true
+  }
+ ]
+}

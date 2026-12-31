@@ -1,0 +1,487 @@
+{
+ "music_db": -23,
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/headline.png",
+   "motion": "in",
+   "visual2": "assets/img/x_bentley_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/bentley_hearing.jpg",
+   "motion": "in",
+   "caption": "Elizabeth Bentley during her 1948 testimony (press photos, Wikimedia Commons)",
+   "fallback": "assets/img/bentley_portrait.jpg",
+   "visual2": "assets/img/x_bentley_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "03",
+   "visual": "assets/cards/tally.png",
+   "motion": "still",
+   "visual2": "assets/img/hoover.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "04",
+   "visual": "assets/cards/twoverdicts.png",
+   "motion": "still"
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/bentley_portrait.jpg",
+   "motion": "in",
+   "caption": "Elizabeth Bentley, 1948 (New York World-Telegram & Sun, Library of Congress)",
+   "visual2": "assets/img/x_bentley_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/title.png",
+   "motion": "still"
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/vassar2.jpg",
+   "motion": "left",
+   "caption": "II  ·  Vassar to the party — Vassar College, Poughkeepsie, New York (Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/img/vassar.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "08",
+   "visual": "assets/cards/map_warning.png",
+   "motion": "in",
+   "visual2": "assets/img/vassar2.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "09",
+   "visual": "assets/cards/dust.png",
+   "motion": "still",
+   "visual2": "assets/img/bentley_happy.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/library.png",
+   "motion": "still",
+   "visual2": "assets/img/x_station.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/golos.jpg",
+   "motion": "in",
+   "caption": "III  ·  Jacob Golos — undated photograph, widely circulated after his death (Wikimedia Commons)",
+   "pause_before": 1.2,
+   "fallback": "assets/cards/golos.png",
+   "visual2": "assets/cards/golos.png",
+   "motion2": "still"
+  },
+  {
+   "id": "12",
+   "visual": "assets/cards/realname.png",
+   "motion": "still",
+   "visual2": "assets/img/bentley_portrait.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/justice.jpg",
+   "motion": "left",
+   "caption": "In front of the Department of Justice Building, Washington, 1935 (Harris & Ewing, Library of Congress)",
+   "visual2": "assets/cards/fara.png",
+   "motion2": "still"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/map_route.png",
+   "motion": "in",
+   "caption": "IV  ·  The knitting bag",
+   "pause_before": 1.2,
+   "visual2": "assets/img/pennstation.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/silvermaster.jpg",
+   "motion": "in",
+   "caption": "Nathan Gregory Silvermaster, 1948 (Wikimedia Commons)",
+   "fallback": "assets/img/x_station.jpg",
+   "visual2": "assets/img/x_station.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/films.png",
+   "motion": "still",
+   "visual2": "assets/img/wpb_seal.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "17",
+   "visual": "assets/cards/sources.png",
+   "motion": "still",
+   "visual2": "assets/img/x_bentley_cat.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/hdw_treasury.jpg",
+   "motion": "in",
+   "caption": "Harry Dexter White at the Treasury, 1939 (Harris & Ewing, Library of Congress)",
+   "visual2": "assets/img/x_hdw_chart.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "19",
+   "visual": "assets/cards/nov43.png",
+   "motion": "still",
+   "caption": "V  ·  After Golos",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_bentley_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/akhmerov.png",
+   "motion": "still",
+   "visual2": "assets/img/wpb_seal.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/browder_c.jpg",
+   "motion": "in",
+   "caption": "Earl Browder, Communist Party leader, 1939 (Wikimedia Commons)",
+   "fallback": "assets/cards/puppet.png",
+   "visual2": "assets/cards/puppet.png",
+   "motion2": "still"
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/lee.jpg",
+   "motion": "in",
+   "caption": "Duncan Lee, 1948 (Wikimedia Commons)",
+   "fallback": "assets/cards/koch.png",
+   "visual2": "assets/cards/koch.png",
+   "motion2": "still"
+  },
+  {
+   "id": "23",
+   "visual": "assets/cards/drinking.png",
+   "motion": "still",
+   "visual2": "assets/img/bentley_happy.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "24",
+   "visual": "assets/cards/newhaven.png",
+   "motion": "still",
+   "caption": "VI  ·  The walk-in",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/map_route.png",
+   "motion2": "in"
+  },
+  {
+   "id": "25",
+   "visual": "assets/cards/gangsters.png",
+   "motion": "still",
+   "visual2": "assets/img/x_bentley_face.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/walls.png",
+   "motion": "still",
+   "visual2": "assets/cards/map_route.png",
+   "motion2": "in"
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/hoover.jpg",
+   "motion": "in",
+   "caption": "J. Edgar Hoover, Director of the FBI, 1948 (Library of Congress)",
+   "visual2": "assets/img/bentley_portrait.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/hoover.png",
+   "motion": "still",
+   "visual2": "assets/img/hdw_treasury.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/gregory.png",
+   "motion": "still",
+   "visual2": "assets/img/hoover.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "30",
+   "visual": "assets/cards/chain.png",
+   "motion": "in",
+   "caption": "VII  ·  The warning from London",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/map_warning.png",
+   "motion2": "in"
+  },
+  {
+   "id": "31",
+   "visual": "assets/cards/philby.png",
+   "motion": "still",
+   "visual2": "assets/cards/map_warning.png",
+   "motion2": "out"
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/cut.png",
+   "motion": "still",
+   "visual2": "assets/img/kremlin.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/agents.png",
+   "motion": "still",
+   "visual2": "assets/img/hoover.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/doubleagent.png",
+   "motion": "still",
+   "visual2": "assets/img/x_bentley_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/whyproof.png",
+   "motion": "still",
+   "caption": "VIII  ·  Why it could not be proved",
+   "pause_before": 1.2,
+   "visual2": "assets/img/bentley_portrait.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/gardner.jpg",
+   "motion": "in",
+   "caption": "Meredith Gardner (far left) with Army codebreakers (NSA, Wikimedia Commons)",
+   "fallback": "assets/cards/venona46.png",
+   "visual2": "assets/cards/venona46.png",
+   "motion2": "still"
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/venona_doc.jpg",
+   "motion": "in",
+   "caption": "A Venona decrypt — an atomic-espionage message, not about Bentley (NARA, Wikimedia Commons)",
+   "fallback": "assets/cards/revised.png",
+   "visual2": "assets/cards/revised.png",
+   "motion2": "still"
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/hdw_treasury.jpg",
+   "motion": "left",
+   "visual2": "assets/img/x_hdw_chart.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/grandjury.png",
+   "motion": "still",
+   "visual2": "assets/img/justice.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/headline.png",
+   "motion": "in",
+   "caption": "IX  ·  The Red Spy Queen",
+   "pause_before": 1.2,
+   "visual2": "assets/img/bentley_happy.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/bentley_hearing.jpg",
+   "motion": "left",
+   "caption": "Press photos of Bentley during her July 1948 testimony (Wikimedia Commons)",
+   "fallback": "assets/img/bentley_portrait.jpg",
+   "visual2": "assets/img/x_bentley_cat.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/chambers_bust.jpg",
+   "motion": "in",
+   "caption": "Whittaker Chambers, 1948 (New York World-Telegram & Sun, Library of Congress)",
+   "visual2": "assets/cards/backstop.png",
+   "motion2": "still"
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/dies_hearing.jpg",
+   "motion": "left",
+   "caption": "A House committee hearing room, 1938 (the earlier Dies Committee; Harris & Ewing, Library of Congress)",
+   "visual2": "assets/img/hdw_treasury.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/mtp.png",
+   "motion": "still",
+   "caption": "X  ·  The trials",
+   "pause_before": 1.2,
+   "visual2": "assets/img/bentley_portrait.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/remington.png",
+   "motion": "still",
+   "visual2": "assets/img/x_bentley_cat.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/may.png",
+   "motion": "still",
+   "visual2": "assets/cards/remington.png",
+   "motion2": "still"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/trials.png",
+   "motion": "still",
+   "visual2": "assets/img/bentley_happy.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "48",
+   "visual": "assets/cards/witness.png",
+   "motion": "still",
+   "caption": "XI  ·  The witness problem",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_bentley_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/grew.png",
+   "motion": "still",
+   "visual2": "assets/img/wpb_seal.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/plates.png",
+   "motion": "still",
+   "visual2": "assets/img/hdw_treasury.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/bentley_happy.jpg",
+   "motion": "in",
+   "caption": "Elizabeth Bentley, 1948 (New York World-Telegram & Sun, Library of Congress)",
+   "visual2": "assets/img/bentley_portrait.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/died.png",
+   "motion": "still",
+   "visual2": "assets/img/x_bentley_cat.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/release95.png",
+   "motion": "still",
+   "caption": "XII  ·  The second witness",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/covernames.png",
+   "motion2": "in"
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/covernames.png",
+   "motion": "in",
+   "visual2": "assets/img/hdw_treasury.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/notproves.png",
+   "motion": "still",
+   "visual2": "assets/img/currie_1939.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/critics.png",
+   "motion": "still",
+   "visual2": "assets/img/x_hdw_chart.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/mainpoints.png",
+   "motion": "still",
+   "visual2": "assets/img/bentley_portrait.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "58",
+   "visual": "assets/cards/verdict.png",
+   "motion": "still",
+   "caption": "XIII  ·  The verdict of the file",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_bentley_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "59",
+   "visual": "assets/cards/cost.png",
+   "motion": "still",
+   "visual2": "assets/img/x_hearing_table.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "60",
+   "visual": "assets/img/bentley_portrait.jpg",
+   "motion": "out",
+   "visual2": "assets/cards/map_warning.png",
+   "motion2": "in"
+  },
+  {
+   "id": "61",
+   "visual": "assets/cards/signoff.png",
+   "motion": "still"
+  }
+ ],
+ "chapters": {
+  "01": "The blond queen",
+  "07": "Vassar to the party",
+  "11": "Jacob Golos",
+  "14": "The knitting bag",
+  "19": "After Golos",
+  "24": "The walk-in",
+  "30": "The warning from London",
+  "35": "Why it could not be proved",
+  "40": "The Red Spy Queen",
+  "44": "The trials",
+  "48": "The witness problem",
+  "53": "The second witness",
+  "58": "The verdict of the file"
+ }
+}

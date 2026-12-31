@@ -1,0 +1,105 @@
+{
+ "video": "videos/seddon/out/seddon.mp4",
+ "captions": "deliveries/seddon/captions.srt",
+ "start": 478.9,
+ "end": 516.3,
+ "hook": [
+  "HOURS AFTER HIS",
+  "LODGER DIED,"
+ ],
+ "hook_red": [
+  "HE JOKED OVER",
+  "A PILE OF GOLD."
+ ],
+ "end_card": [
+  "TWO BAGS",
+  "OF GOLD",
+  "NEVER FOUND..."
+ ],
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "end_at": 35.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6.5,
+   "src": "videos/seddon/assets/img/seddon.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t0": 6.5,
+   "t1": 13.0,
+   "src": "videos/seddon/assets/img/barrow.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "center": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t0": 13.0,
+   "t1": 20.5,
+   "src": "videos/seddon/assets/img/blackcap_court.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "t0": 20.5,
+   "t1": 28.0,
+   "src": "frame:505",
+   "mode": "card",
+   "box": [
+    14,
+    38,
+    72,
+    22
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t0": 28.0,
+   "t1": 35.0,
+   "src": "frame:519",
+   "mode": "card",
+   "box": [
+    17,
+    15,
+    66,
+    72
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  }
+ ],
+ "_note": "Short 1 for 30 Nov 12:00. Hook scored with hookscore.py (40, best of 7; ADDRESS low by design). Narration: beats 25-26 and the opening line of 27."
+}

@@ -1,0 +1,2311 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "A quarter past seven",
+  "05": "Percy",
+  "10": "Kind, good Lamson",
+  "16": "Half a crown",
+  "22": "The visit",
+  "34": "Four hours",
+  "38": "The man who came back",
+  "46": "The taste of it",
+  "53": "The Old Bailey",
+  "61": "Was it the cake?"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/midnight_lamp.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/midnight_lamp.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WIMBLEDON · 3 DECEMBER 1881",
+      "lines": [
+       "one empty capsule",
+       "sugar from the school's bowl"
+      ],
+      "hi": "sugar",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/lamson_w.jpg",
+    "assets/img/chair_w.jpg"
+   ],
+   "captions": {
+    "assets/img/midnight_lamp.jpg": "London at night, drawing · Living London, 1902",
+    "assets/img/lamson_w.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume",
+    "assets/img/chair_w.jpg": "an invalid chair, print · illustrative · Wellcome Collection"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/lamson_eye.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/lamson_eye.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GEORGE HENRY LAMSON",
+      "lines": [
+       "\"Here, Percy, you are a",
+       "swell pill-taker; take this\""
+      ],
+      "hi": "take this",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/board_w.jpg"
+   ],
+   "captions": {
+    "assets/img/lamson_eye.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume",
+    "assets/img/board_w.jpg": "a school interview, drawing · Living London, 1902"
+   }
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/inquest_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TESTED · NO POISON FOUND",
+      "lines": [
+       "the sugar · the sherry",
+       "the cake · the sweets",
+       "107 capsules"
+      ],
+      "hi": "",
+      "circle": "107",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/inquest_w.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "NOTHING",
+      "sub": ""
+     }
+    },
+    "assets/img/witnesses_w.jpg"
+   ],
+   "captions": {
+    "assets/img/inquest_w.jpg": "a coroner's inquest · Living London, 1902",
+    "assets/img/witnesses_w.jpg": "witnesses waiting, Old Bailey · Living London, 1902"
+   }
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/aconite_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/aconite_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CASH BOOK",
+      "lines": [
+       "24 November 1881",
+       "2s. 6d."
+      ],
+      "hi": "",
+      "circle": "2s. 6d.",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/stevenson_w.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "Dr Lamson · 1881"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/aconite_w.jpg": "monkshood, Aconitum napellus · Wellcome Collection",
+    "assets/img/stevenson_w.jpg": "Dr Thomas Stevenson · Vanity Fair, 1899 · Wellcome Collection"
+   }
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/shanklin_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/shanklin_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PERCY MALCOLM JOHN",
+      "lines": [
+       "eighteen years old",
+       "Blenheim House School"
+      ],
+      "hi": "eighteen",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/chair_top.jpg",
+    "assets/img/board_w.jpg"
+   ],
+   "captions": {
+    "assets/img/shanklin_w.jpg": "the old village, Shanklin, c. 1903 · Library of Congress",
+    "assets/img/chair_top.jpg": "an invalid chair, print · illustrative · Wellcome Collection",
+    "assets/img/board_w.jpg": "a school interview, drawing · Living London, 1902"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/xmas_ward_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/xmas_ward_w.jpg",
+    "assets/img/chair_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SATURDAY AFTERNOON",
+      "lines": [
+       "charades",
+       "Percy guesses the words"
+      ],
+      "hi": "guesses",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/kidward_w.jpg"
+   ],
+   "captions": {
+    "assets/img/xmas_ward_w.jpg": "Christmas at a children's hospital · Living London, 1902",
+    "assets/img/chair_w.jpg": "an invalid chair, print · illustrative · Wellcome Collection",
+    "assets/img/kidward_w.jpg": "a children's hospital · Living London, 1902"
+   }
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/bell_window.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/bell_window.jpg",
+    "assets/img/rx_scales.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE HEADMASTER",
+      "lines": [
+       "\"he was better this last term",
+       "than since he had been",
+       "with me\""
+      ],
+      "hi": "better",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/bell_window.jpg": "John Bell & Co., chemists (reconstruction) · Wellcome Collection",
+    "assets/img/rx_scales.jpg": "an apothecary, old print · illustrative · Wellcome Collection"
+   }
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/strand_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/strand_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE JOHN FAMILY",
+      "lines": [
+       "five children · parents dead",
+       "in trust for Percy",
+       "a little over £3,000"
+      ],
+      "hi": "",
+      "circle": "£3,000",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/bank_w.jpg"
+   ],
+   "captions": {
+    "assets/img/strand_w.jpg": "the Strand · Living London, 1902",
+    "assets/img/bank_w.jpg": "by the Mansion House, City of London · Living London, 1902"
+   }
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/sorting_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/sorting_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IF PERCY DIES UNDER AGE",
+      "lines": [
+       "half · Mrs Chapman",
+       "half · Mrs Lamson",
+       "£1,500 each"
+      ],
+      "hi": "£1,500",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/lamson_p.jpg"
+   ],
+   "captions": {
+    "assets/img/sorting_w.jpg": "sorting the post · Living London, 1902",
+    "assets/img/lamson_p.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   }
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/lamson_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/lamson_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE MEDICAL DIRECTORY",
+      "lines": [
+       "Lamson, George Henry, M.D.",
+       "Bournemouth"
+      ],
+      "hi": "M.D.",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lobby_w.jpg",
+    "assets/img/lamson_face.jpg"
+   ],
+   "captions": {
+    "assets/img/lamson_w.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume",
+    "assets/img/lobby_w.jpg": "a hotel lobby, drawing · Living London, 1902",
+    "assets/img/lamson_face.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/lightcure_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/footage/steamer.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A ROMANIAN GENTLEMAN",
+      "lines": [
+       "\"Kind, good Lamson is the last",
+       "man in the world ...\""
+      ],
+      "hi": "last",
+      "circle": "",
+      "foot": "our typed transcription · Trial of George Henry Lamson, NBT"
+     }
+    },
+    "assets/img/lightcure_w.jpg",
+    "assets/img/lamson_p.jpg"
+   ],
+   "captions": {
+    "assets/img/lightcure_w.jpg": "a hospital treatment room · Living London, 1902",
+    "assets/img/lamson_p.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume",
+    "assets/footage/steamer.mp4": "a steamship, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/syringe_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/syringe_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE REV. IRVING McILROY",
+      "lines": [
+       "he \"had learned to like it",
+       "in Servia\""
+      ],
+      "hi": "",
+      "circle": "like it",
+      "foot": "our typed transcription · Trial of George Henry Lamson, NBT"
+     }
+    },
+    "assets/img/lamson_eye.jpg"
+   ],
+   "captions": {
+    "assets/img/syringe_w.jpg": "hypodermic syringes, catalogue · Wellcome Collection",
+    "assets/img/lamson_eye.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   }
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/pawn_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/pawn_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BOURNEMOUTH · 1881",
+      "lines": [
+       "cheques stopped · January",
+       "bailiffs in the house · March",
+       "furniture sold · April"
+      ],
+      "hi": "furniture sold",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/pawnware_w.jpg",
+    "assets/footage/sea.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BORROWED",
+      "lines": [
+       "£200 · an accountant",
+       "over £100 · an editor",
+       "£5 · a ship's surgeon"
+      ],
+      "hi": "",
+      "circle": "£5",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/pawn_w.jpg": "a pawnbroker's shop · Living London, 1902",
+    "assets/img/pawnware_w.jpg": "a pawnbroker's shop · Living London, 1902",
+    "assets/footage/sea.mp4": "at sea, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/bond_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/bond_w.jpg",
+    "assets/img/lobby_w.jpg",
+    "assets/img/pawn_man_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PAWNED · 24 NOVEMBER",
+      "lines": [
+       "a gold hunting watch",
+       "a case of surgical instruments",
+       "£5"
+      ],
+      "hi": "",
+      "circle": "£5",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/bond_w.jpg": "Bond Street · Living London, 1902",
+    "assets/img/lobby_w.jpg": "a hotel lobby, drawing · Living London, 1902",
+    "assets/img/pawn_man_w.jpg": "a pawnbroker's shop · Living London, 1902"
+   }
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/pawn_face.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/pawn_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SAME £5",
+      "lines": [
+       "given to a friend",
+       "who had asked for a loan"
+      ],
+      "hi": "given",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/coffee_w.jpg",
+    "assets/footage/carriage.mp4"
+   ],
+   "captions": {
+    "assets/img/pawn_face.jpg": "a pawnbroker's shop · Living London, 1902",
+    "assets/img/coffee_w.jpg": "a coffee stall by night · Living London, 1902",
+    "assets/footage/carriage.mp4": "a carriage, London, 1910 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/cheapside_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/cheapside_w.jpg",
+    "assets/img/bell_door.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE ORDER HE WROTE",
+      "lines": [
+       "Aconitia, two grains.",
+       "G. H. Lamson, M.D."
+      ],
+      "hi": "Aconitia",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/rx2_w.jpg",
+    "assets/img/royal_ex_w.jpg"
+   ],
+   "captions": {
+    "assets/img/cheapside_w.jpg": "Cheapside · Living London, 1902",
+    "assets/img/bell_door.jpg": "John Bell & Co., chemists (reconstruction) · Wellcome Collection",
+    "assets/img/rx2_w.jpg": "at the chemist's, after J. Geoffroy · Wellcome Collection",
+    "assets/img/royal_ex_w.jpg": "outside the Royal Exchange · Living London, 1902"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/aconite_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/aconite_w.jpg",
+    "assets/img/aconite_plate_w.jpg",
+    "assets/img/cartoon_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO GRAINS",
+      "lines": [
+       "would not quite cover",
+       "a shilling"
+      ],
+      "hi": "",
+      "circle": "a shilling",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/aconite_w.jpg": "monkshood, Aconitum napellus · Wellcome Collection",
+    "assets/img/aconite_plate_w.jpg": "monkshood, Aconitum napellus · Wellcome Collection",
+    "assets/img/cartoon_w.jpg": "a chemist and an aconite order, cartoon · Wellcome Collection"
+   }
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/rx2_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/rx2_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "POISON · FOR THE PUBLIC",
+      "lines": [
+       "an introduction",
+       "two signatures"
+      ],
+      "hi": "signatures",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "POISON · FOR A DOCTOR",
+      "lines": [
+       "a name in the Directory",
+       "no signature"
+      ],
+      "hi": "",
+      "circle": "no signature",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/bell_window.jpg",
+    "assets/img/rx_w.jpg"
+   ],
+   "captions": {
+    "assets/img/rx2_w.jpg": "at the chemist's, after J. Geoffroy · Wellcome Collection",
+    "assets/img/bell_window.jpg": "John Bell & Co., chemists (reconstruction) · Wellcome Collection",
+    "assets/img/rx_w.jpg": "an apothecary, old print · illustrative · Wellcome Collection"
+   }
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/oxford_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/oxford_w.jpg",
+    "assets/img/bell_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BELL & CO. · OXFORD STREET",
+      "lines": [
+       "hypodermic morphia · twice",
+       "aconitine · refused"
+      ],
+      "hi": "",
+      "circle": "refused",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/bell_door.jpg"
+   ],
+   "captions": {
+    "assets/img/oxford_w.jpg": "Oxford Street · Living London, 1902",
+    "assets/img/bell_w.jpg": "John Bell & Co., chemists (reconstruction) · Wellcome Collection",
+    "assets/img/bell_door.jpg": "John Bell & Co., chemists (reconstruction) · Wellcome Collection"
+   }
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/luccombe_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/luccombe_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHARLES SMITH · VENTNOR",
+      "lines": [
+       "one grain of aconitine",
+       "eau-de-Cologne",
+       "a stick of shaving soap"
+      ],
+      "hi": "aconitine",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/pharm_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CHEMIST'S BOOK",
+      "lines": [
+       "28 August 1881",
+       "£1 10s. 4d. · still owing"
+      ],
+      "hi": "",
+      "circle": "28 August",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/luccombe_w.jpg": "Luccombe, near Shanklin, c. 1903 · Library of Congress",
+    "assets/img/pharm_w.jpg": "a pharmacist, caricature, c. 1850 · Wellcome Collection"
+   }
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/shanklin_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/shanklin_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "MRS JOLLIFFE · THE LANDLADY",
+      "lines": [
+       "\"he felt as if he was",
+       "paralysed all over\""
+      ],
+      "hi": "paralysed",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/luccombe_w.jpg",
+    "assets/img/lamson_eye.jpg"
+   ],
+   "captions": {
+    "assets/img/shanklin_w.jpg": "the old village, Shanklin, c. 1903 · Library of Congress",
+    "assets/img/luccombe_w.jpg": "Luccombe, near Shanklin, c. 1903 · Library of Congress",
+    "assets/img/lamson_eye.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   }
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/lobby_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/lobby_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ROOM 30 · 29 NOVEMBER",
+      "lines": [
+       "one Dundee cake, 3s. size",
+       "2 lbs. crystallised fruits"
+      ],
+      "hi": "",
+      "circle": "Dundee cake",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/lounge_w.jpg",
+    "assets/img/oxford_w.jpg"
+   ],
+   "captions": {
+    "assets/img/lobby_w.jpg": "a hotel lobby, drawing · Living London, 1902",
+    "assets/img/lounge_w.jpg": "a hotel lounge · Living London, 1902",
+    "assets/img/oxford_w.jpg": "Oxford Street · Living London, 1902"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/lamson_p.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/lamson_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "1 DECEMBER 1881 · TO PERCY",
+      "lines": [
+       "\"Believe me, dear boy,",
+       "your loving brother\""
+      ],
+      "hi": "loving brother",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/sorting_near.jpg"
+   ],
+   "captions": {
+    "assets/img/lamson_p.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume",
+    "assets/img/sorting_near.jpg": "sorting the post · Living London, 1902"
+   }
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/station_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/footage/train_arrive.mp4",
+    "assets/img/station_w.jpg",
+    "assets/img/coffee_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LAMSON · TO HIS FRIEND",
+      "lines": [
+       "Percy is much worse",
+       "he will not live long"
+      ],
+      "hi": "much worse",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/station_w.jpg": "a London station · Living London, 1902",
+    "assets/img/coffee_w.jpg": "a coffee stall by night · Living London, 1902",
+    "assets/footage/train_arrive.mp4": "a station, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/midnight_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "UNTRUE",
+      "sub": ""
+     }
+    },
+    "assets/img/midnight_w.jpg",
+    "assets/img/river_night_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRIDAY 2 DECEMBER",
+      "lines": [
+       "no visitor",
+       "at Blenheim House"
+      ],
+      "hi": "",
+      "circle": "no visitor",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/midnight_w.jpg": "London at night, drawing · Living London, 1902",
+    "assets/img/river_night_w.jpg": "the Thames at night · Living London, 1902"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/postcard_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/postcard_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PERCY'S POSTCARD · 3 DECEMBER",
+      "lines": [
+       "\"Dear old Kitten,",
+       "We break up on the 20th ...\""
+      ],
+      "hi": "20th",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/xmas_van_w.jpg",
+    "assets/img/xmas_pudding_w.jpg"
+   ],
+   "captions": {
+    "assets/img/postcard_w.jpg": "an Isle of Wight postcard, c. 1903 · Library of Congress",
+    "assets/img/xmas_van_w.jpg": "Christmas Eve in the suburbs · Living London, 1902",
+    "assets/img/xmas_pudding_w.jpg": "after the pudding, Christmas · Living London, 1902"
+   }
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/cab_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/cab_w.jpg",
+    "assets/img/lamson_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FIVE MINUTES TO SEVEN",
+      "lines": [
+       "\"Why, how fat you are",
+       "looking, Percy, old boy\""
+      ],
+      "hi": "old boy",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/chair_w.jpg"
+   ],
+   "captions": {
+    "assets/img/cab_w.jpg": "a cab at a hotel door · Living London, 1902",
+    "assets/img/lamson_w.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume",
+    "assets/img/chair_w.jpg": "an invalid chair, print · illustrative · Wellcome Collection"
+   }
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/lamson_face.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PERCY'S ANSWER",
+      "lines": [
+       "\"I wish I could say",
+       "the same of you, George\""
+      ],
+      "hi": "George",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/lamson_face.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "SUGAR",
+      "sub": ""
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/lamson_face.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   }
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/lounge_men.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/lounge_men.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHY SUGAR IN SHERRY?",
+      "lines": [
+       "\"the sugar would destroy",
+       "the alcoholic effects\""
+      ],
+      "hi": "destroy",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/midnight_lamp.jpg",
+    "assets/img/lamson_eye.jpg"
+   ],
+   "captions": {
+    "assets/img/lounge_men.jpg": "a hotel lounge · Living London, 1902",
+    "assets/img/midnight_lamp.jpg": "London at night, drawing · Living London, 1902",
+    "assets/img/lamson_eye.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   }
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/xmas_table.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/xmas_table.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FROM THE BLACK BAG",
+      "lines": [
+       "a Dundee cake",
+       "some sweets",
+       "two boxes of capsules"
+      ],
+      "hi": "capsules",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/lamson_p.jpg",
+    "assets/img/lounge_men.jpg"
+   ],
+   "captions": {
+    "assets/img/xmas_table.jpg": "after the pudding, Christmas · Living London, 1902",
+    "assets/img/lamson_p.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume",
+    "assets/img/lounge_men.jpg": "a hotel lounge · Living London, 1902"
+   }
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/board_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/board_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ONE EMPTY CAPSULE",
+      "lines": [
+       "swallowed by the headmaster"
+      ],
+      "hi": "headmaster",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ONE CAPSULE OF SUGAR",
+      "lines": [
+       "\"If you shake it in this way",
+       "it will bring the medicine",
+       "down to one end\""
+      ],
+      "hi": "",
+      "circle": "shake it",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/lamson_w.jpg"
+   ],
+   "captions": {
+    "assets/img/board_w.jpg": "a school interview, drawing · Living London, 1902",
+    "assets/img/lamson_w.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   }
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/station_board.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/station_board.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE TRAINS TO LONDON",
+      "lines": [
+       "7.21 · go at once",
+       "7.50 · \"I cannot\""
+      ],
+      "hi": "",
+      "circle": "7.50",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/midnight_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AT THE FRONT DOOR",
+      "lines": [
+       "he did not think the boy",
+       "could last long"
+      ],
+      "hi": "last long",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/station_board.jpg": "a London station · Living London, 1902",
+    "assets/img/midnight_w.jpg": "London at night, drawing · Living London, 1902"
+   }
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/station_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/footage/train_arrive.mp4",
+    "assets/img/station_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GEORGE LAMB · PORTER",
+      "lines": [
+       "\"He wrote something on an",
+       "envelope, and placed some",
+       "money inside\""
+      ],
+      "hi": "",
+      "circle": "money inside",
+      "foot": "our typed transcription · Trial of George Henry Lamson, NBT"
+     }
+    },
+    "assets/img/river_lights.jpg"
+   ],
+   "captions": {
+    "assets/img/station_w.jpg": "a London station · Living London, 1902",
+    "assets/img/river_lights.jpg": "the Thames at night · Living London, 1902",
+    "assets/footage/train_arrive.mp4": "a station, 1897 · illustrative · Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/xmas_pudding_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/xmas_pudding_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PERCY JOHN",
+      "lines": [
+       "\"I feel as I felt after my",
+       "brother-in-law had given me",
+       "a quinine pill at Shanklin\""
+      ],
+      "hi": "quinine pill",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/shanklin_w.jpg",
+    "assets/img/midnight_lamp.jpg"
+   ],
+   "captions": {
+    "assets/img/xmas_pudding_w.jpg": "after the pudding, Christmas · Living London, 1902",
+    "assets/img/shanklin_w.jpg": "the old village, Shanklin, c. 1903 · Library of Congress",
+    "assets/img/midnight_lamp.jpg": "London at night, drawing · Living London, 1902"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/chair_top.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/chair_top.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HE TOLD THEM",
+      "lines": [
+       "his throat was closing",
+       "his skin felt drawn up"
+      ],
+      "hi": "closing",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/kidward_w.jpg",
+    "assets/img/barts_w.jpg"
+   ],
+   "captions": {
+    "assets/img/chair_top.jpg": "an invalid chair, print · illustrative · Wellcome Collection",
+    "assets/img/kidward_w.jpg": "a children's hospital · Living London, 1902",
+    "assets/img/barts_w.jpg": "outside a London hospital · Living London, 1902"
+   }
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/lightcure_bench.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/lightcure_bench.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR BERRY ASKS",
+      "lines": [
+       "Did it make you ill like this?",
+       "\"Yes, but not so bad.\""
+      ],
+      "hi": "",
+      "circle": "not so bad",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/luccombe_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DID HE KNOW?",
+      "lines": [
+       "\"I cannot say.\""
+      ],
+      "hi": "cannot say",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/lightcure_bench.jpg": "a hospital treatment room · Living London, 1902",
+    "assets/img/luccombe_w.jpg": "Luccombe, near Shanklin, c. 1903 · Library of Congress"
+   }
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/syringe_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/syringe_w.jpg",
+    "assets/img/midnight_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "3 DECEMBER 1881",
+      "lines": [
+       "about twenty past eleven"
+      ],
+      "hi": "twenty past eleven",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/river_night_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "KEPT BY THE DOCTORS",
+      "lines": [
+       "the samples",
+       "one clean bottle, sealed"
+      ],
+      "hi": "",
+      "circle": "sealed",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/syringe_w.jpg": "hypodermic syringes, catalogue · Wellcome Collection",
+    "assets/img/midnight_w.jpg": "London at night, drawing · Living London, 1902",
+    "assets/img/river_night_w.jpg": "the Thames at night · Living London, 1902"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/paris1_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/paris1_w.jpg",
+    "assets/img/paris2_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PARIS · 7 DECEMBER 1881",
+      "lines": [
+       "\"the dreadful suspicion",
+       "attached to my name\""
+      ],
+      "hi": "suspicion",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/lamson_p.jpg"
+   ],
+   "captions": {
+    "assets/img/paris1_w.jpg": "Paris, c. 1890 · Library of Congress",
+    "assets/img/paris2_w.jpg": "Paris, c. 1890 · Library of Congress",
+    "assets/img/lamson_p.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/lamson_eye.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LAMSON · TO MR CHAPMAN",
+      "lines": [
+       "\"if there was any noxious",
+       "substance in the capsule it must",
+       "have been in his sugar\""
+      ],
+      "hi": "",
+      "circle": "his sugar",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/lamson_eye.jpg",
+    "assets/img/paris2_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SAME LETTER",
+      "lines": [
+       "\"He saw me take the empty",
+       "capsule and fill it\""
+      ],
+      "hi": "He saw me",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/lamson_eye.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume",
+    "assets/img/paris2_w.jpg": "Paris, c. 1890 · Library of Congress"
+   }
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/lounge_men.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "why ask for sugar?"
+     }
+    },
+    "assets/img/lounge_men.jpg",
+    "assets/img/lamson_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT THE SUGAR WAS FOR",
+      "lines": [
+       "not the sherry",
+       "not the capsule",
+       "the witness"
+      ],
+      "hi": "",
+      "circle": "the witness",
+      "foot": "our analysis · interpretation"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/lounge_men.jpg": "a hotel lounge · Living London, 1902",
+    "assets/img/lamson_w.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   }
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/yard_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/yard_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SCOTLAND YARD · 8 DECEMBER",
+      "lines": [
+       "\"I am Dr. Lamson, whose name",
+       "has been mentioned ...\""
+      ],
+      "hi": "whose name",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/museum_w.jpg",
+    "assets/img/lamson_p.jpg"
+   ],
+   "captions": {
+    "assets/img/yard_w.jpg": "New Scotland Yard, a later building · Living London, 1902",
+    "assets/img/museum_w.jpg": "the police museum, Scotland Yard · Living London, 1902",
+    "assets/img/lamson_p.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   }
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/policecourt_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/policecourt_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IN HIS POCKETS",
+      "lines": [
+       "a pawn ticket",
+       "a dead chequebook",
+       "7½ francs · 6½d."
+      ],
+      "hi": "pawn ticket",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/museum_case.jpg",
+    "assets/img/ambulance_w.jpg"
+   ],
+   "captions": {
+    "assets/img/policecourt_w.jpg": "a police court, drawing · Living London, 1902",
+    "assets/img/museum_case.jpg": "the police museum, Scotland Yard · Living London, 1902",
+    "assets/img/ambulance_w.jpg": "a police ambulance · Living London, 1902"
+   }
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/coroner_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/coroner_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A PASSAGE IN HIS BOOK",
+      "lines": [
+       "\"The throat becomes painfully",
+       "tight, with a sense of",
+       "strangling\""
+      ],
+      "hi": "painfully",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/poisons_w.jpg",
+    "assets/img/cross_witness.jpg"
+   ],
+   "captions": {
+    "assets/img/coroner_w.jpg": "a coroner at work · Living London, 1902",
+    "assets/img/poisons_w.jpg": "poisonous plants, monkshood left · Wellcome Collection",
+    "assets/img/cross_witness.jpg": "a London court, drawing · Living London, 1902"
+   }
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/press_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/press_w.jpg",
+    "assets/img/papers_w.jpg",
+    "assets/img/bell_window.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WILLIAM DODD · CHEMIST",
+      "lines": [
+       "first memory · atropine",
+       "second look · the cash book"
+      ],
+      "hi": "",
+      "circle": "cash book",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/press_w.jpg": "printing a newspaper · Living London, 1902",
+    "assets/img/papers_w.jpg": "newspapers going out · Living London, 1902",
+    "assets/img/bell_window.jpg": "John Bell & Co., chemists (reconstruction) · Wellcome Collection"
+   }
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/rx_scales.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "2 GRAINS OF ATROPINE",
+      "lines": [
+       "about 3d."
+      ],
+      "hi": "3d.",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "2 GRAINS OF ACONITINE",
+      "lines": [
+       "2s. 6d."
+      ],
+      "hi": "",
+      "circle": "2s. 6d.",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/rx_scales.jpg",
+    "assets/img/bell_door.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "2s. 6d.",
+      "sub": ""
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/rx_scales.jpg": "an apothecary, old print · illustrative · Wellcome Collection",
+    "assets/img/bell_door.jpg": "John Bell & Co., chemists (reconstruction) · Wellcome Collection"
+   }
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/guys_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/guys_w.jpg",
+    "assets/img/stevenson_w.jpg",
+    "assets/img/barts_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR THOMAS STEVENSON",
+      "lines": [
+       "\"there is no special chemical",
+       "test for aconitia\""
+      ],
+      "hi": "",
+      "circle": "no special",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/guys_w.jpg": "Guy's Hospital, painting · Wellcome Collection",
+    "assets/img/stevenson_w.jpg": "Dr Thomas Stevenson · Vanity Fair, 1899 · Wellcome Collection",
+    "assets/img/barts_w.jpg": "outside a London hospital · Living London, 1902"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/aconite_leaf.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/aconite_leaf.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "KNOWN DEATHS FROM ACONITINE",
+      "lines": [
+       "in this country · none",
+       "abroad · one"
+      ],
+      "hi": "abroad",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/stevenson_face.jpg",
+    {
+     "anim": {
+      "kind": "big",
+      "text": "TASTE",
+      "sub": ""
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/aconite_leaf.jpg": "monkshood, Aconitum napellus · Wellcome Collection",
+    "assets/img/stevenson_face.jpg": "Dr Thomas Stevenson · Vanity Fair, 1899 · Wellcome Collection"
+   }
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/stevenson_bench.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/stevenson_bench.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT HE FELT",
+      "lines": [
+       "burning · tingling",
+       "\"a kind of numbness",
+       "difficult to define\""
+      ],
+      "hi": "numbness",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/stevenson_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AND THEN",
+      "lines": [
+       "\"as if a hot iron had been",
+       "passed over it\""
+      ],
+      "hi": "",
+      "circle": "hot iron",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/stevenson_bench.jpg": "Dr Thomas Stevenson · Vanity Fair, 1899 · Wellcome Collection",
+    "assets/img/stevenson_face.jpg": "Dr Thomas Stevenson · Vanity Fair, 1899 · Wellcome Collection"
+   }
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/stevenson_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "6½ HOURS",
+      "sub": ""
+     }
+    },
+    "assets/img/stevenson_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DR AUGUSTE DUPRÉ",
+      "lines": [
+       "over six hours",
+       "through lunch and dinner"
+      ],
+      "hi": "lunch and dinner",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/aconite_root.jpg",
+    "assets/img/stevenson_bench.jpg"
+   ],
+   "captions": {
+    "assets/img/stevenson_w.jpg": "Dr Thomas Stevenson · Vanity Fair, 1899 · Wellcome Collection",
+    "assets/img/aconite_root.jpg": "monkshood, Aconitum napellus · Wellcome Collection",
+    "assets/img/stevenson_bench.jpg": "Dr Thomas Stevenson · Vanity Fair, 1899 · Wellcome Collection"
+   }
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/lightcure_bench.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/lightcure_bench.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE COMPARISON",
+      "lines": [
+       "the extract · the mice died",
+       "aconitine · the mice died"
+      ],
+      "hi": "extract",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CONTROL",
+      "lines": [
+       "22 other samples",
+       "no such symptoms"
+      ],
+      "hi": "",
+      "circle": "22",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/stevenson_p.jpg"
+   ],
+   "captions": {
+    "assets/img/lightcure_bench.jpg": "a hospital treatment room · Living London, 1902",
+    "assets/img/stevenson_p.jpg": "Dr Thomas Stevenson · Vanity Fair, 1899 · Wellcome Collection"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/inquest_men.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/inquest_men.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CLEAN",
+      "lines": [
+       "sherry · sugar · cake",
+       "sweets · capsules"
+      ],
+      "hi": "capsules",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PERCY'S OWN BOXES",
+      "lines": [
+       "quinine powders",
+       "two pills in tinfoil"
+      ],
+      "hi": "",
+      "circle": "tinfoil",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/pharm_w.jpg"
+   ],
+   "captions": {
+    "assets/img/inquest_men.jpg": "a coroner's inquest · Living London, 1902",
+    "assets/img/pharm_w.jpg": "a pharmacist, caricature, c. 1850 · Wellcome Collection"
+   }
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/aconite_plate_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "POWDER No. 16",
+      "lines": [
+       "quinine · 0.96 grain",
+       "aconitine · 0.83 grain"
+      ],
+      "hi": "",
+      "circle": "0.83",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/aconite_plate_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ONE FOIL PILL",
+      "lines": [
+       "aconitine · 0.45 grain",
+       "many times a fatal dose"
+      ],
+      "hi": "0.45",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/shanklin_w.jpg"
+   ],
+   "captions": {
+    "assets/img/aconite_plate_w.jpg": "monkshood, Aconitum napellus · Wellcome Collection",
+    "assets/img/shanklin_w.jpg": "the old village, Shanklin, c. 1903 · Library of Congress"
+   }
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/bailey_out_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/footage/carriage.mp4",
+    "assets/img/bailey_out_w.jpg",
+    "assets/img/hawkins_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "EVERY EVENING OF THE TRIAL",
+      "lines": [
+       "a small woman in black",
+       "holds out her hand"
+      ],
+      "hi": "her hand",
+      "circle": "",
+      "foot": "our card · after the trial volume, NBT"
+     }
+    },
+    "assets/img/trial_dock.jpg"
+   ],
+   "captions": {
+    "assets/img/bailey_out_w.jpg": "outside the Old Bailey · Living London, 1902",
+    "assets/img/hawkins_w.jpg": "Sir Henry Hawkins and his dog Jack · trial volume",
+    "assets/img/trial_dock.jpg": "a trial at the Old Bailey · Living London, 1902",
+    "assets/footage/carriage.mp4": "a carriage, London, 1910 · illustrative · Library of Congress"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/williams_p.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/williams_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HOME OFFICE · 15 DECEMBER",
+      "lines": [
+       "an analyst for the defence",
+       "\"unable to comply\""
+      ],
+      "hi": "",
+      "circle": "unable",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/williams_face.jpg",
+    "assets/img/trial_bench.jpg"
+   ],
+   "captions": {
+    "assets/img/williams_p.jpg": "Montagu Williams, for the defence · trial volume",
+    "assets/img/williams_face.jpg": "Montagu Williams, for the defence · trial volume",
+    "assets/img/trial_bench.jpg": "a trial at the Old Bailey · Living London, 1902"
+   }
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/xmas_van_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/xmas_van_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE QUESTION",
+      "lines": [
+       "Christmas · at the Lamsons'",
+       "three weeks away"
+      ],
+      "hi": "three weeks",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/xmas_table.jpg",
+    "assets/img/williams_p.jpg",
+    "assets/img/board_w.jpg"
+   ],
+   "captions": {
+    "assets/img/xmas_van_w.jpg": "Christmas Eve in the suburbs · Living London, 1902",
+    "assets/img/xmas_table.jpg": "after the pudding, Christmas · Living London, 1902",
+    "assets/img/williams_p.jpg": "Montagu Williams, for the defence · trial volume",
+    "assets/img/board_w.jpg": "a school interview, drawing · Living London, 1902"
+   }
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/pawn_man_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "why in front of him?"
+     }
+    },
+    "assets/img/pawn_man_w.jpg",
+    "assets/img/lamson_eye.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO ANSWERS",
+      "lines": [
+       "he could not wait",
+       "he wanted a witness"
+      ],
+      "hi": "",
+      "circle": "a witness",
+      "foot": "our analysis · interpretation"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/pawn_man_w.jpg": "a pawnbroker's shop · Living London, 1902",
+    "assets/img/lamson_eye.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   }
+  },
+  {
+   "id": "57",
+   "visual": "assets/img/hawkins_p.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/hawkins_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SUMMING UP",
+      "lines": [
+       "No one seems to have seen",
+       "the capsule leave the box"
+      ],
+      "hi": "No one",
+      "circle": "",
+      "foot": "our paraphrase · Mr Justice Hawkins, NBT"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO BOXES",
+      "lines": [
+       "one · pushed to Mr Bedbrook",
+       "one · kept by Dr Lamson"
+      ],
+      "hi": "",
+      "circle": "kept",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/lamson_p.jpg"
+   ],
+   "captions": {
+    "assets/img/hawkins_p.jpg": "Sir Henry Hawkins and his dog Jack · trial volume",
+    "assets/img/lamson_p.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   }
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/stevenson_p.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/stevenson_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SHOWN TO THE JURY",
+      "lines": [
+       "one whole grain, in a capsule",
+       "half a grain, in a capsule"
+      ],
+      "hi": "whole grain",
+      "circle": "",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/bailey_trial_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "IF IT WAS THE CAPSULE",
+      "lines": [
+       "poison first",
+       "sugar on top"
+      ],
+      "hi": "",
+      "circle": "on top",
+      "foot": "our analysis · interpretation"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/stevenson_p.jpg": "Dr Thomas Stevenson · Vanity Fair, 1899 · Wellcome Collection",
+    "assets/img/bailey_trial_w.jpg": "a trial at the Old Bailey · Living London, 1902"
+   }
+  },
+  {
+   "id": "59",
+   "visual": "assets/img/trial_dock.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/trial_dock.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "14 MARCH 1882",
+      "lines": [
+       "six o'clock · the jury retires",
+       "half past six · guilty"
+      ],
+      "hi": "",
+      "circle": "guilty",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/amen_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GEORGE HENRY LAMSON",
+      "lines": [
+       "\"Merely to protest my",
+       "innocence before God.\""
+      ],
+      "hi": "innocence",
+      "circle": "",
+      "foot": "our typed transcription · Trial of George Henry Lamson, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/trial_dock.jpg": "a trial at the Old Bailey · Living London, 1902",
+    "assets/img/amen_w.jpg": "the death sentence, drawing · Living London, 1902"
+   }
+  },
+  {
+   "id": "60",
+   "visual": "assets/img/cross_gallery.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/cross_gallery.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A NOTE FROM THE JURY",
+      "lines": [
+       "the law on the sale of poisons",
+       "requires amendment"
+      ],
+      "hi": "amendment",
+      "circle": "",
+      "foot": "our summary · Trial of George Henry Lamson, NBT"
+     }
+    },
+    "assets/img/hawkins_w.jpg",
+    "assets/img/cartoon_w.jpg"
+   ],
+   "captions": {
+    "assets/img/cross_gallery.jpg": "a London court, drawing · Living London, 1902",
+    "assets/img/hawkins_w.jpg": "Sir Henry Hawkins and his dog Jack · trial volume",
+    "assets/img/cartoon_w.jpg": "a chemist and an aconite order, cartoon · Wellcome Collection"
+   }
+  },
+  {
+   "id": "61",
+   "visual": "assets/img/mathews_p.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/mathews_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CHARLES MATHEWS · HIS THEORY",
+      "lines": [
+       "the capsule · a decoy",
+       "the poison · in a raisin"
+      ],
+      "hi": "",
+      "circle": "a raisin",
+      "foot": "our summary · Trial of George Henry Lamson, NBT"
+     }
+    },
+    "assets/img/xmas_table.jpg",
+    "assets/img/mathews_face.jpg"
+   ],
+   "captions": {
+    "assets/img/mathews_p.jpg": "Charles Mathews, for the defence · trial volume",
+    "assets/img/xmas_table.jpg": "after the pudding, Christmas · Living London, 1902",
+    "assets/img/mathews_face.jpg": "Charles Mathews, for the defence · trial volume"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "62",
+   "visual": "assets/img/papers_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/papers_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE BOOK'S CLAIM",
+      "lines": [
+       "a raisin skin \"impregnated",
+       "with aconitine\""
+      ],
+      "hi": "impregnated",
+      "circle": "",
+      "foot": "our typed transcription · Trial of George Henry Lamson, NBT"
+     }
+    },
+    "assets/img/mathews_p.jpg"
+   ],
+   "captions": {
+    "assets/img/papers_w.jpg": "newspapers going out · Living London, 1902",
+    "assets/img/mathews_p.jpg": "Charles Mathews, for the defence · trial volume"
+   }
+  },
+  {
+   "id": "63",
+   "visual": "assets/img/stevenson_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "claim and evidence"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT STEVENSON SAID",
+      "lines": [
+       "\"The fluid contained a raisin\"",
+       "\"a very faint sensation\""
+      ],
+      "hi": "faint",
+      "circle": "",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    },
+    "assets/img/stevenson_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HALF A DUNDEE CAKE",
+      "lines": [
+       "\"no trace of poison\""
+      ],
+      "hi": "",
+      "circle": "no trace",
+      "foot": "our typed transcription · Old Bailey Proceedings, 1882"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/stevenson_w.jpg": "Dr Thomas Stevenson · Vanity Fair, 1899 · Wellcome Collection"
+   }
+  },
+  {
+   "id": "64",
+   "visual": "assets/img/poland_p.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/poland_p.jpg",
+    "assets/img/mathews_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HOW WAS IT GIVEN?",
+      "lines": [
+       "the capsule?",
+       "the cake?",
+       "never settled"
+      ],
+      "hi": "",
+      "circle": "never settled",
+      "foot": "our card"
+     }
+    },
+    "assets/img/lamson_eye.jpg"
+   ],
+   "captions": {
+    "assets/img/poland_p.jpg": "Harry Poland, for the Crown · trial volume",
+    "assets/img/mathews_face.jpg": "Charles Mathews, for the defence · trial volume",
+    "assets/img/lamson_eye.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   }
+  },
+  {
+   "id": "65",
+   "visual": "assets/img/corridor_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/corridor_w.jpg",
+    "assets/footage/steamer.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "EXECUTION FIXED",
+      "lines": [
+       "2 April · postponed",
+       "18 April · postponed",
+       "28 April"
+      ],
+      "hi": "",
+      "circle": "28 April",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/cell_w.jpg",
+    "assets/img/tape_w.jpg"
+   ],
+   "captions": {
+    "assets/img/corridor_w.jpg": "a corridor, Holloway Prison · Living London, 1902",
+    "assets/img/cell_w.jpg": "a remand prisoner, Holloway · Living London, 1902",
+    "assets/img/tape_w.jpg": "a newspaper telegraph room · Living London, 1902",
+    "assets/footage/steamer.mp4": "a steamship, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "66",
+   "visual": "assets/img/cell_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/cell_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LAMSON · 27 APRIL 1882",
+      "lines": [
+       "\"utterly and absolutely",
+       "impossible\""
+      ],
+      "hi": "absolutely",
+      "circle": "",
+      "foot": "our typed transcription · Trial of George Henry Lamson, NBT"
+     }
+    },
+    "assets/img/syringe_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PERCY'S DEATH",
+      "lines": [
+       "\"roused me as from",
+       "a species of cloud\""
+      ],
+      "hi": "",
+      "circle": "cloud",
+      "foot": "our typed transcription · Trial of George Henry Lamson, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cell_w.jpg": "a remand prisoner, Holloway · Living London, 1902",
+    "assets/img/syringe_w.jpg": "hypodermic syringes, catalogue · Wellcome Collection"
+   }
+  },
+  {
+   "id": "67",
+   "visual": "assets/img/bailey_van_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/bailey_van_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HUBERT JOHN · DIED 1879",
+      "lines": [
+       "suspected after the trial",
+       "denied by Lamson",
+       "never charged"
+      ],
+      "hi": "",
+      "circle": "never charged",
+      "foot": "our card · from the evidence at the Old Bailey, 1882"
+     }
+    },
+    "assets/img/corridor_w.jpg",
+    "assets/img/lamson_w.jpg"
+   ],
+   "captions": {
+    "assets/img/bailey_van_w.jpg": "the prison van, Old Bailey · Living London, 1902",
+    "assets/img/corridor_w.jpg": "a corridor, Holloway Prison · Living London, 1902",
+    "assets/img/lamson_w.jpg": "George Henry Lamson · drawing by P. R. Whelpley · trial volume"
+   }
+  },
+  {
+   "id": "68",
+   "visual": "assets/img/aconite_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what broke the case"
+     }
+    },
+    "assets/img/aconite_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT DID NOT MISS IT",
+      "lines": [
+       "a sealed bottle",
+       "a price in a cash book",
+       "a tongue"
+      ],
+      "hi": "a tongue",
+      "circle": "",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/img/stevenson_p.jpg",
+    "assets/img/bell_w.jpg"
+   ],
+   "captions": {
+    "assets/img/aconite_w.jpg": "monkshood, Aconitum napellus · Wellcome Collection",
+    "assets/img/stevenson_p.jpg": "Dr Thomas Stevenson · Vanity Fair, 1899 · Wellcome Collection",
+    "assets/img/bell_w.jpg": "John Bell & Co., chemists (reconstruction) · Wellcome Collection"
+   }
+  },
+  {
+   "id": "69",
+   "visual": "assets/img/postcard_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/midnight_w.jpg",
+   "shots": [
+    "assets/img/postcard_w.jpg",
+    "assets/img/chair_w.jpg",
+    "assets/img/xmas_ward_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "PERCY MALCOLM JOHN",
+      "lines": [
+       "1862 to 1881"
+      ],
+      "hi": "1862",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/luccombe_w.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "this case file is closed"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/postcard_w.jpg": "an Isle of Wight postcard, c. 1903 · Library of Congress",
+    "assets/img/chair_w.jpg": "an invalid chair, print · illustrative · Wellcome Collection",
+    "assets/img/xmas_ward_w.jpg": "Christmas at a children's hospital · Living London, 1902",
+    "assets/img/luccombe_w.jpg": "Luccombe, near Shanklin, c. 1903 · Library of Congress"
+   }
+  }
+ ]
+}

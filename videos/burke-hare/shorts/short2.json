@@ -1,0 +1,92 @@
+{
+ "video": "videos/burke-hare/out/burke-hare.mp4",
+ "captions": "deliveries/burke-hare/captions.srt",
+ "end_label": "FULL CASE: BURKE AND HARE",
+ "start": 832.6,
+ "end": 874.0,
+ "hook": [
+  "A KILLING THAT",
+  "LEFT NO MARK\u2026"
+ ],
+ "hook_red": [
+  "HOW DO YOU",
+  "PROVE IT IN 1828?"
+ ],
+ "end_card": [
+  "SO HOW",
+  "DID THEY",
+  "HANG HIM?"
+ ],
+ "end_at": 37.0,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 8,
+   "src": "clip:834",
+   "x": 0.45
+  },
+  {
+   "t0": 8,
+   "t1": 14,
+   "src": "videos/burke-hare/assets/img/christison_litho.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "center": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.25
+   ]
+  },
+  {
+   "t0": 14,
+   "t1": 21,
+   "src": "frame:852.0",
+   "mode": "card",
+   "box": [
+    0,
+    20,
+    100,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 21,
+   "t1": 28,
+   "src": "frame:858.5",
+   "mode": "card",
+   "box": [
+    0,
+    20,
+    100,
+    60
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 28,
+   "t1": 33,
+   "src": "clip:860.5",
+   "x": 0.5
+  },
+  {
+   "t0": 33,
+   "t1": 37,
+   "src": "clip:866",
+   "x": 0.5
+  }
+ ],
+ "_note": "Short 2 (slot 12:00, 16 Dec). Beats 42-43 (Christison: 'Nothing more'). Hook form: how-question, hookscore 52 \u2014 the day's best, at 12:00 for E1 day 3."
+}

@@ -1,0 +1,129 @@
+{
+ "video": "videos/wainwright/out/wainwright.mp4",
+ "captions": "deliveries/wainwright/captions.srt",
+ "end_label": "FULL CASE: HENRY WAINWRIGHT",
+ "start": 581.8,
+ "end": 621.4,
+ "hook": [
+  "2 PARCELS. 1 SMELL.",
+  "5 MINUTES ALONE."
+ ],
+ "hook_red": [
+  "WHAT WAS",
+  "INSIDE?"
+ ],
+ "end_card": [
+  "HE RAN.",
+  "11 SEPT",
+  "1875."
+ ],
+ "end_at": 35.6,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 5.9,
+   "src": "videos/wainwright/assets/img/whitechapel_road2.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.55
+   ],
+   "to": [
+    0.45,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 5.9,
+   "t1": 11.9,
+   "src": "frame:588",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 11.9,
+   "t1": 17.8,
+   "src": "frame:596",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 17.8,
+   "t1": 23.7,
+   "src": "videos/wainwright/assets/img/nbt_wainwright_oval_crop.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 23.7,
+   "t1": 29.7,
+   "src": "frame:606",
+   "mode": "card",
+   "box": [
+    1,
+    2,
+    86,
+    58
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 29.7,
+   "t1": 35.6,
+   "src": "videos/wainwright/assets/img/nbt_215_whitechapel_crop.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.55
+   ],
+   "sepia": true
+  }
+ ],
+ "_note": "Short 1 (slot 09:00, 18 Dec). Beats 29-30. Hook form: number/tally (E4 day 2, slot crossed), hookscore 49."
+}

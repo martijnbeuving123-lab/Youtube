@@ -1,0 +1,337 @@
+{
+ "speed": 1.15,
+ "cta": "3",
+ "hits": [
+  "1",
+  "6",
+  "7"
+ ],
+ "heads": [
+  {
+   "line": "1",
+   "text": "WHY WAS HIS|SUITCASE *DRY?*"
+  },
+  {
+   "line": "6",
+   "text": "IT WAS STILL|IN THE *BOAT*"
+  },
+  {
+   "line": "7",
+   "text": "THEN, A *CRY*"
+  },
+  {
+   "line": "8",
+   "text": "WOULD *YOU*|CONVICT HIM?"
+  }
+ ],
+ "shots": {
+  "1": [
+   {
+    "src": "videos/gillette/assets/img/s_object.jpg",
+    "c": [
+     0.5,
+     0.62
+    ],
+    "z": [
+     1.0,
+     1.18
+    ],
+    "tag": "period objects, illustrative",
+    "w": 1.3
+   },
+   {
+    "src": "videos/gillette/assets/img/boat_ink.jpg",
+    "c": [
+     0.47,
+     0.5
+    ],
+    "z": [
+     1.0,
+     1.06
+    ],
+    "tag": "drawn in the newspaper, 1906",
+    "w": 1
+   }
+  ],
+  "2": [
+   {
+    "src": "videos/gillette/assets/img/lake_hill.jpg",
+    "c": [
+     0.4,
+     0.5
+    ],
+    "z": [
+     1.0,
+     1.2
+    ],
+    "tag": "Big Moose Lake, 1911"
+   },
+   {
+    "src": "videos/gillette/assets/img/grace_f.jpg",
+    "c": [
+     0.5,
+     0.45
+    ],
+    "z": [
+     1.0,
+     1.15
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/lilies_oars.jpg",
+    "c": [
+     0.45,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.3
+    ],
+    "tag": "illustrative"
+   },
+   {
+    "src": "videos/gillette/assets/img/chester_f.jpg",
+    "c": [
+     0.5,
+     0.42
+    ],
+    "z": [
+     1.0,
+     1.15
+    ]
+   }
+  ],
+  "3": [
+   {
+    "src": "videos/gillette/assets/img/hotel_crowd.jpg",
+    "c": [
+     0.6,
+     0.45
+    ],
+    "z": [
+     1.2,
+     1.6
+    ],
+    "tag": "the hotel, 1911"
+   },
+   {
+    "src": "videos/gillette/assets/img/camp_boats.jpg",
+    "c": [
+     0.8,
+     0.4
+    ],
+    "z": [
+     1.3,
+     1.8
+    ],
+    "tag": "illustrative"
+   }
+  ],
+  "4": [
+   {
+    "src": "videos/gillette/assets/img/case_real.jpg",
+    "c": [
+     0.3,
+     0.5
+    ],
+    "z": [
+     1.0,
+     1.25
+    ],
+    "tag": "illustrative"
+   },
+   {
+    "src": "videos/gillette/assets/img/casesman.jpg",
+    "c": [
+     0.45,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.3
+    ],
+    "tag": "illustrative"
+   },
+   {
+    "src": "videos/gillette/assets/img/case_near.jpg",
+    "c": [
+     0.35,
+     0.55
+    ],
+    "z": [
+     1.1,
+     1.5
+    ],
+    "tag": "illustrative"
+   }
+  ],
+  "5": [
+   {
+    "src": "videos/gillette/assets/img/panther_boats.jpg",
+    "c": [
+     0.3,
+     0.6
+    ],
+    "z": [
+     1.0,
+     1.3
+    ],
+    "tag": "illustrative"
+   },
+   {
+    "src": "videos/gillette/assets/img/gill_draw.jpg",
+    "c": [
+     0.5,
+     0.4
+    ],
+    "z": [
+     1.0,
+     1.2
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/lake_dock.jpg",
+    "c": [
+     0.75,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.4
+    ],
+    "tag": "Big Moose Lake, 1911"
+   }
+  ],
+  "6": [
+   {
+    "src": "videos/gillette/assets/img/t_boys.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.0,
+     1.3
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/raqlake.jpg",
+    "c": [
+     0.4,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.35
+    ],
+    "tag": "illustrative"
+   },
+   {
+    "src": "videos/gillette/assets/img/t_520.jpg",
+    "c": [
+     0.45,
+     0.5
+    ],
+    "z": [
+     1.15,
+     1.45
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/s_object.jpg",
+    "c": [
+     0.5,
+     0.62
+    ],
+    "z": [
+     1.15,
+     1.4
+    ],
+    "tag": "period objects, illustrative"
+   }
+  ],
+  "7": [
+   {
+    "src": "videos/gillette/assets/img/t_cry.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.2,
+     1.45
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/woods_lake.jpg",
+    "c": [
+     0.45,
+     0.5
+    ],
+    "z": [
+     1.05,
+     1.4
+    ],
+    "tag": "Big Moose Lake, 1911"
+   }
+  ],
+  "8": [
+   {
+    "src": "videos/gillette/assets/img/gill_seat.jpg",
+    "c": [
+     0.45,
+     0.45
+    ],
+    "z": [
+     1.0,
+     1.2
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/t_eleven.jpg",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "z": [
+     1.2,
+     1.45
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/court_ward.jpg",
+    "c": [
+     0.3,
+     0.4
+    ],
+    "z": [
+     1.0,
+     1.3
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/chester_f.jpg",
+    "c": [
+     0.5,
+     0.42
+    ],
+    "z": [
+     1.1,
+     1.3
+    ]
+   },
+   {
+    "src": "videos/gillette/assets/img/case_real.jpg",
+    "c": [
+     0.3,
+     0.5
+    ],
+    "z": [
+     1.1,
+     1.3
+    ],
+    "tag": "illustrative"
+   }
+  ]
+ }
+}

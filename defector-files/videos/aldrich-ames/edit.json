@@ -1,0 +1,459 @@
+{
+ "music_db": -23,
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/ledger.png",
+   "motion": "in"
+  },
+  {
+   "id": "02",
+   "visual": "assets/cards/cost.png",
+   "motion": "still",
+   "visual2": "assets/img/x_mug_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/mugshot.jpg",
+   "motion": "in",
+   "caption": "Aldrich Ames, FBI photograph, 1994"
+  },
+  {
+   "id": "04",
+   "visual": "assets/cards/cash.png",
+   "motion": "still",
+   "visual2": "assets/img/cia_loc.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/cia_loc.jpg",
+   "motion": "right",
+   "caption": "CIA headquarters, Langley, Virginia (Carol M. Highsmith, Library of Congress)"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/title.png",
+   "motion": "still"
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/yearbook.jpg",
+   "motion": "in",
+   "caption": "II  ·  A CIA family",
+   "pause_before": 1.2,
+   "fallback": "assets/cards/family.png",
+   "visual2": "assets/img/donovan.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "08",
+   "visual": "assets/cards/family.png",
+   "motion": "still",
+   "visual2": "assets/img/donovan.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/cia_ohb.jpg",
+   "motion": "in",
+   "caption": "CIA Original Headquarters Building, Langley",
+   "fallback": "assets/img/cia_loc.jpg",
+   "visual2": "assets/img/donovan.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/bicycle.png",
+   "motion": "still",
+   "visual2": "assets/img/polygraph.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "11",
+   "visual": "assets/cards/trainee.png",
+   "motion": "still",
+   "visual2": "assets/cards/map_dc.png",
+   "motion2": "in"
+  },
+  {
+   "id": "12",
+   "visual": "assets/cards/map_career.png",
+   "motion": "in",
+   "visual2": "assets/img/x_mug_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/un_hq.jpg",
+   "motion": "left",
+   "caption": "III  ·  The field years — United Nations Headquarters, New York, 1958 (Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/newyork.png",
+   "motion2": "still"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/briefcase.png",
+   "motion": "still",
+   "visual2": "assets/img/un_hq.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/mexico.jpg",
+   "motion": "left",
+   "caption": "Mexico City, general view, about 1913 (Library of Congress)",
+   "visual2": "assets/cards/map_career.png",
+   "motion2": "in"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/sept83.png",
+   "motion": "still",
+   "visual2": "assets/img/cia_loc.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "17",
+   "visual": "assets/cards/divorce.png",
+   "motion": "still",
+   "caption": "IV  ·  Fifty thousand dollars",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_mug_face.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/ownaccount.png",
+   "motion": "still",
+   "visual2": "assets/img/x_mug_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/emb_1920.jpg",
+   "motion": "in",
+   "caption": "The embassy building at 1119 16th Street, Washington, about 1920 (National Photo Co., Library of Congress)",
+   "visual2": "assets/img/embassy.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/fifty.png",
+   "motion": "still"
+  },
+  {
+   "id": "21",
+   "visual": "assets/cards/ten.png",
+   "motion": "still",
+   "visual2": "assets/img/kremlin.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/emb_antennas.jpg",
+   "motion": "in",
+   "caption": "Antennas atop the Soviet embassy, Washington, 1975 (Library of Congress)",
+   "visual2": "assets/img/x_antennas.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/kremlin.jpg",
+   "motion": "right",
+   "caption": "V  ·  The roll-up — the Kremlin, Moscow (photochrom, Library of Congress)",
+   "pause_before": 1.2
+  },
+  {
+   "id": "24",
+   "visual": "assets/cards/whyfast.png",
+   "motion": "still",
+   "visual2": "assets/img/emb_candelabra.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "25",
+   "visual": "assets/cards/named.png",
+   "motion": "still",
+   "visual2": "assets/img/emb_1920.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/polyakov.png",
+   "motion": "still",
+   "visual2": "assets/img/kremlin.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "27",
+   "visual": "assets/cards/howard.png",
+   "motion": "still",
+   "caption": "VI  ·  Looking outward",
+   "pause_before": 1.2,
+   "visual2": "assets/img/kremlin.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/three.png",
+   "motion": "still",
+   "visual2": "assets/img/x_antennas.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/outward.png",
+   "motion": "still",
+   "visual2": "assets/img/donovan.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "30",
+   "visual": "assets/cards/warrenton.png",
+   "motion": "still",
+   "visual2": "assets/cards/map_dc.png",
+   "motion2": "in"
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/rome.jpg",
+   "motion": "left",
+   "caption": "Rome, about 1903 (Library of Congress)",
+   "visual2": "assets/cards/map_career.png",
+   "motion2": "in"
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/molehunt.jpg",
+   "motion": "in",
+   "caption": "VII  ·  The mole hunters",
+   "pause_before": 1.2,
+   "fallback": "assets/img/cia_loc.jpg",
+   "visual2": "assets/img/donovan.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/vertefeuille.jpg",
+   "motion": "in",
+   "caption": "Jeanne Vertefeuille (CIA)",
+   "fallback": "assets/img/donovan.jpg"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/poly8691.png",
+   "motion": "still",
+   "caption": "VIII  ·  The polygraph",
+   "pause_before": 1.2,
+   "visual2": "assets/img/polygraph.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/magic.png",
+   "motion": "still",
+   "visual2": "assets/img/polygraph.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/stress.png",
+   "motion": "still",
+   "visual2": "assets/img/polygraph.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/nov89.png",
+   "motion": "still",
+   "caption": "IX  ·  The money",
+   "pause_before": 1.2,
+   "visual2": "assets/img/cia_ohb.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "38",
+   "visual": "assets/cards/drapes.png",
+   "motion": "still",
+   "visual2": "assets/img/cia_ohb.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/lifestyle.png",
+   "motion": "still",
+   "visual2": "assets/cards/cash.png",
+   "motion2": "still"
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/nobody.png",
+   "motion": "still",
+   "visual2": "assets/img/cia_loc.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "41",
+   "visual": "assets/cards/record.png",
+   "motion": "still"
+  },
+  {
+   "id": "42",
+   "visual": "assets/cards/ledger.png",
+   "motion": "in",
+   "caption": "X  ·  Lunch, then deposit",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_mug_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "43",
+   "visual": "assets/cards/goddamn.png",
+   "motion": "still",
+   "visual2": "assets/img/x_mug_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/mailbox_drop.jpg",
+   "motion": "in",
+   "caption": "XI  ·  The chalk mark — FBI photograph, 37th and R Streets NW, October 13, 1993",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_mailbox_top.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/mailbox.jpg",
+   "motion": "left",
+   "caption": "The replacement mailbox at 37th and R Streets (the original is in the International Spy Museum)"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/moscow.png",
+   "motion": "still",
+   "visual2": "assets/img/kremlin.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/feb21.png",
+   "motion": "still",
+   "caption": "XII  ·  Presidents' Day",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/map_dc.png",
+   "motion2": "in"
+  },
+  {
+   "id": "48",
+   "visual": "assets/cards/wrongman.png",
+   "motion": "still",
+   "visual2": "assets/img/mugshot.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/justice.jpg",
+   "motion": "in",
+   "caption": "Figure of Justice from the old U.S. Courthouse, Alexandria, Virginia (now in New York; Carol M. Highsmith, Library of Congress)",
+   "visual2": "assets/cards/map_dc.png",
+   "motion2": "in"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/virtually.png",
+   "motion": "still",
+   "visual2": "assets/img/mugshot.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "51",
+   "visual": "assets/cards/howmany.png",
+   "motion": "still",
+   "caption": "XIII  ·  What it cost",
+   "pause_before": 1.2,
+   "visual2": "assets/img/emb_candelabra.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/gordievsky.png",
+   "motion": "still",
+   "visual2": "assets/cards/map_career.png",
+   "motion2": "in"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/dissent.png",
+   "motion": "still",
+   "visual2": "assets/img/emb_antennas.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/feed.png",
+   "motion": "still",
+   "visual2": "assets/img/cia_loc.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/woolsey.png",
+   "motion": "still",
+   "visual2": "assets/img/cia_ohb.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/verdict.png",
+   "motion": "still",
+   "caption": "XIV  ·  The verdict of the file",
+   "pause_before": 1.2,
+   "visual2": "assets/img/cia_loc.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/twocols.png",
+   "motion": "in"
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/mugshot.jpg",
+   "motion": "out",
+   "visual2": "assets/img/x_mug_face.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "59",
+   "visual": "assets/cards/memory.png",
+   "motion": "still",
+   "visual2": "assets/img/kremlin.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "60",
+   "visual": "assets/cards/signoff.png",
+   "motion": "still"
+  }
+ ],
+ "chapters": {
+  "01": "Two columns",
+  "07": "A CIA family",
+  "13": "The field years",
+  "17": "Fifty thousand dollars",
+  "23": "The roll-up",
+  "27": "Looking outward",
+  "32": "The mole hunters",
+  "34": "The polygraph",
+  "37": "The money",
+  "42": "Lunch, then deposit",
+  "44": "The chalk mark",
+  "47": "Presidents' Day",
+  "51": "What it cost",
+  "56": "The verdict of the file"
+ }
+}

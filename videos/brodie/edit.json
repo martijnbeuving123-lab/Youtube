@@ -1,0 +1,2210 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "Christmas morning, 1786",
+  "04": "The most trusted man in the Lawnmarket",
+  "10": "A tin of putty",
+  "16": "The gang",
+  "25": "The juror",
+  "29": "Great Samuel",
+  "39": "The price of a pardon",
+  "46": "Captain John Dixon",
+  "54": "Twenty-one hours",
+  "63": "The leap in the dark",
+  "67": "Doctor Jekyll's neighbour"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/img/wynd_334_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/wynd_334_w.jpg",
+    "assets/img/hyde_door_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BRUCE'S SHOP · CHRISTMAS 1786",
+      "lines": [
+       "10 watches · rings · lockets",
+       "in two old black stockings"
+      ],
+      "hi": "",
+      "circle": "10 watches",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/close_258_w.jpg"
+   ],
+   "captions": {
+    "assets/img/wynd_334_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/hyde_door_w.jpg": "Mr Hyde · C. R. Macauley, 1904 · illustration",
+    "assets/img/close_258_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/court_144_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/court_144_w.jpg",
+    "assets/img/brodie_hat.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WILLIAM BRODIE",
+      "lines": [
+       "master cabinetmaker",
+       "Deacon of the Wrights",
+       "member of the town council"
+      ],
+      "hi": "town council",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/keys_close.jpg"
+   ],
+   "captions": {
+    "assets/img/court_144_w.jpg": "John Dowie's tavern · Old and New Edinburgh, 1880s",
+    "assets/img/brodie_hat.jpg": "Brodie · after John Kay · trial volume, 1906",
+    "assets/img/keys_close.jpg": "Brodie's false keys · trial volume, 1906"
+   }
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/lantern_keys_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/lantern_keys_w.jpg",
+    "assets/img/jh_night_w.jpg",
+    "assets/img/brodie_face.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "Deacon Brodie · 1788"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/lantern_keys_w.jpg": "Brodie's own lantern and false keys · trial volume, 1906",
+    "assets/img/jh_night_w.jpg": "Jekyll and Hyde · C. R. Macauley, 1904 · illustration",
+    "assets/img/brodie_face.jpg": "Deacon Brodie · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/lawnmarket_2_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/lawnmarket_2_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "REGISTER OF BIRTHS · EDINBURGH",
+      "lines": [
+       "28th September, 1741",
+       "\"a son named William\""
+      ],
+      "hi": "William",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/close_lawnmarket_w.jpg",
+    "assets/img/close_cowgate_low.jpg"
+   ],
+   "captions": {
+    "assets/img/lawnmarket_2_w.jpg": "the Lawnmarket, 1820s · Old and New Edinburgh, 1880s",
+    "assets/img/close_lawnmarket_w.jpg": "head of Brodie's Close · B. J. Home · trial volume, 1906",
+    "assets/img/close_cowgate_low.jpg": "foot of Brodie's Close · B. J. Home · trial volume, 1906"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/macmorran_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/macmorran_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "1782 · THE SON INHERITS",
+      "lines": [
+       "£10,000 in money",
+       "houses in the city"
+      ],
+      "hi": "",
+      "circle": "£10,000",
+      "foot": "Annual Register, 1788 · as quoted in NBT"
+     }
+    },
+    "assets/img/brodie_p.jpg",
+    "assets/img/mercat_w.jpg"
+   ],
+   "captions": {
+    "assets/img/macmorran_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/brodie_p.jpg": "Deacon Brodie · after John Kay · trial volume, 1906",
+    "assets/img/mercat_w.jpg": "the High Street · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/hall_213_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/hall_213_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ACCOUNTS · 1782 TO 1783",
+      "lines": [
+       "wright work for the city",
+       "upwards of £600"
+      ],
+      "hi": "",
+      "circle": "£600",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/house_131_w.jpg"
+   ],
+   "captions": {
+    "assets/img/hall_213_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/house_131_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/tolbooth_dark_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/tolbooth_dark_w.jpg",
+    "assets/img/close_211_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE CAPE CLUB · 1775",
+      "lines": [
+       "William Brodie",
+       "known as \"Sir Lluyd\""
+      ],
+      "hi": "Sir Lluyd",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/high_street_240_w.jpg"
+   ],
+   "captions": {
+    "assets/img/tolbooth_dark_w.jpg": "the Old Town by the Tolbooth · Old and New Edinburgh, 1880s",
+    "assets/img/close_211_w.jpg": "Cleriheugh's tavern · Old and New Edinburgh, 1880s",
+    "assets/img/high_street_240_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/cockfight_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/cockfight_w.jpg",
+    "assets/img/edin_castle_grass_w.jpg",
+    "assets/img/cockfight_top.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO SECRET HOUSEHOLDS",
+      "lines": [
+       "Anne Grant · three children",
+       "Jean Watt · two children"
+      ],
+      "hi": "Jean Watt",
+      "circle": "",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/cockfight_w.jpg": "a cock-fight Brodie attended, 1785 · after Kay · 1906",
+    "assets/img/edin_castle_grass_w.jpg": "the Grassmarket, 1890s · Library of Congress",
+    "assets/img/cockfight_top.jpg": "a cock-fight Brodie attended, 1785 · after Kay · 1906"
+   }
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/brodie_window.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/brodie_window.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "ONE INCOME",
+      "lines": [
+       "three households",
+       "and the dice"
+      ],
+      "hi": "",
+      "circle": "three",
+      "foot": "our card"
+     }
+    },
+    "assets/img/close_265_w.jpg"
+   ],
+   "captions": {
+    "assets/img/brodie_window.jpg": "Deacon Brodie · after John Kay · trial volume, 1906",
+    "assets/img/close_265_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/padlock.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/padlock.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "\"THE PREVAILING CUSTOM\"",
+      "lines": [
+       "the shop key",
+       "on a nail inside the door"
+      ],
+      "hi": "on a nail",
+      "circle": "",
+      "foot": "our summary · Trial of Deacon Brodie"
+     }
+    },
+    "assets/img/gladstone_land_w.jpg"
+   ],
+   "captions": {
+    "assets/img/padlock.jpg": "padlock from the Tolbooth · Old and New Edinburgh, 1880s",
+    "assets/img/gladstone_land_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/keys_close.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "PUTTY",
+      "sub": ""
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GEORGE SMITH · DECLARATION",
+      "lines": [
+       "the lid stops an impression",
+       "\"from being defaced\""
+      ],
+      "hi": "defaced",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/keys_close.jpg",
+    "assets/img/lantern_old_w.jpg"
+   ],
+   "captions": {
+    "assets/img/keys_close.jpg": "Brodie's false keys · trial volume, 1906",
+    "assets/img/lantern_old_w.jpg": "Brodie's lantern and keys · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/house_253_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "AUGUST 1768 · THE EXCHANGE",
+      "lines": [
+       "upwards of £800 taken",
+       "no lock was broken"
+      ],
+      "hi": "",
+      "circle": "£800",
+      "foot": "our summary · Trial of Deacon Brodie"
+     }
+    },
+    "assets/img/house_253_w.jpg",
+    "assets/img/giles_close_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO NIGHTS LATER",
+      "lines": [
+       "£225, wrapped in paper",
+       "at the council door"
+      ],
+      "hi": "council door",
+      "circle": "",
+      "foot": "our summary · Trial of Deacon Brodie"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/house_253_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/giles_close_w.jpg": "Saint Giles · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/brodie_p.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/brodie_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE 1768 ROBBERY",
+      "lines": [
+       "suspected · after 1788",
+       "never charged"
+      ],
+      "hi": "",
+      "circle": "never charged",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/brodie_p.jpg": "Deacon Brodie · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/room_249_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/room_249_w.jpg",
+    "assets/img/hyde_doorway_w.jpg",
+    "assets/img/closet_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "A STORY TOLD IN EDINBURGH",
+      "lines": [
+       "\"Surely that was",
+       "Deacon Brodie!\""
+      ],
+      "hi": "Surely",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/room_249_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/hyde_doorway_w.jpg": "Mr Hyde · C. R. Macauley, 1904 · illustration",
+    "assets/img/closet_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/hall_213_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "the real disguise"
+     }
+    },
+    "assets/img/hall_213_w.jpg",
+    "assets/img/brodie_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE BETTER MASK",
+      "lines": [
+       "not the crape",
+       "the reputation"
+      ],
+      "hi": "",
+      "circle": "reputation",
+      "foot": "our analysis · interpretation"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/hall_213_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/brodie_face.jpg": "Deacon Brodie · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "16",
+   "visual": "assets/img/smith_p.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/footage/coach.mp4",
+    "assets/img/smith_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GEORGE SMITH",
+      "lines": [
+       "hawker, from Berkshire",
+       "arrives about July 1786"
+      ],
+      "hi": "July 1786",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/meeting_w.jpg"
+   ],
+   "captions": {
+    "assets/img/smith_p.jpg": "George Smith at the bar · after John Kay · trial volume, 1906",
+    "assets/img/meeting_w.jpg": "Brodie meets George Smith · after John Kay · trial volume, 1906",
+    "assets/footage/coach.mp4": "a carriage, London, 1910 · illustrative · LoC"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/smith_hands.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/smith_hands.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SMITH'S SECOND DECLARATION",
+      "lines": [
+       "\"several things could be done",
+       "in this place, if prudently",
+       "managed\""
+      ],
+      "hi": "prudently",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/meeting_w.jpg",
+    "assets/img/meeting_dog.jpg"
+   ],
+   "captions": {
+    "assets/img/smith_hands.jpg": "George Smith at the bar · after John Kay · trial volume, 1906",
+    "assets/img/meeting_w.jpg": "Brodie meets George Smith · after John Kay · trial volume, 1906",
+    "assets/img/meeting_dog.jpg": "Brodie meets George Smith · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "18",
+   "visual": "assets/img/street_331_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/street_331_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NOVEMBER 1786 · FIRST JOB",
+      "lines": [
+       "Smith inside · half an hour",
+       "Brodie outside · impatient"
+      ],
+      "hi": "",
+      "circle": "impatient",
+      "foot": "our card"
+     }
+    },
+    "assets/img/close_290_w.jpg"
+   ],
+   "captions": {
+    "assets/img/street_331_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/close_290_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/close_211_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/close_211_w.jpg",
+    "assets/img/smith_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SMITH'S DECLARATION",
+      "lines": [
+       "\"Brodie was in luck,",
+       "and gaining money\""
+      ],
+      "hi": "in luck",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/wynd_334_w.jpg"
+   ],
+   "captions": {
+    "assets/img/close_211_w.jpg": "Cleriheugh's tavern · Old and New Edinburgh, 1880s",
+    "assets/img/smith_p.jpg": "George Smith at the bar · after John Kay · trial volume, 1906",
+    "assets/img/wynd_334_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/hyde_door_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE HAUL",
+      "lines": [
+       "gold watches · 5",
+       "silver watches · 3",
+       "metal watches · 2"
+      ],
+      "hi": "gold",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/hyde_door_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GEORGE SMITH, TO BRODIE",
+      "lines": [
+       "\"You see what luck",
+       "I have been in\""
+      ],
+      "hi": "",
+      "circle": "luck",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/close_258_w.jpg"
+   ],
+   "captions": {
+    "assets/img/hyde_door_w.jpg": "Mr Hyde · C. R. Macauley, 1904 · illustration",
+    "assets/img/close_258_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/brodie_p.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BRODIE'S SHARE",
+      "lines": [
+       "two gold rings",
+       "a gold seal",
+       "a watch key set with garnets"
+      ],
+      "hi": "gold seal",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/brodie_p.jpg",
+    "assets/footage/horses.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SOLD IN ENGLAND",
+      "lines": [
+       "£105"
+      ],
+      "hi": "",
+      "circle": "£105",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/brodie_p.jpg": "Deacon Brodie · after John Kay · trial volume, 1906",
+    "assets/footage/horses.mp4": "riders, 1901 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/cowgate_319_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/cowgate_319_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN BROWN, ALIAS MOORE",
+      "lines": [
+       "Old Bailey · April 1784",
+       "transportation · seven years"
+      ],
+      "hi": "",
+      "circle": "seven years",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/court_289_w.jpg",
+    "assets/img/relics_w.jpg"
+   ],
+   "captions": {
+    "assets/img/cowgate_319_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/court_289_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/relics_w.jpg": "irons and padlock from the Tolbooth · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/library_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/footage/smacks.mp4",
+    "assets/img/library_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "29 OCTOBER 1787",
+      "lines": [
+       "the University mace",
+       "reward · ten guineas"
+      ],
+      "hi": "ten guineas",
+      "circle": "",
+      "foot": "our summary · Trial of Deacon Brodie"
+     }
+    },
+    "assets/img/guard_captains_w.jpg"
+   ],
+   "captions": {
+    "assets/img/library_w.jpg": "the Signet Library · Old and New Edinburgh, 1880s",
+    "assets/img/guard_captains_w.jpg": "the City Guard · Old and New Edinburgh, 1880s",
+    "assets/footage/smacks.mp4": "a harbour, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/mercat_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/mercat_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "INGLIS & HORNER · SILK MERCERS",
+      "lines": [
+       "8 January 1788",
+       "£300 to £400 of silk"
+      ],
+      "hi": "silk",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "GOVERNMENT NOTICE",
+      "lines": [
+       "reward · £150",
+       "\"His Majesty's gracious pardon\""
+      ],
+      "hi": "",
+      "circle": "pardon",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/arcade_274_w.jpg"
+   ],
+   "captions": {
+    "assets/img/mercat_w.jpg": "the High Street · Old and New Edinburgh, 1880s",
+    "assets/img/arcade_274_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/great_hall_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/great_hall_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HIGH COURT · 4 FEBRUARY 1788",
+      "lines": [
+       "fifteen jurors",
+       "among them: William Brodie"
+      ],
+      "hi": "",
+      "circle": "William Brodie",
+      "foot": "our summary · Trial of Deacon Brodie"
+     }
+    },
+    "assets/img/campbell_p.jpg"
+   ],
+   "captions": {
+    "assets/img/great_hall_w.jpg": "the Justiciary Court, later view · Old and New Edinburgh, 1880s",
+    "assets/img/campbell_p.jpg": "the Lord Advocate · after John Kay · trial volume, 1906"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/braxfield_p.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/braxfield_p.jpg",
+    "assets/img/hailes_p.jpg",
+    "assets/img/campbell_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FEBRUARY · THE JURY BOX",
+      "lines": [
+       "and in August",
+       "the dock"
+      ],
+      "hi": "",
+      "circle": "the dock",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/braxfield_p.jpg": "Lord Braxfield · after Raeburn · trial volume, 1906",
+    "assets/img/hailes_p.jpg": "Lord Hailes · after John Kay · trial volume, 1906",
+    "assets/img/campbell_p.jpg": "the Lord Advocate · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/close_309_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "17 JANUARY 1788 · THE DICE",
+      "lines": [
+       "\"loaded, or false dice\"",
+       "filled with lead"
+      ],
+      "hi": "",
+      "circle": "lead",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/close_309_w.jpg",
+    "assets/img/brodie_face.jpg",
+    "assets/img/court_144_w.jpg"
+   ],
+   "captions": {
+    "assets/img/close_309_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/brodie_face.jpg": "Deacon Brodie · after John Kay · trial volume, 1906",
+    "assets/img/court_144_w.jpg": "John Dowie's tavern · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/hall_213_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HAMILTON'S ANSWER",
+      "lines": [
+       "\"Mr. Brodie knows nothing",
+       "of such vile tricks",
+       "not he!\""
+      ],
+      "hi": "vile tricks",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "NOT HE!",
+      "sub": ""
+     }
+    },
+    "assets/img/hall_213_w.jpg",
+    "assets/img/brodie_hat.jpg"
+   ],
+   "captions": {
+    "assets/img/hall_213_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/brodie_hat.jpg": "Brodie · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/excise_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/excise_w.jpg",
+    "assets/img/canongate_362_w.jpg",
+    "assets/img/excise_right.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE GENERAL EXCISE OFFICE",
+      "lines": [
+       "the key · on its nail",
+       "the putty · in his hand"
+      ],
+      "hi": "",
+      "circle": "on its nail",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/excise_w.jpg": "the old Excise Office · B. J. Home · trial volume, 1906",
+    "assets/img/canongate_362_w.jpg": "the West Bow · Old and New Edinburgh, 1880s",
+    "assets/img/excise_right.jpg": "the old Excise Office · B. J. Home · trial volume, 1906"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/excise_door.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/excise_door.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE GAP",
+      "lines": [
+       "8 o'clock · doors locked",
+       "10 o'clock · watchman arrives"
+      ],
+      "hi": "watchman arrives",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/tolbooth_dark_w.jpg"
+   ],
+   "captions": {
+    "assets/img/excise_door.jpg": "the old Excise Office · B. J. Home · trial volume, 1906",
+    "assets/img/tolbooth_dark_w.jpg": "the Old Town by the Tolbooth · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/old_town_crags_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/old_town_crags_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "STOLEN AT DUDDINGSTON",
+      "lines": [
+       "the blade of a plough",
+       "known as \"Great Samuel\""
+      ],
+      "hi": "",
+      "circle": "Great Samuel",
+      "foot": "our card"
+     }
+    },
+    "assets/img/smith_p.jpg",
+    "assets/img/castle_night_w.jpg"
+   ],
+   "captions": {
+    "assets/img/old_town_crags_w.jpg": "Edinburgh from Salisbury Crags · Old and New Edinburgh, 1880s",
+    "assets/img/smith_p.jpg": "George Smith at the bar · after John Kay · trial volume, 1906",
+    "assets/img/castle_night_w.jpg": "Edinburgh Castle · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/room_250_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WEDNESDAY 5 MARCH 1788",
+      "lines": [
+       "3 o'clock · dinner",
+       "his aunt · two sisters",
+       "his brother-in-law"
+      ],
+      "hi": "dinner",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/room_250_w.jpg",
+    "assets/img/close_lawnmarket_w.jpg",
+    "assets/img/brodie_hat.jpg"
+   ],
+   "captions": {
+    "assets/img/room_250_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/close_lawnmarket_w.jpg": "head of Brodie's Close · B. J. Home · trial volume, 1906",
+    "assets/img/brodie_hat.jpg": "Brodie · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/cowgate_319_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/cowgate_319_w.jpg",
+    "assets/img/brodie_hat.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE BEGGAR'S OPERA",
+      "lines": [
+       "\"Let us take the road",
+       "Hark! I hear the sound",
+       "of coaches\""
+      ],
+      "hi": "take the road",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/wynd_273_w.jpg"
+   ],
+   "captions": {
+    "assets/img/cowgate_319_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/brodie_hat.jpg": "Brodie · after John Kay · trial volume, 1906",
+    "assets/img/wynd_273_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/excise_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/excise_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE PLAN",
+      "lines": [
+       "one whistle · one man",
+       "three whistles · run"
+      ],
+      "hi": "",
+      "circle": "run",
+      "foot": "our card"
+     }
+    },
+    "assets/img/excise_door.jpg",
+    "assets/img/excise_right.jpg"
+   ],
+   "captions": {
+    "assets/img/excise_w.jpg": "the old Excise Office · B. J. Home · trial volume, 1906",
+    "assets/img/excise_door.jpg": "the old Excise Office · B. J. Home · trial volume, 1906",
+    "assets/img/excise_right.jpg": "the old Excise Office · B. J. Home · trial volume, 1906"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/close_130_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/close_130_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JAMES BONAR · EVIDENCE",
+      "lines": [
+       "\"a black coat",
+       "and cocked hat\""
+      ],
+      "hi": "black coat",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/brodie_hat.jpg",
+    "assets/img/excise_door.jpg"
+   ],
+   "captions": {
+    "assets/img/close_130_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/brodie_hat.jpg": "Brodie · after John Kay · trial volume, 1906",
+    "assets/img/excise_door.jpg": "the old Excise Office · B. J. Home · trial volume, 1906"
+   }
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/empty_room_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/empty_room_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "UPSTAIRS · TEN MINUTES",
+      "lines": [
+       "James Bonar",
+       "and his papers"
+      ],
+      "hi": "his papers",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DOWNSTAIRS",
+      "lines": [
+       "Smith and Brown",
+       "\"cocked our pistols\""
+      ],
+      "hi": "",
+      "circle": "cocked",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/excise_w.jpg"
+   ],
+   "captions": {
+    "assets/img/empty_room_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/excise_w.jpg": "the old Excise Office · B. J. Home · trial volume, 1906"
+   }
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/lantern_close.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/lantern_close.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN BROWN · AS REPORTED",
+      "lines": [
+       "\"Here must be treachery\""
+      ],
+      "hi": "treachery",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/excise_right.jpg",
+    "assets/img/close_290_w.jpg"
+   ],
+   "captions": {
+    "assets/img/lantern_close.jpg": "Brodie's own lantern and false keys · trial volume, 1906",
+    "assets/img/excise_right.jpg": "the old Excise Office · B. J. Home · trial volume, 1906",
+    "assets/img/close_290_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/excise_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "STOLEN",
+      "lines": [
+       "£16"
+      ],
+      "hi": "",
+      "circle": "£16",
+      "foot": "our card"
+     }
+    },
+    "assets/img/excise_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LEFT BEHIND",
+      "lines": [
+       "one hidden drawer",
+       "£600"
+      ],
+      "hi": "",
+      "circle": "£600",
+      "foot": "our card"
+     }
+    },
+    "assets/img/brodie_window.jpg"
+   ],
+   "captions": {
+    "assets/img/excise_w.jpg": "the old Excise Office · B. J. Home · trial volume, 1906",
+    "assets/img/brodie_window.jpg": "Deacon Brodie · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/smith_p.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "FRIDAY 7 MARCH",
+      "lines": [
+       "£16 between four",
+       "about £4 each"
+      ],
+      "hi": "",
+      "circle": "£4",
+      "foot": "our card"
+     }
+    },
+    "assets/img/smith_p.jpg",
+    "assets/img/close_309_w.jpg"
+   ],
+   "captions": {
+    "assets/img/smith_p.jpg": "George Smith at the bar · after John Kay · trial volume, 1906",
+    "assets/img/close_309_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/guardhouse_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WHAT BROWN COULD EARN",
+      "lines": [
+       "£150",
+       "a pardon",
+       "a clean name"
+      ],
+      "hi": "a clean name",
+      "circle": "",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/img/guardhouse_w.jpg",
+    "assets/img/relics_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "28 JULY 1788",
+      "lines": [
+       "His Majesty's pardon",
+       "for John Brown"
+      ],
+      "hi": "",
+      "circle": "pardon",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/guardhouse_w.jpg": "the City Guard · Old and New Edinburgh, 1880s",
+    "assets/img/relics_w.jpg": "irons and padlock from the Tolbooth · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/old_town_crags_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/old_town_crags_w.jpg",
+    "assets/img/keys_close.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "NOT MENTIONED BY BROWN",
+      "lines": [
+       "William Brodie"
+      ],
+      "hi": "",
+      "circle": "Brodie",
+      "foot": "our card"
+     }
+    },
+    "assets/img/brodie_face.jpg"
+   ],
+   "captions": {
+    "assets/img/old_town_crags_w.jpg": "Edinburgh from Salisbury Crags · Old and New Edinburgh, 1880s",
+    "assets/img/keys_close.jpg": "Brodie's false keys · trial volume, 1906",
+    "assets/img/brodie_face.jpg": "Deacon Brodie · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/tolbooth_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/tolbooth_w.jpg",
+    "assets/img/heart_midlothian_w.jpg",
+    "assets/img/brodie_hat.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SATURDAY EVENING",
+      "lines": [
+       "access to the prisoners",
+       "refused"
+      ],
+      "hi": "",
+      "circle": "refused",
+      "foot": "our card"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/tolbooth_w.jpg": "the Old Tolbooth · trial volume, 1906",
+    "assets/img/heart_midlothian_w.jpg": "the High Street and the Tolbooth · Old and New Edinburgh, 1880s",
+    "assets/img/brodie_hat.jpg": "Brodie · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/close_lawnmarket_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/close_lawnmarket_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "SUNDAY 9 MARCH · 8 O'CLOCK",
+      "lines": [
+       "\"any news about the people",
+       "who broke into the Excise?\""
+      ],
+      "hi": "any news",
+      "circle": "",
+      "foot": "our paraphrase · Trial of Deacon Brodie"
+     }
+    },
+    "assets/img/giles_w.jpg",
+    "assets/img/lawnmarket_1_w.jpg"
+   ],
+   "captions": {
+    "assets/img/close_lawnmarket_w.jpg": "head of Brodie's Close · B. J. Home · trial volume, 1906",
+    "assets/img/giles_w.jpg": "Saint Giles · Old and New Edinburgh, 1880s",
+    "assets/img/lawnmarket_1_w.jpg": "the Lawnmarket, 1820s · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/smith_p.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/smith_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE PLOUGHMAN · JOHN KINNEAR",
+      "lines": [
+       "the man · not recognised",
+       "the dog · recognised"
+      ],
+      "hi": "",
+      "circle": "the dog",
+      "foot": "our card"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "RODNEY",
+      "sub": "a black dog"
+     }
+    },
+    "assets/img/smith_hands.jpg"
+   ],
+   "captions": {
+    "assets/img/smith_p.jpg": "George Smith at the bar · after John Kay · trial volume, 1906",
+    "assets/img/smith_hands.jpg": "George Smith at the bar · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "45",
+   "visual": "assets/img/close_cowgate_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/close_cowgate_w.jpg",
+    "assets/img/lantern_keys_w.jpg",
+    "assets/img/lantern_close.jpg",
+    "assets/img/keys_close.jpg"
+   ],
+   "captions": {
+    "assets/img/close_cowgate_w.jpg": "foot of Brodie's Close · B. J. Home · trial volume, 1906",
+    "assets/img/lantern_keys_w.jpg": "Brodie's own lantern and false keys · trial volume, 1906",
+    "assets/img/lantern_close.jpg": "Brodie's own lantern and false keys · trial volume, 1906",
+    "assets/img/keys_close.jpg": "Brodie's false keys · trial volume, 1906"
+   }
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/brodie_face.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TWO HUNDRED POUNDS REWARD",
+      "lines": [
+       "\"dark brown full eyes\"",
+       "\"a proud swaggering",
+       "sort of stile\""
+      ],
+      "hi": "swaggering",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/brodie_face.jpg",
+    "assets/img/williamson_p.jpg",
+    "assets/footage/coach.mp4"
+   ],
+   "captions": {
+    "assets/img/brodie_face.jpg": "Deacon Brodie · after John Kay · trial volume, 1906",
+    "assets/img/williamson_p.jpg": "George Williamson · after John Kay · trial volume, 1906",
+    "assets/footage/coach.mp4": "a carriage, London, 1910 · illustrative · LoC"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/brodie_hat.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BRODIE · LETTER, APRIL 1788",
+      "lines": [
+       "\"snug and safe\"",
+       "\"within five hundred yards",
+       "of Bow Street\""
+      ],
+      "hi": "",
+      "circle": "Bow Street",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/brodie_hat.jpg",
+    "assets/img/williamson_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BRODIE · LETTER, APRIL 1788",
+      "lines": [
+       "\"I did not choose to make",
+       "so free with him\""
+      ],
+      "hi": "so free",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/brodie_hat.jpg": "Brodie · after John Kay · trial volume, 1906",
+    "assets/img/williamson_p.jpg": "George Williamson · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/lawnmarket_2_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/footage/sailing.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SLOOP ENDEAVOUR",
+      "lines": [
+       "for Leith",
+       "passenger · John Dixon"
+      ],
+      "hi": "",
+      "circle": "John Dixon",
+      "foot": "our card"
+     }
+    },
+    "assets/footage/storm.mp4"
+   ],
+   "captions": {
+    "assets/footage/storm.mp4": "a ship at sea, 1898 · illustrative · Library of Congress",
+    "assets/footage/sailing.mp4": "a ship leaving, 1897 · illustrative · Library of Congress"
+   },
+   "fog": 0.5
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/brodie_p.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/footage/storm2.mp4",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THREE LETTERS",
+      "lines": [
+       "to Michael Henderson",
+       "to Matthew Sheriff",
+       "to Anne Grant"
+      ],
+      "hi": "Anne Grant",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/brodie_p.jpg",
+    "assets/footage/smacks.mp4"
+   ],
+   "captions": {
+    "assets/img/brodie_p.jpg": "Deacon Brodie · after John Kay · trial volume, 1906",
+    "assets/footage/storm2.mp4": "a ship at sea, 1898 · illustrative · Library of Congress",
+    "assets/footage/smacks.mp4": "a harbour, 1897 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/cockfight_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/cockfight_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BRODIE · ON HIS DAUGHTER",
+      "lines": [
+       "\"She is a fine, sensible girl\""
+      ],
+      "hi": "sensible",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BRODIE · POSTSCRIPT",
+      "lines": [
+       "\"if my black cock",
+       "fought and gained\""
+      ],
+      "hi": "",
+      "circle": "black cock",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/meeting_dog.jpg"
+   ],
+   "captions": {
+    "assets/img/cockfight_w.jpg": "a cock-fight Brodie attended, 1785 · after Kay · 1906",
+    "assets/img/meeting_dog.jpg": "Brodie meets George Smith · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/wynd_273_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/wynd_273_w.jpg",
+    "assets/img/amsterdam_nieuwmarkt_w.jpg",
+    "assets/img/amsterdam_voorburgwal_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN DALY · AT THE ALEHOUSE",
+      "lines": [
+       "\"How do you do, Captain",
+       "John Dixon alias",
+       "William Brodie?\""
+      ],
+      "hi": "",
+      "circle": "alias",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/wynd_273_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/amsterdam_nieuwmarkt_w.jpg": "Amsterdam, 1890s · Library of Congress",
+    "assets/img/amsterdam_voorburgwal_w.jpg": "Amsterdam, 1890s · Library of Congress"
+   }
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/amsterdam_oudeschans_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/amsterdam_oudeschans_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "BEFORE THE MAGISTRATES",
+      "lines": [
+       "\"I claim the protection",
+       "of the laws of this country\""
+      ],
+      "hi": "protection",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/brodie_face.jpg",
+    "assets/img/amsterdam_nieuwmarkt_w.jpg"
+   ],
+   "captions": {
+    "assets/img/amsterdam_oudeschans_w.jpg": "Amsterdam, 1890s · Library of Congress",
+    "assets/img/brodie_face.jpg": "Deacon Brodie · after John Kay · trial volume, 1906",
+    "assets/img/amsterdam_nieuwmarkt_w.jpg": "Amsterdam, 1890s · Library of Congress"
+   }
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/amsterdam_voorburgwal_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE EXAMINATION",
+      "lines": [
+       "\"There are more Brodies",
+       "than one.\""
+      ],
+      "hi": "more Brodies",
+      "circle": "",
+      "foot": "our typed transcription · Groves's journal, 1788"
+     }
+    },
+    {
+     "anim": {
+      "kind": "big",
+      "text": "A SLIP",
+      "sub": "lapsus linguae"
+     }
+    },
+    "assets/img/amsterdam_voorburgwal_w.jpg",
+    "assets/footage/storm.mp4"
+   ],
+   "captions": {
+    "assets/img/amsterdam_voorburgwal_w.jpg": "Amsterdam, 1890s · Library of Congress",
+    "assets/footage/storm.mp4": "a ship at sea, 1898 · illustrative · Library of Congress"
+   }
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/great_hall_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/great_hall_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "27 AUGUST 1788 · 9 O'CLOCK",
+      "lines": [
+       "twenty-one hours",
+       "admission up to 5 shillings"
+      ],
+      "hi": "",
+      "circle": "twenty-one",
+      "foot": "our card"
+     }
+    },
+    "assets/img/brodie_p.jpg",
+    "assets/img/eskgrove_p.jpg"
+   ],
+   "captions": {
+    "assets/img/great_hall_w.jpg": "the Justiciary Court, later view · Old and New Edinburgh, 1880s",
+    "assets/img/brodie_p.jpg": "Deacon Brodie · after John Kay · trial volume, 1906",
+    "assets/img/eskgrove_p.jpg": "Lord Eskgrove · after John Kay · trial volume, 1906"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/erskine_p.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/erskine_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE TWO WITNESSES",
+      "lines": [
+       "Ainslie · accomplice",
+       "Brown · accomplice, pardoned"
+      ],
+      "hi": "",
+      "circle": "pardoned",
+      "foot": "our card"
+     }
+    },
+    "assets/img/dundas_p.jpg",
+    "assets/img/erskine_p.jpg"
+   ],
+   "captions": {
+    "assets/img/erskine_p.jpg": "Henry Erskine · after John Kay · trial volume, 1906",
+    "assets/img/dundas_p.jpg": "the Solicitor-General · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/clerk_p.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/clerk_p.jpg",
+    "assets/img/braxfield_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JOHN CLERK · TO THE BENCH",
+      "lines": [
+       "\"Hang my client if ye daur,",
+       "my Lord, without hearing me\""
+      ],
+      "hi": "if ye daur",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/stonefield_p.jpg"
+   ],
+   "captions": {
+    "assets/img/clerk_p.jpg": "John Clerk · after John Kay · trial volume, 1906",
+    "assets/img/braxfield_p.jpg": "Lord Braxfield · after Raeburn · trial volume, 1906",
+    "assets/img/stonefield_p.jpg": "Lord Stonefield · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "57",
+   "visual": "assets/img/close_265_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/close_265_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "JEAN WATT · EVIDENCE",
+      "lines": [
+       "\"just at the time the eight",
+       "o'clock bell was ringing\""
+      ],
+      "hi": "bell was ringing",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/giles_w.jpg",
+    "assets/img/court_310_w.jpg"
+   ],
+   "captions": {
+    "assets/img/close_265_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/giles_w.jpg": "Saint Giles · Old and New Edinburgh, 1880s",
+    "assets/img/court_310_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/giles_close_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "two bells"
+     }
+    },
+    "assets/img/giles_close_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE EVENING BELL",
+      "lines": [
+       "first bell · 8 o'clock",
+       "second bell · 10 o'clock"
+      ],
+      "hi": "",
+      "circle": "10 o'clock",
+      "foot": "our card · from the judge's summing-up"
+     }
+    },
+    "assets/img/night_fire_w.jpg"
+   ],
+   "captions": {
+    "assets/img/giles_close_w.jpg": "Saint Giles · Old and New Edinburgh, 1880s",
+    "assets/img/night_fire_w.jpg": "the Tron Church by night, 1824 · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "59",
+   "visual": "assets/img/brodie_window.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "DRAFT LETTER · FOUND IN A TRUNK",
+      "lines": [
+       "\"excepting the last fatal one,",
+       "by which I lost ten pounds\""
+      ],
+      "hi": "last fatal one",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/brodie_window.jpg",
+    "assets/img/campbell_p.jpg"
+   ],
+   "captions": {
+    "assets/img/brodie_window.jpg": "Deacon Brodie · after John Kay · trial volume, 1906",
+    "assets/img/campbell_p.jpg": "the Lord Advocate · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "60",
+   "visual": "assets/img/brodie_face.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE SAME SENTENCE, TWICE",
+      "lines": [
+       "draft one · no direct concern",
+       "draft two · no concern"
+      ],
+      "hi": "",
+      "circle": "direct",
+      "foot": "our card · from the Lord Advocate's speech"
+     }
+    },
+    "assets/img/brodie_face.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LEFT IN BOTH DRAFTS",
+      "lines": [
+       "\"the last fatal one\""
+      ],
+      "hi": "",
+      "circle": "fatal",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/brodie_face.jpg": "Deacon Brodie · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "61",
+   "visual": "assets/img/lantern_keys_w.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "what caught him"
+     }
+    },
+    "assets/img/lantern_keys_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "UNDONE BY",
+      "lines": [
+       "a game of dice",
+       "a letter home",
+       "a sentence he kept"
+      ],
+      "hi": "a sentence he kept",
+      "circle": "",
+      "foot": "our analysis · interpretation"
+     }
+    },
+    "assets/img/brodie_p.jpg"
+   ],
+   "captions": {
+    "assets/img/lantern_keys_w.jpg": "Brodie's own lantern and false keys · trial volume, 1906",
+    "assets/img/brodie_p.jpg": "Deacon Brodie · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "62",
+   "visual": "assets/img/great_hall_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/great_hall_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "28 AUGUST 1788 · THE VERDICT",
+      "lines": [
+       "sealed with black wax",
+       "unanimous · guilty"
+      ],
+      "hi": "",
+      "circle": "guilty",
+      "foot": "our card"
+     }
+    },
+    "assets/img/braxfield_p.jpg",
+    "assets/img/smith_p.jpg"
+   ],
+   "captions": {
+    "assets/img/great_hall_w.jpg": "the Justiciary Court, later view · Old and New Edinburgh, 1880s",
+    "assets/img/braxfield_p.jpg": "Lord Braxfield · after Raeburn · trial volume, 1906",
+    "assets/img/smith_p.jpg": "George Smith at the bar · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "63",
+   "visual": "assets/img/tolbooth_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/tolbooth_w.jpg",
+    "assets/img/relics_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "TO THE DUCHESS OF BUCCLEUCH",
+      "lines": [
+       "10 September 1788",
+       "asking for transportation"
+      ],
+      "hi": "transportation",
+      "circle": "",
+      "foot": "our summary · Trial of Deacon Brodie"
+     }
+    },
+    "assets/img/closet_w.jpg"
+   ],
+   "captions": {
+    "assets/img/tolbooth_w.jpg": "the Old Tolbooth · trial volume, 1906",
+    "assets/img/relics_w.jpg": "irons and padlock from the Tolbooth · Old and New Edinburgh, 1880s",
+    "assets/img/closet_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "64",
+   "visual": "assets/img/tolbooth_platform.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/tolbooth_platform.jpg",
+    "assets/img/giles_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "WILLIAM BRODIE",
+      "lines": [
+       "\"a leap in the dark\""
+      ],
+      "hi": "a leap",
+      "circle": "",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/guard_captains_w.jpg"
+   ],
+   "captions": {
+    "assets/img/tolbooth_platform.jpg": "the Old Tolbooth · trial volume, 1906",
+    "assets/img/giles_w.jpg": "Saint Giles · Old and New Edinburgh, 1880s",
+    "assets/img/guard_captains_w.jpg": "the City Guard · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "65",
+   "visual": "assets/img/tolbooth_platform.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "his own gallows?"
+     }
+    },
+    "assets/img/tolbooth_platform.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "CITY ACCOUNTS · 13 SEPT 1786",
+      "lines": [
+       "To Thomas Hill, for",
+       "a second platform",
+       "£21 7s. 11½d."
+      ],
+      "hi": "",
+      "circle": "Thomas Hill",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/brodie_p.jpg"
+   ],
+   "captions": {
+    "assets/img/tolbooth_platform.jpg": "the Old Tolbooth · trial volume, 1906",
+    "assets/img/brodie_p.jpg": "Deacon Brodie · after John Kay · trial volume, 1906"
+   }
+  },
+  {
+   "id": "66",
+   "visual": "assets/img/close_207_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE LEGENDS",
+      "lines": [
+       "a silver tube",
+       "a French doctor",
+       "a walk in Paris"
+      ],
+      "hi": "silver tube",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/close_207_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE REPORT · OCTOBER 1788",
+      "lines": [
+       "\"a vein was opened\"",
+       "but it was too late"
+      ],
+      "hi": "",
+      "circle": "too late",
+      "foot": "after contemporary reports · NBT"
+     }
+    },
+    "assets/img/castle_night_w.jpg"
+   ],
+   "captions": {
+    "assets/img/close_207_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s",
+    "assets/img/castle_night_w.jpg": "Edinburgh Castle · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "67",
+   "visual": "assets/img/rls_p.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/rls_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "HENLEY AND STEVENSON",
+      "lines": [
+       "Deacon Brodie",
+       "or The Double Life"
+      ],
+      "hi": "The Double Life",
+      "circle": "",
+      "foot": "our card"
+     }
+    },
+    "assets/img/brodie_window.jpg",
+    "assets/img/mons_meg_w.jpg"
+   ],
+   "captions": {
+    "assets/img/rls_p.jpg": "Robert Louis Stevenson · Library of Congress",
+    "assets/img/brodie_window.jpg": "Deacon Brodie · after John Kay · trial volume, 1906",
+    "assets/img/mons_meg_w.jpg": "Edinburgh from the Castle · Old and New Edinburgh, 1880s"
+   },
+   "pause_before": 1.4
+  },
+  {
+   "id": "68",
+   "visual": "assets/img/jekyll_poster_w.jpg",
+   "motion": "in",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/jekyll_poster_w.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "LONGMANS · JANUARY 1886",
+      "lines": [
+       "written for Christmas",
+       "price · one shilling"
+      ],
+      "hi": "",
+      "circle": "Christmas",
+      "foot": "our card"
+     }
+    },
+    "assets/img/jh_title.jpg",
+    "assets/img/hyde_door_w.jpg"
+   ],
+   "captions": {
+    "assets/img/jekyll_poster_w.jpg": "theatre poster, 1880s · Library of Congress",
+    "assets/img/jh_title.jpg": "Dr. Jekyll and Mr. Hyde, 1904 edition · Internet Archive",
+    "assets/img/hyde_door_w.jpg": "Mr Hyde · C. R. Macauley, 1904 · illustration"
+   }
+  },
+  {
+   "id": "69",
+   "visual": "assets/img/jekyll_chair_p.jpg",
+   "motion": "left",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "was he Jekyll?"
+     }
+    },
+    "assets/img/jekyll_chair_p.jpg",
+    {
+     "anim": {
+      "kind": "doc",
+      "head": "THE TRIAL'S EDITOR · 1906",
+      "lines": [
+       "\"It may even be ...\""
+      ],
+      "hi": "",
+      "circle": "may",
+      "foot": "our typed transcription · Trial of Deacon Brodie, NBT"
+     }
+    },
+    "assets/img/rls_p.jpg"
+   ],
+   "captions": {
+    "assets/img/jekyll_chair_p.jpg": "Dr Jekyll · C. R. Macauley, 1904 · illustration",
+    "assets/img/rls_p.jpg": "Robert Louis Stevenson · Library of Congress"
+   }
+  },
+  {
+   "id": "70",
+   "visual": "assets/img/jh_reveal_w.jpg",
+   "motion": "out",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    {
+     "anim": {
+      "kind": "big",
+      "text": "ANALYSIS",
+      "sub": "one man, not two"
+     }
+    },
+    "assets/img/jh_reveal_w.jpg",
+    "assets/img/brodie_p.jpg",
+    "assets/img/hall_213_w.jpg"
+   ],
+   "captions": {
+    "assets/img/jh_reveal_w.jpg": "Jekyll and Hyde · C. R. Macauley, 1904 · illustration",
+    "assets/img/brodie_p.jpg": "Deacon Brodie · after John Kay · trial volume, 1906",
+    "assets/img/hall_213_w.jpg": "old Edinburgh · Old and New Edinburgh, 1880s"
+   }
+  },
+  {
+   "id": "71",
+   "visual": "assets/img/lantern_keys_w.jpg",
+   "motion": "right",
+   "fallback": "assets/img/lawnmarket_2_w.jpg",
+   "shots": [
+    "assets/img/lantern_keys_w.jpg",
+    "assets/img/close_lawnmarket_top.jpg",
+    "assets/img/smith_p.jpg",
+    {
+     "anim": {
+      "kind": "title",
+      "text": "PRECINCT ARCHIVE",
+      "sub": "this case file is closed"
+     }
+    }
+   ],
+   "captions": {
+    "assets/img/lantern_keys_w.jpg": "Brodie's own lantern and false keys · trial volume, 1906",
+    "assets/img/close_lawnmarket_top.jpg": "head of Brodie's Close · B. J. Home · trial volume, 1906",
+    "assets/img/smith_p.jpg": "George Smith at the bar · after John Kay · trial volume, 1906"
+   }
+  }
+ ]
+}

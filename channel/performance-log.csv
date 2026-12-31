@@ -1,0 +1,537 @@
+date,video_id,type,title,published_at,age_h,views,impressions,ctr,avg_view_s,pct_viewed,likes,comments,subs_gained,case,thumbnail_words,hook,experiment
+2026-12-01,zfbMUna7tSM,long,Dr Crippen: The Wireless Chase Across the Atlantic (1910),2026-11-27,,3,,,,,,,,crippen,,,
+2026-12-01,e9Aa2dWmvo4,long,Brides in the Bath: How a Pathologist Proved Murder (1915),2026-11-27,,0,,,,,,,,brides-in-the-bath,,,
+2026-12-01,x_-Mk9eLR3Y,long,The Deptford Murders: Caught by One Thumbprint (1905),,,1,,,,,,,,deptford,,,
+2026-12-01,45-fUgJWkU8,long,The Seddon Poisoning: The Arsenic Nobody Could Weigh (1912),2026-11-29,,1,,,,,,,,seddon,,,
+2026-12-01,Q0gsB1qvbN0,long,The Murder of PC Gutteridge: Hanged by a Microscope (1927),2026-11-29,,1,,,,,,,,gutteridge,,,
+2026-12-01,MGtmCx-sAgs,long,Mary Pearcey: The Blood No Test Could Name (1890),2026-11-30,,0,,,,,,,,pearcey,,,P2 outlier-sourced case; P1 thumb object
+2026-12-01,mqsBx6G3Aa8,short,He Disguised His Lover as a Boy. A Telegram Still Caught Him. #Shorts,2026-11-28,,35,,,,,1,,,crippen,,statement,
+2026-12-01,Lt6eWgP37zY,short,Two Scratches On A Revolver Sent Two Men To The Gallows #Shorts,2026-11-29,,76,,,,,4,,,gutteridge,,statement (number + object),
+2026-12-01,pNbT_5rh3lk,short,"Hours After His Lodger Died, He Joked Over a Pile of Gold #Shorts",2026-11-29,,68,,,,,1,,,seddon,,statement (contrast),
+2026-12-01,hLK0oL9dApQ,short,Blood on Her Kitchen Ceiling. She Blamed the Mice. #Shorts,2026-11-30,,27,,,,,1,,,pearcey,,statement (object + excuse),P3 statement (even day)
+2026-12-02,zfbMUna7tSM,long,Dr Crippen: The Wireless Chase Across the Atlantic (1910),2026-11-27,,3,,,,,,,,crippen,,,
+2026-12-02,e9Aa2dWmvo4,long,Brides in the Bath: How a Pathologist Proved Murder (1915),2026-11-27,,1,,,,,,,,brides-in-the-bath,,,
+2026-12-02,x_-Mk9eLR3Y,long,The Deptford Murders: Caught by One Thumbprint (1905),,,1,,,,,,,,deptford,,,
+2026-12-02,45-fUgJWkU8,long,The Seddon Poisoning: The Arsenic Nobody Could Weigh (1912),2026-11-29,,1,,,,,,,,seddon,,,
+2026-12-02,Q0gsB1qvbN0,long,The Murder of PC Gutteridge: Hanged by a Microscope (1927),2026-11-29,,1,,,,,,,,gutteridge,,,
+2026-12-02,MGtmCx-sAgs,long,Mary Pearcey: The Blood No Test Could Name (1890),2026-11-30,,1,,,,,,,,pearcey,,,P2 outlier-sourced case; P1 thumb object
+2026-12-02,QRmej7muRTo,long,Dr Thomas Neill Cream: The Letters That Hanged Him (1892),2026-12-01,,0,,,,,,,,cream,,,P1 thumb face
+2026-12-02,mqsBx6G3Aa8,short,He Disguised His Lover as a Boy. A Telegram Still Caught Him. #Shorts,2026-11-28,,35,,,,,,,,crippen,,statement,
+2026-12-02,Lt6eWgP37zY,short,Two Scratches On A Revolver Sent Two Men To The Gallows #Shorts,2026-11-29,,76,,,,,,,,gutteridge,,statement (number + object),
+2026-12-02,pNbT_5rh3lk,short,"Hours After His Lodger Died, He Joked Over a Pile of Gold #Shorts",2026-11-29,,68,,,,,,,,seddon,,statement (contrast),
+2026-12-02,hLK0oL9dApQ,short,Blood on Her Kitchen Ceiling. She Blamed the Mice. #Shorts,2026-11-30,,28,,,,,,,,pearcey,,statement (object + excuse),P3 statement (even day)
+2026-12-02,IQVXZcxdq14,short,What Did One Letter Know That Her Doctor Didn't? #Shorts,2026-12-01,,2,,,,,,,,cream,,question,P3 question (odd day)
+2026-12-02,ycW3on613xY,long,George Chapman: The Poison That Preserved His Victims (1902),,,,,,,,,,,chapman,FIVE YEARS / UNTOUCHED,paradox cold open (five years dead; face perfect),P1 thumb object
+2026-12-02,wXdy99f3Z1M,short,"Five Years Dead, Her Face Perfect: The Poison That Killed Her Kept Her #Shorts",,,,,,,,,,,chapman,,statement (contrast),P3 statement (even day)
+2026-12-03,ycW3on613xY,long,George Chapman: The Poison That Preserved His Victims (1902),2026-12-02,,1,,,,,,,,chapman,FIVE YEARS / UNTOUCHED,paradox cold open,P1 thumb object
+2026-12-03,QRmej7muRTo,long,Dr Thomas Neill Cream: The Letters That Hanged Him (1892),,,0,,,,,,,,cream,,,P1 thumb face
+2026-12-03,MGtmCx-sAgs,long,Mary Pearcey: The Blood No Test Could Name (1890),,,3,,,,,,,,pearcey,,,P2 outlier-sourced; P1 object
+2026-12-03,Q0gsB1qvbN0,long,The Murder of PC Gutteridge: Hanged by a Microscope (1927),,,1,,,,,,,,gutteridge,,,
+2026-12-03,45-fUgJWkU8,long,The Seddon Poisoning: The Arsenic Nobody Could Weigh (1912),,,1,,,,,,,,seddon,,,
+2026-12-03,x_-Mk9eLR3Y,long,The Deptford Murders: Caught by One Thumbprint (1905),,,1,,,,,,,,deptford,,,
+2026-12-03,e9Aa2dWmvo4,long,Brides in the Bath: How a Pathologist Proved Murder (1915),,,2,,,,,,,,brides-in-the-bath,,,
+2026-12-03,zfbMUna7tSM,long,Dr Crippen: The Wireless Chase Across the Atlantic (1910),,,3,,,,,,,,crippen,,,
+2026-12-03,wXdy99f3Z1M,short,"Five Years Dead, Her Face Perfect: The Poison That Killed Her Kept Her #Shorts",2026-12-02,,,,,,,,,,chapman,,statement (contrast),P3 statement (even day)
+2026-12-03,IQVXZcxdq14,short,What Did One Letter Know That Her Doctor Didn't? #Shorts,2026-12-01,,2,,,,,,,,cream,,question,P3 question (odd day)
+2026-12-03,hLK0oL9dApQ,short,Blood on Her Kitchen Ceiling. She Blamed the Mice. #Shorts,2026-11-30,,28,,,,,,,,pearcey,,statement (object + excuse),P3 statement (even day)
+2026-12-03,pNbT_5rh3lk,short,"Hours After His Lodger Died, He Joked Over a Pile of Gold #Shorts",2026-11-29,,68,,,,,,,,seddon,,statement (contrast),
+2026-12-03,Lt6eWgP37zY,short,Two Scratches On A Revolver Sent Two Men To The Gallows #Shorts,2026-11-28,,76,,,,,,,,gutteridge,,statement (contrast),
+2026-12-03,mqsBx6G3Aa8,short,He Disguised His Lover as a Boy. A Telegram Still Caught Him. #Shorts,2026-11-27,,35,,,,,,,,crippen,,statement (person),
+2026-12-04,JBLxLU0e-uU,long,Franz Müller: Britain's First Railway Murder (1864),,,0,,,,,,,,,,,
+2026-12-04,ycW3on613xY,long,George Chapman: The Poison That Preserved His Victims (1902),2026-12-02,,1,,,,,,,,chapman,FIVE YEARS / UNTOUCHED,paradox cold open,P1 thumb object
+2026-12-04,QRmej7muRTo,long,Dr Thomas Neill Cream: The Letters That Hanged Him (1892),,,0,,,,,,,,cream,,,P1 thumb face
+2026-12-04,MGtmCx-sAgs,long,Mary Pearcey: The Blood No Test Could Name (1890),,,3,,,0,0,0,0,0,pearcey,,,P2 outlier-sourced; P1 object
+2026-12-04,Q0gsB1qvbN0,long,The Murder of PC Gutteridge: Hanged by a Microscope (1927),,,1,,,0,0,0,0,0,gutteridge,,,
+2026-12-04,45-fUgJWkU8,long,The Seddon Poisoning: The Arsenic Nobody Could Weigh (1912),,,3,,,13,1.05,0,0,0,seddon,,,
+2026-12-04,x_-Mk9eLR3Y,long,The Deptford Murders: Caught by One Thumbprint (1905),,,1,,,4,0.37,0,0,0,deptford,,,
+2026-12-04,e9Aa2dWmvo4,long,Brides in the Bath: How a Pathologist Proved Murder (1915),,,2,,,709,55.63,0,0,0,brides-in-the-bath,,,
+2026-12-04,zfbMUna7tSM,long,Dr Crippen: The Wireless Chase Across the Atlantic (1910),,,3,,,17,1.74,0,0,0,crippen,,,
+2026-12-04,l3qCSY-1sWw,short,"Why Was a Dead Man's Hat in His Killer's Box, an Ocean Away? #Shorts",,,,,,,,,,,,,,
+2026-12-04,wXdy99f3Z1M,short,"Five Years Dead, Her Face Perfect: The Poison That Killed Her Kept Her #Shorts",2026-12-02,,,,,,,,,,chapman,,statement (contrast),P3 statement (even day)
+2026-12-04,IQVXZcxdq14,short,What Did One Letter Know That Her Doctor Didn't? #Shorts,2026-12-01,,2,,,0,0,0,0,0,cream,,question,P3 question (odd day)
+2026-12-04,hLK0oL9dApQ,short,Blood on Her Kitchen Ceiling. She Blamed the Mice. #Shorts,2026-11-30,,28,,,38,76.46,1,0,0,pearcey,,statement (object + excuse),P3 statement (even day)
+2026-12-04,pNbT_5rh3lk,short,"Hours After His Lodger Died, He Joked Over a Pile of Gold #Shorts",2026-11-29,,69,,,28,73.95,1,0,0,seddon,,statement (contrast),
+2026-12-04,Lt6eWgP37zY,short,Two Scratches On A Revolver Sent Two Men To The Gallows #Shorts,2026-11-28,,76,,,28,67.33,4,0,0,gutteridge,,statement (contrast),
+2026-12-04,mqsBx6G3Aa8,short,He Disguised His Lover as a Boy. A Telegram Still Caught Him. #Shorts,2026-11-27,,35,,,58,106.33,1,0,0,crippen,,statement (person),
+2026-12-04,PMIRWzX5WCc,long,Road Hill House: The Missing Nightdress (1860),2026-12-04,,,,,,,,,,road-hill,THE DETECTIVE / WAS RIGHT. / IT RUINED / HIM.,ending first / vindication,P1 thumb object
+2026-12-04,GiFq3dY3_sg,short,He Named Her in 1860. She Confessed in 1865. #Shorts,2026-12-05,,,,,,,,,,road-hill,,statement (contrast),P3 statement (even day)
+2026-12-05,PMIRWzX5WCc,long,Road Hill House: The Missing Nightdress (1860),2026-12-04,,0,,,,,,,,road-hill,THE DETECTIVE / WAS RIGHT. / IT RUINED / HIM.,ending first / vindication,P1 thumb object
+2026-12-05,JBLxLU0e-uU,long,Franz Müller: Britain's First Railway Murder (1864),,,0,,,,,,,,,,,
+2026-12-05,ycW3on613xY,long,George Chapman: The Poison That Preserved His Victims (1902),2026-12-02,,1,,,0,0,0,0,0,chapman,FIVE YEARS / UNTOUCHED,paradox cold open,P1 thumb object
+2026-12-05,QRmej7muRTo,long,Dr Thomas Neill Cream: The Letters That Hanged Him (1892),,,0,,,,,,,,cream,,,P1 thumb face
+2026-12-05,MGtmCx-sAgs,long,Mary Pearcey: The Blood No Test Could Name (1890),,,3,,,0,0,0,0,0,pearcey,,,P2 outlier-sourced; P1 object
+2026-12-05,Q0gsB1qvbN0,long,The Murder of PC Gutteridge: Hanged by a Microscope (1927),,,1,,,0,0,0,0,0,gutteridge,,,
+2026-12-05,45-fUgJWkU8,long,The Seddon Poisoning: The Arsenic Nobody Could Weigh (1912),,,3,,,13,1.05,0,0,0,seddon,,,
+2026-12-05,x_-Mk9eLR3Y,long,The Deptford Murders: Caught by One Thumbprint (1905),,,1,,,4,0.37,0,0,0,deptford,,,
+2026-12-05,e9Aa2dWmvo4,long,Brides in the Bath: How a Pathologist Proved Murder (1915),,,2,,,373,29.25,0,0,0,brides-in-the-bath,,,
+2026-12-05,zfbMUna7tSM,long,Dr Crippen: The Wireless Chase Across the Atlantic (1910),,,3,,,17,1.74,0,0,0,crippen,,,
+2026-12-05,l3qCSY-1sWw,short,"Why Was a Dead Man's Hat in His Killer's Box, an Ocean Away? #Shorts",,,,,,,,,,,,,,
+2026-12-05,wXdy99f3Z1M,short,"Five Years Dead, Her Face Perfect: The Poison That Killed Her Kept Her #Shorts",2026-12-02,,,,,,,,,,chapman,,statement (contrast),P3 statement (even day)
+2026-12-05,IQVXZcxdq14,short,What Did One Letter Know That Her Doctor Didn't? #Shorts,2026-12-01,,2,,,0,0,0,0,0,cream,,question,P3 question (odd day)
+2026-12-05,hLK0oL9dApQ,short,Blood on Her Kitchen Ceiling. She Blamed the Mice. #Shorts,2026-11-30,,28,,,38,76.46,1,0,0,pearcey,,statement (object + excuse),P3 statement (even day)
+2026-12-05,pNbT_5rh3lk,short,"Hours After His Lodger Died, He Joked Over a Pile of Gold #Shorts",2026-11-29,,69,,,28,73.95,1,0,0,seddon,,statement (contrast),
+2026-12-05,Lt6eWgP37zY,short,Two Scratches On A Revolver Sent Two Men To The Gallows #Shorts,2026-11-28,,76,,,28,67.33,4,0,0,gutteridge,,statement (contrast),
+2026-12-05,mqsBx6G3Aa8,short,He Disguised His Lover as a Boy. A Telegram Still Caught Him. #Shorts,2026-11-27,,35,,,58,106.33,1,0,0,crippen,,statement (person),
+2026-12-06,PMIRWzX5WCc,long,Road Hill House: The Missing Nightdress (1860),2026-12-04,,0,,,,,,,,road-hill,THE DETECTIVE / WAS RIGHT. / IT RUINED / HIM.,ending first / vindication,P1 thumb object
+2026-12-06,JBLxLU0e-uU,long,Franz Müller: Britain's First Railway Murder (1864),,,0,,,,,,,,,,,
+2026-12-06,ycW3on613xY,long,George Chapman: The Poison That Preserved His Victims (1902),2026-12-02,,1,,,0,0,0,0,0,chapman,FIVE YEARS / UNTOUCHED,paradox cold open,P1 thumb object
+2026-12-06,QRmej7muRTo,long,Dr Thomas Neill Cream: The Letters That Hanged Him (1892),,,0,,,,,,,,cream,,,P1 thumb face
+2026-12-06,MGtmCx-sAgs,long,Mary Pearcey: The Blood No Test Could Name (1890),,,3,,,0,0,0,0,0,pearcey,,,P2 outlier-sourced; P1 object
+2026-12-06,Q0gsB1qvbN0,long,The Murder of PC Gutteridge: Hanged by a Microscope (1927),,,1,,,0,0,0,0,0,gutteridge,,,
+2026-12-06,45-fUgJWkU8,long,The Seddon Poisoning: The Arsenic Nobody Could Weigh (1912),,,3,,,13,1.05,0,0,0,seddon,,,
+2026-12-06,x_-Mk9eLR3Y,long,The Deptford Murders: Caught by One Thumbprint (1905),,,1,,,4,0.37,0,0,0,deptford,,,
+2026-12-06,e9Aa2dWmvo4,long,Brides in the Bath: How a Pathologist Proved Murder (1915),,,2,,,373,29.25,0,0,0,brides-in-the-bath,,,
+2026-12-06,zfbMUna7tSM,long,Dr Crippen: The Wireless Chase Across the Atlantic (1910),,,3,,,17,1.74,0,0,0,crippen,,,
+2026-12-06,GiFq3dY3_sg,short,He Named Her in 1860. She Confessed in 1865. #Shorts,,,2,,,,,,,,road-hill,,,P3 statement (even day)
+2026-12-06,l3qCSY-1sWw,short,"Why Was a Dead Man's Hat in His Killer's Box, an Ocean Away? #Shorts",,,,,,,,,,,,,,
+2026-12-06,wXdy99f3Z1M,short,"Five Years Dead, Her Face Perfect: The Poison That Killed Her Kept Her #Shorts",2026-12-02,,1,,,,,,,,chapman,,statement (contrast),P3 statement (even day)
+2026-12-06,IQVXZcxdq14,short,What Did One Letter Know That Her Doctor Didn't? #Shorts,2026-12-01,,2,,,0,0,0,0,0,cream,,question,P3 question (odd day)
+2026-12-06,hLK0oL9dApQ,short,Blood on Her Kitchen Ceiling. She Blamed the Mice. #Shorts,2026-11-30,,28,,,38,76.46,1,0,0,pearcey,,statement (object + excuse),P3 statement (even day)
+2026-12-06,pNbT_5rh3lk,short,"Hours After His Lodger Died, He Joked Over a Pile of Gold #Shorts",2026-11-29,,69,,,28,73.95,2,0,0,seddon,,statement (contrast),
+2026-12-06,Lt6eWgP37zY,short,Two Scratches On A Revolver Sent Two Men To The Gallows #Shorts,2026-11-28,,76,,,28,67.33,4,0,0,gutteridge,,statement (contrast),
+2026-12-06,mqsBx6G3Aa8,short,He Disguised His Lover as a Boy. A Telegram Still Caught Him. #Shorts,2026-11-27,,35,,,58,106.33,1,0,0,crippen,,statement (person),
+2026-12-07,KXZNy7BtA9s,long,Kate Webster: The Victorian Murder Solved Twice,2026-12-06,,1,,,,,,,,kate-webster,,,P1 thumb face
+2026-12-07,PMIRWzX5WCc,long,Road Hill House: The Missing Nightdress (1860),2026-12-04,,1,,,,,,,,road-hill,THE DETECTIVE / WAS RIGHT. / IT RUINED / HIM.,ending first / vindication,P1 thumb object
+2026-12-07,JBLxLU0e-uU,long,Franz Müller: Britain's First Railway Murder (1864),,,0,,,,,,,,,,,
+2026-12-07,ycW3on613xY,long,George Chapman: The Poison That Preserved His Victims (1902),2026-12-02,,2,,,0,0,0,0,0,chapman,FIVE YEARS / UNTOUCHED,paradox cold open,P1 thumb object
+2026-12-07,QRmej7muRTo,long,Dr Thomas Neill Cream: The Letters That Hanged Him (1892),,,0,,,,,,,,cream,,,P1 thumb face
+2026-12-07,MGtmCx-sAgs,long,Mary Pearcey: The Blood No Test Could Name (1890),,,3,,,0,0,0,0,0,pearcey,,,P2 outlier-sourced; P1 object
+2026-12-07,Q0gsB1qvbN0,long,The Murder of PC Gutteridge: Hanged by a Microscope (1927),,,1,,,0,0,0,0,0,gutteridge,,,
+2026-12-07,45-fUgJWkU8,long,The Seddon Poisoning: The Arsenic Nobody Could Weigh (1912),,,3,,,13,1.05,0,0,0,seddon,,,
+2026-12-07,x_-Mk9eLR3Y,long,The Deptford Murders: Caught by One Thumbprint (1905),,,1,,,4,0.37,0,0,0,deptford,,,
+2026-12-07,e9Aa2dWmvo4,long,Brides in the Bath: How a Pathologist Proved Murder (1915),,,2,,,373,29.25,0,0,0,brides-in-the-bath,,,
+2026-12-07,zfbMUna7tSM,long,Dr Crippen: The Wireless Chase Across the Atlantic (1910),,,3,,,17,1.74,0,0,0,crippen,,,
+2026-12-07,GiFq3dY3_sg,short,He Named Her in 1860. She Confessed in 1865. #Shorts,,,4,,,,,,,,road-hill,,,P3 statement (even day)
+2026-12-07,l3qCSY-1sWw,short,"Why Was a Dead Man's Hat in His Killer's Box, an Ocean Away? #Shorts",,,,,,,,,,,,,,
+2026-12-07,wXdy99f3Z1M,short,"Five Years Dead, Her Face Perfect: The Poison That Killed Her Kept Her #Shorts",2026-12-02,,1,,,,,,,,chapman,,statement (contrast),P3 statement (even day)
+2026-12-07,IQVXZcxdq14,short,What Did One Letter Know That Her Doctor Didn't? #Shorts,2026-12-01,,2,,,0,0,0,0,0,cream,,question,P3 question (odd day)
+2026-12-07,hLK0oL9dApQ,short,Blood on Her Kitchen Ceiling. She Blamed the Mice. #Shorts,2026-11-30,,28,,,38,76.46,1,0,0,pearcey,,statement (object + excuse),P3 statement (even day)
+2026-12-07,pNbT_5rh3lk,short,"Hours After His Lodger Died, He Joked Over a Pile of Gold #Shorts",2026-11-29,,69,,,28,73.95,2,0,0,seddon,,statement (contrast),
+2026-12-07,Lt6eWgP37zY,short,Two Scratches On A Revolver Sent Two Men To The Gallows #Shorts,2026-11-28,,76,,,28,67.33,4,0,0,gutteridge,,statement (contrast),
+2026-12-07,mqsBx6G3Aa8,short,He Disguised His Lover as a Boy. A Telegram Still Caught Him. #Shorts,2026-11-27,,35,,,58,106.33,1,0,0,crippen,,statement (person),
+2026-12-08,KupTHYAS-3Y,long,The Blazing Car Murder: The Man With No Name (1930),2026-12-07,15,0,,,,,,,,rouse,,,P1 thumb face
+2026-12-08,KXZNy7BtA9s,long,Kate Webster: The Victorian Murder Solved Twice,2026-12-06,39,1,,,,,,,,kate-webster,,,P1 thumb face
+2026-12-08,PMIRWzX5WCc,long,Road Hill House: The Missing Nightdress (1860),2026-12-04,87,1,,,28,2.4,0,0,0,road-hill,,,P1 thumb object
+2026-12-08,JBLxLU0e-uU,long,Franz Müller: Britain's First Railway Murder (1864),2026-12-03,111,0,,,,,,,,muller,,,P1 thumb face
+2026-12-08,ycW3on613xY,long,George Chapman: The Poison That Preserved His Victims (1902),2026-12-02,,2,,,0,0,0,0,0,chapman,,,P1 thumb object
+2026-12-08,QRmej7muRTo,long,Dr Thomas Neill Cream: The Letters That Hanged Him (1892),,,0,,,,,,,,cream,,,P1 thumb face
+2026-12-08,MGtmCx-sAgs,long,Mary Pearcey: The Blood No Test Could Name (1890),,,3,,,0,0,0,0,0,pearcey,,,P2 outlier-sourced; P1 object
+2026-12-08,Q0gsB1qvbN0,long,The Murder of PC Gutteridge: Hanged by a Microscope (1927),,,2,,,0,0,0,0,0,gutteridge,,,
+2026-12-08,45-fUgJWkU8,long,The Seddon Poisoning: The Arsenic Nobody Could Weigh (1912),,,3,,,13,1.05,0,0,0,seddon,,,
+2026-12-08,x_-Mk9eLR3Y,long,The Deptford Murders: Caught by One Thumbprint (1905),,,1,,,4,0.37,0,0,0,deptford,,,
+2026-12-08,e9Aa2dWmvo4,long,Brides in the Bath: How a Pathologist Proved Murder (1915),,,2,,,373,29.25,0,0,0,brides-in-the-bath,,,
+2026-12-08,zfbMUna7tSM,long,Dr Crippen: The Wireless Chase Across the Atlantic (1910),,,3,,,17,1.74,0,0,0,crippen,,,
+2026-12-08,aZ_zumZ_TUY,short,She Was Hanged in 1879. Why Was Her Victim Only Named in 2011? #Shorts,2026-12-07,22,1,,,,,,,,kate-webster,,,P3 question (odd day)
+2026-12-08,GiFq3dY3_sg,short,He Named Her in 1860. She Confessed in 1865. #Shorts,2026-12-05,70,4,,,58,146.4,0,0,0,road-hill,,,P3 statement (even day)
+2026-12-08,l3qCSY-1sWw,short,"Why Was a Dead Man's Hat in His Killer's Box, an Ocean Away? #Shorts",2026-12-03,,,,,,,,,,muller,,,P3 question (odd day)
+2026-12-08,wXdy99f3Z1M,short,"Five Years Dead, Her Face Perfect: The Poison That Killed Her Kept Her #Shorts",2026-12-02,,1,,,0,0,0,0,0,chapman,,,P3 statement (even day)
+2026-12-08,IQVXZcxdq14,short,What Did One Letter Know That Her Doctor Didn't? #Shorts,2026-12-01,,2,,,0,0,0,0,0,cream,,,P3 question (odd day)
+2026-12-08,hLK0oL9dApQ,short,Blood on Her Kitchen Ceiling. She Blamed the Mice. #Shorts,2026-11-30,,28,,,38,76.46,1,0,0,pearcey,,,P3 statement (even day)
+2026-12-08,pNbT_5rh3lk,short,"Hours After His Lodger Died, He Joked Over a Pile of Gold #Shorts",2026-11-29,,69,,,28,73.95,2,0,0,seddon,,,
+2026-12-08,Lt6eWgP37zY,short,Two Scratches On A Revolver Sent Two Men To The Gallows #Shorts,2026-11-28,,78,,,28,67.33,4,0,0,gutteridge,,,
+2026-12-08,mqsBx6G3Aa8,short,He Disguised His Lover as a Boy. A Telegram Still Caught Him. #Shorts,2026-11-27,,35,,,58,106.33,1,0,0,crippen,,,
+2026-12-08,2py0SLqWxNk,long,Marie Lafarge: France's Most Famous Poisoning Trial (1840),2026-12-08,0,,,,,,,,,lafarge,THEY FOUND NOTHING. / HE FOUND ARSENIC.,"scoreboard (NONE, NONE, ARSENIC)",title formula: outlier [Name]: [Place]'s Most…
+2026-12-08,5WqciwD_eRs,short,Nobody Could Find the Arsenic in Him. Then One Man From Paris Did. #Shorts,2026-12-09,0,,,,,,,,,lafarge,,statement (contrast),P3 statement (even day)
+2026-12-09,2py0SLqWxNk,long,They Found No Poison… Until One Scientist Changed Everything.,2026-12-08,15,0,,,,,,,,lafarge,THEY FOUND NOTHING. / HE FOUND ARSENIC.,"scoreboard (NONE, NONE, ARSENIC)",title formula: outlier [Name]: [Place]'s Most…
+2026-12-09,KupTHYAS-3Y,long,He Burned a Stranger to Fake His Own Death… But Nobody Knew Who the Victim Was.,2026-12-07,39,0,,,,,,,,rouse,,,P1 thumb face
+2026-12-09,KXZNy7BtA9s,long,The Murder Was Solved in 1879… But the Final Mystery Took 132 Years.,2026-12-06,63,1,,,0,0,0,0,0,kate-webster,,,P1 thumb face
+2026-12-09,PMIRWzX5WCc,long,A Child Was Murdered… And One Nightdress Disappeared.,2026-12-04,111,6,,,28,2.4,0,0,0,road-hill,,,P1 thumb object
+2026-12-09,JBLxLU0e-uU,long,He Fled to America After Murdering a Passenger… But Police Were Waiting.,2026-12-03,,0,,,,,,,,muller,,,P1 thumb face
+2026-12-09,ycW3on613xY,long,The Poison That Kept His Victims From Decaying…,2026-12-02,,2,,,0,0,0,0,0,chapman,,,P1 thumb object
+2026-12-09,QRmej7muRTo,long,He Tried to Frame an Innocent Doctor… But His Own Letters Exposed Him.,,,0,,,,,,,,cream,,,P1 thumb face
+2026-12-09,MGtmCx-sAgs,long,She Blamed the Blood on Mice… But the Police Didn't Believe Her.,,,3,,,0,0,0,0,0,pearcey,,,P2 outlier-sourced; P1 object
+2026-12-09,Q0gsB1qvbN0,long,They Thought They'd Got Away With Murder… Until the Microscope Exposed Them.,,,2,,,26,2.3,0,0,0,gutteridge,,,
+2026-12-09,45-fUgJWkU8,long,He Thought the Poison Was Undetectable… Until Science Exposed Him.,,,3,,,13,1.05,0,0,0,seddon,,,
+2026-12-09,x_-Mk9eLR3Y,long,He Thought He Got Away With Murder… Then They Found His Thumbprint.,,,1,,,4,0.37,0,0,0,deptford,,,
+2026-12-09,e9Aa2dWmvo4,long,Three Brides Died in the Bath. One Pathologist Saw the Pattern.,,,2,,,373,29.25,0,0,0,brides-in-the-bath,,,
+2026-12-09,zfbMUna7tSM,long,He Thought He Had Escaped… Then Came the Wireless Message,,,3,,,17,1.74,0,0,0,crippen,,,
+2026-12-09,dqu2nCCAfno,short,A Man Burned in Another Man's Car. Why Does Nobody Know His Name? #Shorts,2026-12-08,22,616,,,,,,,,rouse,,question,P3 question (odd day)
+2026-12-09,aZ_zumZ_TUY,short,She Was Hanged in 1879. Why Was Her Victim Only Named in 2011? #Shorts,2026-12-07,46,125,,,,,,,,kate-webster,,question,P3 question (odd day)
+2026-12-09,GiFq3dY3_sg,short,He Named Her in 1860. She Confessed in 1865. #Shorts,2026-12-05,94,4,,,58,146.4,0,0,0,road-hill,,,P3 statement (even day)
+2026-12-09,l3qCSY-1sWw,short,"Why Was a Dead Man's Hat in His Killer's Box, an Ocean Away? #Shorts",2026-12-03,,,,,,,,,,muller,,,P3 question (odd day)
+2026-12-09,wXdy99f3Z1M,short,"Five Years Dead, Her Face Perfect: The Poison That Killed Her Kept Her #Shorts",2026-12-02,,1,,,0,0,0,0,0,chapman,,,P3 statement (even day)
+2026-12-09,IQVXZcxdq14,short,What Did One Letter Know That Her Doctor Didn't? #Shorts,2026-12-01,,2,,,0,0,0,0,0,cream,,,P3 question (odd day)
+2026-12-09,hLK0oL9dApQ,short,Blood on Her Kitchen Ceiling. She Blamed the Mice. #Shorts,2026-11-30,,28,,,38,76.46,1,0,0,pearcey,,,P3 statement (even day)
+2026-12-09,pNbT_5rh3lk,short,"Hours After His Lodger Died, He Joked Over a Pile of Gold #Shorts",2026-11-29,,69,,,28,73.95,2,0,0,seddon,,,
+2026-12-09,Lt6eWgP37zY,short,Two Scratches On A Revolver Sent Two Men To The Gallows #Shorts,2026-11-28,,78,,,28,67.33,4,0,0,gutteridge,,,
+2026-12-09,mqsBx6G3Aa8,short,He Disguised His Lover as a Boy. A Telegram Still Caught Him. #Shorts,2026-11-27,,35,,,58,106.33,1,0,0,crippen,,,
+2026-12-10,eXV8a98V9Ks,long,He Hid Who They Were… But One 1935 Photograph Named Them.,2026-12-09,15,0,,,,,,,,ruxton,,identity question cold open,cold-open identity question
+2026-12-10,2py0SLqWxNk,long,They Found No Poison… Until One Scientist Changed Everything.,2026-12-08,39,0,,,,,,,,lafarge,THEY FOUND NOTHING. / HE FOUND ARSENIC.,,title formula (void)
+2026-12-10,KupTHYAS-3Y,long,He Burned a Stranger to Fake His Own Death… But Nobody Knew Who the Victim Was.,2026-12-07,63,0,,,,,,,,rouse,,,P1 thumb face
+2026-12-10,KXZNy7BtA9s,long,The Murder Was Solved in 1879… But the Final Mystery Took 132 Years.,2026-12-06,87,2,,,0,0,0,0,0,kate-webster,,,P1 thumb face
+2026-12-10,PMIRWzX5WCc,long,A Child Was Murdered… And One Nightdress Disappeared.,2026-12-04,135,6,,,28,2.4,0,0,0,road-hill,,,P1 thumb object
+2026-12-10,dqu2nCCAfno,short,A Man Burned in Another Man's Car. Why Does Nobody Know His Name? #Shorts,2026-12-08,46,620,,,,,3,,,rouse,,question,P3 question (odd day)
+2026-12-10,5WqciwD_eRs,short,Nobody Could Find the Arsenic in Him. Then One Man From Paris Did. #Shorts,2026-12-09,22,37,,,,,,,,lafarge,,statement,P3 statement (even day)
+2026-12-10,aZ_zumZ_TUY,short,She Was Hanged in 1879. Why Was Her Victim Only Named in 2011? #Shorts,2026-12-07,70,126,,,,,1,,,kate-webster,,question,P3 question (odd day)
+2026-12-10,GiFq3dY3_sg,short,He Named Her in 1860. She Confessed in 1865. #Shorts,2026-12-05,118,4,,,58,146.4,0,0,0,road-hill,,statement,P3 statement (even day)
+2026-12-11,QKqCT8zgZfU,long,She Disappeared in 1899… So Why Did Her Bank Keep Paying Until 1902?,2026-12-10,15,0,,,,,,,,dougal,,,time-gap title
+2026-12-11,eXV8a98V9Ks,long,He Hid Who They Were… But One 1935 Photograph Named Them.,2026-12-09,39,0,,,,,,,,ruxton,,identity question cold open,cold-open identity question
+2026-12-11,2py0SLqWxNk,long,They Found No Poison… Until One Scientist Changed Everything.,2026-12-08,63,0,,,,,,,,lafarge,THEY FOUND NOTHING. / HE FOUND ARSENIC.,,title formula (void)
+2026-12-11,KupTHYAS-3Y,long,He Burned a Stranger to Fake His Own Death… But Nobody Knew Who the Victim Was.,2026-12-07,87,0,,,,,,,,rouse,,,P1 thumb face
+2026-12-11,KXZNy7BtA9s,long,The Murder Was Solved in 1879… But the Final Mystery Took 132 Years.,2026-12-06,111,2,,,0,0,0,0,0,kate-webster,,,P1 thumb face
+2026-12-11,PMIRWzX5WCc,long,A Child Was Murdered… And One Nightdress Disappeared.,2026-12-04,159,6,,,20,1.67,0,0,0,road-hill,,,P1 thumb object
+2026-12-11,ehZ_pJc728I,short,He Came Back Alone. By Breakfast He Had Her Letter. #Shorts,2026-12-11,1,25,,,,,1,,,dougal,,question/contradiction,P3 3-form day (slot 09:00)
+2026-12-11,SrIi4hR6_7w,short,Two Women Under a Bridge. No Names. How Do You Prove Who They Were? #Shorts,2026-12-10,22,17,,,,,,,,ruxton,,question (identity),P3 question H9 test
+2026-12-11,5WqciwD_eRs,short,Nobody Could Find the Arsenic in Him. Then One Man From Paris Did. #Shorts,2026-12-09,46,39,,,,,,,,lafarge,,statement,P3 statement (even day)
+2026-12-11,dqu2nCCAfno,short,A Man Burned in Another Man's Car. Why Does Nobody Know His Name? #Shorts,2026-12-08,70,622,,,28,54.91,3,0,1,rouse,,question,P3 question (odd day)
+2026-12-11,aZ_zumZ_TUY,short,She Was Hanged in 1879. Why Was Her Victim Only Named in 2011? #Shorts,2026-12-07,94,126,,,24,52.81,1,0,0,kate-webster,,question,P3 question (odd day)
+2026-12-11,GiFq3dY3_sg,short,He Named Her in 1860. She Confessed in 1865. #Shorts,2026-12-05,142,4,,,58,146.4,0,0,0,road-hill,,statement,P3 statement (even day)
+2026-12-12,4C-AJIOy4mw,long,He Confessed to the Murder… So Why Was She Hanged Too?,2026-12-11,15,0,,,,,,,,thompson-bywaters,HIS KNIFE. / HER LETTERS.,,verdict-question title
+2026-12-12,QKqCT8zgZfU,long,She Disappeared in 1899… So Why Did Her Bank Keep Paying Until 1902?,2026-12-10,39,0,,,,,,,,dougal,,,time-gap title
+2026-12-12,eXV8a98V9Ks,long,He Hid Who They Were… But One 1935 Photograph Named Them.,2026-12-09,63,0,,,,,,,,ruxton,,identity question cold open,cold-open identity question
+2026-12-12,KXZNy7BtA9s,long,The Murder Was Solved in 1879… But the Final Mystery Took 132 Years.,2026-12-06,135,2,,,687,59.88,0,0,0,kate-webster,,,P1 thumb face
+2026-12-12,PMIRWzX5WCc,long,A Child Was Murdered… And One Nightdress Disappeared.,2026-12-04,183,6,,,20,1.67,0,0,0,road-hill,,,P1 thumb object
+2026-12-12,ZvBBWtRacZw,short,She Never Held the Knife. The Crown Never Said She Did. #Shorts,2026-12-12,1,8,,,,,,,,thompson-bywaters,,statement (negation),P3 3-form day (slot 09:00)
+2026-12-12,ehZ_pJc728I,short,He Came Back Alone. By Breakfast He Had Her Letter. #Shorts,2026-12-11,25,92,,,,,,,,dougal,,question/contradiction,P3 3-form day (slot 09:00)
+2026-12-12,_0tC_4Z68Go,short,She Vanished in 1899. Her Cheques Kept Clearing Until 1902. #Shorts,2026-12-11,22,10,,,,,,,,dougal,,statement (delayed truth),P3 statement H9 content-vs-form (slot 12:00)
+2026-12-12,SrIi4hR6_7w,short,Two Women Under a Bridge. No Names. How Do You Prove Who They Were? #Shorts,2026-12-10,46,25,,,,,,,,ruxton,,question (identity),P3 question H9 test
+2026-12-12,5WqciwD_eRs,short,Nobody Could Find the Arsenic in Him. Then One Man From Paris Did. #Shorts,2026-12-09,70,39,,,74,158.16,0,0,0,lafarge,,statement,P3 statement (even day)
+2026-12-12,dqu2nCCAfno,short,A Man Burned in Another Man's Car. Why Does Nobody Know His Name? #Shorts,2026-12-08,94,622,,,28,54.92,3,0,1,rouse,,question,P3 question (odd day)
+2026-12-12,aZ_zumZ_TUY,short,She Was Hanged in 1879. Why Was Her Victim Only Named in 2011? #Shorts,2026-12-07,118,128,,,24,52.81,1,0,0,kate-webster,,question,P3 question (odd day)
+2026-12-13,ikvGtB_TgvE,long,One Cup of Tea Exposed a Killer… And Reopened His Wife's Grave.,2026-12-12,15,0,,,,,,,,armstrong,HIS WIFE DIED. / HIS RIVAL DIDN'T.,,object-led question title
+2026-12-13,4C-AJIOy4mw,long,He Confessed to the Murder… So Why Was She Hanged Too?,2026-12-11,39,0,,,,,,,,thompson-bywaters,HIS KNIFE. / HER LETTERS.,,verdict-question title
+2026-12-13,QKqCT8zgZfU,long,She Disappeared in 1899… So Why Did Her Bank Keep Paying Until 1902?,2026-12-10,63,0,,,,,,,,dougal,,,time-gap title
+2026-12-13,eXV8a98V9Ks,long,He Hid Who They Were… But One 1935 Photograph Named Them.,2026-12-09,87,0,,,,,,,,ruxton,,identity question cold open,cold-open identity question
+2026-12-13,KXZNy7BtA9s,long,The Murder Was Solved in 1879… But the Final Mystery Took 132 Years.,2026-12-06,159,2,,,687,59.88,0,0,0,kate-webster,,,P1 face
+2026-12-13,PMIRWzX5WCc,long,A Child Was Murdered… And One Nightdress Disappeared.,2026-12-04,207,6,,,20,1.67,0,0,0,road-hill,,,P1 object
+2026-12-13,HqzZdfAN-_g,short,He Said the Arsenic Was for Dandelions… The Jury Wasn't Convinced.,2026-12-13,1,3,,,,,0,0,,armstrong,,question (owner retitled),P3 question slot 09:00
+2026-12-13,SFGoaEDp41Y,short,The Jury Took 2 Hours. She Said 4 Words. #Shorts,2026-12-12,17,4,,,,,0,0,,thompson-bywaters,,number-led,P3 number slot 17:00
+2026-12-13,hoNHiCo66WM,short,Why Didn't a Clean Post-Mortem Save Edith Thompson in 1922? #Shorts,2026-12-12,22,9,,,,,0,0,,thompson-bywaters,,question,P3 question slot 12:00
+2026-12-13,ZvBBWtRacZw,short,She Never Held the Knife. The Crown Never Said She Did. #Shorts,2026-12-12,25,31,,,,,1,0,,thompson-bywaters,,statement (negation),P3 statement slot 09:00
+2026-12-13,f6YVNz5sjgc,short,What Was a Missing Woman's Ring Doing in His Pocket? #Shorts,2026-12-11,41,8,,,,,0,0,,dougal,,question (object),P3 question slot 17:00
+2026-12-13,_0tC_4Z68Go,short,She Vanished in 1899. Her Cheques Kept Clearing Until 1902. #Shorts,2026-12-11,46,9,,,,,0,0,,dougal,,statement (delayed truth),P3 statement slot 12:00
+2026-12-13,ehZ_pJc728I,short,He Came Back Alone. By Breakfast He Had Her Letter. #Shorts,2026-12-11,49,91,,,,,0,0,,dougal,,question/contradiction,P3 question slot 09:00
+2026-12-13,SrIi4hR6_7w,short,Two Women Under a Bridge. No Names. How Do You Prove Who They Were? #Shorts,2026-12-10,70,27,,,28,68.54,0,0,0,ruxton,,question (identity),P3 question H9 test
+2026-12-13,5WqciwD_eRs,short,Nobody Could Find the Arsenic in Him. Then One Man From Paris Did. #Shorts,2026-12-09,94,39,,,68,145.29,0,0,0,lafarge,,statement,P3 statement
+2026-12-13,dqu2nCCAfno,short,A Man Burned in Another Man's Car. Why Does Nobody Know His Name? #Shorts,2026-12-08,118,622,,,28,55.07,3,0,1,rouse,,question,P3 question
+2026-12-13,aZ_zumZ_TUY,short,She Was Hanged in 1879. Why Was Her Victim Only Named in 2011? #Shorts,2026-12-07,142,130,,,24,52.81,1,0,0,kate-webster,,question,P3 question
+2026-12-14,8jAQzC0CIyM,long,A Mysterious Bag at Waterloo… The Body Inside Had No Name.,2026-12-13,14,0,,,,,,,,mahon,THEY KNEW NOTHING. / THEN HE TALKED.,,police-ignorance title
+2026-12-14,ikvGtB_TgvE,long,One Cup of Tea Exposed a Killer… And Reopened His Wife's Grave.,2026-12-12,38,1,,,,,,,,armstrong,HIS WIFE DIED. / HIS RIVAL DIDN'T.,,object-led question title
+2026-12-14,4C-AJIOy4mw,long,He Confessed to the Murder… So Why Was She Hanged Too?,2026-12-11,62,0,,,,,,,,thompson-bywaters,HIS KNIFE. / HER LETTERS.,,verdict-question title
+2026-12-14,QKqCT8zgZfU,long,She Disappeared in 1899… So Why Did Her Bank Keep Paying Until 1902?,2026-12-10,86,0,,,,,,,,dougal,,,time-gap title
+2026-12-14,KXZNy7BtA9s,long,The Murder Was Solved in 1879… But the Final Mystery Took 132 Years.,2026-12-06,182,3,,,687,59.88,0,0,0,kate-webster,,,P1 face
+2026-12-14,PMIRWzX5WCc,long,A Child Was Murdered… And One Nightdress Disappeared.,2026-12-04,230,6,,,20,1.67,0,0,0,road-hill,,,P1 object
+2026-12-14,A9Rq9ZmNsIo,short,2 Tiny Spots of Blood. 1 Bent Leg… And No Axe Mark on the Door. #Shorts,2026-12-14,1,227,,,,,1,0,,mahon,,number-led statement,E1 weakest hook at 09:00
+2026-12-14,HqzZdfAN-_g,short,He Said the Arsenic Was for Dandelions… The Jury Wasn't Convinced.,2026-12-13,25,27,,,,,0,0,,armstrong,,question (owner retitled),P3 slot 09:00
+2026-12-14,gahbuNpDOG0,short,Just 1/33 of a Grain of Arsenic… Was That Enough to Expose Him?,2026-12-13,22,18,,,,,0,0,,armstrong,,number-led,P3 slot 12:00
+2026-12-14,0CiUah11d7w,short,He Survived the Poison… Then the Killer Invited Him Back.,2026-12-13,17,18,,,,,1,0,,armstrong,,tally question,P3 slot 17:00
+2026-12-14,ZvBBWtRacZw,short,She Never Held the Knife. The Crown Never Said She Did. #Shorts,2026-12-12,49,31,,,,,1,0,,thompson-bywaters,,statement (negation),P3 slot 09:00
+2026-12-14,hoNHiCo66WM,short,Why Didn't a Clean Post-Mortem Save Edith Thompson in 1922? #Shorts,2026-12-12,46,9,,,,,0,0,,thompson-bywaters,,question,P3 slot 12:00
+2026-12-14,SFGoaEDp41Y,short,The Jury Took 2 Hours. She Said 4 Words. #Shorts,2026-12-12,41,7,,,,,0,0,,thompson-bywaters,,number-led,P3 slot 17:00
+2026-12-14,ehZ_pJc728I,short,He Came Back Alone. By Breakfast He Had Her Letter. #Shorts,2026-12-11,73,91,,,25,70.02,0,0,0,dougal,,question/contradiction,P3 slot 09:00
+2026-12-14,dqu2nCCAfno,short,A Man Burned in Another Man's Car. Why Does Nobody Know His Name? #Shorts,2026-12-08,142,622,,,28,55.07,3,0,1,rouse,,question,P3 question
+2026-12-15,ckFwOMiacWg,short,"A Letter Fell in the Dirt in 1889… It Put Her in the Dock. #Shorts",2026-12-15,1,9,,,,,0,0,,maybrick,,delayed-consequence statement,E1 slot 09:00
+2026-12-15,wbJMt7Z-sMc,short,"He Bought the Knife on the 12th… So Why Tell Police the 17th? #Shorts",2026-12-14,17,31,,,,,0,0,,mahon,,question (date contradiction),E1 slot 17:00
+2026-12-15,tOUfJm8u57A,short,"""I Suppose You Know Everything.""… In 1924, the Police Knew Nothing. #Shorts",2026-12-14,22,164,,,,,1,0,,mahon,,quote + irony,E1 slot 12:00 (best hook)
+2026-12-15,A9Rq9ZmNsIo,short,"2 Tiny Spots of Blood. 1 Bent Leg… And No Axe Mark on the Door. #Shorts",2026-12-14,25,577,,,,,1,0,,mahon,,number-led,E1 slot 09:00 (weakest hook)
+2026-12-15,0CiUah11d7w,short,"He Survived the Poison… Then the Killer Invited Him Back.",2026-12-13,41,26,,,,,1,0,,armstrong,,,E1 slot 17:00
+2026-12-15,gahbuNpDOG0,short,"Just 1/33 of a Grain of Arsenic… Was That Enough to Expose Him?",2026-12-13,46,22,,,,,0,0,,armstrong,,,E1 slot 12:00
+2026-12-15,HqzZdfAN-_g,short,"He Said the Arsenic Was for Dandelions… The Jury Wasn't Convinced.",2026-12-13,49,29,,,,,0,0,,armstrong,,,E1 slot 09:00
+2026-12-15,xwIwk5mDpEo,long,"A Wife, a Dead Husband, and a Murder Trial That Divided Britain",2026-12-14,15,0,,,,,,,,maybrick,THE LETTER,,E2 case name first (title rewritten by owner: void)
+2026-12-15,8jAQzC0CIyM,long,"A Mysterious Bag at Waterloo… The Body Inside Had No Name.",2026-12-13,39,0,,,,,,,,mahon,,,
+2026-12-15,ikvGtB_TgvE,long,"One Cup of Tea Exposed a Killer… And Reopened His Wife's Grave.",2026-12-12,63,1,,,,,,,,armstrong,,,
+2026-12-16,XEtPSdtxIrs,short,£10 a Week to Stay Silent… She Went to the Police. #Shorts,2026-12-16,1,9,,,,,0,0,,burke-hare,,statement (bribe→refusal),E1 day3 slot 09:00 (weakest hook)
+2026-12-16,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,15,2,,,,,0,0,,burke-hare,,,E2 case name first (title rewritten by owner: void)
+2026-12-16,xLp_VOmMmy4,short,"2 Doctors, 1 Body, Half a Grain of Arsenic… Who Was Right? #Shorts",2026-12-15,17,76,,,,,0,0,,maybrick,,tally question,E1 day2 slot 17:00
+2026-12-16,6wOKVzE85BA,short,Why Was She Jailed 15 Years… for a Charge Nobody Tried? #Shorts,2026-12-15,22,21,,,,,0,0,,maybrick,,why-question,E1 day2 slot 12:00 (best hook)
+2026-12-16,ckFwOMiacWg,short,A Letter Fell in the Dirt in 1889… It Put Her in the Dock. #Shorts,2026-12-15,25,15,,,,,0,0,,maybrick,,statement,E1 day2 slot 09:00 (weakest hook)
+2026-12-16,xwIwk5mDpEo,long,"A Wife, a Dead Husband, and a Murder Trial That Divided Britain",2026-12-14,39,0,,,,,0,0,,maybrick,,,E2 (void)
+2026-12-16,wbJMt7Z-sMc,short,He Bought the Knife on the 12th… So Why Tell Police the 17th? #Shorts,2026-12-14,41,51,,,,,0,0,,mahon,,question (date contradiction),E1 slot 17:00
+2026-12-16,tOUfJm8u57A,short,"""I Suppose You Know Everything.""… In 1924, the Police Knew Nothing. #Shorts",2026-12-14,46,177,,,,,2,0,,mahon,,quote + irony,E1 slot 12:00 (best hook)
+2026-12-16,A9Rq9ZmNsIo,short,2 Tiny Spots of Blood. 1 Bent Leg… And No Axe Mark on the Door. #Shorts,2026-12-14,49,634,,,,,2,0,,mahon,,number-led,E1 slot 09:00 (weakest hook)
+2026-12-16,8jAQzC0CIyM,long,A Mysterious Bag at Waterloo… The Body Inside Had No Name.,2026-12-13,63,0,,,,,0,0,,mahon,,,
+2026-12-16,ikvGtB_TgvE,long,One Cup of Tea Exposed a Killer… And Reopened His Wife's Grave.,2026-12-12,87,1,,,,,0,0,,armstrong,,,
+2026-12-16,0CiUah11d7w,short,He Survived the Poison… Then the Killer Invited Him Back.,2026-12-13,65,30,,,,,1,0,,armstrong,,,
+2026-12-16,4C-AJIOy4mw,long,He Confessed to the Murder… So Why Was She Hanged Too?,2026-12-11,111,1,,,,,0,0,,thompson-bywaters,,,
+2026-12-17,uPiyPI8Z3hE,short,Why Did He Hang… for a Poison Never Found? #Shorts,2026-12-17,0,4,,,,,0,0,,palmer,,question,E4 09:00 question
+2026-12-17,AOPbOCmacOw,long,9 Grains of Poison… So Why Was There NONE in His Body?,2026-12-16,14,0,,,,,0,0,,palmer,,,E2 case name first (title rewritten by owner)
+2026-12-17,Qnn1bNKjecc,short,16 Dead. One Man Hanged… His Partner Walked Free. #Shorts,2026-12-16,16,125,,,,,0,0,,burke-hare,,tally statement,E1 day3 17:00
+2026-12-17,X29Npvv0AUk,short,A Killing That Left No Mark… How Do You Prove It in 1828? #Shorts,2026-12-16,21,378,,,,,1,0,,burke-hare,,question (best hook 52),E1 day3 12:00
+2026-12-17,XEtPSdtxIrs,short,£10 a Week to Stay Silent… She Went to the Police. #Shorts,2026-12-16,24,45,,,,,0,0,,burke-hare,,statement (weakest 41),E1 day3 09:00
+2026-12-17,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,38,2,,,,,0,0,,burke-hare,,,E2
+2026-12-17,xLp_VOmMmy4,short,"2 Doctors, 1 Body, Half a Grain of Arsenic… Who Was Right? #Shorts",2026-12-15,40,92,,,,,0,0,,maybrick,,tally question,E1 day2 17:00
+2026-12-17,6wOKVzE85BA,short,Why Was She Jailed 15 Years… for a Charge Nobody Tried? #Shorts,2026-12-15,45,29,,,,,0,0,,maybrick,,why-question (best 48),E1 day2 12:00
+2026-12-17,ckFwOMiacWg,short,A Letter Fell in the Dirt in 1889… It Put Her in the Dock. #Shorts,2026-12-15,48,15,,,,,0,0,,maybrick,,statement (weakest 41),E1 day2 09:00
+2026-12-17,xwIwk5mDpEo,long,"A Wife, a Dead Husband, and a Murder Trial That Divided Britain",2026-12-14,62,0,,,,,0,0,,maybrick,,,E2
+2026-12-17,A9Rq9ZmNsIo,short,2 Tiny Spots of Blood. 1 Bent Leg… And No Axe Mark on the Door. #Shorts,2026-12-14,72,636,,,,,2,0,,mahon,,number-led,
+2026-12-17,tOUfJm8u57A,short,"""I Suppose You Know Everything.""… In 1924, the Police Knew Nothing. #Shorts",2026-12-14,69,180,,,,,2,0,,mahon,,quote,
+2026-12-17,8jAQzC0CIyM,long,A Mysterious Bag at Waterloo… The Body Inside Had No Name.,2026-12-13,86,1,,,,,0,0,,mahon,,,
+2026-12-17,PMIRWzX5WCc,long,A Child Was Murdered… And One Nightdress Disappeared.,2026-12-04,302,6,,,,,0,0,,road-hill,,,
+2026-12-17,KXZNy7BtA9s,long,The Murder Was Solved in 1879… But the Final Mystery Took 132 Years.,2026-12-06,254,4,,,,,0,0,,kate-webster,,,
+2026-12-18,uNmC9qMidSY,short,2 Parcels. 1 Smell. 5 Minutes Alone… What Was Inside? #Shorts,2026-12-18,1,0,,,,,0,0,,wainwright,,number-led,
+2026-12-18,0x99awLMO0A,long,Missing for 1 YEAR… Found in Just 5 MINUTES?!,2026-12-17,15,0,,,,,0,0,,wainwright,,,
+2026-12-18,UkHbV79i_hM,short,2 of 4 Poisoned Rabbits Left No Trace… So What Did the Body Prove? #Shorts,2026-12-17,17,40,,,,,0,0,,palmer,,tally,
+2026-12-18,jFwezNZ3tSE,short,£10 to Tip Over One Jar… What Was He Afraid Of? #Shorts,2026-12-17,22,7,,,,,0,0,,palmer,,money-number question,
+2026-12-18,uPiyPI8Z3hE,short,Why Did He Hang… for a Poison Never Found? #Shorts,2026-12-17,25,12,,,,,1,0,,palmer,,why-question,
+2026-12-18,AOPbOCmacOw,long,9 Grains of Poison… So Why Was There NONE in His Body?,2026-12-16,39,0,,,,,0,0,,palmer,,,
+2026-12-18,Qnn1bNKjecc,short,16 Dead. One Man Hanged… His Partner Walked Free. #Shorts,2026-12-16,41,123,,,,,0,0,,burke-hare,,number-led statement,
+2026-12-18,X29Npvv0AUk,short,A Killing That Left No Mark… How Do You Prove It in 1828? #Shorts,2026-12-16,46,381,,,,,1,0,,burke-hare,,how-question,
+2026-12-18,XEtPSdtxIrs,short,£10 a Week to Stay Silent… She Went to the Police. #Shorts,2026-12-16,49,47,,,,,0,0,,burke-hare,,statement,
+2026-12-18,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,63,6,,,28,2.36,2,1,,burke-hare,,,
+2026-12-18,xwIwk5mDpEo,long,"A Wife, a Dead Husband, and a Murder Trial That Divided Britain",2026-12-14,87,0,,,,,0,0,,maybrick,,,
+2026-12-19,1nfXld__SQc,long,They Found a Watch in His Shoe… Then All of Britain Hunted Him,2026-12-18,15,2,,,,,0,0,,lefroy,THEY LET HIM GO,artefact-first,E6 artefact-first cold open
+2026-12-19,D2I7yY957BA,short,"Covered in Blood, a Watch in His Shoe… Why Did Police Let Him Go? #Shorts",2026-12-19,1,0,,,,,0,0,,lefroy,,why-question,E4 day3 09:00
+2026-12-19,0x99awLMO0A,long,Missing for 1 YEAR… Found in Just 5 MINUTES?!,2026-12-17,39,7,,,,,0,0,,wainwright,,,E5 eyewitness cold open
+2026-12-19,uNmC9qMidSY,short,2 Parcels. 1 Smell. 5 Minutes Alone… What Was Inside? #Shorts,2026-12-18,25,0,,,,,0,0,,wainwright,,number/tally,E4 day2 09:00
+2026-12-19,LteZr9tONWI,short,He Saw a Human Hand… So Why Did the Police Laugh? #Shorts,2026-12-18,22,2,,,,,0,0,,wainwright,,why-question,E4 day2 12:00
+2026-12-19,Dn6fKvTPBJc,short,A Year in the Ground. One Childhood Burn Named Her. #Shorts,2026-12-18,17,0,,,,,0,0,,wainwright,,statement,E4 day2 17:00
+2026-12-19,UkHbV79i_hM,short,2 of 4 Poisoned Rabbits Left No Trace… So What Did the Body Prove? #Shorts,2026-12-17,41,44,,,,,1,0,,palmer,,tally,E4 day1 17:00
+2026-12-19,jFwezNZ3tSE,short,£10 to Tip Over One Jar… What Was He Afraid Of? #Shorts,2026-12-17,46,8,,,,,0,0,,palmer,,money-number question,E4 day1 12:00
+2026-12-19,uPiyPI8Z3hE,short,Why Did He Hang… for a Poison Never Found? #Shorts,2026-12-17,49,13,,,,,1,0,,palmer,,why-question,E4 day1 09:00
+2026-12-19,AOPbOCmacOw,long,9 Grains of Poison… So Why Was There NONE in His Body?,2026-12-16,63,0,,,,,0,0,,palmer,,,E2 (void)
+2026-12-19,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,87,53,,,28,2.36,2,1,,burke-hare,,,E2
+2026-12-19,xwIwk5mDpEo,long,"A Wife, a Dead Husband, and a Murder Trial That Divided Britain",2026-12-14,111,2,,,,,0,0,,maybrick,,,E2
+2026-12-20,k5EJLCOam8U,short,The Second Poison Left No Trace… How Do You Prove It in 1865? #Shorts,2026-12-20,1,0,,,,,0,0,,pritchard,,how-question,09:00 how-q (52)
+2026-12-20,H8o6p5gbD6E,long,He Murdered Them… Then Signed Their Death Certificates.,2026-12-19,15,0,,,,,0,0,,pritchard,,killer's own words,E7 (title rewritten by owner → title part void)
+2026-12-20,dWoAHc4xuPU,short,"""You Have Won Your Verdict.""… His Own Lawyer Knew He Was Doomed. #Shorts",2026-12-19,17,23,,,,,0,0,,lefroy,,quote-statement,E4 day3 17:00
+2026-12-20,8EL0LSGah6Q,short,1 Face in Every Paper. 1 Telegram… Which One Caught Him? #Shorts,2026-12-19,22,63,,,,,0,0,,lefroy,,number/tally,E4 day3 12:00
+2026-12-20,D2I7yY957BA,short,"Covered in Blood, a Watch in His Shoe… Why Did Police Let Him Go? #Shorts",2026-12-19,25,30,,,,,1,0,,lefroy,,why-question,E4 day3 09:00
+2026-12-20,1nfXld__SQc,long,They Found a Watch in His Shoe… Then All of Britain Hunted Him,2026-12-18,39,6,,,,,0,0,,lefroy,,artefact-first,E6
+2026-12-20,Dn6fKvTPBJc,short,A Year in the Ground. One Childhood Burn Named Her. #Shorts,2026-12-18,41,0,,,,,0,0,,wainwright,,statement,E4 day2 17:00
+2026-12-20,LteZr9tONWI,short,He Saw a Human Hand… So Why Did the Police Laugh? #Shorts,2026-12-18,46,2,,,,,0,0,,wainwright,,why-question,E4 day2 12:00
+2026-12-20,uNmC9qMidSY,short,2 Parcels. 1 Smell. 5 Minutes Alone… What Was Inside? #Shorts,2026-12-18,49,1,,,,,0,0,,wainwright,,number/tally,E4 day2 09:00
+2026-12-20,0x99awLMO0A,long,Missing for 1 YEAR… Found in Just 5 MINUTES?!,2026-12-17,63,12,,,,,0,0,,wainwright,,witness,E5
+2026-12-20,UkHbV79i_hM,short,2 of 4 Poisoned Rabbits Left No Trace… So What Did the Body Prove? #Shorts,2026-12-17,65,63,,,35,78.8,1,0,0,palmer,,tally,E4 day1 17:00
+2026-12-20,jFwezNZ3tSE,short,£10 to Tip Over One Jar… What Was He Afraid Of? #Shorts,2026-12-17,70,9,,,26,68.46,0,0,0,palmer,,money-number question,E4 day1 12:00
+2026-12-20,uPiyPI8Z3hE,short,Why Did He Hang… for a Poison Never Found? #Shorts,2026-12-17,73,13,,,21,47.25,1,0,0,palmer,,why-question,E4 day1 09:00
+2026-12-20,AOPbOCmacOw,long,9 Grains of Poison… So Why Was There NONE in His Body?,2026-12-16,87,0,,,,,0,0,,palmer,,,E2 (void)
+2026-12-20,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,111,56,,,303,25.46,2,1,0,burke-hare,,,E2
+2026-12-20,xwIwk5mDpEo,long,"A Wife, a Dead Husband, and a Murder Trial That Divided Britain",2026-12-14,135,2,,,,,0,0,,maybrick,,,E2
+2026-12-20,fDVHAcUoyc0,long,A Theatre Staged This Murder in 1823… Before Any Jury Sat,2026-12-20,0,0,,,,,0,0,,thurtell,GUILTY BEFORE TRIAL,spectacle-first,E8 spectacle-first cold open
+2026-12-21,yPoU7wF1LX8,short,"2 Road-Menders. 1 Hedge at Dawn… Who Lost the Pistol? #Shorts",2026-12-21,1,0,,,,,,,,thurtell,,number/tally,E9-prep 09:00
+2026-12-21,fDVHAcUoyc0,long,"Why Did This Theatre Stage a Murder Before the Verdict?",2026-12-20,15,0,,,,,,,,thurtell,,spectacle-first,E8
+2026-12-21,wCsbeK-G-_M,short,"2 Grains Is a Dose. He Bought 875… Why? #Shorts",2026-12-20,17,62,,,,,,,,pritchard,,number/tally,E4 day4 17:00
+2026-12-21,q-PIU9Cx1uI,short,"""To Me Mysterious.""… 1 Doctor Refused to Sign. The Killer Signed It Himself. #Shorts",2026-12-20,22,7,,,,,,,,pritchard,,quote,12:00
+2026-12-21,k5EJLCOam8U,short,"The Second Poison Left No Trace… How Do You Prove It in 1865? #Shorts",2026-12-20,25,0,,,,,,,,pritchard,,how-question,09:00
+2026-12-21,H8o6p5gbD6E,long,"He Murdered Them… Then Signed Their Death Certificates.",2026-12-19,39,4,,,,,,,,pritchard,,killer's words,E7
+2026-12-21,dWoAHc4xuPU,short,"""You Have Won Your Verdict.""… His Own Lawyer Knew He Was Doomed. #Shorts",2026-12-19,41,25,,,,,,,,lefroy,,quote-statement,17:00
+2026-12-21,8EL0LSGah6Q,short,"1 Face in Every Paper. 1 Telegram… Which One Caught Him? #Shorts",2026-12-19,46,62,,,,,,,,lefroy,,number/tally,E4 day3 12:00
+2026-12-21,D2I7yY957BA,short,"Covered in Blood, a Watch in His Shoe… Why Did Police Let Him Go? #Shorts",2026-12-19,49,33,,,,,,,,lefroy,,why-question,09:00
+2026-12-21,1nfXld__SQc,long,"They Found a Watch in His Shoe… Then All of Britain Hunted Him",2026-12-18,63,21,,,155,13.08,,,,lefroy,,artefact-first,E6
+2026-12-21,0x99awLMO0A,long,"Missing for 1 YEAR… Found in Just 5 MINUTES?!",2026-12-17,87,18,,,201,17.21,,,,wainwright,,eyewitness,E5
+2026-12-21,f8tnjP-Z7bM,long,"One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.",2026-12-15,135,57,,,444,37.22,,,,burke-hare,,,E2
+2026-12-21,JsH8na7yK9I,long,The Love Powder That Hanged Mary Blandy in 1752,2026-12-21,0,0,,,,,0,0,,blandy,WHITE AS FLOUR,ending-first,E11 ending-first cold open
+2026-12-21,nWvd4Nn0fGY,short,1 Pan. 2 Maids. White and Gritty… Who Do You Tell? #Shorts,2026-12-22,0,0,,,,,0,0,,blandy,,number/tally,E9 day1 09:00
+2026-12-21,8W5PmrNLQuk,short,"""I Am Afraid I Shall Fall.""… Her Last Words. What Had She Done? #Shorts",2026-12-22,0,0,,,,,0,0,,blandy,,quote,E9 day1 12:00
+2026-12-21,2P1IDm5PZEw,short,No Lab. No Test. 1751… How Do You Prove Arsenic? #Shorts,2026-12-22,0,0,,,,,0,0,,blandy,,how-question,E9 day1 17:00
+2026-12-22,nWvd4Nn0fGY,short,1 Pan. 2 Maids. White and Gritty… Who Do You Tell? #Shorts,2026-12-22,1,0,,,,,0,0,,blandy,,number/tally,E9 day1 09:00
+2026-12-22,JsH8na7yK9I,long,Love or Murder? The Dark Fate of Mary Blandy,2026-12-21,15,2,,,,,0,0,,blandy,,ending-first,E11
+2026-12-22,vf6NWKbhqPk,short,He Walked Free From a Murder… Then a £25 Mare Hanged Him. #Shorts,2026-12-21,17,1,,,,,0,0,,thurtell,,statement,17:00
+2026-12-22,jCJRrzI1nCo,short,Why Did a Theatre Act Out a Murder… Before the Trial? #Shorts,2026-12-21,22,3,,,,,0,0,,thurtell,,why-question,12:00
+2026-12-22,yPoU7wF1LX8,short,2 Road-Menders. 1 Hedge at Dawn… Who Lost the Pistol? #Shorts,2026-12-21,25,0,,,,,0,0,,thurtell,,number/tally,09:00
+2026-12-22,fDVHAcUoyc0,long,Why Did This Theatre Stage a Murder Before the Verdict?,2026-12-20,39,1,,,,,0,0,,thurtell,,spectacle-first,E8
+2026-12-22,wCsbeK-G-_M,short,2 Grains Is a Dose. He Bought 875… Why? #Shorts,2026-12-20,41,62,,,,,1,0,,pritchard,,number/tally,E4 day4 17:00
+2026-12-22,q-PIU9Cx1uI,short,"""To Me Mysterious.""… 1 Doctor Refused to Sign. The Killer Signed It Himself. #Shorts",2026-12-20,46,7,,,,,0,0,,pritchard,,quote,12:00
+2026-12-22,k5EJLCOam8U,short,The Second Poison Left No Trace… How Do You Prove It in 1865? #Shorts,2026-12-20,49,0,,,,,0,0,,pritchard,,how-question,09:00
+2026-12-22,H8o6p5gbD6E,long,He Murdered Them… Then Signed Their Death Certificates.,2026-12-19,63,13,,,,,0,0,,pritchard,,killer's words,E7
+2026-12-22,dWoAHc4xuPU,short,"""You Have Won Your Verdict.""… His Own Lawyer Knew He Was Doomed. #Shorts",2026-12-19,65,25,,,18,41.04,0,0,,lefroy,,quote-statement,17:00
+2026-12-22,8EL0LSGah6Q,short,1 Face in Every Paper. 1 Telegram… Which One Caught Him? #Shorts,2026-12-19,70,62,,,11,26.44,0,0,,lefroy,,number/tally,E4 day3 12:00
+2026-12-22,D2I7yY957BA,short,"Covered in Blood, a Watch in His Shoe… Why Did Police Let Him Go? #Shorts",2026-12-19,73,33,,,37,91.54,1,0,,lefroy,,why-question,09:00
+2026-12-22,1nfXld__SQc,long,They Found a Watch in His Shoe… Then All of Britain Hunted Him,2026-12-18,87,31,,,415,34.91,0,0,,lefroy,,artefact-first,E6
+2026-12-22,0x99awLMO0A,long,Missing for 1 YEAR… Found in Just 5 MINUTES?!,2026-12-17,111,18,,,468,40.07,0,0,,wainwright,,eyewitness,E5
+2026-12-22,AOPbOCmacOw,long,9 Grains of Poison… So Why Was There NONE in His Body?,2026-12-16,135,0,,,,,0,0,,palmer,,,E2 (void)
+2026-12-22,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,159,57,,,453,38.01,2,1,,burke-hare,,,E2
+2026-12-22,xwIwk5mDpEo,long,"A Wife, a Dead Husband, and a Murder Trial That Divided Britain",2026-12-14,183,4,,,16,1.37,0,0,,maybrick,,,E2 (void)
+2026-12-22,VwZuW63EWxA,long,Oscar Slater: One Wrong Brooch Cost Him 19 Years,2026-12-22,0,0,,,,,0,0,,slater,NEVER SAW HIS FACE,contradictory testimony,E12 wrongful-conviction case
+2026-12-22,2r9OdVFsZyU,short,How Do You Pick 1 Foreigner… Out of 11 Scotsmen? #Shorts,2026-12-23,0,0,,,,,0,0,,slater,,how-question,E9 day2 09:00
+2026-12-22,ZI83heR5N0g,short,"""I Did See His Face.""… She Had Sworn the Opposite in New York. #Shorts",2026-12-23,0,0,,,,,0,0,,slater,,quote,E9 day2 12:00
+2026-12-22,LG2mxmyZLVY,short,15 Jurors. 2 Votes… Would You Have Hanged Him? #Shorts,2026-12-23,0,0,,,,,0,0,,slater,,number/tally,E9 day2 17:00
+2026-12-23,2r9OdVFsZyU,short,How Do You Pick 1 Foreigner… Out of 11 Scotsmen? #Shorts,2026-12-23,1,0,,,,,0,0,,slater,,how-question,E9 day2 09:00
+2026-12-23,VwZuW63EWxA,long,How One Mistaken Brooch Destroyed a Man's Life,2026-12-22,15,3,,,,,1,0,,slater,,contradictory testimony,E12 wrongful-conviction case
+2026-12-23,2P1IDm5PZEw,short,No Lab. No Test. 1751… How Do You Prove Arsenic? #Shorts,2026-12-22,17,0,,,,,0,0,,blandy,,how-question,E9 day1 17:00
+2026-12-23,8W5PmrNLQuk,short,"""I Am Afraid I Shall Fall.""… Her Last Words. What Had She Done? #Shorts",2026-12-22,22,3,,,,,1,0,,blandy,,quote,E9 day1 12:00
+2026-12-23,nWvd4Nn0fGY,short,1 Pan. 2 Maids. White and Gritty… Who Do You Tell? #Shorts,2026-12-22,25,5,,,,,0,0,,blandy,,number/tally,E9 day1 09:00
+2026-12-23,JsH8na7yK9I,long,Love or Murder? The Dark Fate of Mary Blandy,2026-12-21,39,5,,,,,0,0,,blandy,,ending-first,E11
+2026-12-23,vf6NWKbhqPk,short,He Walked Free From a Murder… Then a £25 Mare Hanged Him. #Shorts,2026-12-21,41,3,,,,,0,0,,thurtell,,statement,17:00
+2026-12-23,jCJRrzI1nCo,short,Why Did a Theatre Act Out a Murder… Before the Trial? #Shorts,2026-12-21,46,4,,,,,0,0,,thurtell,,why-question,12:00
+2026-12-23,yPoU7wF1LX8,short,2 Road-Menders. 1 Hedge at Dawn… Who Lost the Pistol? #Shorts,2026-12-21,49,0,,,,,0,0,,thurtell,,number/tally,09:00
+2026-12-23,fDVHAcUoyc0,long,Why Did This Theatre Stage a Murder Before the Verdict?,2026-12-20,63,4,,,,,0,0,,thurtell,,spectacle-first,E8
+2026-12-23,wCsbeK-G-_M,short,2 Grains Is a Dose. He Bought 875… Why? #Shorts,2026-12-20,65,62,,,57,136.44,1,0,,pritchard,,number/tally,E4 day4 17:00
+2026-12-23,q-PIU9Cx1uI,short,"""To Me Mysterious.""… 1 Doctor Refused to Sign. The Killer Signed It Himself. #Shorts",2026-12-20,70,7,,,29,53.91,0,0,,pritchard,,quote,12:00
+2026-12-23,k5EJLCOam8U,short,The Second Poison Left No Trace… How Do You Prove It in 1865? #Shorts,2026-12-20,73,0,,,,,0,0,,pritchard,,how-question,09:00
+2026-12-23,H8o6p5gbD6E,long,He Murdered Them… Then Signed Their Death Certificates.,2026-12-19,87,19,,,1227,99.94,1,0,,pritchard,,killer's words,E7
+2026-12-23,1nfXld__SQc,long,They Found a Watch in His Shoe… Then All of Britain Hunted Him,2026-12-18,111,31,,,440,37.02,0,0,,lefroy,,artefact-first,E6
+2026-12-23,0x99awLMO0A,long,Missing for 1 YEAR… Found in Just 5 MINUTES?!,2026-12-17,135,18,,,467,40.02,0,0,,wainwright,,eyewitness,E5
+2026-12-23,AOPbOCmacOw,long,9 Grains of Poison… So Why Was There NONE in His Body?,2026-12-16,159,0,,,,,0,0,,palmer,,,E2 (void)
+2026-12-23,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,183,,,,483,40.55,2,1,,burke-hare,,,E2
+2026-12-23,xwIwk5mDpEo,long,"A Wife, a Dead Husband, and a Murder Trial That Divided Britain",2026-12-14,207,,,,16,1.37,0,0,,maybrick,,,E2 (void)
+2026-12-23,UQ1ASe17904,long,The Real Sherlock Holmes Said Murder… The Ardlamont Mystery,2026-12-23,0,0,,,,,0,0,,ardlamont,SHERLOCK LOST,famous name,E13 borrowed famous name
+2026-12-23,SuphlyOgEtA,short,3 Men. 2 Guns. 1 Shot… Who Fired It? #Shorts,2026-12-24,0,0,,,,,0,0,,ardlamont,,number/tally,E9 day3 09:00
+2026-12-23,kkHxjCP6G1w,short,He Inspired Sherlock Holmes… But a Jury Doubted Him. #Shorts,2026-12-24,0,0,,,,,0,0,,ardlamont,,famous-name statement,E13/E9 day3 12:00
+2026-12-23,9YvNnZtFFHQ,short,How Do You Test a Gunshot in 1893? On Your Wife's Hair. #Shorts,2026-12-24,0,0,,,,,0,0,,ardlamont,,how-question,E9 day3 17:00
+2026-12-24,SuphlyOgEtA,short,3 Men. 2 Guns. 1 Shot… Who Fired It? #Shorts,2026-12-24,1,1,,,,,0,0,,ardlamont,,number/tally,E9 day3 09:00
+2026-12-24,UQ1ASe17904,long,Sherlock Holmes Was REAL… And This Murder Case Proved It,2026-12-23,15,4,,,,,1,0,,ardlamont,SHERLOCK LOST,famous name,E13 borrowed famous name
+2026-12-24,LG2mxmyZLVY,short,15 Jurors. 2 Votes… Would You Have Hanged Him? #Shorts,2026-12-23,17,1,,,,,0,0,,slater,,number/tally,E9 day2 17:00
+2026-12-24,ZI83heR5N0g,short,"""I Did See His Face.""… She Had Sworn the Opposite in New York. #Shorts",2026-12-23,22,2,,,,,0,0,,slater,,quote,E9 day2 12:00
+2026-12-24,2r9OdVFsZyU,short,How Do You Pick 1 Foreigner… Out of 11 Scotsmen? #Shorts,2026-12-23,25,0,,,,,0,0,,slater,,how-question,E9 day2 09:00
+2026-12-24,VwZuW63EWxA,long,How One Mistaken Brooch Destroyed a Man's Life,2026-12-22,39,7,,,,,1,0,,slater,,contradictory testimony,E12 wrongful-conviction case
+2026-12-24,2P1IDm5PZEw,short,No Lab. No Test. 1751… How Do You Prove Arsenic? #Shorts,2026-12-22,41,0,,,,,0,0,,blandy,,how-question,E9 day1 17:00
+2026-12-24,8W5PmrNLQuk,short,"""I Am Afraid I Shall Fall.""… Her Last Words. What Had She Done? #Shorts",2026-12-22,46,3,,,,,1,0,,blandy,,quote,E9 day1 12:00
+2026-12-24,nWvd4Nn0fGY,short,1 Pan. 2 Maids. White and Gritty… Who Do You Tell? #Shorts,2026-12-22,49,5,,,,,0,0,,blandy,,number/tally,E9 day1 09:00
+2026-12-24,JsH8na7yK9I,long,Love or Murder? The Dark Fate of Mary Blandy,2026-12-21,63,16,,,,,0,0,,blandy,,ending-first,E11
+2026-12-24,vf6NWKbhqPk,short,He Walked Free From a Murder… Then a £25 Mare Hanged Him. #Shorts,2026-12-21,65,3,,,,,0,0,,thurtell,,statement,17:00
+2026-12-24,jCJRrzI1nCo,short,Why Did a Theatre Act Out a Murder… Before the Trial? #Shorts,2026-12-21,70,4,,,,,0,0,,thurtell,,why-question,12:00
+2026-12-24,yPoU7wF1LX8,short,2 Road-Menders. 1 Hedge at Dawn… Who Lost the Pistol? #Shorts,2026-12-21,73,0,,,,,0,0,,thurtell,,number/tally,09:00
+2026-12-24,fDVHAcUoyc0,long,Why Did This Theatre Stage a Murder Before the Verdict?,2026-12-20,87,7,,,4,0.39,0,0,0,thurtell,,spectacle-first,E8
+2026-12-24,wCsbeK-G-_M,short,2 Grains Is a Dose. He Bought 875… Why? #Shorts,2026-12-20,89,62,,,57,136.44,1,0,0,pritchard,,number/tally,E4 day4 17:00
+2026-12-24,q-PIU9Cx1uI,short,"""To Me Mysterious.""… 1 Doctor Refused to Sign. The Killer Signed It Himself. #Shorts",2026-12-20,94,7,,,29,53.91,0,0,0,pritchard,,quote,12:00
+2026-12-24,k5EJLCOam8U,short,The Second Poison Left No Trace… How Do You Prove It in 1865? #Shorts,2026-12-20,97,0,,,,,0,0,,pritchard,,how-question,09:00
+2026-12-24,H8o6p5gbD6E,long,He Murdered Them… Then Signed Their Death Certificates.,2026-12-19,111,34,,,647,52.75,2,0,0,pritchard,,killer's words,E7
+2026-12-24,1nfXld__SQc,long,They Found a Watch in His Shoe… Then All of Britain Hunted Him,2026-12-18,135,35,,,363,30.51,0,0,0,lefroy,,artefact-first,E6
+2026-12-24,0x99awLMO0A,long,Missing for 1 YEAR… Found in Just 5 MINUTES?!,2026-12-17,159,19,,,509,43.55,0,0,0,wainwright,,eyewitness,E5
+2026-12-24,AOPbOCmacOw,long,9 Grains of Poison… So Why Was There NONE in His Body?,2026-12-16,183,4,,,,,0,0,,palmer,,,E2 (void)
+2026-12-24,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,,,,,485,40.69,2,1,0,burke-hare,,,E2
+2026-12-24,xwIwk5mDpEo,long,"A Wife, a Dead Husband, and a Murder Trial That Divided Britain",2026-12-14,,,,,52,4.48,0,0,0,maybrick,,,E2 (void)
+2026-12-24,PPPGQjdOeso,long,The Real Jekyll and Hyde… Deacon Brodie Robbed His Own City,2026-12-24,0,0,,,,,0,0,,brodie,HE HAD YOUR KEYS,burglary in progress,E14 story date = publication date
+2026-12-24,89eB6ooi3ic,short,How Do You Prove a Man's Name… When He Says He's Someone Else? #Shorts,2026-12-25,0,0,,,,,0,0,,brodie,,how-question,17:00
+2026-12-25,PPPGQjdOeso,long,The Man Who Robbed His Own City… And Lived a Double Life,2026-12-24,15,10,,,,,1,0,,brodie,,,E14
+2026-12-25,9YvNnZtFFHQ,short,How Do You Test a Gunshot in 1893? On Your Wife's Hair. #Shorts,2026-12-24,17,2,,,,,0,0,,ardlamont,,,how-question (E9 day 3)
+2026-12-25,kkHxjCP6G1w,short,He Inspired Sherlock Holmes… But a Jury Doubted Him. #Shorts,2026-12-24,22,2,,,,,0,0,,ardlamont,,,famous-name
+2026-12-25,SuphlyOgEtA,short,3 Men. 2 Guns. 1 Shot… Who Fired It? #Shorts,2026-12-24,25,36,,,,,0,0,,ardlamont,,,tally (E9 day 3)
+2026-12-25,UQ1ASe17904,long,Sherlock Holmes Was REAL… And This Murder Case Proved It,2026-12-23,39,28,,,,,1,0,,ardlamont,,,E13
+2026-12-25,LG2mxmyZLVY,short,15 Jurors. 2 Votes… Would You Have Hanged Him? #Shorts,2026-12-23,41,1,,,,,0,0,,slater,,,tally (E9 day 2)
+2026-12-25,ZI83heR5N0g,short,"""I Did See His Face.""… She Had Sworn the Opposite in New York. #Shorts",2026-12-23,46,3,,,,,0,0,,slater,,,quote
+2026-12-25,2r9OdVFsZyU,short,How Do You Pick 1 Foreigner… Out of 11 Scotsmen? #Shorts,2026-12-23,49,0,,,,,0,0,,slater,,,how-question (E9 day 2)
+2026-12-25,VwZuW63EWxA,long,How One Mistaken Brooch Destroyed a Man's Life,2026-12-22,63,7,,,120,10.43,1,0,,slater,,,
+2026-12-25,2P1IDm5PZEw,short,No Lab. No Test. 1751… How Do You Prove Arsenic? #Shorts,2026-12-22,65,0,,,,,0,0,,blandy,,,how-question (E9 day 1)
+2026-12-25,8W5PmrNLQuk,short,"""I Am Afraid I Shall Fall.""… Her Last Words. What Had She Done? #Shorts",2026-12-22,70,3,,,42,100.43,1,0,,blandy,,,quote
+2026-12-25,nWvd4Nn0fGY,short,1 Pan. 2 Maids. White and Gritty… Who Do You Tell? #Shorts,2026-12-22,73,5,,,,,0,0,,blandy,,,tally (E9 day 1)
+2026-12-25,JsH8na7yK9I,long,Love or Murder? The Dark Fate of Mary Blandy,2026-12-21,87,16,,,885,75.49,0,0,,blandy,,,E11
+2026-12-25,vf6NWKbhqPk,short,He Walked Free From a Murder… Then a £25 Mare Hanged Him. #Shorts,2026-12-21,89,3,,,,,0,0,,thurtell,,,statement
+2026-12-25,jCJRrzI1nCo,short,Why Did a Theatre Act Out a Murder… Before the Trial? #Shorts,2026-12-21,94,4,,,,,0,0,,thurtell,,,why-question
+2026-12-25,yPoU7wF1LX8,short,2 Road-Menders. 1 Hedge at Dawn… Who Lost the Pistol? #Shorts,2026-12-21,97,0,,,,,0,0,,thurtell,,,tally
+2026-12-25,fDVHAcUoyc0,long,Why Did This Theatre Stage a Murder Before the Verdict?,2026-12-20,111,7,,,394,33.56,0,0,,thurtell,,,E8
+2026-12-25,H8o6p5gbD6E,long,He Murdered Them… Then Signed Their Death Certificates.,2026-12-19,135,36,,,697,56.83,3,0,,pritchard,,,E7
+2026-12-25,1nfXld__SQc,long,They Found a Watch in His Shoe… Then All of Britain Hunted Him,2026-12-18,159,35,,,363,30.51,0,0,,lefroy,,,E6
+2026-12-25,0x99awLMO0A,long,Missing for 1 YEAR… Found in Just 5 MINUTES?!,2026-12-17,183,21,,,540,46.26,0,0,,wainwright,,,E5
+2026-12-25,AOPbOCmacOw,long,9 Grains of Poison… So Why Was There NONE in His Body?,2026-12-16,207,4,,,,,0,0,,palmer,,,
+2026-12-25,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,231,60,,,485,40.69,2,1,,burke-hare,,,E2
+2026-12-25,3nkqqp1tuNs,long,"He Poisoned Him in Front of a Witness… Dr Lamson, 1881",2026-12-25,0,0,,,,,0,0,,lamson,IT WAS SUGAR,impossible crime,E15 impossible-crime opening
+2026-12-25,cULPhv6iJLw,short,How Do You Prove a Poison in 1881… When There Is No Test? #Shorts,2026-12-26,0,0,,,,,0,0,,lamson,,how-question,09:00
+2026-12-25,pZ044ZXhh30,short,1 Capsule. 1 Witness. 4 Hours… What Did He Miss? #Shorts,2026-12-26,0,0,,,,,0,0,,lamson,,number/tally,12:00
+2026-12-25,ETOLFErgKiQ,short,Why Did the Doctor Ask for Sugar… in His Sherry? #Shorts,2026-12-26,0,0,,,,,0,0,,lamson,,why-question,17:00
+2026-12-26,PPPGQjdOeso,long,The Man Who Robbed His Own City… And Lived a Double Life,2026-12-24,39,137,,,,,1,0,,brodie,,,E14
+2026-12-26,UQ1ASe17904,long,Sherlock Holmes Was REAL… And This Murder Case Proved It,2026-12-23,63,38,,,76,6.77,1,0,,ardlamont,,,E13
+2026-12-26,VwZuW63EWxA,long,How One Mistaken Brooch Destroyed a Man's Life,2026-12-22,87,10,,,502,43.43,1,0,,slater,,,E12
+2026-12-26,JsH8na7yK9I,long,Love or Murder? The Dark Fate of Mary Blandy,2026-12-21,111,17,,,485,41.35,0,0,,blandy,,,E11
+2026-12-26,fDVHAcUoyc0,long,Why Did This Theatre Stage a Murder Before the Verdict?,2026-12-20,135,7,,,706,60.12,0,0,,thurtell,,,E8
+2026-12-26,H8o6p5gbD6E,long,He Murdered Them… Then Signed Their Death Certificates.,2026-12-19,159,37,,,429,34.94,3,0,,pritchard,,,E7
+2026-12-26,1nfXld__SQc,long,They Found a Watch in His Shoe… Then All of Britain Hunted Him,2026-12-18,183,35,,,357,30.04,0,0,,lefroy,,,E6
+2026-12-26,0x99awLMO0A,long,Missing for 1 YEAR… Found in Just 5 MINUTES?!,2026-12-17,207,21,,,509,43.57,0,0,,wainwright,,,E5
+2026-12-26,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,255,60,,,463,38.88,2,1,,burke-hare,,,E2
+2026-12-26,3nkqqp1tuNs,long,He Poisoned a Man in Broad Daylight… And Nobody Stopped Him,2026-12-25,15,0,,,,,0,0,,lamson,,,E15
+2026-12-26,cULPhv6iJLw,short,How Do You Prove a Poison in 1881… When There Is No Test? #Shorts,2026-12-26,1,44,,,,,1,0,,lamson,,,how-question
+2026-12-26,sgirjy90iic,short,The Real Jekyll and Hyde Sat on a Jury… 7 Months Later He Was in the Dock #Shorts,2026-12-25,22,24,,,,,1,0,,brodie,,,famous-name
+2026-12-26,89eB6ooi3ic,short,How Do You Prove a Man's Name… When He Says He's Someone Else? #Shorts,2026-12-25,17,1,,,,,0,0,,brodie,,,how-question
+2026-12-26,SuphlyOgEtA,short,3 Men. 2 Guns. 1 Shot… Who Fired It? #Shorts,2026-12-24,49,36,,,,,0,0,,ardlamont,,,tally
+2026-12-26,kkHxjCP6G1w,short,He Inspired Sherlock Holmes… But a Jury Doubted Him. #Shorts,2026-12-24,46,3,,,,,0,0,,ardlamont,,,famous-name
+2026-12-26,9YvNnZtFFHQ,short,How Do You Test a Gunshot in 1893? On Your Wife's Hair. #Shorts,2026-12-24,41,4,,,,,1,0,,ardlamont,,,how-question
+2026-12-26,WuiuHjoyyLc,long,16 Women Swore It Was Him… They Were All Wrong | Adolf Beck,2026-12-26,0,0,,,,,0,0,,beck,WRONG MAN,viewer as witness,E16 viewer-as-witness opening; new voice
+2026-12-26,LnxOgm-wmno,short,2 Men. 1 Face. 16 Witnesses… Which One Did It? #Shorts,2026-12-27,0,0,,,,,0,0,,beck,,number/tally,09:00
+2026-12-26,S_4brx7TUMI,short,How Do You Prove You Are Not Another Man… in 1896? #Shorts,2026-12-27,0,0,,,,,0,0,,beck,,how-question,12:00
+2026-12-26,YcN6N1WYazg,short,He Asked for a Tip… It Cost Him 5 Years. #Shorts,2026-12-27,0,0,,,,,0,0,,beck,,statement/irony,17:00
+2026-12-27,WuiuHjoyyLc,long,Why Did 16 Women Identify the WRONG Man?,2026-12-26,15,4,,,,,0,0,,beck,WRONG MAN,viewer as witness,E16; owner rewrote title
+2026-12-27,3nkqqp1tuNs,long,He Poisoned a Man in Broad Daylight… And Nobody Stopped Him,2026-12-25,39,8,,,,,0,0,,lamson,IT WAS SUGAR,impossible crime,E15; owner rewrote title
+2026-12-27,PPPGQjdOeso,long,The Man Who Robbed His Own City… And Lived a Double Life,2026-12-24,63,196,,,710,58.26,2,0,,brodie,HE HAD YOUR KEYS,story date,E14
+2026-12-27,UQ1ASe17904,long,Sherlock Holmes Was REAL… And This Murder Case Proved It,2026-12-23,87,53,,,501,44.13,2,0,,ardlamont,SHERLOCK LOST,famous name,E13
+2026-12-27,VwZuW63EWxA,long,How One Mistaken Brooch Destroyed a Man's Life,2026-12-22,111,12,,,638,55.18,1,0,,slater,,contradictory oath,E12
+2026-12-27,JsH8na7yK9I,long,Love or Murder? The Dark Fate of Mary Blandy,2026-12-21,135,17,,,485,41.35,0,0,,blandy,,ending first,E11
+2026-12-27,fDVHAcUoyc0,long,Why Did This Theatre Stage a Murder Before the Verdict?,2026-12-20,159,7,,,706,60.12,0,0,,thurtell,,spectacle first,E8 (6.6 d)
+2026-12-27,H8o6p5gbD6E,long,He Murdered Them… Then Signed Their Death Certificates.,2026-12-19,183,44,,,459,37.44,3,0,,pritchard,,killer's words,E7
+2026-12-27,1nfXld__SQc,long,They Found a Watch in His Shoe… Then All of Britain Hunted Him,2026-12-18,207,35,,,357,30.04,0,0,,lefroy,,artefact,E6
+2026-12-27,0x99awLMO0A,long,Missing for 1 YEAR… Found in Just 5 MINUTES?!,2026-12-17,231,21,,,509,43.57,0,0,,wainwright,,eyewitness,E5
+2026-12-27,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,279,60,,,463,38.88,2,1,,burke-hare,,,E2
+2026-12-27,cULPhv6iJLw,short,How Do You Prove a Poison in 1881… When There Is No Test? #Shorts,2026-12-26,25,1067,,,,,6,0,,lamson,,how-question,09:00
+2026-12-27,pZ044ZXhh30,short,1 Capsule. 1 Witness. 4 Hours… What Did He Miss? #Shorts,2026-12-26,22,1118,,,,,3,0,,lamson,,number/tally,12:00
+2026-12-27,ETOLFErgKiQ,short,Why Did the Doctor Ask for Sugar… in His Sherry? #Shorts,2026-12-26,17,259,,,,,0,0,,lamson,,why-question,17:00
+2026-12-27,89eB6ooi3ic,short,How Do You Prove a Man's Name… When He Says He's Someone Else? #Shorts,2026-12-25,41,121,,,,,3,0,,brodie,,how-question,17:00
+2026-12-27,sgirjy90iic,short,The Real Jekyll and Hyde Sat on a Jury… 7 Months Later He Was in the Dock #Shorts,2026-12-25,46,24,,,,,1,0,,brodie,,famous-name,12:00
+2026-12-27,9YvNnZtFFHQ,short,How Do You Test a Gunshot in 1893? On Your Wife's Hair. #Shorts,2026-12-24,65,88,,,9,25.29,1,0,,ardlamont,,how-question,17:00
+2026-12-27,kkHxjCP6G1w,short,He Inspired Sherlock Holmes… But a Jury Doubted Him. #Shorts,2026-12-24,70,15,,,,,0,0,,ardlamont,,famous-name,12:00
+2026-12-27,SuphlyOgEtA,short,3 Men. 2 Guns. 1 Shot… Who Fired It? #Shorts,2026-12-24,73,37,,,16,37.56,0,0,,ardlamont,,number/tally,09:00
+2026-12-27,LnxOgm-wmno,short,2 Men. 1 Face. 16 Witnesses… Which One Did It? #Shorts,2026-12-27,1,36,,,,,0,0,,beck,,number/tally,09:00
+2026-12-27,kd4mpuv8ZvU,long,He Hid a Body at Harvard… Then Gave the Janitor a Turkey (1849),2026-12-27,0,0,,,,,0,0,,parkman,HE MISSED THE TEETH,evidence before the crime,E17
+2026-12-27,SValSoGcSQg,short,4 Knocks. 5 Layers of Brick… What Did the Janitor Find? #Shorts,2026-12-28,0,0,,,,,0,0,,parkman,,number/tally,E18 09:00
+2026-12-27,yIq-79rdE8E,short,How Do You Name a Dead Man in 1849… When There Is No Face? #Shorts,2026-12-28,0,0,,,,,0,0,,parkman,,how-question,E18 12:00
+2026-12-27,cgcjpbQ7O0M,short,He Gave Harvard the Land… His Teeth Were in Its Furnace. #Shorts,2026-12-28,0,0,,,,,0,0,,parkman,,statement/irony,E18 17:00
+2026-12-28,O2_a9LYGjOs,short,Why Did a Janitor Dig Into a Wall on Thanksgiving Day? #Shorts,2026-12-28,1,8,,,,,0,0,,parkman,,why-question,new Shorts 09:00
+2026-12-28,kd4mpuv8ZvU,long,He Gave the Janitor a Turkey… Then a Body Was Found at Harvard,2026-12-27,15,3,,,,,1,0,,parkman,,evidence before the crime,E17
+2026-12-28,YcN6N1WYazg,short,He Asked for a Tip… It Cost Him 5 Years. #Shorts,2026-12-27,17,1095,,,,,6,0,,beck,,statement/irony,17:00
+2026-12-28,S_4brx7TUMI,short,How Do You Prove You Are Not Another Man… in 1896? #Shorts,2026-12-27,22,1167,,,,,4,0,,beck,,how-question,12:00
+2026-12-28,LnxOgm-wmno,short,2 Men. 1 Face. 16 Witnesses… Which One Did It? #Shorts,2026-12-27,25,1204,,,,,5,0,,beck,,number/tally,09:00
+2026-12-28,WuiuHjoyyLc,long,Why Did 16 Women Identify the WRONG Man?,2026-12-26,39,7,,,,,0,0,,beck,,,E16
+2026-12-28,ETOLFErgKiQ,short,Why Did the Doctor Ask for Sugar… in His Sherry? #Shorts,2026-12-26,41,422,,,,,0,0,,lamson,,why-question,17:00
+2026-12-28,pZ044ZXhh30,short,1 Capsule. 1 Witness. 4 Hours… What Did He Miss? #Shorts,2026-12-26,46,1112,,,,,3,0,,lamson,,number/tally,12:00
+2026-12-28,cULPhv6iJLw,short,How Do You Prove a Poison in 1881… When There Is No Test? #Shorts,2026-12-26,49,1064,,,,,6,0,,lamson,,how-question,09:00
+2026-12-28,3nkqqp1tuNs,long,He Poisoned a Man in Broad Daylight… And Nobody Stopped Him,2026-12-25,63,19,,,,,0,0,,lamson,,,E15
+2026-12-28,89eB6ooi3ic,short,How Do You Prove a Man's Name… When He Says He's Someone Else? #Shorts,2026-12-25,65,250,,,,,4,0,,brodie,,how-question,17:00
+2026-12-28,sgirjy90iic,short,The Real Jekyll and Hyde Sat on a Jury… 7 Months Later He Was in the Dock #Shorts,2026-12-25,70,26,,,16,47.94,1,0,,brodie,,famous-name,12:00
+2026-12-28,PPPGQjdOeso,long,The Man Who Robbed His Own City… And Lived a Double Life,2026-12-24,87,291,,,264,21.73,2,0,,brodie,,,E14
+2026-12-28,9YvNnZtFFHQ,short,How Do You Test a Gunshot in 1893? On Your Wife's Hair. #Shorts,2026-12-24,89,89,,,7,21.3,1,0,,ardlamont,,how-question,17:00
+2026-12-28,UQ1ASe17904,long,Sherlock Holmes Was REAL… And This Murder Case Proved It,2026-12-23,111,54,,,471,41.48,2,0,,ardlamont,,,E13
+2026-12-28,VwZuW63EWxA,long,How One Mistaken Brooch Destroyed a Man's Life,2026-12-22,135,12,,,458,39.56,1,0,,slater,,,
+2026-12-28,JsH8na7yK9I,long,Love or Murder? The Dark Fate of Mary Blandy,2026-12-21,159,19,,,530,45.25,0,0,,blandy,,,E11
+2026-12-28,H8o6p5gbD6E,long,He Murdered Them… Then Signed Their Death Certificates.,2026-12-19,207,50,,,459,37.44,3,0,,pritchard,,,E7
+2026-12-28,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,303,60,,,490,41.12,,,,burke-hare,,,
+2026-12-29,XGREfq9qmw4,short,Why Was His Suitcase Dry if the Boat Turned Over? #Shorts,2026-12-29,1,202,,,,,1,0,,gillette,,why-question,new Shorts 09:00
+2026-12-29,SbbV09Skk70,long,She Drowned. His Suitcase Was Dry.,2026-12-28,15,4,,,,,0,0,,gillette,,object inventory,E19
+2026-12-29,TNhmpXHdS7U,short,Why Did He Ask if They Had Found the WHOLE Body? #Shorts,2026-12-28,17,7,,,,,0,0,,parkman,,why-question,new Shorts 17:00
+2026-12-29,x7rphdk41Fc,short,Why Did a Dentist Break Down in Court Over These Teeth? #Shorts,2026-12-28,22,125,,,,,1,0,,parkman,,why-question,new Shorts 12:00
+2026-12-29,O2_a9LYGjOs,short,Why Did a Janitor Dig Into a Wall on Thanksgiving Day? #Shorts,2026-12-28,25,791,,,,,5,0,,parkman,,why-question,new Shorts 09:00
+2026-12-29,kd4mpuv8ZvU,long,He Gave Away a Turkey. Then Harvard Found a Body.,2026-12-27,39,13,,,,,1,0,,parkman,,evidence before the crime,E17
+2026-12-29,YcN6N1WYazg,short,He Asked for a Tip… It Cost Him 5 Years. #Shorts,2026-12-27,41,1099,,,,,6,0,,beck,,statement/irony,17:00
+2026-12-29,S_4brx7TUMI,short,How Do You Prove You Are Not Another Man… in 1896? #Shorts,2026-12-27,46,1178,,,,,4,0,,beck,,how-question,12:00
+2026-12-29,LnxOgm-wmno,short,2 Men. 1 Face. 16 Witnesses… Which One Did It? #Shorts,2026-12-27,49,1202,,,,,5,0,,beck,,number/tally,09:00
+2026-12-29,WuiuHjoyyLc,long,16 Women Identified Him. They Were All Wrong.,2026-12-26,63,24,,,13,1.15,0,0,,beck,,,E16
+2026-12-29,ETOLFErgKiQ,short,Why Did the Doctor Ask for Sugar… in His Sherry? #Shorts,2026-12-26,65,489,,,22,61.93,0,0,,lamson,,why-question,17:00
+2026-12-29,pZ044ZXhh30,short,1 Capsule. 1 Witness. 4 Hours… What Did He Miss? #Shorts,2026-12-26,70,1113,,,43,86.92,3,0,,lamson,,number/tally,12:00
+2026-12-29,cULPhv6iJLw,short,How Do You Prove a Poison in 1881… When There Is No Test? #Shorts,2026-12-26,73,1064,,,32,84.89,6,0,,lamson,,how-question,09:00
+2026-12-29,3nkqqp1tuNs,long,Everyone Was Watching. Nobody Saw the Poisoning.,2026-12-25,87,37,,,687,55.7,1,0,,lamson,,,E15
+2026-12-29,89eB6ooi3ic,short,How Do You Prove a Man's Name… When He Says He's Someone Else? #Shorts,2026-12-25,89,249,,,21,62.14,4,0,,brodie,,how-question,17:00
+2026-12-29,sgirjy90iic,short,The Real Jekyll and Hyde Sat on a Jury… 7 Months Later He Was in the Dock #Shorts,2026-12-25,94,26,,,16,47.94,1,0,,brodie,,famous-name,12:00
+2026-12-29,PPPGQjdOeso,long,The City Trusted Him. He Was Robbing Them Blind.,2026-12-24,111,291,,,316,25.98,2,0,,brodie,,,E14
+2026-12-29,9YvNnZtFFHQ,short,How Do You Test a Gunshot in 1893? On Your Wife's Hair. #Shorts,2026-12-24,113,89,,,22,63.07,1,0,,ardlamont,,how-question,17:00
+2026-12-29,UQ1ASe17904,long,The Real Murder Case That Inspired Sherlock Holmes,2026-12-23,135,56,,,386,33.98,2,0,,ardlamont,,,E13
+2026-12-29,VwZuW63EWxA,long,They Found a Brooch. Then They Suspected the Wrong Man.,2026-12-22,159,13,,,425,36.73,1,0,,slater,,,
+2026-12-29,JsH8na7yK9I,long,She Called It a Love Potion. It Was Actually Poison.,2026-12-21,183,19,,,530,45.25,0,0,,blandy,,,E11
+2026-12-29,H8o6p5gbD6E,long,He Murdered Them… Then Signed Their Death Certificates.,2026-12-19,231,57,,,448,36.54,3,0,,pritchard,,,E7
+2026-12-29,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,327,60,,,463,38.88,2,,,burke-hare,,,
+2026-12-30,8sE_ofcERUc,long,She Wrote It in Her Reminders. Then She Did It.,2026-12-29,11,6,,,,,,,,pexton,,,E21
+2026-12-30,SbbV09Skk70,long,She Drowned. His Suitcase Was Dry.,2026-12-28,35,8,,,,,,,,gillette,,object inventory,E19
+2026-12-30,kd4mpuv8ZvU,long,He Gave Away a Turkey. Then Harvard Found a Body.,2026-12-27,59,78,,,,,,,,parkman,,evidence before the crime,E17
+2026-12-30,WuiuHjoyyLc,long,16 Women Identified Him. They Were All Wrong.,2026-12-26,83,36,,,,,,,,beck,,,E16
+2026-12-30,3nkqqp1tuNs,long,Everyone Was Watching. Nobody Saw the Poisoning.,2026-12-25,107,39,,,,,,,,lamson,,,E15
+2026-12-30,PPPGQjdOeso,long,The City Trusted Him. He Was Robbing Them Blind.,2026-12-24,131,292,,,338,27.8,,,,brodie,,,E14
+2026-12-30,UQ1ASe17904,long,The Real Murder Case That Inspired Sherlock Holmes,2026-12-23,155,56,,,402,35.45,,,,ardlamont,,,E13
+2026-12-30,VwZuW63EWxA,long,They Found a Brooch. Then They Suspected the Wrong Man.,2026-12-22,179,14,,,425,36.7,,,,slater,,,
+2026-12-30,JsH8na7yK9I,long,She Called It a Love Potion. It Was Actually Poison.,2026-12-21,203,19,,,498,42.5,,,,blandy,,,E11
+2026-12-30,H8o6p5gbD6E,long,He Murdered Them… Then Signed Their Death Certificates.,2026-12-19,251,61,,,502,40.9,,,,pritchard,,,E7
+2026-12-30,f8tnjP-Z7bM,long,One Was Hanged. The Other Walked Free… The Horrors of Burke and Hare.,2026-12-15,347,60,,,463,38.9,,,,burke-hare,,,
+2026-12-30,fDVHAcUoyc0,long,Why Did This Theatre Stage a Murder Before the Verdict?,2026-12-20,,7,,,,,,,,thurtell,,spectacle first,E8 (6.6 d)
+2026-12-30,1nfXld__SQc,long,They Found a Watch in His Shoe… Then All of Britain Hunted Him,2026-12-18,,35,,,,,,,,lefroy,,artefact,E6
+2026-12-30,XGREfq9qmw4,short,Why Was His Suitcase Dry if the Boat Turned Over? #Shorts,2026-12-29,20,830,,,,,4,,,gillette,,why-question,new Shorts 09:00
+2026-12-30,ahGX-CvS5Ng,short,Why Would a Man Hide His Tennis Racket Under a Log? #Shorts,2026-12-29,17,475,,,,,,,,gillette,,why-question,
+2026-12-30,0uDUJ5FDSn0,short,"Why Did She Leave Her Hat Behind, When He Took a Suitcase? #Shorts",2026-12-29,12,39,,,,,,,,gillette,,why-question,
+2026-12-30,O2_a9LYGjOs,short,Why Did a Janitor Dig Into a Wall on Thanksgiving Day? #Shorts,2026-12-28,44,848,,,,,6,,,parkman,,why-question,new Shorts 09:00
+2026-12-30,x7rphdk41Fc,short,Why Did a Dentist Break Down in Court Over These Teeth? #Shorts,2026-12-28,41,199,,,,,,,,parkman,,why-question,new Shorts 12:00
+2026-12-30,TNhmpXHdS7U,short,Why Did He Ask if They Had Found the WHOLE Body? #Shorts,2026-12-28,36,12,,,,,,,,parkman,,why-question,new Shorts 17:00
+2026-12-30,LnxOgm-wmno,short,2 Men. 1 Face. 16 Witnesses… Which One Did It? #Shorts,2026-12-27,68,1209,,,,,,,,beck,,number/tally,09:00
+2026-12-30,S_4brx7TUMI,short,How Do You Prove You Are Not Another Man… in 1896? #Shorts,2026-12-27,65,1180,,,,,,,,beck,,how-question,12:00
+2026-12-30,YcN6N1WYazg,short,He Asked for a Tip… It Cost Him 5 Years. #Shorts,2026-12-27,60,1100,,,,,,,,beck,,statement/irony,17:00
+2026-12-31,Ud1w3udOLUk,long,She Was Tied Up. But the Knots Told Another Story.,2026-12-30,12,3,,,,,0,0,,snyder,,,E22
+2026-12-31,8sE_ofcERUc,long,She Wrote It in Her Reminders. Then She Did It.,2026-12-29,35,13,,,,,3,1,,pexton,,,E21
+2026-12-31,SbbV09Skk70,long,She Drowned. His Suitcase Was Dry.,2026-12-28,59,18,,,,,0,0,,gillette,,,E19
+2026-12-31,kd4mpuv8ZvU,long,He Gave Away a Turkey. Then Harvard Found a Body.,2026-12-27,83,110,,,,,2,0,,parkman,,,E17
+2026-12-31,WuiuHjoyyLc,long,16 Women Identified Him. They Were All Wrong.,2026-12-26,107,40,,,,,0,0,,beck,,,E16
+2026-12-31,3nkqqp1tuNs,long,Everyone Was Watching. Nobody Saw the Poisoning.,2026-12-25,131,40,,,,,1,0,,lamson,,,E15
+2026-12-31,PPPGQjdOeso,long,The City Trusted Him. He Was Robbing Them Blind.,2026-12-24,155,293,,,,,2,0,,brodie,,,E14
+2026-12-31,UQ1ASe17904,long,The Real Murder Case That Inspired Sherlock Holmes,2026-12-23,179,57,,,,,2,0,,ardlamont,,,E13
+2026-12-31,v1zMA-L5bcM,short,Why Was Her Sister's Murder in Her Reminders App? #Shorts,2026-12-30,21,22,,,,,0,0,,pexton,,,
+2026-12-31,OlQwSIFdLpc,short,"Why Did She Say It Was a Robbery, When She Had the Rolex? #Shorts",2026-12-30,18,13,,,,,0,0,,pexton,,,
+2026-12-31,tVpM6kliiYA,short,Why Did a Neighbour Break Down a Door Because a Dog Was Quiet? #Shorts,2026-12-30,13,15,,,,,0,0,,pexton,,,
+2026-12-31,XGREfq9qmw4,short,Why Was His Suitcase Dry if the Boat Turned Over? #Shorts,2026-12-29,45,823,,,,,4,0,,gillette,,,
+2026-12-31,ahGX-CvS5Ng,short,Why Would a Man Hide His Tennis Racket Under a Log? #Shorts,2026-12-29,42,490,,,,,1,0,,gillette,,,
+2026-12-31,0uDUJ5FDSn0,short,"Why Did She Leave Her Hat Behind, When He Took a Suitcase? #Shorts",2026-12-29,37,113,,,,,1,0,,gillette,,,
+2026-12-31,O2_a9LYGjOs,short,Why Did a Janitor Dig Into a Wall on Thanksgiving Day? #Shorts,2026-12-28,69,853,,,,,6,0,,parkman,,,
+2026-12-31,x7rphdk41Fc,short,Why Did a Dentist Break Down in Court Over These Teeth? #Shorts,2026-12-28,66,223,,,,,1,0,,parkman,,,
+2026-12-31,TNhmpXHdS7U,short,Why Did He Ask if They Had Found the WHOLE Body? #Shorts,2026-12-28,61,17,,,,,0,0,,parkman,,,

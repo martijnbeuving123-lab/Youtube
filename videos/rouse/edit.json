@@ -1,0 +1,381 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "One brass nut",
+  "06": "Alfred Rouse",
+  "16": "The night of 5 November",
+  "23": "The car on the lane",
+  "29": "Hammersmith",
+  "33": "The evidence",
+  "35": "The trial at Northampton",
+  "49": "What convicted him?",
+  "50": "Bedford",
+  "53": "The man with no name",
+  "58": "Afterwards"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/d01_nut.png",
+   "motion": "in"
+  },
+  {
+   "id": "02",
+   "visual": "assets/cards/d02_feed.png",
+   "motion": "in"
+  },
+  {
+   "id": "03",
+   "visual": "assets/cards/m03_lane.png",
+   "motion": "still",
+   "visual2": "assets/cards/c03_date.png"
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/burnt_car_lane.jpg",
+   "motion": "in",
+   "caption": "The burnt car on Hardingstone Lane \u00b7 Exhibit No. 4 \u00b7 plate, 1931",
+   "visual2": "assets/img/burnt_car_wheel.jpg",
+   "caption2": "The burnt car \u00b7 Exhibit No. 3 \u00b7 plate, 1931"
+  },
+  {
+   "id": "05",
+   "visual": "assets/cards/c05_three.png",
+   "motion": "in",
+   "visual2": "assets/cards/c05_title.png"
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/rouse_portrait.jpg",
+   "motion": "in",
+   "caption": "Alfred Arthur Rouse \u00b7 Daily Mirror photograph, in Trial of A. A. Rouse (1931)",
+   "pause_before": 1.4
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/st_johns_northampton.jpg",
+   "motion": "left",
+   "caption": "Northampton \u00b7 F. L. Griggs, 1918",
+   "visual2": "assets/cards/c07_home.png"
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/rouse_soldier.jpg",
+   "motion": "in",
+   "caption": "Rouse aged 20 \u00b7 Evening Standard photograph (1931 book plate)",
+   "visual2": "assets/cards/c08_war.png"
+  },
+  {
+   "id": "09",
+   "visual": "assets/cards/c09_medical.png",
+   "motion": "in",
+   "visual2": "assets/img/rouse_soldier.jpg",
+   "caption2": "Rouse aged 20 \u00b7 Evening Standard photograph (1931 book plate)"
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/northampton_road.jpg",
+   "motion": "right",
+   "caption": "A Northamptonshire road \u00b7 F. L. Griggs, 1918 (period image)",
+   "visual2": "assets/img/rouse_portrait.jpg",
+   "caption2": "Alfred Arthur Rouse \u00b7 Daily Mirror photograph, in Trial of A. A. Rouse (1931)"
+  },
+  {
+   "id": "11",
+   "visual": "assets/cards/c11_women.png",
+   "motion": "in"
+  },
+  {
+   "id": "12",
+   "visual": "assets/cards/c12_money.png",
+   "motion": "in"
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/c13_paper.png",
+   "motion": "in"
+  },
+  {
+   "id": "14",
+   "visual": "assets/img/road_mears_ashby.jpg",
+   "motion": "left",
+   "caption": "A Northamptonshire road \u00b7 F. L. Griggs, 1918 (not the lane itself)"
+  },
+  {
+   "id": "15",
+   "visual": "assets/cards/c15_nobody.png",
+   "motion": "in",
+   "visual2": "assets/img/rouse_portrait.jpg",
+   "caption2": "Alfred Arthur Rouse \u00b7 Daily Mirror photograph, in Trial of A. A. Rouse (1931)"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/m16_north.png",
+   "motion": "still",
+   "visual2": "assets/img/northampton_road.jpg",
+   "caption2": "A Northamptonshire road \u00b7 F. L. Griggs, 1918 (period image)",
+   "pause_before": 1.4
+  },
+  {
+   "id": "17",
+   "visual": "assets/cards/c17_source.png",
+   "motion": "in"
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/m18_lane.png",
+   "motion": "still",
+   "visual2": "assets/img/queens_cross_hardingstone.jpg",
+   "caption2": "Queen's Cross, Hardingstone \u00b7 F. L. Griggs, 1918"
+  },
+  {
+   "id": "19",
+   "visual": "assets/img/nene_valley.jpg",
+   "motion": "right",
+   "caption": "The Nene valley near Northampton \u00b7 F. L. Griggs, 1918"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/c20_man.png",
+   "motion": "in"
+  },
+  {
+   "id": "21",
+   "visual": "assets/cards/m21_walk.png",
+   "motion": "still",
+   "visual2": "assets/img/road_mears_ashby.jpg",
+   "caption2": "A Northamptonshire road \u00b7 F. L. Griggs, 1918 (not the lane itself)"
+  },
+  {
+   "id": "22",
+   "visual": "assets/cards/c22_copping.png",
+   "motion": "in",
+   "visual2": "assets/img/queens_cross_hardingstone.jpg",
+   "caption2": "Queen's Cross, Hardingstone \u00b7 F. L. Griggs, 1918"
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/burnt_car_wheel.jpg",
+   "motion": "in",
+   "caption": "The burnt car \u00b7 Exhibit No. 3 \u00b7 plate, 1931",
+   "visual2": "assets/img/burnt_car_lane.jpg",
+   "caption2": "The burnt car on Hardingstone Lane \u00b7 Exhibit No. 4 \u00b7 plate, 1931"
+  },
+  {
+   "id": "24",
+   "visual": "assets/cards/c24_paper.png",
+   "motion": "in"
+  },
+  {
+   "id": "25",
+   "visual": "assets/cards/c25_lily.png",
+   "motion": "in"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/c26_flight.png",
+   "motion": "in"
+  },
+  {
+   "id": "27",
+   "visual": "assets/cards/c27_stolen.png",
+   "motion": "in",
+   "visual2": "assets/cards/c24_paper.png"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/m28_coach.png",
+   "motion": "still"
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/c29_glad.png",
+   "motion": "in",
+   "visual2": "assets/img/rouse_portrait.jpg",
+   "caption2": "Alfred Arthur Rouse \u00b7 Daily Mirror photograph, in Trial of A. A. Rouse (1931)"
+  },
+  {
+   "id": "30",
+   "visual": "assets/cards/c30_story.png",
+   "motion": "in"
+  },
+  {
+   "id": "31",
+   "visual": "assets/cards/c31_why.png",
+   "motion": "in"
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/c32_game.png",
+   "motion": "in"
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/c33_pm.png",
+   "motion": "in",
+   "pause_before": 1.4
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/d34_loose.png",
+   "motion": "in",
+   "visual2": "assets/cards/d34_carb.png"
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/c35_dates.png",
+   "motion": "in",
+   "visual2": "assets/img/st_sepulchre_northampton.jpg",
+   "caption2": "Northampton \u00b7 F. L. Griggs, 1918"
+  },
+  {
+   "id": "36",
+   "visual": "assets/img/st_sepulchre_northampton.jpg",
+   "motion": "right",
+   "caption": "Northampton \u00b7 F. L. Griggs, 1918",
+   "visual2": "assets/img/st_johns_northampton.jpg",
+   "caption2": "Northampton \u00b7 F. L. Griggs, 1918"
+  },
+  {
+   "id": "37",
+   "visual": "assets/img/birkett.jpg",
+   "motion": "in",
+   "caption": "Norman Birkett K.C., for the Crown \u00b7 plate, 1931",
+   "visual2": "assets/img/talbot.jpg",
+   "caption2": "Mr Justice Talbot \u00b7 plate, 1931"
+  },
+  {
+   "id": "38",
+   "visual": "assets/cards/c38_buckle.png",
+   "motion": "in"
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/d39_crown.png",
+   "motion": "in"
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/c40_isaacs.png",
+   "motion": "in",
+   "visual2": "assets/img/finnemore.jpg",
+   "caption2": "Douglas Finnemore, for the defence \u00b7 plate, 1931"
+  },
+  {
+   "id": "41",
+   "visual": "assets/cards/c41_brass.png",
+   "motion": "in",
+   "visual2": "assets/img/birkett.jpg",
+   "caption2": "Norman Birkett K.C., for the Crown \u00b7 plate, 1931"
+  },
+  {
+   "id": "42",
+   "visual": "assets/cards/c42_weigh.png",
+   "motion": "in"
+  },
+  {
+   "id": "43",
+   "visual": "assets/cards/c43_proves.png",
+   "motion": "in",
+   "visual2": "assets/cards/d34_loose.png"
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/c44_mallet.png",
+   "motion": "in"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/c45_box.png",
+   "motion": "in",
+   "visual2": "assets/img/rouse_portrait.jpg",
+   "caption2": "Alfred Arthur Rouse \u00b7 Daily Mirror photograph, in Trial of A. A. Rouse (1931)"
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/talbot.jpg",
+   "motion": "in",
+   "caption": "Mr Justice Talbot \u00b7 plate, 1931",
+   "visual2": "assets/cards/c46_folly.png"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/c47_verdict.png",
+   "motion": "in"
+  },
+  {
+   "id": "48",
+   "visual": "assets/cards/c48_appeal.png",
+   "motion": "in"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/c49_what.png",
+   "motion": "in"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/c50_bedford.png",
+   "motion": "in",
+   "pause_before": 1.4
+  },
+  {
+   "id": "51",
+   "visual": "assets/cards/c51_sketch.png",
+   "motion": "in"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/c52_account.png",
+   "motion": "in"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/c53_desc.png",
+   "motion": "in"
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/queens_cross_hardingstone.jpg",
+   "motion": "in",
+   "caption": "Queen's Cross, Hardingstone \u00b7 F. L. Griggs, 1918",
+   "visual2": "assets/cards/c54_grave.png",
+   "pause_before": 1.4
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/c55_briggs.png",
+   "motion": "in"
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/c56_dna.png",
+   "motion": "in"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/c57_two.png",
+   "motion": "in",
+   "visual2": "assets/img/nene_valley.jpg",
+   "caption2": "The Nene valley near Northampton \u00b7 F. L. Griggs, 1918"
+  },
+  {
+   "id": "58",
+   "visual": "assets/cards/d01_nut.png",
+   "motion": "out",
+   "visual2": "assets/cards/c58_close.png"
+  },
+  {
+   "id": "59",
+   "visual": "assets/img/road_mears_ashby.jpg",
+   "motion": "out",
+   "caption": "A Northamptonshire road \u00b7 F. L. Griggs, 1918 (not the lane itself)",
+   "visual2": "assets/cards/c59_name.png"
+  },
+  {
+   "id": "60",
+   "visual": "assets/cards/c60_end.png",
+   "motion": "still"
+  }
+ ]
+}

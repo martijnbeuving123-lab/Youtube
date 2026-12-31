@@ -1,0 +1,90 @@
+{
+ "video": "videos/maybrick/out/maybrick.mp4",
+ "captions": "deliveries/maybrick/captions.srt",
+ "end_label": "FULL CASE: FLORENCE MAYBRICK",
+ "start": 729.2,
+ "end": 771.8,
+ "hook": [
+  "2 DOCTORS. 1 BODY.",
+  "HALF A GRAIN."
+ ],
+ "hook_red": [
+  "WHO WAS",
+  "RIGHT?"
+ ],
+ "end_card": [
+  "WHAT DID",
+  "THE JURY",
+  "DECIDE?"
+ ],
+ "end_at": 38.6,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 5.5,
+   "src": "clip:729.6",
+   "x": 0.6
+  },
+  {
+   "t0": 5.5,
+   "t1": 15,
+   "src": "frame:745.8",
+   "mode": "card",
+   "box": [
+    0,
+    0,
+    100,
+    100
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 15,
+   "t1": 20,
+   "src": "clip:747",
+   "x": 0.45
+  },
+  {
+   "t0": 20,
+   "t1": 30,
+   "src": "frame:756.5",
+   "mode": "card",
+   "box": [
+    0,
+    0,
+    100,
+    100
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 30,
+   "t1": 34.5,
+   "src": "frame:760.5",
+   "mode": "card",
+   "box": [
+    20,
+    25,
+    60,
+    45
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 34.5,
+   "t1": 38.6,
+   "src": "clip:766",
+   "x": 0.55
+  }
+ ],
+ "_note": "Short 3 (slot 17:00, 15 Dec). Beats 37-38 (the experts). Hook form: tally question (numbers), hookscore 46."
+}

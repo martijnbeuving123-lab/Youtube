@@ -1,0 +1,903 @@
+1
+00:00:01,000 --> 00:00:06,803
+A radio message, sent from Madrid to Berlin in the winter of 1917.
+
+2
+00:00:06,803 --> 00:00:11,552
+A German officer reports on an agent with a code name.
+
+3
+00:00:11,552 --> 00:00:14,981
+Two letters and a number: H twenty-one.
+
+4
+00:00:15,432 --> 00:00:18,216
+The message never reaches only Berlin.
+
+5
+00:00:18,216 --> 00:00:26,791
+In Paris, French operators are listening to German traffic, and the wireless station on the Eiffel Tower picks it up.
+
+6
+00:00:26,791 --> 00:00:29,136
+French codebreakers can read it.
+
+7
+00:00:29,586 --> 00:00:38,302
+From the details in the message, French counterintelligence decides that H twenty-one is a woman they already know.
+
+8
+00:00:38,302 --> 00:00:43,835
+A Dutch dancer, forty years old, famous across Europe under a stage name.
+
+9
+00:00:43,835 --> 00:00:44,592
+Mata Hari.
+
+10
+00:00:45,042 --> 00:00:48,907
+Eight months later she is shot by a French firing squad.
+
+11
+00:00:48,907 --> 00:00:59,671
+The legend that grew around her says she was the most dangerous seductress of the war, and that her secrets cost the lives of tens of thousands of soldiers.
+
+12
+00:00:59,671 --> 00:01:02,224
+The file says something much smaller.
+
+13
+00:01:02,674 --> 00:01:06,858
+The case against her was built, above all, on that code name.
+
+14
+00:01:06,858 --> 00:01:11,179
+The question in this file is not whether she took German money.
+
+15
+00:01:11,179 --> 00:01:12,413
+She admitted that.
+
+16
+00:01:12,413 --> 00:01:16,391
+It is whether she ever gave Germany anything worth having.
+
+17
+00:01:16,391 --> 00:01:17,489
+Hold on to that.
+
+18
+00:01:17,938 --> 00:01:20,187
+This is The Defector Files.
+
+19
+00:01:21,837 --> 00:01:32,602
+She was born Margaretha Geertruida Zelle on August seventh, 1876, in Leeuwarden, a provincial town in the north of the Netherlands.
+
+20
+00:01:32,602 --> 00:01:37,040
+Her father owned a hat shop and did well, for a while.
+
+21
+00:01:37,040 --> 00:01:39,341
+Both her parents were Dutch.
+
+22
+00:01:39,341 --> 00:01:41,067
+Hold on to that, too.
+
+23
+00:01:41,516 --> 00:01:44,146
+In 1889 her father went bankrupt.
+
+24
+00:01:44,146 --> 00:01:48,768
+Her parents divorced, and two years later her mother died.
+
+25
+00:01:48,768 --> 00:01:59,445
+At eighteen, Margaretha answered a newspaper advertisement placed by an officer of the Dutch colonial army who was looking for a wife.
+
+26
+00:01:59,896 --> 00:02:05,266
+His name was Rudolf MacLeod, and he was twenty years older.
+
+27
+00:02:05,266 --> 00:02:14,733
+They married in Amsterdam on July eleventh, 1895, and in 1897 sailed for Java, in the Dutch East Indies.
+
+28
+00:02:14,733 --> 00:02:22,198
+According to the record, he drank, he was violent, and he kept a concubine openly.
+
+29
+00:02:22,647 --> 00:02:24,440
+They had two children.
+
+30
+00:02:24,440 --> 00:02:29,001
+Their son, Norman-John, died in 1899, at the age of two.
+
+31
+00:02:29,001 --> 00:02:39,509
+The cause is disputed: the family blamed poison, later researchers point to the treatment of an illness passed on by the parents.
+
+32
+00:02:39,509 --> 00:02:42,198
+Their daughter, Jeanne, survived.
+
+33
+00:02:42,647 --> 00:02:46,742
+Back in the Netherlands, the couple separated in 1902.
+
+34
+00:02:46,742 --> 00:02:51,518
+MacLeod kept their daughter and never paid the support he owed.
+
+35
+00:02:51,518 --> 00:02:55,157
+Margaretha had no money and no way to fight him.
+
+36
+00:02:56,807 --> 00:02:59,057
+In 1903 she went to Paris.
+
+37
+00:02:59,057 --> 00:03:05,547
+She rode horses in a circus as Lady MacLeod and posed as an artist's model.
+
+38
+00:03:05,547 --> 00:03:08,230
+Then she invented a new person.
+
+39
+00:03:08,680 --> 00:03:20,293
+On March thirteenth, 1905, at the Musée Guimet, a private museum of Asian art, a dancer called Mata Hari performed for an invited audience.
+
+40
+00:03:20,293 --> 00:03:25,306
+The name is Malay for the sun, literally the eye of the day.
+
+41
+00:03:25,757 --> 00:03:31,647
+She said she was a Javanese princess, raised in a temple and trained in sacred dance.
+
+42
+00:03:31,647 --> 00:03:33,033
+None of it was true.
+
+43
+00:03:33,033 --> 00:03:37,607
+But Europe knew almost nothing about Java, and Paris believed her.
+
+44
+00:03:37,607 --> 00:03:39,616
+Within months she was famous.
+
+45
+00:03:39,616 --> 00:03:51,258
+Her bookings were handled by Gabriel Astruc, one of the most powerful impresarios in Paris, and newspapers wrote about her as if she had stepped out of a temple frieze.
+
+46
+00:03:51,709 --> 00:03:56,705
+Her act was a slow shedding of veils, down to a jeweled breastplate.
+
+47
+00:03:56,705 --> 00:04:00,673
+Critics later sneered that she could not really dance.
+
+48
+00:04:00,673 --> 00:04:02,363
+Audiences did not care.
+
+49
+00:04:02,363 --> 00:04:03,686
+She toured Europe.
+
+50
+00:04:03,686 --> 00:04:09,638
+A journalist in Vienna described her face as making a strange foreign impression.
+
+51
+00:04:10,087 --> 00:04:15,414
+By 1912 the imitators had caught up with her and the bookings were thinning.
+
+52
+00:04:15,414 --> 00:04:22,351
+Her last performance on stage came on March thirteenth, 1915, ten years to the day after her debut.
+
+53
+00:04:22,351 --> 00:04:32,303
+She lived, more and more, on gifts from wealthy lovers, many of them officers, and her friendships with men in uniform crossed national lines.
+
+54
+00:04:32,303 --> 00:04:34,335
+In peacetime that was gossip.
+
+55
+00:04:34,335 --> 00:04:37,488
+In wartime it would look like something else.
+
+56
+00:04:37,939 --> 00:04:42,599
+Before the war, her admirers had included men of rank in Germany.
+
+57
+00:04:42,599 --> 00:04:48,479
+She had performed several times for Crown Prince Wilhelm, the Kaiser's eldest son.
+
+58
+00:04:48,479 --> 00:04:50,918
+That connection will matter later.
+
+59
+00:04:52,567 --> 00:04:54,767
+In August 1914 the war began.
+
+60
+00:04:54,767 --> 00:05:03,567
+The Netherlands stayed neutral, and a Dutch passport let her cross borders that were closed to almost everyone else.
+
+61
+00:05:03,567 --> 00:05:06,677
+She settled in The Hague, short of money.
+
+62
+00:05:07,127 --> 00:05:16,727
+In the fall of 1915, according to most accounts, she was visited by Karl Kroemer, the honorary German consul in Amsterdam.
+
+63
+00:05:16,727 --> 00:05:22,235
+He offered her twenty thousand francs to gather information in France.
+
+64
+00:05:22,235 --> 00:05:24,439
+And he gave her a code name.
+
+65
+00:05:24,439 --> 00:05:25,461
+H twenty-one.
+
+66
+00:05:25,911 --> 00:05:27,158
+She took the money.
+
+67
+00:05:27,158 --> 00:05:29,256
+She later admitted this herself.
+
+68
+00:05:29,256 --> 00:05:30,699
+But she gave a reason.
+
+69
+00:05:30,699 --> 00:05:38,898
+When war broke out, she said, she had been in Berlin, and the German authorities had kept her furs, her trunks and her money.
+
+70
+00:05:38,898 --> 00:05:43,882
+The twenty thousand francs, in her telling, was the Germans paying her back.
+
+71
+00:05:44,333 --> 00:05:46,978
+Did she ever intend to spy for Germany?
+
+72
+00:05:46,978 --> 00:05:51,386
+There is no record that she sent anything useful from that money.
+
+73
+00:05:51,386 --> 00:05:55,523
+By some accounts she threw away the secret ink she was given.
+
+74
+00:05:55,523 --> 00:05:59,254
+That detail comes from her side, and cannot be checked.
+
+75
+00:06:00,903 --> 00:06:04,144
+In 1916 she was back in Paris, and in love.
+
+76
+00:06:04,144 --> 00:06:10,398
+Vadim Maslov was a young Russian captain serving with the Russian troops in France.
+
+77
+00:06:10,398 --> 00:06:13,563
+She later called him the love of her life.
+
+78
+00:06:14,012 --> 00:06:18,429
+Maslov was wounded at the front and lost the sight of one eye.
+
+79
+00:06:18,429 --> 00:06:23,913
+He was sent to recover near the spa town of Vittel, inside the military zone.
+
+80
+00:06:23,913 --> 00:06:27,759
+A neutral foreigner needed a special pass to go there.
+
+81
+00:06:28,211 --> 00:06:35,432
+To get it, she came into contact with Captain Georges Ladoux, a senior officer in French counterintelligence.
+
+82
+00:06:35,432 --> 00:06:38,083
+Accounts differ on where they first met.
+
+83
+00:06:38,083 --> 00:06:40,269
+They agree on what happened next.
+
+84
+00:06:40,269 --> 00:06:43,450
+Ladoux suggested that she could work for France.
+
+85
+00:06:43,450 --> 00:06:53,521
+He had run counter-espionage against Germany since the first weeks of the war, and he knew exactly how a neutral woman with famous lovers might be used.
+
+86
+00:06:53,971 --> 00:06:56,667
+She named a price: one million francs.
+
+87
+00:06:56,667 --> 00:07:02,627
+And she proposed a target: the German Crown Prince, the man she had once danced for.
+
+88
+00:07:02,627 --> 00:07:07,735
+She would go to occupied Belgium, reach him, and bring back his secrets.
+
+89
+00:07:07,735 --> 00:07:09,084
+She was never paid.
+
+90
+00:07:09,533 --> 00:07:14,761
+Stop here, because this is the first place the legend and the file split.
+
+91
+00:07:14,761 --> 00:07:20,635
+By the end of 1916 she had taken money from Germany and offered herself to France.
+
+92
+00:07:20,635 --> 00:07:24,646
+To the French prosecutors, that made her a double agent.
+
+93
+00:07:24,646 --> 00:07:32,454
+To her, it made her a woman selling the only thing she had, her access to powerful men, to whoever would pay.
+
+94
+00:07:32,903 --> 00:07:37,125
+What the record shows is that she asked both sides for money.
+
+95
+00:07:37,125 --> 00:07:42,661
+What it does not show, at this point, is any secret delivered to either of them.
+
+96
+00:07:42,661 --> 00:07:44,530
+That gap is the whole case.
+
+97
+00:07:44,530 --> 00:07:49,789
+Everything that follows is an attempt, by one side or the other, to fill it.
+
+98
+00:07:49,789 --> 00:07:50,896
+Keep it in mind.
+
+99
+00:07:52,547 --> 00:08:01,953
+In November 1916, on her way north to the Netherlands, her ship, the Dutch steamer Zeelandia, called at Falmouth in England.
+
+100
+00:08:01,953 --> 00:08:06,656
+British officers took her off the ship and sent her to London.
+
+101
+00:08:07,107 --> 00:08:15,770
+There she was questioned by Sir Basil Thomson, an Assistant Commissioner at Scotland Yard in charge of counter-espionage.
+
+102
+00:08:15,770 --> 00:08:23,073
+According to his own account, published in 1922, she told him she was working for French intelligence.
+
+103
+00:08:23,523 --> 00:08:31,277
+The British record of that interview survives in her MI5 file, released at the National Archives in 1999.
+
+104
+00:08:31,277 --> 00:08:33,566
+The British did not charge her.
+
+105
+00:08:33,566 --> 00:08:36,594
+She was released, and went back to Spain.
+
+106
+00:08:36,594 --> 00:08:45,974
+Whether she told Thomson the truth, or a story that made her sound more important, is one of the things the file cannot settle.
+
+107
+00:08:46,423 --> 00:08:53,206
+So in December 1916 she was in Madrid, the busiest neutral capital in the spy war.
+
+108
+00:08:53,206 --> 00:08:58,912
+There she sought out Major Arnold Kalle, the German military attaché.
+
+109
+00:08:59,363 --> 00:09:01,829
+What passed between them is disputed.
+
+110
+00:09:01,829 --> 00:09:07,496
+By her own account she was working for France, trying to draw information out of him.
+
+111
+00:09:07,496 --> 00:09:12,163
+By the French account she was selling him what she had heard in Paris.
+
+112
+00:09:12,163 --> 00:09:13,497
+Money changed hands.
+
+113
+00:09:13,497 --> 00:09:15,563
+She said it was a lover's gift.
+
+114
+00:09:17,212 --> 00:09:18,804
+And then the messages.
+
+115
+00:09:18,804 --> 00:09:21,264
+Kalle reported to Berlin by radio.
+
+116
+00:09:21,264 --> 00:09:29,513
+French listening stations, the Eiffel Tower among them, picked up the traffic, and French codebreakers decoded it.
+
+117
+00:09:29,513 --> 00:09:34,650
+The messages described the useful work of an agent called H twenty-one.
+
+118
+00:09:35,100 --> 00:09:37,618
+The messages did not use her name.
+
+119
+00:09:37,618 --> 00:09:39,172
+They did not need to.
+
+120
+00:09:39,172 --> 00:09:49,537
+The details, where the agent had been and where the agent was going, fitted her life so closely that French counterintelligence was certain.
+
+121
+00:09:49,537 --> 00:09:51,536
+H twenty-one was Mata Hari.
+
+122
+00:09:51,986 --> 00:09:53,333
+Here is the problem.
+
+123
+00:09:53,333 --> 00:10:03,232
+Several historians point out that Kalle sent these messages in a code that German intelligence had reason to believe the French could already read.
+
+124
+00:10:03,232 --> 00:10:07,744
+If that is right, the messages may have been meant to be overheard.
+
+125
+00:10:07,744 --> 00:10:13,670
+A German officer would not normally name a valuable agent where the enemy was listening.
+
+126
+00:10:14,120 --> 00:10:15,642
+There are two readings.
+
+127
+00:10:15,642 --> 00:10:23,386
+One: German intelligence had decided she was worthless, a source of Paris gossip and nothing more, and gave her away.
+
+128
+00:10:23,386 --> 00:10:29,673
+Two: Kalle had guessed she was working for France and wanted the French to destroy her for him.
+
+129
+00:10:29,673 --> 00:10:35,697
+Either way, the messages say more about German intentions than about anything she had done.
+
+130
+00:10:36,147 --> 00:10:38,100
+And there is a further doubt.
+
+131
+00:10:38,100 --> 00:10:44,635
+The versions of the intercepts used against her came through Ladoux's counterintelligence office.
+
+132
+00:10:44,635 --> 00:10:48,745
+Some researchers say the wording was sharpened along the way.
+
+133
+00:10:48,745 --> 00:10:55,077
+That is contested, and the original German texts are not in the sources this file could reach.
+
+134
+00:10:55,077 --> 00:10:57,638
+It is an open question, not a finding.
+
+135
+00:10:59,288 --> 00:11:07,227
+On February thirteenth, 1917, police came to her room at the Hotel Élysée Palace on the Champs-Élysées.
+
+136
+00:11:07,227 --> 00:11:11,390
+She was arrested on a charge of espionage for Germany.
+
+137
+00:11:11,390 --> 00:11:15,167
+Ladoux's office had been watching her for months.
+
+138
+00:11:15,167 --> 00:11:19,947
+Now the French had what they considered proof, and they moved.
+
+139
+00:11:20,397 --> 00:11:24,377
+This photograph is said to have been taken that day.
+
+140
+00:11:24,377 --> 00:11:26,673
+Fur coat, a veil, a large hat.
+
+141
+00:11:26,673 --> 00:11:30,730
+The last image of Mata Hari as she wanted to be seen.
+
+142
+00:11:31,181 --> 00:11:33,851
+The next one is the image France kept.
+
+143
+00:11:33,851 --> 00:11:37,224
+Front and profile, hair pinned back, no costume.
+
+144
+00:11:37,224 --> 00:11:45,867
+She was taken to Saint-Lazare, the women's prison of Paris, a damp old building where she would spend the rest of her life.
+
+145
+00:11:46,317 --> 00:11:49,805
+Her examining magistrate was Captain Pierre Bouchardon.
+
+146
+00:11:49,805 --> 00:11:53,357
+Over months of interviews he took the stage story apart.
+
+147
+00:11:53,357 --> 00:11:58,367
+There was no Javanese princess, only a Dutch hatter's daughter from Leeuwarden.
+
+148
+00:11:58,367 --> 00:12:02,680
+In court he used that against her, as proof that she lied by nature.
+
+149
+00:12:02,680 --> 00:12:06,803
+She admitted the money from Kroemer, and kept to her explanation.
+
+150
+00:12:06,803 --> 00:12:11,179
+She admitted meeting Kalle, and said she had been working for France.
+
+151
+00:12:11,179 --> 00:12:13,589
+She never admitted spying for Germany.
+
+152
+00:12:14,039 --> 00:12:17,004
+She wrote to the Dutch legation in Paris.
+
+153
+00:12:17,004 --> 00:12:23,149
+My international connections are due to my work as a dancer, nothing else, she wrote.
+
+154
+00:12:23,149 --> 00:12:28,426
+Because I really did not spy, it is terrible that I cannot defend myself.
+
+155
+00:12:30,076 --> 00:12:35,938
+To understand what happened next, look at France in the spring of 1917.
+
+156
+00:12:35,938 --> 00:12:38,084
+Nearly three years of war.
+
+157
+00:12:38,084 --> 00:12:41,222
+Around a million French soldiers dead.
+
+158
+00:12:41,672 --> 00:12:50,437
+In April, General Robert Nivelle's great offensive on the Aisne, promised as the breakthrough, failed with enormous losses.
+
+159
+00:12:50,437 --> 00:12:55,497
+In the weeks that followed, units of the French army refused to attack.
+
+160
+00:12:55,497 --> 00:12:58,705
+The mutinies were kept out of the newspapers.
+
+161
+00:12:59,154 --> 00:13:01,588
+This is where historians divide.
+
+162
+00:13:01,588 --> 00:13:11,780
+One view, put by the Canadian historian Wesley Wark, is blunt: They needed a scapegoat, and she was a notable target for scapegoating.
+
+163
+00:13:11,780 --> 00:13:18,320
+A foreign woman, a divorcee, a dancer with lovers in uniform on both sides of the war.
+
+164
+00:13:18,770 --> 00:13:25,217
+The other view is that the French were not inventing a spy but over-reading a real one.
+
+165
+00:13:25,217 --> 00:13:27,217
+She had taken German money.
+
+166
+00:13:27,217 --> 00:13:29,366
+She had met a German attaché.
+
+167
+00:13:29,366 --> 00:13:34,182
+To a counterintelligence officer in 1917, that was enough to act.
+
+168
+00:13:34,182 --> 00:13:37,294
+The doubt is not whether she was reckless.
+
+169
+00:13:37,294 --> 00:13:39,813
+It is what she actually passed on.
+
+170
+00:13:41,464 --> 00:13:49,733
+Her trial opened on July twenty-fourth, 1917, before a French military court, behind closed doors.
+
+171
+00:13:49,733 --> 00:13:51,336
+It lasted two days.
+
+172
+00:13:51,336 --> 00:13:57,665
+There were eight counts of espionage and passing intelligence to the enemy.
+
+173
+00:13:58,115 --> 00:14:07,183
+The prosecution, led by André Mornet, claimed that her information had cost the lives of tens of thousands of French soldiers.
+
+174
+00:14:07,183 --> 00:14:10,853
+No evidence for that figure has ever been produced.
+
+175
+00:14:10,853 --> 00:14:20,928
+Her lawyer, Édouard Clunet, was a veteran specialist in international law, and was not allowed to cross-examine the prosecution's witnesses.
+
+176
+00:14:21,379 --> 00:14:24,880
+Bouchardon set out his view of her in plain words.
+
+177
+00:14:24,880 --> 00:14:31,882
+Without scruples, accustomed to making use of men, she is the type of woman who is born to be a spy.
+
+178
+00:14:31,882 --> 00:14:34,263
+It is a judgment on her character.
+
+179
+00:14:34,263 --> 00:14:36,433
+It is not evidence of a secret.
+
+180
+00:14:36,433 --> 00:14:42,806
+Notice how much of the prosecution rested on who she was, rather than on what she had done.
+
+181
+00:14:43,255 --> 00:14:48,641
+On July twenty-fifth the court found her guilty and sentenced her to death.
+
+182
+00:14:48,641 --> 00:14:54,817
+Accounts of how long the officers deliberated range from ten minutes to under an hour.
+
+183
+00:14:54,817 --> 00:15:00,993
+By some accounts, when she learned that Maslov would not testify for her, she fainted.
+
+184
+00:15:00,993 --> 00:15:05,302
+The President of France, Raymond Poincaré, refused clemency.
+
+185
+00:15:06,951 --> 00:15:17,028
+Before dawn on October fifteenth, 1917, she was driven from Saint-Lazare to Vincennes, on the eastern edge of Paris.
+
+186
+00:15:17,028 --> 00:15:25,542
+Sources disagree on the exact spot: the moat of the old fortress, or the army firing range nearby.
+
+187
+00:15:25,991 --> 00:15:28,931
+Twelve soldiers formed the firing squad.
+
+188
+00:15:28,931 --> 00:15:36,353
+According to the American reporter Henry Wales, she was not tied to the post and refused a blindfold.
+
+189
+00:15:36,353 --> 00:15:37,676
+She was forty-one.
+
+190
+00:15:37,676 --> 00:15:40,762
+She never confessed to spying for Germany.
+
+191
+00:15:41,212 --> 00:15:43,025
+Nobody claimed her body.
+
+192
+00:15:43,025 --> 00:15:45,443
+It was given to medical science.
+
+193
+00:15:45,443 --> 00:15:53,978
+Her head was preserved at the Museum of Anatomy in Paris, and when archivists looked for it in 2000, it was gone.
+
+194
+00:15:54,428 --> 00:15:56,887
+There is one more twist in the file.
+
+195
+00:15:56,887 --> 00:16:07,542
+Georges Ladoux, the officer who had recruited her and then helped build the case against her, was himself later arrested, suspected of being a double agent.
+
+196
+00:16:07,542 --> 00:16:09,591
+A court-martial acquitted him.
+
+197
+00:16:09,591 --> 00:16:12,187
+His judgment of her was never retried.
+
+198
+00:16:13,836 --> 00:16:16,585
+The legend started almost at once.
+
+199
+00:16:16,585 --> 00:16:19,333
+A film about her was made by 1920.
+
+200
+00:16:19,333 --> 00:16:24,587
+This image is a scene from it, not a photograph of the execution.
+
+201
+00:16:24,587 --> 00:16:29,759
+In the decades after, she became a byword for the beautiful spy.
+
+202
+00:16:30,211 --> 00:16:31,868
+So, myth against file.
+
+203
+00:16:31,868 --> 00:16:33,600
+The myth: a master spy.
+
+204
+00:16:33,600 --> 00:16:41,585
+The file: an agent number, twenty thousand francs she admitted taking, and German messages that named her.
+
+205
+00:16:41,585 --> 00:16:43,844
+The myth: fifty thousand dead.
+
+206
+00:16:43,844 --> 00:16:48,289
+The file: no secret that anyone has ever traced to a death.
+
+207
+00:16:48,739 --> 00:16:58,437
+The British historian Julie Wheelwright put it this way: She really did not pass on anything that you couldn't find in the local newspapers in Spain.
+
+208
+00:16:58,437 --> 00:17:02,277
+Others are less sure, and say she was willing, if not able.
+
+209
+00:17:02,277 --> 00:17:04,621
+That is the honest range of opinion.
+
+210
+00:17:04,621 --> 00:17:09,633
+Few historians now argue that her information changed the course of a battle.
+
+211
+00:17:09,633 --> 00:17:16,012
+The argument is about how far she meant to go, and whether intent alone should have cost her life.
+
+212
+00:17:16,461 --> 00:17:19,113
+Two releases changed the debate.
+
+213
+00:17:19,113 --> 00:17:28,314
+The British MI5 file came out in 1999, and in 2001 a Dutch foundation used it to ask France to reopen the case.
+
+214
+00:17:28,314 --> 00:17:40,001
+Then, in 2017, a hundred years after her death, the French army declassified the trial file, one thousand two hundred and seventy-five pages.
+
+215
+00:17:40,001 --> 00:17:51,108
+That October, the Fries Museum in her home town opened the largest exhibition ever held about her, with her own scrapbooks on display.
+
+216
+00:17:51,558 --> 00:17:58,201
+The released file did not produce the stolen plan or the betrayed attack that the legend needs.
+
+217
+00:17:58,201 --> 00:18:05,544
+Many historians who have studied it see a case of German money, French fear and very little intelligence.
+
+218
+00:18:05,544 --> 00:18:07,502
+The conviction still stands.
+
+219
+00:18:07,502 --> 00:18:09,529
+It has never been overturned.
+
+220
+00:18:09,980 --> 00:18:11,791
+So what does the file say?
+
+221
+00:18:11,791 --> 00:18:22,446
+It says Margaretha Zelle lied about almost everything in her stage life, took money from both sides and was reckless in a war that punished recklessness.
+
+222
+00:18:22,446 --> 00:18:27,739
+It also says that the court that killed her proved a code name, not a crime.
+
+223
+00:18:28,189 --> 00:18:35,530
+In Leeuwarden, the town where she was born, a statue of the dancer stands in the old town.
+
+224
+00:18:35,530 --> 00:18:41,894
+Her daughter, Jeanne, died in 1919, at twenty-one, two years after her mother.
+
+225
+00:18:42,343 --> 00:18:43,916
+This file is closed.
+
+226
+00:18:43,916 --> 00:18:48,560
+New files are declassified every day on The Defector Files.

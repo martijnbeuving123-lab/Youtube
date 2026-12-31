@@ -1,0 +1,117 @@
+{
+ "video": "videos/thompson-bywaters/out/thompson-bywaters.mp4",
+ "captions": "deliveries/thompson-bywaters/captions.srt",
+ "end_label": "FULL CASE ON THE CHANNEL",
+ "start": 729.4,
+ "end": 776.8,
+ "hook": [
+  "WHY DIDN'T A CLEAN",
+  "POST-MORTEM"
+ ],
+ "hook_red": [
+  "SAVE HER",
+  "IN 1922?"
+ ],
+ "end_card": [
+  "WAS SHE",
+  "GUILTY",
+  "AT ALL?"
+ ],
+ "end_at": 41.5,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 7,
+   "src": "videos/thompson-bywaters/assets/img/edith_portrait2.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t0": 7,
+   "t1": 14,
+   "src": "frame:736",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 14,
+   "t1": 22,
+   "src": "frame:749",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 22,
+   "t1": 30,
+   "src": "videos/thompson-bywaters/assets/img/judge_shearman.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t0": 30,
+   "t1": 38,
+   "src": "frame:760",
+   "mode": "card",
+   "box": [
+    8,
+    8,
+    84,
+    84
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t0": 38,
+   "t1": 47.4,
+   "src": "videos/thompson-bywaters/assets/img/edith_sketch.jpg",
+   "mode": "fill",
+   "sepia": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "center": [
+    0.5,
+    0.35
+   ]
+  }
+ ],
+ "_note": "Short 2 (slot 12:00, 12 Dec). Beats 35-36. Hook form: question, hookscore 45 (best of 15)."
+}

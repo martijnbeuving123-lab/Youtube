@@ -1,0 +1,131 @@
+{
+ "video": "videos/brodie/out/brodie.mp4",
+ "captions": "deliveries/brodie/captions.srt",
+ "end_label": "FULL CASE: THE REAL JEKYLL AND HYDE",
+ "start": 858.3,
+ "end": 891.9,
+ "hook": [
+  "HOW DO YOU PROVE",
+  "A MAN'S NAME…"
+ ],
+ "hook_red": [
+  "WHEN HE SAYS HE'S",
+  "SOMEONE ELSE?"
+ ],
+ "end_card": [
+  "ONE SLIP",
+  "SENT HIM",
+  "HOME."
+ ],
+ "end_at": 30.4,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 4.6,
+   "src": "videos/brodie/assets/img/amsterdam_oudeschans.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.62,
+    0.5
+   ],
+   "to": [
+    0.62,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 4.6,
+   "t1": 9.8,
+   "src": "frame:866.0",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    66,
+    44
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 9.8,
+   "t1": 16.4,
+   "src": "videos/brodie/assets/img/brodie_tall.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 16.4,
+   "t1": 22.4,
+   "src": "frame:879.0",
+   "mode": "card",
+   "box": [
+    6,
+    7,
+    60,
+    44
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t0": 22.4,
+   "t1": 26.4,
+   "src": "videos/brodie/assets/img/amsterdam_voorburgwal.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "sepia": true
+  },
+  {
+   "t0": 26.4,
+   "t1": 30.4,
+   "src": "videos/brodie/assets/img/brodie_face.jpg",
+   "mode": "fill",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "center": [
+    0.5,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.4
+   ],
+   "sepia": true
+  }
+ ]
+}

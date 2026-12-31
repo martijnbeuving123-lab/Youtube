@@ -1,0 +1,480 @@
+{
+ "music_db": -23,
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/never.png",
+   "motion": "still",
+   "visual2": "assets/img/x_ethel_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "02",
+   "visual": "assets/cards/march51.png",
+   "motion": "still",
+   "visual2": "assets/img/foley.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/ethel_arrest.jpg",
+   "motion": "in",
+   "caption": "Ethel Rosenberg, arrest photograph, August 1950 (U.S. National Archives)",
+   "visual2": "assets/img/x_ethel_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "04",
+   "visual": "assets/cards/cables.png",
+   "motion": "still",
+   "visual2": "assets/img/x_julius_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/wirescreen.jpg",
+   "motion": "in",
+   "caption": "Julius and Ethel Rosenberg leave the U.S. Court House after the verdict, 1951 (World-Telegram, Library of Congress)",
+   "visual2": "assets/img/julius_arrest.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/title.png",
+   "motion": "still"
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/orchard.jpg",
+   "motion": "left",
+   "caption": "II  ·  The Lower East Side — Orchard and Rivington Streets, 1915 (Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_petition.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "08",
+   "visual": "assets/cards/julius.png",
+   "motion": "still",
+   "visual2": "assets/img/ccny.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/dr_greenglass.jpg",
+   "motion": "in",
+   "caption": "David and Ruth Greenglass",
+   "visual2": "assets/img/ruth.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/hero.png",
+   "motion": "still",
+   "visual2": "assets/img/dr_greenglass.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "11",
+   "visual": "assets/cards/monmouth.png",
+   "motion": "still",
+   "caption": "III  ·  Antenna",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_julius_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "12",
+   "visual": "assets/cards/laborday.png",
+   "motion": "still",
+   "visual2": "assets/cards/antenna.png",
+   "motion2": "still"
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/radar.png",
+   "motion": "still",
+   "visual2": "assets/img/julius_arrest.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/map_project.png",
+   "motion": "in",
+   "visual2": "assets/img/albuquerque.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/fuller_lodge.jpg",
+   "motion": "in",
+   "caption": "IV  ·  The brother — Fuller Lodge, Los Alamos (Historic American Buildings Survey, Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/img/lensmold.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/feklisov.png",
+   "motion": "still",
+   "visual2": "assets/img/dr_greenglass.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "17",
+   "visual": "assets/cards/v_ruth.png",
+   "motion": "still",
+   "visual2": "assets/img/ruth.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/community.png",
+   "motion": "still",
+   "visual2": "assets/img/albuquerque.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "19",
+   "visual": "assets/cards/kalibr.png",
+   "motion": "still",
+   "visual2": "assets/img/x_lensmold.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/lensmold.jpg",
+   "motion": "in",
+   "caption": "Lens-mold sketch by David Greenglass, dated January 1945, a trial exhibit (U.S. National Archives)",
+   "visual2": "assets/img/x_lensmold.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "21",
+   "visual": "assets/cards/v_ethel.png",
+   "motion": "still",
+   "caption": "V  ·  Knows about her husband's work",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_ethel_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "22",
+   "visual": "assets/cards/v_knows.png",
+   "motion": "still"
+  },
+  {
+   "id": "23",
+   "visual": "assets/cards/reading.png",
+   "motion": "still",
+   "visual2": "assets/img/ethel_arrest.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/arlington_hall.jpg",
+   "motion": "in",
+   "caption": "Arlington Hall Station, Virginia, home of the Army codebreakers who broke the Venona messages: main building plan (HABS, Library of Congress)",
+   "visual2": "assets/cards/venona.png",
+   "motion2": "still"
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/orchard.jpg",
+   "motion": "right",
+   "caption": "VI  ·  The arrests",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_julius_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/feb50.png",
+   "motion": "still",
+   "visual2": "assets/img/hoover.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "27",
+   "visual": "assets/img/wrapper.jpg",
+   "motion": "in",
+   "caption": "Government Exhibit 10: the brown paper wrapper (U.S. National Archives)",
+   "visual2": "assets/img/dr_greenglass.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/arrests.png",
+   "motion": "still",
+   "visual2": "assets/img/julius_arrest.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/never.png",
+   "motion": "still",
+   "caption": "VII  ·  The grand jury",
+   "pause_before": 1.2,
+   "visual2": "assets/img/foley.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "30",
+   "visual": "assets/cards/ruth_gj.png",
+   "motion": "still",
+   "visual2": "assets/img/ruth.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/x_ethel_face.jpg",
+   "motion": "in",
+   "caption": "Ethel Rosenberg, August 1950 (U.S. National Archives)",
+   "visual2": "assets/img/ethel_arrest.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/lever.png",
+   "motion": "still",
+   "visual2": "assets/img/hoover.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/lane.png",
+   "motion": "still",
+   "visual2": "assets/img/x_ethel_face.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/leverana.png",
+   "motion": "still",
+   "visual2": "assets/img/ethel_arrest.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/second.png",
+   "motion": "still",
+   "caption": "VIII  ·  Ten days before the trial",
+   "pause_before": 1.2,
+   "visual2": "assets/img/dr_greenglass.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/ruth_feb.png",
+   "motion": "still",
+   "visual2": "assets/cards/indicted.png",
+   "motion2": "still"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/twoversions.png",
+   "motion": "in",
+   "visual2": "assets/img/ruth.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/foley.jpg",
+   "motion": "in",
+   "caption": "IX  ·  Foley Square — the U.S. Court House and the New York County Courthouse, 1954 (Library of Congress)",
+   "pause_before": 1.2,
+   "visual2": "assets/cards/map_ny.png",
+   "motion2": "in"
+  },
+  {
+   "id": "39",
+   "visual": "assets/img/implode.jpg",
+   "motion": "in",
+   "caption": "Government Exhibit 7: a sketch by David Greenglass, dated June 1945 (U.S. National Archives)",
+   "fallback": "assets/img/x_lensmold.jpg",
+   "visual2": "assets/img/x_lensmold.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/console.jpg",
+   "motion": "in",
+   "caption": "Government Exhibit 28: pictures of a console table (U.S. National Archives)",
+   "visual2": "assets/img/yakovlev.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/studio.jpg",
+   "motion": "left",
+   "caption": "Government Exhibit 32: the photographer's studio (U.S. National Archives)",
+   "visual2": "assets/img/x_passport.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "42",
+   "visual": "assets/cards/fifth.png",
+   "motion": "still",
+   "visual2": "assets/img/x_ethel_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "43",
+   "visual": "assets/cards/saypol.png",
+   "motion": "still",
+   "visual2": "assets/img/foley.jpg",
+   "motion2": "left"
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/wirescreen.jpg",
+   "motion": "in",
+   "caption": "After the verdict, March 1951 (World-Telegram, Library of Congress)",
+   "visual2": "assets/cards/kaufman.png",
+   "motion2": "still"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/coerced.png",
+   "motion": "still",
+   "caption": "X  ·  The bluff",
+   "pause_before": 1.2,
+   "visual2": "assets/img/x_julius_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/bluff.png",
+   "motion": "still",
+   "visual2": "assets/img/x_ethel_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/shadow.png",
+   "motion": "still",
+   "visual2": "assets/img/dr_greenglass.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/eisenhower.jpg",
+   "motion": "in",
+   "caption": "Statement by the President on the Rosenberg case, February 11, 1953 (Eisenhower Library, National Archives)",
+   "visual2": "assets/cards/ike.png",
+   "motion2": "still"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/twopictures.png",
+   "motion": "in",
+   "visual2": "assets/img/x_ethel_face.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/singsing.jpg",
+   "motion": "left",
+   "caption": "Sing Sing Prison, Ossining, New York, about 1915 (Library of Congress)",
+   "visual2": "assets/img/singsing_offices.jpg",
+   "motion2": "right"
+  },
+  {
+   "id": "51",
+   "visual": "assets/cards/hk1.png",
+   "motion": "still",
+   "caption": "XI  ·  What the cables proved",
+   "pause_before": 1.2,
+   "visual2": "assets/img/arlington_hall.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/hk2.png",
+   "motion": "still",
+   "visual2": "assets/img/ethel_arrest.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/middle.png",
+   "motion": "still",
+   "visual2": "assets/img/julius_arrest.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/gardner.png",
+   "motion": "still",
+   "visual2": "assets/img/x_ethel_face.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "55",
+   "visual": "assets/img/greenglass_mug.jpg",
+   "motion": "in",
+   "caption": "XII  ·  The brother's last word — David Greenglass, 1950 (U.S. National Archives)",
+   "pause_before": 1.2,
+   "fallback": "assets/img/dr_greenglass.jpg",
+   "visual2": "assets/cards/dontremember.png",
+   "motion2": "still"
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/wife.png",
+   "motion": "still",
+   "visual2": "assets/cards/deaths.png",
+   "motion2": "still"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/verdict_j.png",
+   "motion": "still",
+   "caption": "XIII  ·  The verdict of the file",
+   "pause_before": 1.2,
+   "visual2": "assets/img/julius_arrest.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "58",
+   "visual": "assets/cards/verdict_e.png",
+   "motion": "still",
+   "visual2": "assets/img/ethel_arrest.jpg",
+   "motion2": "in"
+  },
+  {
+   "id": "59",
+   "visual": "assets/cards/never.png",
+   "motion": "in",
+   "visual2": "assets/img/x_ethel_face.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "60",
+   "visual": "assets/cards/memory.png",
+   "motion": "still",
+   "visual2": "assets/img/wirescreen.jpg",
+   "motion2": "out"
+  },
+  {
+   "id": "61",
+   "visual": "assets/cards/signoff.png",
+   "motion": "still"
+  }
+ ],
+ "chapters": {
+  "01": "Two sworn statements",
+  "07": "The Lower East Side",
+  "11": "Antenna",
+  "15": "The brother",
+  "21": "Knows about her husband's work",
+  "25": "The arrests",
+  "29": "The grand jury",
+  "35": "Ten days before the trial",
+  "38": "Foley Square",
+  "45": "The bluff",
+  "51": "What the cables proved",
+  "55": "The brother's last word",
+  "57": "The verdict of the file"
+ }
+}

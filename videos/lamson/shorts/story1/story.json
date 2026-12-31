@@ -1,0 +1,352 @@
+{
+ "speed": 1.12,
+ "hits": [
+  "1",
+  "5",
+  "8",
+  "10"
+ ],
+ "heads": [
+  {
+   "line": "1",
+   "text": "WHY DID HE|*TASTE* THE EVIDENCE?"
+  },
+  {
+   "line": "8",
+   "text": "IT WAS|*ACONITINE*"
+  },
+  {
+   "line": "10",
+   "text": "WOULD *YOU*|CONVICT HIM?"
+  }
+ ],
+ "shots": {
+  "1": [
+   {
+    "src": "videos/lamson/assets/img/tongue.jpg",
+    "c": [
+     0.303,
+     0.4
+    ],
+    "z": [
+     1.0,
+     1.2
+    ],
+    "tag": "drawing of a diseased tongue, 1892, not from this case",
+    "w": 0.8
+   },
+   {
+    "src": "videos/lamson/assets/img/stevenson.jpg",
+    "c": [
+     0.42,
+     0.31
+    ],
+    "z": [
+     1.75,
+     1.95
+    ],
+    "w": 1.1
+   },
+   {
+    "src": "videos/lamson/assets/img/shroud.jpg",
+    "c": [
+     0.68,
+     0.45
+    ],
+    "z": [
+     1.25,
+     1.45
+    ],
+    "tag": "etching, 1852, not from this case"
+   }
+  ],
+  "2": [
+   {
+    "src": "videos/lamson/assets/img/shelves.jpg",
+    "c": [
+     0.5,
+     0.45
+    ],
+    "z": [
+     1.05,
+     1.2
+    ],
+    "w": 0.9,
+    "tag": "illustrative photo"
+   },
+   {
+    "src": "videos/lamson/assets/img/wheelboy.jpg",
+    "c": [
+     0.15,
+     0.45
+    ],
+    "z": [
+     1.25,
+     1.4
+    ],
+    "w": 1.1,
+    "tag": "illustrative photo"
+   },
+   {
+    "src": "videos/lamson/assets/img/episodes.jpg",
+    "c": [
+     0.125,
+     0.17
+    ],
+    "z": [
+     2.4,
+     2.6
+    ]
+   },
+   {
+    "src": "videos/lamson/assets/img/episodes.jpg",
+    "c": [
+     0.13,
+     0.17
+    ],
+    "z": [
+     2.9,
+     3.2
+    ]
+   }
+  ],
+  "3": [
+   {
+    "src": "videos/lamson/assets/img/aconite_col.jpg",
+    "c": [
+     0.5,
+     0.42
+    ],
+    "z": [
+     1.3,
+     1.5
+    ]
+   },
+   {
+    "src": "videos/lamson/assets/img/gallows.jpg",
+    "c": [
+     0.25,
+     0.42
+    ],
+    "z": [
+     1.2,
+     1.35
+    ],
+    "tag": "illustrative engraving"
+   }
+  ],
+  "4": [
+   {
+    "src": "videos/lamson/assets/img/bottle1.jpg",
+    "c": [
+     0.58,
+     0.45
+    ],
+    "z": [
+     1.0,
+     1.2
+    ],
+    "tag": "a real poison bottle, not from this case"
+   },
+   {
+    "src": "videos/lamson/assets/img/lab_man.jpg",
+    "c": [
+     0.5,
+     0.3
+    ],
+    "z": [
+     1.35,
+     1.55
+    ],
+    "tag": "illustrative photo"
+   }
+  ],
+  "5": [
+   {
+    "src": "videos/lamson/assets/img/stevenson.jpg",
+    "c": [
+     0.45,
+     0.33
+    ],
+    "z": [
+     1.45,
+     1.6
+    ]
+   },
+   {
+    "src": "videos/lamson/assets/img/pmroom.jpg",
+    "c": [
+     0.6,
+     0.6
+    ],
+    "z": [
+     1.15,
+     1.35
+    ],
+    "tag": "illustrative photo"
+   },
+   {
+    "src": "videos/lamson/assets/img/tongue.jpg",
+    "c": [
+     0.303,
+     0.4
+    ],
+    "z": [
+     1.15,
+     1.5
+    ],
+    "tag": "drawing of a diseased tongue, 1892, not from this case"
+   }
+  ],
+  "6": [
+   {
+    "src": "videos/lamson/assets/img/stevenson.jpg",
+    "c": [
+     0.46,
+     0.24
+    ],
+    "z": [
+     3.8,
+     4.4
+    ]
+   },
+   {
+    "src": "videos/lamson/assets/img/tongue.jpg",
+    "c": [
+     0.655,
+     0.4
+    ],
+    "z": [
+     1.1,
+     1.35
+    ],
+    "tag": "drawing of a diseased tongue, 1892, not from this case"
+   }
+  ],
+  "7": [
+   {
+    "src": "videos/lamson/assets/img/shelves.jpg",
+    "c": [
+     0.8,
+     0.35
+    ],
+    "z": [
+     1.6,
+     1.9
+    ],
+    "tag": "illustrative photo"
+   },
+   {
+    "src": "videos/lamson/assets/img/chemist.jpg",
+    "c": [
+     0.68,
+     0.4
+    ],
+    "z": [
+     1.4,
+     1.6
+    ],
+    "tag": "illustrative photo"
+   }
+  ],
+  "8": [
+   {
+    "src": "videos/lamson/assets/img/aconite_col.jpg",
+    "c": [
+     0.5,
+     0.36
+    ],
+    "z": [
+     1.6,
+     2.0
+    ],
+    "w": 0.8
+   },
+   {
+    "src": "videos/lamson/assets/img/mouse.jpg",
+    "c": [
+     0.55,
+     0.3
+    ],
+    "z": [
+     1.3,
+     1.42
+    ],
+    "tag": "illustrative photo"
+   }
+  ],
+  "9": [
+   {
+    "src": "videos/lamson/assets/img/episodes.jpg",
+    "c": [
+     0.125,
+     0.17
+    ],
+    "z": [
+     2.5,
+     2.8
+    ]
+   },
+   {
+    "src": "videos/lamson/assets/img/bench.jpg",
+    "c": [
+     0.75,
+     0.25
+    ],
+    "z": [
+     1.15,
+     1.35
+    ],
+    "tag": "a real London pharmacy, not from this case"
+   },
+   {
+    "src": "videos/lamson/assets/img/aconite_col.jpg",
+    "c": [
+     0.5,
+     0.3
+    ],
+    "z": [
+     2.4,
+     2.7
+    ]
+   },
+   {
+    "src": "videos/lamson/assets/img/episodes.jpg",
+    "c": [
+     0.1,
+     0.5
+    ],
+    "z": [
+     2.4,
+     2.7
+    ]
+   }
+  ],
+  "10": [
+   {
+    "src": "videos/lamson/assets/img/gallows.jpg",
+    "c": [
+     0.25,
+     0.42
+    ],
+    "z": [
+     1.3,
+     1.5
+    ],
+    "tag": "illustrative engraving"
+   },
+   {
+    "src": "videos/lamson/assets/img/episodes.jpg",
+    "c": [
+     0.32,
+     0.4
+    ],
+    "z": [
+     2.0,
+     2.3
+    ]
+   }
+  ]
+ },
+ "cta": "3"
+}

@@ -1,0 +1,360 @@
+{
+ "music_db": -23,
+ "chapters": {
+  "01": "Blood, but whose?",
+  "06": "Priory Street",
+  "16": "Friday, 24 October",
+  "28": "The kitchen",
+  "40": "What the laboratory could not say",
+  "51": "The legend and the record"
+ },
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/c01_mammal.png",
+   "motion": "in",
+   "visual2": "assets/img/corpuscles_detail.jpg"
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/corpuscles_plate.jpg",
+   "motion": "in",
+   "visual2": "assets/img/human_mouse.jpg",
+   "caption": "Blood corpuscles: human, dog, mouse, ox · textbook plate, 1885"
+  },
+  {
+   "id": "03",
+   "visual": "assets/cards/c03_proof.png",
+   "motion": "in"
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/newgate_gallows.jpg",
+   "motion": "left",
+   "visual2": "assets/img/newgate_yard.jpg",
+   "caption": "Newgate and the Old Bailey (period engraving)"
+  },
+  {
+   "id": "05",
+   "visual": "assets/cards/c05_title.png",
+   "motion": "still"
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/oxford_st_1887.jpg",
+   "motion": "left",
+   "visual2": "assets/img/fleet_st_1896.jpg",
+   "caption": "I · Priory Street — London streets, 1887–1896 (period image)",
+   "pause_before": 1.4
+  },
+  {
+   "id": "07",
+   "visual": "assets/cards/m07_camden.png",
+   "motion": "in"
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/piccadilly_1890.jpg",
+   "motion": "right",
+   "visual2": "assets/img/oxford_st_1887.jpg",
+   "caption": "London, c.1890 (period image)"
+  },
+  {
+   "id": "09",
+   "visual": "assets/cards/c09_letter.png",
+   "motion": "in"
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/c10_timeline.png",
+   "motion": "left"
+  },
+  {
+   "id": "11",
+   "visual": "assets/cards/c11_analysis.png",
+   "motion": "in",
+   "visual2": "assets/cards/c09_letter.png"
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/fleet_st_1896.jpg",
+   "motion": "right",
+   "visual2": "assets/cards/c14_addresses.png",
+   "caption": "London in winter, 1890s (period image)"
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/c13_nursing.png",
+   "motion": "in",
+   "visual2": "assets/cards/c14_addresses.png"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/c14_addresses.png",
+   "motion": "in",
+   "visual2": "assets/cards/m07_camden.png"
+  },
+  {
+   "id": "15",
+   "visual": "assets/cards/c15_note.png",
+   "motion": "in",
+   "visual2": "assets/cards/c10_timeline.png"
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/c16_mouse.png",
+   "motion": "in",
+   "visual2": "assets/cards/c31_plan.png",
+   "caption": "II · The Friday",
+   "pause_before": 1.4
+  },
+  {
+   "id": "17",
+   "visual": "assets/cards/m17_route1.png",
+   "motion": "in",
+   "visual2": "assets/cards/c14_addresses.png"
+  },
+  {
+   "id": "18",
+   "visual": "assets/cards/c31_plan.png",
+   "motion": "left",
+   "visual2": "assets/cards/c37_window.png"
+  },
+  {
+   "id": "19",
+   "visual": "assets/cards/c19_contested.png",
+   "motion": "in"
+  },
+  {
+   "id": "20",
+   "visual": "assets/cards/c20_passage.png",
+   "motion": "in",
+   "visual2": "assets/cards/c31_plan.png"
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/oxford_st_1887.jpg",
+   "motion": "in",
+   "visual2": "assets/cards/m22_routes.png",
+   "caption": "Priory Place, c.6 pm — London street (period image)"
+  },
+  {
+   "id": "22",
+   "visual": "assets/cards/m22_routes.png",
+   "motion": "in",
+   "visual2": "assets/img/hampstead_sandpits.jpg"
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/hampstead_sandpits.jpg",
+   "motion": "in",
+   "visual2": "assets/cards/m22_routes.png",
+   "caption": "Hampstead (period image) · Crossfield Road, 7.10 pm"
+  },
+  {
+   "id": "24",
+   "visual": "assets/cards/c24_nut.png",
+   "motion": "in"
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/piccadilly_1890.jpg",
+   "motion": "left",
+   "visual2": "assets/cards/m22_routes.png",
+   "caption": "Hamilton Terrace, St John's Wood · London street (period image)"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/c26_nutfits.png",
+   "motion": "in"
+  },
+  {
+   "id": "27",
+   "visual": "assets/cards/c27_note.png",
+   "motion": "in",
+   "visual2": "assets/cards/c31_plan.png"
+  },
+  {
+   "id": "28",
+   "visual": "assets/img/fleet_st_1896.jpg",
+   "motion": "in",
+   "visual2": "assets/cards/c29_mortuary.png",
+   "caption": "III · Saturday — Fleet Street, the newspapers (period image)",
+   "pause_before": 1.4
+  },
+  {
+   "id": "29",
+   "visual": "assets/cards/c29_mortuary.png",
+   "motion": "in"
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/mann_chapter_head.jpg",
+   "motion": "in",
+   "visual2": "assets/cards/c37_window.png",
+   "caption": "\"Blood and other stains\" · forensic textbook, 1893"
+  },
+  {
+   "id": "31",
+   "visual": "assets/cards/c31_plan.png",
+   "motion": "in",
+   "visual2": "assets/img/mann_blood_chapter.jpg"
+  },
+  {
+   "id": "32",
+   "visual": "assets/cards/c32_remark.png",
+   "motion": "in"
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/c33_analysis.png",
+   "motion": "in",
+   "visual2": "assets/cards/c32_remark.png"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/c34_sunday.png",
+   "motion": "in",
+   "visual2": "assets/img/hampstead_sandpits.jpg"
+  },
+  {
+   "id": "35",
+   "visual": "assets/img/westminster_hospital.jpg",
+   "motion": "left",
+   "visual2": "assets/img/whitechapel_st.jpg",
+   "caption": "Westminster Hospital, where Thomas Bond taught (engraving)"
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/c36_bond.png",
+   "motion": "in",
+   "visual2": "assets/cards/c31_plan.png"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/c37_window.png",
+   "motion": "in",
+   "visual2": "assets/cards/c31_plan.png"
+  },
+  {
+   "id": "38",
+   "visual": "assets/img/microscope_swift.jpg",
+   "motion": "right",
+   "visual2": "assets/img/corpuscles_detail.jpg",
+   "caption": "A microscope of the period (maker's illustration)"
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/c39_finds.png",
+   "motion": "in"
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/c40_tally.png",
+   "motion": "in",
+   "visual2": "assets/img/mann_blood_chapter.jpg",
+   "caption": "IV · The laboratory",
+   "pause_before": 1.4
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/haemin_text.jpg",
+   "motion": "left",
+   "visual2": "assets/img/haemin_crystals.jpg",
+   "caption": "Haemin crystals: the test for blood · forensic textbook, 1893"
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/fleming_title.jpg",
+   "motion": "in",
+   "visual2": "assets/img/fleming_table_detail.jpg",
+   "caption": "Andrew Fleming, Blood Stains in Criminal Trials, 1861"
+  },
+  {
+   "id": "43",
+   "visual": "assets/cards/c43_mammal.png",
+   "motion": "in",
+   "visual2": "assets/img/human_mouse.jpg"
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/c44_analysis.png",
+   "motion": "in",
+   "visual2": "assets/img/human_mouse.jpg"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/c45_timeline.png",
+   "motion": "left",
+   "visual2": "assets/img/fleming_text.jpg"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/c46_pattern.png",
+   "motion": "in",
+   "visual2": "assets/cards/c26_nutfits.png"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/c47_defence.png",
+   "motion": "in"
+  },
+  {
+   "id": "48",
+   "visual": "assets/cards/c48_analysis.png",
+   "motion": "in",
+   "visual2": "assets/img/piccadilly_1890.jpg"
+  },
+  {
+   "id": "49",
+   "visual": "assets/img/newgate_yard.jpg",
+   "motion": "left",
+   "visual2": "assets/img/newgate_gallows.jpg",
+   "caption": "Newgate Prison (engraving, 1873)"
+  },
+  {
+   "id": "50",
+   "visual": "assets/img/newgate_gallows.jpg",
+   "motion": "in",
+   "visual2": "assets/cards/c55_names.png",
+   "caption": "Newgate · the gallows (period engraving)"
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/piccadilly_1890.jpg",
+   "motion": "right",
+   "visual2": "assets/img/oxford_st_1887.jpg",
+   "caption": "V · Afterwards — London, 1890 (period image)",
+   "pause_before": 1.4
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/whitechapel_st.jpg",
+   "motion": "in",
+   "visual2": "assets/cards/c36_bond.png",
+   "caption": "Wentworth Street, Whitechapel · Gustave Doré"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/c53_2026.png",
+   "motion": "in"
+  },
+  {
+   "id": "54",
+   "visual": "assets/img/corpuscles_plate.jpg",
+   "motion": "out",
+   "visual2": "assets/cards/c45_timeline.png"
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/c55_names.png",
+   "motion": "still",
+   "pause_before": 1.4
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/c56_end.png",
+   "motion": "still"
+  }
+ ]
+}
