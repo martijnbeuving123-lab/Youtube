@@ -1,0 +1,700 @@
+{
+ "speed": 1.1,
+ "cta": "3",
+ "hits": [
+  "1",
+  "6",
+  "11"
+ ],
+ "heads": [
+  {
+   "line": "1",
+   "text": "ESCAPED 7 TIMES.|*KNOCKED* TWICE."
+  },
+  {
+   "line": "9",
+   "text": "THE *DEAL*"
+  },
+  {
+   "line": "11",
+   "text": "THE HIDDEN|*LETTER*"
+  }
+ ],
+ "shots": {
+  "1": [
+   {
+    "src": "videos/judd/assets/img/asis_s_doorshut.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.1,
+    "tag": "our drawing"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_dooropen.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 0.8,
+    "tag": "our drawing"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_door.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.5,
+    "tag": "Ruth Judd, back again, 1939"
+   }
+  ],
+  "2": [
+   {
+    "src": "videos/judd/assets/img/asis_s_o_trunks.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.2,
+    "tag": "1928 catalogue, illustrative"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_tag.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.2,
+    "tag": "the real baggage tag, 1931"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_ruth.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.3,
+    "tag": "Ruth Judd, 1931"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_key.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1,
+    "tag": "our drawing"
+   }
+  ],
+  "3": [
+   {
+    "src": "videos/judd/assets/img/asis_s_lawyers.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1,
+    "tag": "her lawyers, 1932"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_face.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1,
+    "tag": "Ruth Judd at her trial, 1932"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_box.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1,
+    "tag": "our drawing"
+   }
+  ],
+  "4": [
+   {
+    "src": "videos/judd/assets/img/asis_s_o_trunk.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1,
+    "tag": "1928 catalogue, illustrative"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_annesammy.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.5,
+    "tag": "Anne LeRoi and Hedvig Samuelson"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_trunkpic.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1,
+    "tag": "police with the trunk, 1931"
+   }
+  ],
+  "5": [
+   {
+    "src": "videos/judd/assets/img/asis_s_table.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_jury.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1,
+    "tag": "the trial jury, 1932"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_gallows.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.2,
+    "tag": "the trap at the state prison, 1932"
+   }
+  ],
+  "6": [
+   {
+    "src": "videos/judd/assets/img/asis_s_bnf.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1,
+    "tag": "leaving court, 1932"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_oval.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_hearing.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.2,
+    "tag": "the sanity hearing, 1933"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_eyes.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_t_insane.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.2,
+    "tag": "24 April 1933"
+   }
+  ],
+  "7": [
+   {
+    "src": "videos/judd/assets/img/asis_s_moodc.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_t_regain.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.4,
+    "tag": "13 April 1933"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_gallows.jpg",
+    "c": [
+     0.5,
+     0.72
+    ],
+    "z": [
+     1.25,
+     1.4
+    ],
+    "w": 1
+   }
+  ],
+  "8": [
+   {
+    "src": "videos/judd/assets/img/asis_s_doorshut.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 0.7,
+    "tag": "our drawing"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_t_bed.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.1,
+    "tag": "25 October 1939"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_dooropen.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 0.6,
+    "tag": "our drawing"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_rope.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.3,
+    "tag": "the rope, 1952"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_door7.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 0.6,
+    "tag": "our drawing"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_key.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.1,
+    "tag": "our drawing"
+   }
+  ],
+  "9": [
+   {
+    "src": "videos/judd/assets/img/asis_s_doorshut.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 0.8,
+    "tag": "our drawing"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_here.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.1,
+    "tag": "31 October 1939"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_t_here.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.1
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_t_induce.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.3,
+    "tag": "29 October 1939"
+   }
+  ],
+  "10": [
+   {
+    "src": "videos/judd/assets/img/asis_s_rocker.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1,
+    "tag": "1933"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_stand.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1,
+    "tag": "on the witness stand, 1933"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_t_commute.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.2,
+    "tag": "28 November 1952"
+   }
+  ],
+  "11": [
+   {
+    "src": "videos/judd/assets/img/asis_s_judd33.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_lawyers.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_box.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.2,
+    "tag": "our drawing"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_anne.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1,
+    "tag": "Anne LeRoi"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_cell.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1.1,
+    "tag": "in her cell, 1933"
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_o_trunks.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1,
+    "tag": "1928 catalogue, illustrative"
+   }
+  ],
+  "12": [
+   {
+    "src": "videos/judd/assets/img/asis_s_hands.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_smile.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_bnf.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/judd/assets/img/asis_s_eyes.jpg",
+    "c": [
+     0.5,
+     0.56
+    ],
+    "z": [
+     1.0,
+     1.08
+    ],
+    "w": 1
+   }
+  ]
+ },
+ "moods": {
+  "1": "tension",
+  "4": "dread",
+  "5": "tension",
+  "6": "chase",
+  "7": "dread",
+  "8": "chase",
+  "9": "tension",
+  "10": "reveal",
+  "11": "silence",
+  "12": "tension"
+ },
+ "amb": {
+  "2": "crowd",
+  "5": "room",
+  "8": "night",
+  "9": "night"
+ },
+ "fx": {
+  "1": [
+   {
+    "at": 0.05,
+    "kind": "stamp"
+   },
+   {
+    "at": 0.45,
+    "kind": "stamp"
+   }
+  ],
+  "8": [
+   {
+    "at": 0.8,
+    "kind": "door"
+   }
+  ],
+  "9": [
+   {
+    "at": 0.2,
+    "kind": "stamp"
+   },
+   {
+    "at": 0.6,
+    "kind": "stamp"
+   }
+  ],
+  "11": [
+   {
+    "at": 2.8,
+    "kind": "door"
+   }
+  ]
+ }
+}
