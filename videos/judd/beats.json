@@ -2,7 +2,7 @@
  {
   "id": "01",
   "screen": "station, trunk",
-  "text": "One of the trunks is leaking. They came in off the morning train, two of them, and the man who runs the baggage room in Los Angeles thinks he knows what is inside. Deer meat. People smuggle it across the state line.",
+  "text": "Two trunks are leaking. They came in off the morning train, and the man who runs the baggage room in Los Angeles thinks he knows what is inside. Deer meat. People smuggle it across the state line.",
   "scene": "action",
   "turn": "a leaking trunk"
  },
@@ -42,7 +42,7 @@
  {
   "id": "07",
   "screen": "street, car",
-  "text": "He puts her in his car and drives. She had better get out, he tells her, and get out quick. In the middle of the city she borrows five dollars, and leaves the car. The police do not believe that he told them everything. But he swears that he does not know where she went.",
+  "text": "He puts her in his car and drives. She had better get out, he tells her, and get out quick. In the middle of the city she borrows five dollars, and leaves the car. The police do not believe that he told them everything. He says that he had no part in it.",
   "scene": "action",
   "turn": "she is gone"
  },
@@ -88,7 +88,7 @@
  {
   "id": "14",
   "screen": "trunk, men",
-  "text": "She leads him through to the back. He takes hold of the trunk, and he cannot get it off the floor. What is in this, he asks, to make it so heavy? She gives him a short answer. So he goes out to the lorry and fetches two friends, and the three of them drag it to the front door.",
+  "text": "She leads him through to the back. He takes hold of the trunk, and he cannot get it off the floor. What is in this, he asks, to make it so heavy? Books, she says. So he goes out to the lorry and fetches two friends, and the three of them drag it to the front door.",
   "scene": "action",
   "turn": "too heavy for one man"
  },
@@ -122,7 +122,7 @@
  {
   "id": "19",
   "screen": "map: Phoenix to LA",
-  "text": "By Sunday that one heavy trunk has become two lighter ones and a suitcase. Her landlord drives them to the station. Books, she tells him. In the evening she boards the same train. On her ticket, the railway carries the dead women to Los Angeles.",
+  "text": "By Sunday that one heavy trunk has become two lighter ones and a suitcase. Her landlord drives them to the station. She tells him the same thing: books. In the evening she boards the same train. The trunks travel with her, to Los Angeles.",
   "scene": "action",
   "turn": "one trunk has become two"
  },
@@ -141,7 +141,7 @@
  {
   "id": "22",
   "screen": "LA crowd, hunt",
-  "text": "By Tuesday it is the biggest manhunt on the coast. Radio cars go out in San Francisco. In Phoenix a sheriff boards the express, because he thinks she is on it, and goes through it carriage by carriage. A widow on her way to her husband's funeral is taken off an aeroplane in Texas, because she looks a little like the photograph.",
+  "text": "By Tuesday it is the biggest manhunt on the coast in years. Radio cars go out in San Francisco. In Phoenix a sheriff boards the express, because he thinks she is on it, and goes through it carriage by carriage. A widow on her way to her husband's funeral is taken off an aeroplane in Texas, because she looks a little like the photograph.",
   "scene": "action",
   "turn": "the hunt"
  },
@@ -170,7 +170,6 @@
   "id": "26",
   "screen": "letter, drain",
   "text": "She also writes to her husband. It is a long letter, and it says how the two women died. She thinks better of it, tears it up, and pushes it down a drain in the store. It blocks the pipe.",
-  "scene": "action",
   "turn": "the first letter"
  },
  {
@@ -203,7 +202,7 @@
  {
   "id": "31",
   "screen": "mattress in desert",
-  "text": "But two things are missing from the bedroom, and they are the two mattresses. Woodcutters find one of them miles out in the desert, with blood on it. There are tyre tracks beside it. A car has driven out here from Phoenix, and turned round. The detectives want to know who was driving. They never prove that it was anybody.",
+  "text": "But two things are missing from the bedroom, and they are the two mattresses. Woodcutters find one of them two miles out in the desert, with blood on it. There are tyre tracks beside it. A car has driven out here from Phoenix, and turned round. The detectives want to know who was driving. Nobody was ever tried for it.",
   "scene": "action",
   "turn": "somebody had a car"
  },
@@ -334,7 +333,6 @@
   "id": "51",
   "screen": "cheers; the catch",
   "text": "The courtroom cheers. They bring her in while people are still cheering, and she does not seem to know what it is for. Her husband has to tell her. But the death sentence has not been cancelled, and it will not be for another nineteen years. It is waiting for her. If she gets better, they will hang her.",
-  "scene": "action",
   "turn": "if she gets better she hangs"
  },
  {
@@ -394,7 +392,6 @@
   "id": "60",
   "screen": "Judd jitters",
   "text": "Bloodhounds find nothing. A sheriff in Mississippi locks up a lady from Chicago by mistake. It takes twelve days. They find Ruth Judd in Yuma, nearly two hundred miles away, on the edge of California.",
-  "scene": "action",
   "turn": "found in Yuma"
  },
  {
@@ -467,7 +464,6 @@
   "id": "71",
   "screen": "1969",
   "text": "It lasts for six years and eight months. In June, nineteen sixty-nine, the police find out who Marian Lane is, and take her back to Arizona. She is sixty-four. Now she fights it with lawyers. Three days before Christmas, nineteen seventy-one, she is given her parole, and she goes home to California.",
-  "scene": "action",
   "turn": "caught, then released"
  },
  {
@@ -509,7 +505,7 @@
  {
   "id": "78",
   "screen": "three stories; question",
-  "text": "One jury sent her to the gallows. One believed that it was self-defence. One found her insane. As far as we know, none of them was shown the letter. So which do you believe, the story that she told, or the one that she wanted back? Tell me below. Subscribe, and I will have another one for you tomorrow.",
+  "text": "One jury sentenced her to hang. One believed that it was self-defence. One found her insane. As far as we know, none of them was shown the letter. So which do you believe, the story that she told, or the one that she wanted back? Tell me below. Subscribe, and I will have another one for you tomorrow.",
   "turn": "which one do you believe?"
  }
 ]

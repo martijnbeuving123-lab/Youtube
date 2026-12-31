@@ -3,6 +3,8 @@ import os, sys, cv2, numpy as np
 from concurrent.futures import ProcessPoolExecutor
 D=os.path.dirname(os.path.abspath(__file__))
 C=dict(
+ rails=('station',(0,.52,.8,1)), station=('station',(.0,.40,1,.985)), hospital=('hospital',(0,0,1,1)),
+ bnf=('bnf',(.118,.058,.85,.8)), bnf_face=('bnf',(.49,.135,.86,.33)), bnf_h=('bnf',(.14,.11,.5,.33)), bnf_two=('bnf',(.14,.1,.86,.42)),
  closeup=('closeup',(.05,.03,.95,.955)), closeup_face=('closeup',(.2,.05,.83,.46)), closeup_hands=('closeup',(.05,.55,.8,.955)),
  surrender=('surrender',(.02,.02,.98,.98)), surrender_face=('surrender',(.2,.05,.85,.42)), surrender_wide=('surrender_group',(.03,.03,.97,.95)),
  tags=('tags',(.02,.02,.98,.94)), tag1=('tags',(.05,.05,.97,.5)), tag2=('tags',(.02,.49,.95,.93)),

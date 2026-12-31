@@ -68,3 +68,4 @@ Main sources: contemporary newspapers in Chronicling America, Library of Congres
 - Companion to an old lady, then a cottage from the family (Crime Library, search extract). Lawyers Belli and Debus (Wikipedia). Letters to Richardson's widow, repeated, her fear for her release (Wikipedia citing Pela).
 - Both women from Juneau: teacher and nurse (DAE 24 April 1933, 25 Oct 1939).
 - The drain letter (Oct 1931) and the prison letter (April 1933) are two different letters; both say that she killed Anne on purpose.
+- Halloran "wealthy Phoenix lumber dealer", "a friend of all three women" (ES 21 Jan 1932, 5 Feb 1932). Razor blade: matron and guard, two matrons (WT 10 April 1933). Saw: "about three weeks" before 31 March (ES 31 March 1933).
