@@ -854,6 +854,10 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (31 Dec) `tools/render_cached.py`: hold the last frame of an own-drawn card that is too short instead of looping it (P156), and end its ffmpeg child when the render is stopped (P162).
+- (31 Dec) `tools/render_cached.py`: fade the last picture out over the final second; the closing picture used to hide the hard stop.
+- (31 Dec) The scheduled task's prompt still names the old time of the ask (1:20-2:30) and the closing picture; the rule of 31 Dec in CLAUDE.md wins. Owner: align the prompt.
+- (31 Dec) `tools/setup.sh`: add yt-dlp and faster-whisper; both were missing at the start (P159).
 - (28 Dec) Step 6: use `tools/render_cached.py` as the standard render (P134), after one more clean day.
 - (28 Dec) Gate B: give the judge the edit plan of all beats next to the preview, not only the preview. Four of today's five blocking points were outside the preview (P132).
 - (27 Dec) Step 6: look at a strip of every film clip before the render (P122). Step 6b: judge Shorts at 96 h, not 48 h (E9 reopened).

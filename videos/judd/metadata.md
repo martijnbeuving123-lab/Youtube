@@ -48,7 +48,7 @@ Research and method
 We read some sixty newspaper pages from 1931 to 1962. Quotations come from those pages, sometimes shortened. Where witnesses disagree, or a story was only told later, the film says so. J. J. Halloran was accused by Ruth Judd, and in January 1933 a judge cleared him. The letter of 6 April 1933 was published by the Phoenix journalist Robrt L. Pela. We have not seen the original, and at least one author who wrote about her does not take it as the last word.
 
 Pictures and sources
-- Press photographs and cuttings, 1931 to 1952: Washington Times, Evening Star, Washington Daily News, Daily Alaska Empire, Brownsville Herald, Las Vegas Age and others, Library of Congress, Chronicling America. The yellow marks are ours
+- Press photographs and cuttings, 1931 to 1962: Washington Times, Evening Star, Washington Daily News, Daily Alaska Empire, Brownsville Herald, Las Vegas Age and others, Library of Congress, Chronicling America. The yellow marks are ours
 - Winnie Ruth Judd leaving court, 1932: Agence Mondial, Bibliothèque nationale de France, public domain
 - The house in Phoenix, 2025: Truecrimenoirwithalyssa, Wikimedia Commons, CC BY 4.0 (also shown darkened, with lit windows)
 - Phoenix Union Station and the Arizona State Hospital: Tony the Marine (Marine 69-71), Wikimedia Commons, CC BY-SA 3.0 (cropped and tinted)
@@ -71,3 +71,4 @@ Gate A round 1: greenlight 8, director's page 8, first 90 s 8, script 7, Short h
 Originality gate: passed: angle = the seven escapes, the rule that sanity meant the rope, and the hidden letter; built on some 60 newspaper pages of 1931-1962.
 Gate B round 1 (whole film): first 90 s 8, pacing 8, picture-to-voice 7, legibility 8, look 8, ending 8; facts and ethics FAIL (a racist cartoon on a newspaper page, doors that looped, two swapped cuttings, a wrong headline, a wrong highlight); eleven repairs made. Round 2 (with the new intro): first 90 s 9, pacing 8, picture-to-voice 8, legibility 8, look 8, ending 8; facts PASS; ethics PASS after the last cutting (beat 09) was removed.
 Short judge: round 1 opening 8, clarity 7, rest 8; round 2 opening 9, clarity 8, story 8, facts and ethics PASS.
+Published: YouTube gMnaWyODr7s 31 Dec 18:00; Short w__LwOr82bg 1 Jan 12:00.
