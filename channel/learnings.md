@@ -296,6 +296,12 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **Shorts, new style:** Gillette 830 @20 h / 475 / 39 and Parkman 848 @44 h / 199 / 12. In both cases the first Short of the day got nearly everything and the last nothing: supports the owner's change to one Short a day (n = 2 days). Likes: Gillette 1 has 4 on 830, Parkman 1 has 6 on 848 = 6.0 per 1,000 (baseline 4.0).
 - **E13 judged at 7 d (Ardlamont, borrowed famous name): 56 views, 402 s / 35 %.** Better in views than Slater, Blandy and Thurtell (14 / 19 / 7), equal to Pritchard and B&H, which have no borrowed name. The name helped the first two days only. H19 stays a hypothesis; the lesson used today: the famous legend is the subject of a check, not the hook.
 
+- **31 Dec look-back (user_videos 5 cr + retention curve 5 cr).** Long videos at about the same age: Snyder 3 @11 h, Pexton 13 @35 h, Gillette 18 @59 h, **Parkman 110 @83 h (78 yesterday)**, Beck 40, Lamson 40, Brodie 293 (still for four days), Ardlamont 57. Median of the last eight: 40.
+- **Share still watching at 1:15, Parkman (kd4mpuv8ZvU): 55 %, at half-way 36 %** (11 watches, so one viewer is 9 points). The biggest fall is 0:13-0:50, 100 % to 55 %: the opening described a set of false teeth before anybody did anything. Same place as in the four videos of 29 Dec. The new opening rule (30 Dec) has no data yet.
+- **E14 judged at 6.4 d (Brodie, story date = publication date): 293 views against 57 for Ardlamont (E13) and a median of 40.** It stopped after three days. One case; the date, the double-life story and the owner's title changed together, so the date alone is not proven.
+- **Shorts, 30 Dec (Pexton, modern case, why-questions, 33-37 s): 22 / 13 / 15 at 13-21 h, a dead day** (H17), against 823 / 490 / 113 for Gillette. First likes and a comment did come on the Pexton long video (3 likes on 13 views).
+- **Owner's title, 30 Dec:** "They Found Her Tied Up. The Rope Was Loose." became "She Was Tied Up. But the Knots Told Another Story." Second sentence promises a story instead of a detail. His live thumbnails are now seven staged colour scenes in a row; one real photograph with four words will stand out there.
+
 ## Disproven
 - **R1 (09:00 Short wins regardless of hook)** — disproven 17 Dec by E1: 09:00 won 1 of 3 days (Mahon 636 with a number hook); Maybrick 17:00 tally 92 and Burke & Hare 12:00 best-hook 378 beat their 09:00 Shorts (15, 45).
 - *(none yet)*

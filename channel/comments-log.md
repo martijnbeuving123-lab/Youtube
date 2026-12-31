@@ -15,3 +15,4 @@
 - 2026-12-28: still 1 comment on the channel (@ThePaperTrail1828, Burke & Hare, 17 Dec), unanswered: vidiq_comment_reply_permission says canReply false (YouTube verification, owner action). Replies: 0.
 - 2026-12-29: still 1 comment on the channel (@ThePaperTrail1828, Burke & Hare, 17 Dec); unanswered: vidiq_comment_reply_permission says canReply false (YouTube verification, owner action). Replies: 0.
 - 2026-12-30: still 1 comment on the channel (@ThePaperTrail1828, Burke & Hare, 17 Dec), unanswered: vidiq_comment_reply_permission says canReply false (YouTube verification, owner action). Replies: 0.
+- 2026-12-31: 2 comments on the channel, both unanswered: @ThePaperTrail1828 (Burke & Hare, 17 Dec) and new @jennifer-annfarrugia3019 (Pexton, 30 Dec: "What a load of ballyhoo... throw her into jail for life"). vidiq_comment_reply_permission says canReply false (YouTube verification, owner action). Replies: 0.
