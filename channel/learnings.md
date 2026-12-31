@@ -414,7 +414,8 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-23 | Ardlamont Shorts | E9 day 3: tally 09:00, famous-name statement 12:00, how-question 17:00 | see E9 | views at 48 h (26 Dec) | pending |
 | 2026-12-23 | Blandy Shorts (E9 day 1) | judged early, 17–25 h | — | tally 5, quote 3, how-question 0 | **void: dead day (H17)**, no Short passed 20 views |
 | 2026-12-22 (interim 24 Dec, 17–25 h) | Slater Shorts (E9 day 2) | how-q 09:00 / quote 12:00 / tally 17:00 | tally wins whatever its slot | 48 h (25 Dec) | interim **0 / 2 / 1**: dead day (H17), void unless it moves |
-| 2026-12-24 | Deacon Brodie (long) | **E14 story date = publication date**: opens on Christmas morning 1786, published 24 December | a seasonal date makes a new viewer pick the video | views and AVD at 7 d (31 Dec) vs Ardlamont at the same age | pending |
+| 2026-12-24 | Deacon Brodie (long) | **E14 story date = publication date**: opens on Christmas morning 1786, published 24 December | a seasonal date makes a new viewer pick the video | views and AVD at 7 d (31 Dec) vs Ardlamont at the same age | **judged 31 Dec: 293 views against 57 for Ardlamont; one case, date and title changed together, so a hypothesis** |
+| 2026-12-31 | Judd (long) | **E23 contradicting statement title and seven numbered doors**, with the new intro (0:22) and the ask at 0:25 | a contradiction gets the click and the countdown holds the middle | views and share watching at 0:45, 1:15 and 12:00 at 7 d (7 Jan) vs Parkman and Snyder | pending |
 | 2026-12-24 | Brodie Shorts ×3 | **seasonal hook** (Christmas) in the 09:00 Short only; famous-name statement 12:00; how-question 17:00 | the Christmas hook wins its day, on Christmas Day | views at 48 h (27 Dec) | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
