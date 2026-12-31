@@ -5,9 +5,10 @@
  "outro_img": "",
  "cta": [
   {
-   "beat": "11"
+   "beat": "90"
   }
  ],
+ "outro": false,
  "beats": [
   {
    "id": "01",
@@ -60,6 +61,30 @@
     }
    ],
    "pace": "fast"
+  },
+  {
+   "id": "90",
+   "visual": "assets/cards/title.mp4",
+   "shots": [
+    "assets/cards/title.mp4",
+    "assets/img/c_bnf_two.jpg"
+   ],
+   "at": [
+    0.0,
+    2.02
+   ],
+   "captions": {},
+   "mood": "calm",
+   "amb": "none",
+   "breathe": 1.0,
+   "title_card": true,
+   "fx": [
+    {
+     "at": 0.1,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ]
   },
   {
    "id": "03",
@@ -272,23 +297,16 @@
    "shots": [
     "assets/img/c_eyes.jpg",
     "assets/cards/cal6.mp4",
-    "assets/cards/box_shut.mp4",
-    "assets/img/c_bnf_two.jpg",
-    "assets/img/c_bnf_two_r2.jpg",
-    "assets/img/c_d_close.jpg",
-    "assets/img/c_d_close_r2.jpg"
+    "assets/cards/box_shut.mp4"
    ],
    "at": [
     0.0,
-    1.16,
-    4.86,
-    6.64,
-    8.72,
-    10.8,
-    12.53
+    1.18,
+    4.9
    ],
    "captions": {},
-   "mood": "calm",
+   "mood": "dread",
+   "breathe": 1.0,
    "pace": "fast"
   },
   {

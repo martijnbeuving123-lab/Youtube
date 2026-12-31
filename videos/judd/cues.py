@@ -2,6 +2,7 @@
 CUES={
 "01":"c:leak | v:mail@They came in | o_trunks@and the man | trunk_n@thinks he knows | o_trunk@Deer meat | tag1@People smuggle",
 "02":"tag1z | tag2@see Mister | c:key_sand@Then he waits",
+"90":"c:title | bnf_two@want a true",
 "03":"d_ruth | face_f@She is small | d_brother@She has a student | tag2@She holds out",
 "04":"o_trunk3 | t_return@Not until | c:key_sand@Her husband has | t_keys@She will go",
 "05":"brother_f | kin@and he told | o_trunk_n@What is in | eyes_n@She gave him",
@@ -10,7 +11,7 @@ CUES={
 "08":"tag1 | o_trunks_n@At half past | trunk@They force | trunk_n@There are bedclothes | clues@Under the",
 "09":"trunk2 | o_hatsuit@And in the ladies | o_hatbox@Inside the hatbox | t_suit@is a small",
 "10":"close_f | gallows2@A jury will | deathcell_r@They will lock | c:n1@Seven times | c:n5@And twice | here_f@she will walk",
-"11":"eyes | c:cal6@because fifteen | c:box_shut@and her own | bnf_two@If you want | d_close@This is Precinct",
+"11":"eyes | c:cal6@because fifteen | c:box_shut@and her own",
 "12":"dup_n | o_trunk_n@a removal man | dup_nz@All the lights | d_ruth39n@A woman is | dup_n@She wants",
 "13":"dup_side | t_sorry@Sorry | dup_n@He will have",
 "14":"o_trunk_n | t_heavy@He takes hold | trunk_n@What is in | garage_n@So he goes | o_trunk_n@and the three",

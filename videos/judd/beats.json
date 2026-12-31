@@ -13,6 +13,11 @@
   "scene": "action"
  },
  {
+  "id": "90",
+  "screen": "the name on screen, then the ask",
+  "text": "Welcome to Precinct Archive. If you want a true story every day, like this video and subscribe."
+ },
+ {
   "id": "03",
   "screen": "Ruth and Burton",
   "text": "It is around noon when she walks up to the counter. She is small, about seven stone. She has a student with her, her younger brother. She holds out the claim checks.",
@@ -68,8 +73,8 @@
  },
  {
   "id": "11",
-  "screen": "box, cta",
-  "text": "Stay to the end, because fifteen days before she was due to die, she wrote a letter, and her own lawyer hid it. If you want a true story every day, like this one and subscribe. This is Precinct Archive.",
+  "screen": "box",
+  "text": "Stay to the end, because fifteen days before she was due to die, she wrote a letter, and her own lawyer hid it.",
   "turn": "the hidden letter"
  },
  {

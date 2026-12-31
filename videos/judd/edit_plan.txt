@@ -12,540 +12,540 @@
 0:16.8  2.0s [tag2]  | See Mr. Anderson personally,
 0:18.8  3.4s [key_sand]  | then he waits to find out who will come for them.
 
+## beat 90  mood=calm amb=none fx=['door'] silence_after=1.0
+0:22.2  2.0s [title]  | Welcome to Precinct Archive.
+0:24.2  5.4s [bnf_two]  | If you want a true story every day, like this video and subscribe.
+
 ## beat 03  mood= amb= fx=['step', 'step', 'step'] silence_after=0
-0:22.2  2.8s [d_ruth]  | It is around noon when she walks up to the counter.
-0:25.0  2.4s [face_f] caption: Winnie Ruth Judd · Washington Times, 26 Oct 1931  | She is small, about seven stone.
-0:27.4  2.8s [d_brother] caption: Burton McKinnell, her brother · October 1931  | She has a student with her, her younger brother.
-0:30.2  2.4s [tag2]  | She holds out the claim checks.
+0:29.6  2.8s [d_ruth]  | It is around noon when she walks up to the counter.
+0:32.4  2.4s [face_f] caption: Winnie Ruth Judd · Washington Times, 26 Oct 1931  | She is small, about seven stone.
+0:34.8  2.8s [d_brother] caption: Burton McKinnell, her brother · October 1931  | She has a student with her, her younger brother.
+0:37.6  2.4s [tag2]  | She holds out the claim checks.
 
 ## beat 04  mood= amb= fx=[] silence_after=0
-0:32.6  1.4s [o_trunk3]  | Anderson says no,
-0:34.0  2.9s [t_return]  | not until she opens them here in front of him.
-0:37.0  2.1s [key_sand]  | Her husband has the keys, she says.
-0:39.1  2.1s [t_keys]  | She will go and get them.
+0:40.0  1.4s [o_trunk3]  | Anderson says no,
+0:41.4  2.9s [t_return]  | not until she opens them here in front of him.
+0:44.4  2.1s [key_sand]  | Her husband has the keys, she says.
+0:46.5  2.1s [t_keys]  | She will go and get them.
 
 ## beat 05  mood=dread amb= fx=[] silence_after=0
-0:41.2  2.5s [brother_f]  | There is one thing that her brother wants to know,
-0:43.7  2.3s [kin] caption: Her husband, his sister and her brother · 22 Oct 1931  | and he told the police that he asked her,
-0:46.0  1.7s [o_trunk_n]  | what is in the trunks?
-0:47.7  2.1s [eyes_n]  | She gave him one word.
+0:48.6  2.5s [brother_f]  | There is one thing that her brother wants to know,
+0:51.1  2.3s [kin] caption: Her husband, his sister and her brother · 22 Oct 1931  | and he told the police that he asked her,
+0:53.4  1.7s [o_trunk_n]  | what is in the trunks?
+0:55.1  2.1s [eyes_n]  | She gave him one word.
 
 ## beat 06  mood=silence amb=none fx=[] silence_after=1.6
-0:49.7  3.1s [t_bodies]  | bodies?
+0:57.2  3.1s [t_bodies]  | bodies?
 
 ## beat 07  mood=chase amb=street fx=[] silence_after=0
-0:52.9  2.2s [d_brother]  | He puts her in his car and drives.
-0:55.1  3.1s [brother_f]  | She had better get out. He tells her and get out quick.
-0:58.2  2.0s [d_standing]  | In the middle of the city, she borrows $5
-1:00.2  2.0s [d_standing_r2]  | and leaves the car.
-1:02.3  2.7s [t_knew]  | The police do not believe that he told them everything.
-1:05.0  2.7s [kin]  | He says that he had no part in it.
+1:00.3  2.2s [d_brother]  | He puts her in his car and drives.
+1:02.5  3.1s [brother_f]  | She had better get out. He tells her and get out quick.
+1:05.6  2.0s [d_standing]  | In the middle of the city, she borrows $5
+1:07.6  2.0s [d_standing_r2]  | and leaves the car.
+1:09.7  2.7s [t_knew]  | The police do not believe that he told them everything.
+1:12.4  2.7s [kin]  | He says that he had no part in it.
 
 ## beat 08  mood=tension amb=room fx=['door'] silence_after=0
-1:07.7  2.6s [tag1]  | Anderson is still waiting for his key.
-1:10.3  1.9s [o_trunks_n]  | At half past four he stops waiting
-1:12.2  1.9s [o_trunks_n_r2]  | and calls the police.
-1:14.2  2.4s [trunk] caption: Police with the trunk · October 1931  | They force the big trunk first.
-1:16.5  2.1s [trunk_n]  | There are bedclothes on top.
-1:18.6  2.5s [clues] caption: Searching for clues · November 1931  | Under the bedclothes is a woman.
+1:15.1  2.6s [tag1]  | Anderson is still waiting for his key.
+1:17.7  1.9s [o_trunks_n]  | At half past four he stops waiting
+1:19.7  1.9s [o_trunks_n_r2]  | and calls the police.
+1:21.6  2.4s [trunk] caption: Police with the trunk · October 1931  | They force the big trunk first.
+1:23.9  2.1s [trunk_n]  | There are bedclothes on top.
+1:26.0  2.5s [clues] caption: Searching for clues · November 1931  | Under the bedclothes is a woman.
 
 ## beat 09  mood= amb= fx=[] silence_after=0
-1:21.1  1.9s [trunk2]  | In the second trunk there is another,
-1:23.0  2.3s [o_hatsuit]  | and in the ladies waiting room somebody has
-1:25.2  2.3s [o_hatsuit_r2]  | left a suitcase and a hat box.
-1:27.5  0.9s [o_hatbox]  | Inside the hat box
-1:28.4  2.1s [t_suit]  | is a small pistol.
+1:28.5  1.9s [trunk2]  | In the second trunk there is another,
+1:30.4  2.3s [o_hatsuit]  | and in the ladies waiting room somebody has
+1:32.7  2.3s [o_hatsuit_r2]  | left a suitcase and a hat box.
+1:34.9  0.9s [o_hatbox]  | Inside the hat box
+1:35.8  2.1s [t_suit]  | is a small pistol.
 
 ## beat 10  mood=chase amb=none fx=['shutter'] silence_after=0
-1:30.5  2.2s [close_f]  | Her name is Winnie Ruth Judd.
-1:32.7  1.8s [gallows2]  | A jury will sentence her to hang,
-1:34.5  1.8s [gallows2_r2]  | and she will not hang.
-1:36.3  2.9s [deathcell_r]  | They will lock her up instead, and she will get out.
-1:39.3  1.4s [n1]  | Seven times.
-1:40.6  2.6s [n5]  | And twice while they are still out looking for her,
-1:43.2  2.9s [here_f] caption: The night she came back · Evening Star, 31 Oct 1939  | she will walk up to a door and knock.
+1:37.9  2.2s [close_f]  | Her name is Winnie Ruth Judd.
+1:40.1  1.8s [gallows2]  | A jury will sentence her to hang,
+1:41.9  1.8s [gallows2_r2]  | and she will not hang.
+1:43.7  2.9s [deathcell_r]  | They will lock her up instead, and she will get out.
+1:46.7  1.4s [n1]  | Seven times.
+1:48.0  2.6s [n5]  | And twice while they are still out looking for her,
+1:50.6  2.9s [here_f] caption: The night she came back · Evening Star, 31 Oct 1939  | she will walk up to a door and knock.
 
-## beat 11  mood=calm amb= fx=[] silence_after=0
-1:46.1  1.2s [eyes]  | Stay to the end,
-1:47.2  3.7s [cal6]  | because 15 days before she was due to die, she wrote a letter,
-1:50.9  1.8s [box_shut]  | and her own lawyer hid it.
-1:52.7  2.1s [bnf_two]  | If you want a true story every day,
-1:54.8  2.1s [bnf_two_r2]  | like this one, and subscribe,
-1:56.9  1.7s [d_close]  | this is Precinct Archive.
-1:58.6  1.7s [d_close_r2]  | 
+## beat 11  mood=dread amb= fx=[] silence_after=1.0
+1:53.5  1.2s [eyes]  | Stay to the end,
+1:54.6  3.7s [cal6]  | because 15 days before she was due to die, she wrote a letter,
+1:58.4  4.7s [box_shut]  | and her own lawyer hid it.
 
 ## beat 12  mood=dread amb=night fx=[] silence_after=0
-2:00.3  2.4s [dup_n] caption: The house in Phoenix, photographed in 2025 · darkened  | Two nights earlier in Phoenix, Arizona,
-2:02.7  2.1s [o_trunk_n]  | a removal man called Swartz pulls
-2:04.8  2.1s [o_trunk_n_r2]  | up outside a small white house.
-2:06.8  1.1s [dup_nz]  | All the lights are off,
-2:07.9  2.0s [d_ruth39n]  | a woman is standing in the doorway.
-2:09.9  2.9s [dup_n] caption: The house in Phoenix, photographed in 2025 · darkened  | She wants a trunk taken to the station.
+2:03.1  2.4s [dup_n] caption: The house in Phoenix, photographed in 2025 · darkened  | Two nights earlier in Phoenix, Arizona,
+2:05.4  2.1s [o_trunk_n]  | a removal man called Swartz pulls
+2:07.5  2.1s [o_trunk_n_r2]  | up outside a small white house.
+2:09.6  1.1s [dup_nz]  | All the lights are off,
+2:10.7  2.0s [d_ruth39n]  | a woman is standing in the doorway.
+2:12.7  2.9s [dup_n] caption: The house in Phoenix, photographed in 2025 · darkened  | She wants a trunk taken to the station.
 
 ## beat 13  mood= amb= fx=['step', 'step'] silence_after=0
-2:12.8  2.2s [dup_side]  | He trips on the step as he goes in.
-2:15.0  4.7s [t_sorry]  | Sorry, she says. She is going away and has had the electricity cut off.
-2:19.7  2.5s [dup_n]  | He will have to manage in the dark.
+2:15.6  2.2s [dup_side]  | He trips on the step as he goes in.
+2:17.7  4.7s [t_sorry]  | Sorry, she says. She is going away and has had the electricity cut off.
+2:22.5  2.5s [dup_n]  | He will have to manage in the dark.
 
 ## beat 14  mood=tension amb= fx=[] silence_after=0
-2:22.3  2.0s [o_trunk_n]  | She leads him through to the back.
-2:24.3  3.6s [t_heavy]  | He takes hold of the trunk and he cannot get it off the floor.
-2:27.9  2.3s [trunk_n]  | What is in this he asks to make it so heavy?
-2:30.1  2.3s [trunk_n_r2]  | Books, she says.
-2:32.4  2.4s [garage_n]  | So he goes out to the lorry and fetches two friends
-2:34.8  3.0s [o_trunk_n]  | and the three of them drag it to the front door.
+2:25.0  2.0s [o_trunk_n]  | She leads him through to the back.
+2:27.0  3.6s [t_heavy]  | He takes hold of the trunk and he cannot get it off the floor.
+2:30.6  2.3s [trunk_n]  | What is in this he asks to make it so heavy?
+2:32.9  2.3s [trunk_n_r2]  | Books, she says.
+2:35.2  2.4s [garage_n]  | So he goes out to the lorry and fetches two friends
+2:37.6  3.0s [o_trunk_n]  | and the three of them drag it to the front door.
 
 ## beat 15  mood= amb= fx=['door'] silence_after=0
-2:37.8  1.8s [dup_nz]  | She pulls the door shut behind them,
-2:39.7  3.2s [key_sand]  | and then she says that her keys are inside.
+2:40.6  1.8s [dup_nz]  | She pulls the door shut behind them,
+2:42.4  3.2s [key_sand]  | and then she says that her keys are inside.
 
 ## beat 16  mood= amb=night fx=['step', 'step'] silence_after=0
-2:42.9  1.9s [dup_side]  | Swartz is helpful. He takes
-2:44.8  1.9s [dup_side_r2]  | the screen off the bathroom window,
-2:46.7  2.8s [dup_nz]  | climbs into the dark house and lets her in at the front.
-2:49.5  1.7s [hands_n]  | She goes to shut the window after him
-2:51.2  2.0s [key_ward]  | and drops the keys on the floor.
-2:53.2  2.1s [eyes_n]  | She reaches for the switch.
+2:45.6  1.9s [dup_side]  | Swartz is helpful. He takes
+2:47.5  1.9s [dup_side_r2]  | the screen off the bathroom window,
+2:49.4  2.8s [dup_nz]  | climbs into the dark house and lets her in at the front.
+2:52.3  1.7s [hands_n]  | She goes to shut the window after him
+2:53.9  2.0s [key_ward]  | and drops the keys on the floor.
+2:56.0  2.1s [eyes_n]  | She reaches for the switch.
 
 ## beat 17  mood=silence amb=none fx=['shutter'] silence_after=2.4
-2:55.3  4.3s [lights]  | and the lights come on.
+2:58.1  4.3s [lights]  | and the lights come on.
 
 ## beat 18  mood=tension amb=night fx=['door'] silence_after=0
-2:59.6  3.1s [t_lights]  | They were working all the time. She says nothing.
-3:02.7  4.8s [lightsoff]  | She picks up the keys, puts the lights out, and is through the front door before he can ask.
-3:07.5  2.7s [o_trunk_n]  | The railway will charge a fortune for a trunk that heavy
-3:10.1  2.7s [o_trunk_n_r2]  | he tells her unless she travels with it.
-3:12.8  2.9s [house_n]  | Then take it to my place, she says.
+3:02.3  3.1s [t_lights]  | They were working all the time. She says nothing.
+3:05.4  4.8s [lightsoff]  | She picks up the keys, puts the lights out, and is through the front door before he can ask.
+3:10.2  2.7s [o_trunk_n]  | The railway will charge a fortune for a trunk that heavy
+3:12.9  2.7s [o_trunk_n_r2]  | he tells her unless she travels with it.
+3:15.5  2.9s [house_n]  | Then take it to my place, she says.
 
 ## beat 19  mood=dread amb=train fx=[] silence_after=1.8
-3:15.6  2.0s [o_set]  | By Sunday, that one heavy trunk has
-3:17.7  2.0s [o_set_r2]  | become two lighter ones in a suitcase.
-3:19.7  2.2s [rails] caption: Phoenix Union Station today  | Her landlord drives him to the station.
-3:21.9  2.5s [o_hatsuit]  | She tells him the same thing. Books,
-3:24.5  2.4s [station_n]  | in the evening she boards the same train.
-3:26.9  6.0s [map_la]  | The trunks travel with her to Los Angeles.
+3:18.4  2.0s [o_set]  | By Sunday, that one heavy trunk has
+3:20.4  2.0s [o_set_r2]  | become two lighter ones in a suitcase.
+3:22.5  2.2s [rails] caption: Phoenix Union Station today  | Her landlord drives him to the station.
+3:24.7  2.5s [o_hatsuit]  | She tells him the same thing. Books,
+3:27.2  2.4s [station_n]  | in the evening she boards the same train.
+3:29.6  6.0s [map_la]  | The trunks travel with her to Los Angeles.
 
 ## beat 20  mood=sorrow amb=none fx=[] silence_after=0
-3:32.8  4.3s [anne_sammy] caption: Anne LeRoi and Hedvig Samuelson  | They were her friends, and for a time the three of them had lived side by side.
-3:37.2  4.1s [anne_f] caption: Anne LeRoi  | Anne LaRoy took x -rays at the clinic where Ruth was a secretary.
-3:41.2  4.8s [sammy_f] caption: Hedvig Samuelson  | Hedvig Samuelson, whom everybody called Sammy, had been a school teacher in Alaska.
-3:46.0  1.6s [d_sammy]  | She had tuberculosis,
-3:47.6  3.4s [d_anne]  | and Anne had come south with her for the dry air.
+3:35.6  4.3s [anne_sammy] caption: Anne LeRoi and Hedvig Samuelson  | They were her friends, and for a time the three of them had lived side by side.
+3:39.9  4.1s [anne_f] caption: Anne LeRoi  | Anne LaRoy took x -rays at the clinic where Ruth was a secretary.
+3:44.0  4.8s [sammy_f] caption: Hedvig Samuelson  | Hedvig Samuelson, whom everybody called Sammy, had been a school teacher in Alaska.
+3:48.8  1.6s [d_sammy]  | She had tuberculosis,
+3:50.3  3.4s [d_anne]  | and Anne had come south with her for the dry air.
 
 ## beat 21  mood=dread amb=night fx=[] silence_after=0
-3:51.0  4.5s [house] caption: The house, November 1931  | The police chief says that on Friday evening, they had all eaten together.
-3:55.5  2.9s [house_n]  | During that night, a neighbor heard three shots.
-3:58.4  2.8s [clues]  | And on Saturday morning, Ruth Judd went to work at the clinic
-4:01.2  3.9s [hands]  | with a bandage on her hand.
+3:53.8  4.5s [house] caption: The house, November 1931  | The police chief says that on Friday evening, they had all eaten together.
+3:58.3  2.9s [house_n]  | During that night, a neighbor heard three shots.
+4:01.1  2.8s [clues]  | And on Saturday morning, Ruth Judd went to work at the clinic
+4:03.9  3.9s [hands]  | with a bandage on her hand.
 
 ## beat 22  mood=chase amb=street fx=[] silence_after=0
-4:05.1  2.1s [d_face]  | By Tuesday, it is the biggest manhunt
-4:07.2  2.1s [d_face_r2]  | on the coast in years.
-4:09.3  2.2s [facemap] caption: The papers "read" her face · Washington Times, 28 Oct 1931  | Radio cars go out in San Francisco,
-4:11.6  6.5s [mail]  | in Phoenix a sheriff boards the express, because he thinks she is on it and goes through it carriage by carriage.
-4:18.1  4.0s [t_widow]  | A widow on her way to her husband's funeral is taken off an aeroplane in Texas
-4:22.2  3.0s [face_f]  | because she looks a little like the photograph.
+4:07.9  2.1s [d_face]  | By Tuesday, it is the biggest manhunt
+4:10.0  2.1s [d_face_r2]  | on the coast in years.
+4:12.1  2.2s [facemap] caption: The papers "read" her face · Washington Times, 28 Oct 1931  | Radio cars go out in San Francisco,
+4:14.3  6.5s [mail]  | in Phoenix a sheriff boards the express, because he thinks she is on it and goes through it carriage by carriage.
+4:20.9  4.0s [t_widow]  | A widow on her way to her husband's funeral is taken off an aeroplane in Texas
+4:24.9  3.0s [face_f]  | because she looks a little like the photograph.
 
 ## beat 23  mood=tension amb=room fx=[] silence_after=0
-4:25.2  2.1s [d_ruth39n]  | She was still in Los Angeles.
-4:27.2  2.1s [d_table]  | She said that she had spent the first night in a
-4:29.3  2.1s [d_table_r2]  | department store, after it closed,
-4:31.4  1.8s [eyes_n]  | hidden behind the curtains in the department
-4:33.1  1.7s [eyes_n_r2]  | that sells them.
+4:27.9  2.1s [d_ruth39n]  | She was still in Los Angeles.
+4:30.0  2.1s [d_table]  | She said that she had spent the first night in a
+4:32.0  2.1s [d_table_r2]  | department store, after it closed,
+4:34.1  1.8s [eyes_n]  | hidden behind the curtains in the department
+4:35.9  1.7s [eyes_n_r2]  | that sells them.
 
 ## beat 24  mood= amb=water fx=[] silence_after=0
-4:34.9  2.7s [t_dye]  | The next day she buys a packet of dye.
-4:37.5  2.7s [d_standing]  | In a public washroom she takes off her dress,
-4:40.3  2.1s [hands]  | soaks it in the basin, and swings
-4:42.3  2.1s [hands_r2]  | it about, she says for an hour.
-4:44.4  1.9s [d_yard] caption: In the prison yard · January 1933  | The dress was brown when she went in
-4:46.3  1.9s [d_yard_r2]  | and it comes out green. The dress was brown when she went in and it comes out green.
+4:37.6  2.7s [t_dye]  | The next day she buys a packet of dye.
+4:40.3  2.7s [d_standing]  | In a public washroom she takes off her dress,
+4:43.0  2.1s [hands]  | soaks it in the basin, and swings
+4:45.1  2.1s [hands_r2]  | it about, she says for an hour.
+4:47.1  1.9s [d_yard] caption: In the prison yard · January 1933  | The dress was brown when she went in
+4:49.1  1.9s [d_yard_r2]  | and it comes out green. The dress was brown when she went in and it comes out green.
 
 ## beat 25  mood=dread amb=wind fx=[] silence_after=0
-4:48.2  3.2s [yard_f]  | Then she walks out of the city until her shoes fall apart and
-4:51.4  3.2s [yard_f_r2]  | finds an empty cottage in the grounds of a sanatorium.
-4:54.6  1.9s [stretcher_f]  | There is a bullet in her left hand and
-4:56.5  1.9s [stretcher_f_r2]  | the hand is going bad.
-4:58.4  1.7s [stretcher] caption: Her hand is treated · Washington Times, 24 Oct 1931  | She goes to have it treated, she said,
-5:00.1  2.5s [booking] caption: Booked · Washington Times, 26 October 1931  | and sees two policemen just in time.
-5:02.6  4.0s [t_surrender]  | The detectives did not think that she had managed all this alone.
+4:51.0  3.2s [yard_f]  | Then she walks out of the city until her shoes fall apart and
+4:54.2  3.2s [yard_f_r2]  | finds an empty cottage in the grounds of a sanatorium.
+4:57.4  1.9s [stretcher_f]  | There is a bullet in her left hand and
+4:59.3  1.9s [stretcher_f_r2]  | the hand is going bad.
+5:01.1  1.7s [stretcher] caption: Her hand is treated · Washington Times, 24 Oct 1931  | She goes to have it treated, she said,
+5:02.8  2.5s [booking] caption: Booked · Washington Times, 26 October 1931  | and sees two policemen just in time.
+5:05.3  4.0s [t_surrender]  | The detectives did not think that she had managed all this alone.
 
 ## beat 26  mood= amb= fx=['paper', 'paper'] silence_after=0
-5:06.6  5.5s [hands_n]  | She also writes to her husband, it is a long letter and it says how the two women died.
-5:12.1  3.9s [torn_r]  | She thinks better of it, tears it up and pushes it down a drain in the store.
-5:16.0  1.8s [t_letter]  | It blocks the pipe.
+5:09.3  5.5s [hands_n]  | She also writes to her husband, it is a long letter and it says how the two women died.
+5:14.8  3.9s [torn_r]  | She thinks better of it, tears it up and pushes it down a drain in the store.
+5:18.7  1.8s [t_letter]  | It blocks the pipe.
 
 ## beat 27  mood=tension amb=street fx=['paper'] silence_after=0
-5:17.8  2.3s [husb_f] caption: Dr William Judd  | Dr. William Judd is twice her age.
-5:20.1  0.9s [d_husband]  | He has no money
-5:20.9  2.3s [lawyers] caption: Her lawyers · Washington Times, 22 Jan 1932  | and he has found her two lawyers.
-5:23.3  2.4s [kin]  | In the newspaper he begs her to give herself up.
-5:25.7  1.9s [d_ruth]  | On Friday morning she sees it and
-5:27.6  1.9s [d_ruth_r2]  | she telephones.
+5:20.5  2.3s [husb_f] caption: Dr William Judd  | Dr. William Judd is twice her age.
+5:22.8  0.9s [d_husband]  | He has no money
+5:23.7  2.3s [lawyers] caption: Her lawyers · Washington Times, 22 Jan 1932  | and he has found her two lawyers.
+5:26.0  2.4s [kin]  | In the newspaper he begs her to give herself up.
+5:28.4  1.9s [d_ruth]  | On Friday morning she sees it and
+5:30.3  1.9s [d_ruth_r2]  | she telephones.
 
 ## beat 28  mood=chase amb= fx=[] silence_after=0
-5:29.4  2.4s [surrender_w] caption: The surrender, 23 October 1931 · Evening Star  | She waits for them in the lobby of a theater.
-5:31.9  2.7s [lawyers]  | The lawyers have been looking for a quiet place to take a
-5:34.5  2.7s [lawyers_r2]  | wanted woman, and a friend of theirs has one.
-5:37.2  2.0s [d_booking]  | He is an undertaker.
+5:32.2  2.4s [surrender_w] caption: The surrender, 23 October 1931 · Evening Star  | She waits for them in the lobby of a theater.
+5:34.6  2.7s [lawyers]  | The lawyers have been looking for a quiet place to take a
+5:37.3  2.7s [lawyers_r2]  | wanted woman, and a friend of theirs has one.
+5:39.9  2.0s [d_booking]  | He is an undertaker.
 
 ## beat 29  mood=reveal amb=crowd fx=['shutter', 'shutter', 'shutter', 'shutter'] silence_after=2.2
-5:39.2  1.8s [surrender_w]  | By that night, the police have found out
-5:41.1  1.9s [surrender_f] caption: Washington Times, 24 October 1931  | she comes out between her husband
-5:43.0  1.9s [surrender_f_r2]  | and her lawyer into a wall of cameras
-5:45.0  2.6s [d_ruth]  | and pulls her coat over her head.
-5:47.6  2.7s [d_ruth_r2]  | I can't, she says. I can't.
-5:50.3  1.6s [bnf_h]  | He talks to her quietly.
-5:51.8  3.6s [d_ruth2]  | She lets go of the coat and looks at them. This is that photograph.
-5:55.5  3.6s [d_ruth2_r2]  | 
+5:42.0  1.8s [surrender_w]  | By that night, the police have found out
+5:43.8  1.9s [surrender_f] caption: Washington Times, 24 October 1931  | she comes out between her husband
+5:45.8  1.9s [surrender_f_r2]  | and her lawyer into a wall of cameras
+5:47.7  2.6s [d_ruth]  | and pulls her coat over her head.
+5:50.4  2.7s [d_ruth_r2]  | I can't, she says. I can't.
+5:53.0  1.6s [bnf_h]  | He talks to her quietly.
+5:54.6  3.6s [d_ruth2]  | She lets go of the coat and looks at them. This is that photograph.
+5:58.2  3.6s [d_ruth2_r2]  | 
 
 ## beat 30  mood=calm amb=crowd fx=[] silence_after=0
-5:59.1  4.8s [house]  | In Phoenix, the police have let the neighbors and the reporters walk through the little white house.
-6:03.9  2.9s [crowd] caption: Sightseers at the house, November 1931  | The next day, the landlord advertises it.
-6:06.7  2.9s [house_z]  | Ten cents a person to see the rooms.
-6:09.6  1.8s [crowd] caption: Sightseers at the house, November 1931  | Hundreds of people pay.
+6:01.8  4.8s [house]  | In Phoenix, the police have let the neighbors and the reporters walk through the little white house.
+6:06.6  2.9s [crowd] caption: Sightseers at the house, November 1931  | The next day, the landlord advertises it.
+6:09.5  2.9s [house_z]  | Ten cents a person to see the rooms.
+6:12.3  1.8s [crowd] caption: Sightseers at the house, November 1931  | Hundreds of people pay.
 
 ## beat 31  mood=dread amb=wind fx=[] silence_after=0
-6:11.4  1.9s [house_z]  | But two things are missing from the bedroom
-6:13.3  1.9s [house_z_r2]  | and they are the two mattresses.
-6:15.2  4.0s [t_mattress]  | Woodcutters find one of them two miles out in the desert with blood on it.
-6:19.1  2.4s [garage] caption: Behind the house · Washington Times, 24 Oct 1931  | There are tire tracks beside it. A car has
-6:21.5  2.4s [garage_r2]  | driven out here from Phoenix and turned round.
-6:23.9  2.1s [garage_z]  | The detectives want to know who was driving.
-6:26.0  3.4s [t_tracks]  | Nobody was ever tried for it.
+6:14.2  1.9s [house_z]  | But two things are missing from the bedroom
+6:16.0  1.9s [house_z_r2]  | and they are the two mattresses.
+6:17.9  4.0s [t_mattress]  | Woodcutters find one of them two miles out in the desert with blood on it.
+6:21.9  2.4s [garage] caption: Behind the house · Washington Times, 24 Oct 1931  | There are tire tracks beside it. A car has
+6:24.3  2.4s [garage_r2]  | driven out here from Phoenix and turned round.
+6:26.6  2.1s [garage_z]  | The detectives want to know who was driving.
+6:28.7  3.4s [t_tracks]  | Nobody was ever tried for it.
 
 ## beat 32  mood=tension amb=room fx=[] silence_after=0
-6:29.4  1.3s [d_eating]  | Now she tells it,
-6:30.7  7.3s [hallo_f2] caption: J. J. Halloran · cleared by a judge, January 1933  | there was a quarrel about a man, a married man, Jack Halloran. A court would later clear him of any part in this.
-6:38.0  4.4s [sammy_f]  | Sammy came at her with a gun and shot her in the hand. She got hold of the gun.
-6:42.4  2.0s [anne_f]  | Anne was hitting her with an ironing board.
-6:44.4  4.3s [stretcher_f]  | I had to fight them, she said on the operating table. I had to fight them.
+6:32.2  1.3s [d_eating]  | Now she tells it,
+6:33.4  7.3s [hallo_f2] caption: J. J. Halloran · cleared by a judge, January 1933  | there was a quarrel about a man, a married man, Jack Halloran. A court would later clear him of any part in this.
+6:40.8  4.4s [sammy_f]  | Sammy came at her with a gun and shot her in the hand. She got hold of the gun.
+6:45.2  2.0s [anne_f]  | Anne was hitting her with an ironing board.
+6:47.2  4.3s [stretcher_f]  | I had to fight them, she said on the operating table. I had to fight them.
 
 ## beat 33  mood= amb= fx=[] silence_after=0
-6:48.7  2.2s [hand_x] caption: In jail with a reporter · United Press, 1932  | The police have a question about the hand.
-6:51.0  3.7s [prints] caption: Fingerprints · Washington Times, 30 Oct 1931  | A doctor at the clinic saw it, and so did her landlord.
-6:54.6  2.3s [hands]  | They say that the bandage was on her right.
-6:57.0  2.2s [stretcher]  | The bullet is in her left.
+6:51.5  2.2s [hand_x] caption: In jail with a reporter · United Press, 1932  | The police have a question about the hand.
+6:53.7  3.7s [prints] caption: Fingerprints · Washington Times, 30 Oct 1931  | A doctor at the clinic saw it, and so did her landlord.
+6:57.4  2.3s [hands]  | They say that the bandage was on her right.
+6:59.7  2.2s [stretcher]  | The bullet is in her left.
 
 ## beat 34  mood=dread amb= fx=[] silence_after=0
-6:59.2  3.6s [husb_f]  | Her own husband had told the reporters that he could not understand it.
-7:02.8  2.7s [t_slight]  | I don't see how a woman as slight and weak as Ruth could
-7:05.5  2.3s [o_court]  | have crammed those bodies into the trunks.
-7:07.8  7.4s [alien] caption: The doctors at the trial · Evening Star, 29 Jan 1932  | One of the two had been dismembered, and the investigators in Phoenix thought that it was done too skillfully for her to have done it alone.
+7:01.9  3.6s [husb_f]  | Her own husband had told the reporters that he could not understand it.
+7:05.5  2.7s [t_slight]  | I don't see how a woman as slight and weak as Ruth could
+7:08.2  2.3s [o_court]  | have crammed those bodies into the trunks.
+7:10.6  7.4s [alien] caption: The doctors at the trial · Evening Star, 29 Jan 1932  | One of the two had been dismembered, and the investigators in Phoenix thought that it was done too skillfully for her to have done it alone.
 
 ## beat 35  mood=tension amb=crowd fx=[] silence_after=0
-7:15.2  2.1s [trial_h] caption: With her husband at the trial · 19 January 1932  | In January 1932,
-7:17.4  2.1s [trial_h_r2]  | she goes on trial for one of the killings,
-7:19.5  0.8s [d_anne]  | Ann's.
-7:20.3  0.9s [o_court]  | The trunks are carried
-7:21.2  1.2s [t_court]  | into the courtroom.
-7:22.4  1.8s [tag1z]  | Mr. Anderson, from the baggage room,
-7:24.2  1.8s [tag1z_r2]  | tells the jury about the
-7:26.1  2.8s [t_return]  | woman who promised to come back with a key.
+7:18.0  2.1s [trial_h] caption: With her husband at the trial · 19 January 1932  | In January 1932,
+7:20.1  2.1s [trial_h_r2]  | she goes on trial for one of the killings,
+7:22.2  0.8s [d_anne]  | Ann's.
+7:23.1  0.9s [o_court]  | The trunks are carried
+7:23.9  1.2s [t_court]  | into the courtroom.
+7:25.1  1.8s [tag1z]  | Mr. Anderson, from the baggage room,
+7:27.0  1.8s [tag1z_r2]  | tells the jury about the
+7:28.8  2.8s [t_return]  | woman who promised to come back with a key.
 
 ## beat 36  mood=reveal amb= fx=['paper', 'paper', 'paper'] silence_after=0
-7:28.9  2.9s [d_counsel]  | Then the prosecution brings out nine pages.
-7:31.8  1.9s [torn]  | It is the letter from the drain.
-7:33.7  3.1s [t_letter]  | Somebody has put it together again, piece by piece.
-7:36.8  3.0s [sammy_f]  | In it, she says that she shot Sammy in the struggle.
-7:39.8  1.9s [anne_f]  | And she says that she shot Anne because
-7:41.7  1.9s [anne_f_r2]  | Anne would have told.
+7:31.6  2.9s [d_counsel]  | Then the prosecution brings out nine pages.
+7:34.6  1.9s [torn]  | It is the letter from the drain.
+7:36.4  3.1s [t_letter]  | Somebody has put it together again, piece by piece.
+7:39.5  3.0s [sammy_f]  | In it, she says that she shot Sammy in the struggle.
+7:42.5  1.9s [anne_f]  | And she says that she shot Anne because
+7:44.4  1.9s [anne_f_r2]  | Anne would have told.
 
 ## beat 37  mood=dread amb=room fx=[] silence_after=0
-7:43.6  5.0s [hands]  | She does not go into the witness box. She sits there and wins a handkerchief round her fingers,
-7:48.6  2.8s [counsel]  | while her lawyers say that she is insane.
-7:51.4  4.6s [alien]  | It is a doctor on the other side who repeats what she had told him in jail.
+7:46.3  5.0s [hands]  | She does not go into the witness box. She sits there and wins a handkerchief round her fingers,
+7:51.3  2.8s [counsel]  | while her lawyers say that she is insane.
+7:54.1  4.6s [alien]  | It is a doctor on the other side who repeats what she had told him in jail.
 
 ## beat 38  mood=tension amb= fx=[] silence_after=1.5
-7:56.0  2.7s [d_catton] caption: Dr Joseph Catton · Las Vegas Age, 26 Jan 1932  | Joseph Catton had examined her in jail.
-7:58.6  5.0s [t_chicken]  | Did she divide up that body? I have never even cut up a chicken in my life, doctor.
-8:03.7  3.8s [catton_f]  | He asked if she had been drinking in the house on the night of the murders.
-8:07.5  3.1s [t_drank]  | The only one who drank, she said, was Jack Halloran.
-8:10.6  4.1s [close_f]  | Then she put her hand over her mouth.
+7:58.7  2.7s [d_catton] caption: Dr Joseph Catton · Las Vegas Age, 26 Jan 1932  | Joseph Catton had examined her in jail.
+8:01.4  5.0s [t_chicken]  | Did she divide up that body? I have never even cut up a chicken in my life, doctor.
+8:06.4  3.8s [catton_f]  | He asked if she had been drinking in the house on the night of the murders.
+8:10.2  3.1s [t_drank]  | The only one who drank, she said, was Jack Halloran.
+8:13.3  4.1s [close_f]  | Then she put her hand over her mouth.
 
 ## beat 39  mood=calm amb= fx=[] silence_after=0
-8:14.7  3.5s [d_halloran]  | Halloran was a timber merchant, a friend of all three women.
-8:18.2  3.0s [t_indiscreet]  | He said that he was innocent, though perhaps indiscreet.
-8:21.3  6.0s [halloran_f]  | The state had put him on its list of witnesses and did not call him. He was never convicted of anything.
+8:17.4  3.5s [d_halloran]  | Halloran was a timber merchant, a friend of all three women.
+8:21.0  3.0s [t_indiscreet]  | He said that he was innocent, though perhaps indiscreet.
+8:24.0  6.0s [halloran_f]  | The state had put him on its list of witnesses and did not call him. He was never convicted of anything.
 
 ## beat 40  mood=dread amb=clock fx=[] silence_after=2.0
-8:27.3  3.0s [jury] caption: The trial jury · Las Vegas Age, 26 Jan 1932  | The jury is out for three hours and 40 minutes.
-8:30.3  2.1s [t_gallows]  | Guilty, and the penalty is death.
-8:32.4  1.9s [trial_h]  | Her husband has tears in his eyes.
-8:34.4  1.1s [eyes]  | She goes back to herself,
-8:35.4  3.4s [d_close]  | stops at the mirror, and stands looking at herself.
-8:38.9  3.5s [d_close_r2]  | 
+8:30.0  3.0s [jury] caption: The trial jury · Las Vegas Age, 26 Jan 1932  | The jury is out for three hours and 40 minutes.
+8:33.0  2.1s [t_gallows]  | Guilty, and the penalty is death.
+8:35.2  1.9s [trial_h]  | Her husband has tears in his eyes.
+8:37.1  1.1s [eyes]  | She goes back to herself,
+8:38.2  3.4s [d_close]  | stops at the mirror, and stands looking at herself.
+8:41.6  3.5s [d_close_r2]  | 
 
 ## beat 41  mood=dread amb=wind fx=['door'] silence_after=0
-8:42.3  2.4s [gallows] caption: The trap at Florence · Washington Times, 11 Feb 1932  | This is the trapdoor at the state prison.
-8:44.7  5.0s [gallows2]  | Two years earlier, Arizona had hanged a woman on it, and it had gone horribly wrong.
-8:49.7  2.1s [gallows_r]  | Ruth Judd appeals and loses.
-8:51.8  1.5s [bnf_two] caption: Leaving court after the sentence, 1932 · Agence Mondial, BnF  | She will be the next.
-8:53.3  3.8s [cal_feb]  | The date is the 17th of February, 1933.
+8:45.1  2.4s [gallows] caption: The trap at Florence · Washington Times, 11 Feb 1932  | This is the trapdoor at the state prison.
+8:47.4  5.0s [gallows2]  | Two years earlier, Arizona had hanged a woman on it, and it had gone horribly wrong.
+8:52.4  2.1s [gallows_r]  | Ruth Judd appeals and loses.
+8:54.6  1.5s [bnf_two] caption: Leaving court after the sentence, 1932 · Agence Mondial, BnF  | She will be the next.
+8:56.0  3.8s [cal_feb]  | The date is the 17th of February, 1933.
 
 ## beat 42  mood=tension amb=street fx=[] silence_after=0
-8:57.1  2.8s [yard_f]  | Three days after Christmas, they put her in a car,
-8:59.9  2.8s [yard_f_r2]  | without telling her why and drive her to Phoenix.
-9:02.7  1.9s [d_yard]  | It is a grand jury, and they
-9:04.6  1.8s [d_yard_r2]  | let her talk for four hours.
-9:06.4  2.3s [rocker]  | She had killed in self -defense, she said,
-9:08.7  2.8s [hallo_f2]  | and Jack Halloran, she claimed, had seen to the bodies.
-9:11.5  3.1s [d_rocker] caption: Washington Times, 3 January 1933  | They believed her. They asked for her life to be spared,
-9:14.7  1.9s [halloran_f]  | and they charged him.
+8:59.8  2.8s [yard_f]  | Three days after Christmas, they put her in a car,
+9:02.7  2.8s [yard_f_r2]  | without telling her why and drive her to Phoenix.
+9:05.5  1.9s [d_yard]  | It is a grand jury, and they
+9:07.3  1.8s [d_yard_r2]  | let her talk for four hours.
+9:09.2  2.3s [rocker]  | She had killed in self -defense, she said,
+9:11.4  2.8s [hallo_f2]  | and Jack Halloran, she claimed, had seen to the bodies.
+9:14.3  3.1s [d_rocker] caption: Washington Times, 3 January 1933  | They believed her. They asked for her life to be spared,
+9:17.4  1.9s [halloran_f]  | and they charged him.
 
 ## beat 43  mood=chase amb=crowd fx=[] silence_after=0
-9:16.6  1.4s [d_stand] caption: On the witness stand · 20 January 1933  | In January, there is a
-9:18.0  2.6s [halloran_f]  | hearing to decide if Halloran should be tried.
-9:20.6  1.6s [stand_f]  | She is the witness against him,
-9:22.1  2.1s [d_halloran]  | his lawyer wants her evidence thrown out,
-9:24.3  2.1s [d_halloran_r2]  | because she is not in her right mind.
-9:26.4  2.3s [d_stand2]  | If a court agreed, it might save her neck.
-9:28.6  3.6s [t_prove]  | You're trying to prove me insane, she shouts.
+9:19.3  1.4s [d_stand] caption: On the witness stand · 20 January 1933  | In January, there is a
+9:20.7  2.6s [halloran_f]  | hearing to decide if Halloran should be tried.
+9:23.3  1.6s [stand_f]  | She is the witness against him,
+9:24.9  2.1s [d_halloran]  | his lawyer wants her evidence thrown out,
+9:27.0  2.1s [d_halloran_r2]  | because she is not in her right mind.
+9:29.1  2.3s [d_stand2]  | If a court agreed, it might save her neck.
+9:31.4  3.6s [t_prove]  | You're trying to prove me insane, she shouts.
 
 ## beat 44  mood=reveal amb=room fx=[] silence_after=0
-9:32.3  5.1s [t_print]  | An expert swears to a bloody fingerprint on the window blind of a different size from hers,
-9:37.3  2.5s [house_z]  | but the judge has a problem. If she
-9:39.8  2.5s [house_z_r2]  | killed in self -defense, it was not a crime,
-9:42.3  2.0s [d_halloran]  | and if there was no crime, Halloran
-9:44.3  2.0s [d_halloran_r2]  | cannot be charged with hiding one.
-9:46.3  1.9s [hallo_f2]  | He goes home, cleared, and
-9:48.2  1.9s [hallo_f2_r2]  | he is never tried.
+9:35.0  5.1s [t_print]  | An expert swears to a bloody fingerprint on the window blind of a different size from hers,
+9:40.1  2.5s [house_z]  | but the judge has a problem. If she
+9:42.5  2.5s [house_z_r2]  | killed in self -defense, it was not a crime,
+9:45.0  2.0s [d_halloran]  | and if there was no crime, Halloran
+9:47.0  2.0s [d_halloran_r2]  | cannot be charged with hiding one.
+9:49.1  1.9s [hallo_f2]  | He goes home, cleared, and
+9:51.0  1.9s [hallo_f2_r2]  | he is never tried.
 
 ## beat 45  mood=sorrow amb= fx=[] silence_after=0
-9:50.1  1.9s [cal14]  | The hanging is put off to April,
-9:52.1  4.1s [jury]  | and now three of the men who had voted for it say that they never meant it.
-9:56.2  5.9s [t_talk]  | Another juror had told them that if she was going to die, she would talk, and then somebody would change the sentence.
-10:02.1  1.8s [gallows2]  | Nobody changes it.
+9:52.9  1.9s [cal14]  | The hanging is put off to April,
+9:54.8  4.1s [jury]  | and now three of the men who had voted for it say that they never meant it.
+9:58.9  5.9s [t_talk]  | Another juror had told them that if she was going to die, she would talk, and then somebody would change the sentence.
+10:04.9  1.8s [gallows2]  | Nobody changes it.
 
 ## beat 46  mood=chase amb=night fx=[] silence_after=0
-10:04.0  3.2s [deathcell] caption: In her cell at Florence · Evening Star, 7 April 1933  | One night a guard finds her sawing at a bar of her cell.
-10:07.2  3.4s [t_ready]  | She wants to be ready, she tells him, if there is a chance.
-10:10.5  2.2s [d_oval]  | A few weeks later it takes a matron and a
-10:12.7  2.2s [d_oval_r2]  | guard to get a razor blade away from her.
-10:14.9  2.5s [cal21]  | It is less than two weeks now.
+10:06.7  3.2s [deathcell] caption: In her cell at Florence · Evening Star, 7 April 1933  | One night a guard finds her sawing at a bar of her cell.
+10:09.9  3.4s [t_ready]  | She wants to be ready, she tells him, if there is a chance.
+10:13.3  2.2s [d_oval]  | A few weeks later it takes a matron and a
+10:15.4  2.2s [d_oval_r2]  | guard to get a razor blade away from her.
+10:17.6  2.5s [cal21]  | It is less than two weeks now.
 
 ## beat 47  mood=tension amb=clock fx=[] silence_after=0
-10:17.4  5.0s [deathdoor] caption: Her husband leaves the death house · 17 April 1933  | The law in Arizona leaves her one chance, and only the prison warden can use it.
-10:22.3  5.1s [moods] caption: Daily Alaska Empire, 24 April 1933  | Nobody may be hanged who is insane. If he thinks that she has lost her mind in his prison,
-10:27.4  3.9s [hearing3] caption: At the sanity hearing · 17 April 1933  | he may ask for a new jury. They will not ask what she did.
-10:31.3  3.3s [oval_f]  | They will only look at her and decide whether she is sane.
-10:34.6  2.8s [t_threefourths]  | Nine votes out of 12 are enough.
+10:20.1  5.0s [deathdoor] caption: Her husband leaves the death house · 17 April 1933  | The law in Arizona leaves her one chance, and only the prison warden can use it.
+10:25.1  5.1s [moods] caption: Daily Alaska Empire, 24 April 1933  | Nobody may be hanged who is insane. If he thinks that she has lost her mind in his prison,
+10:30.2  3.9s [hearing3] caption: At the sanity hearing · 17 April 1933  | he may ask for a new jury. They will not ask what she did.
+10:34.0  3.3s [oval_f]  | They will only look at her and decide whether she is sane.
+10:37.4  2.8s [t_threefourths]  | Nine votes out of 12 are enough.
 
 ## beat 48  mood= amb= fx=['paper'] silence_after=0
-10:37.4  3.0s [t_hearst]  | What is to be gained by hanging Ruth Judd?
-10:40.4  4.9s [d_judd33] caption: Winnie Ruth Judd, January 1933  | William Randolph Hearst prints the question in his newspapers over his own name.
-10:45.4  4.0s [deathcell_r]  | A week before the date, the warden asks for his jury.
+10:40.2  3.0s [t_hearst]  | What is to be gained by hanging Ruth Judd?
+10:43.2  4.9s [d_judd33] caption: Winnie Ruth Judd, January 1933  | William Randolph Hearst prints the question in his newspapers over his own name.
+10:48.1  4.0s [deathcell_r]  | A week before the date, the warden asks for his jury.
 
 ## beat 49  mood=dread amb=crowd fx=[] silence_after=0
-10:49.3  3.2s [hearing3]  | They are ranchers and cowboys and they sit and watch her.
-10:52.5  1.9s [hearing_f]  | She does not seem to hear anything.
-10:54.5  2.1s [oval_f]  | Then she shrieks that they are all degenerates
-10:56.6  2.3s [d_hearing] caption: At the sanity hearing · Washington Times, 17 April 1933  | and is carried out fighting.
-10:58.9  3.9s [cal28]  | The hanging is put off by seven days so that they can finish.
-11:02.9  2.8s [d_deathdoor]  | On a Saturday night, they go out to vote.
+10:52.1  3.2s [hearing3]  | They are ranchers and cowboys and they sit and watch her.
+10:55.3  1.9s [hearing_f]  | She does not seem to hear anything.
+10:57.2  2.1s [oval_f]  | Then she shrieks that they are all degenerates
+10:59.4  2.3s [d_hearing] caption: At the sanity hearing · Washington Times, 17 April 1933  | and is carried out fighting.
+11:01.7  3.9s [cal28]  | The hanging is put off by seven days so that they can finish.
+11:05.6  2.8s [d_deathdoor]  | On a Saturday night, they go out to vote.
 
 ## beat 50  mood=silence amb=none fx=[] silence_after=2.0
-11:05.7  3.8s [votes]  | 9 -3
+11:08.4  3.8s [votes]  | 9 -3
 
 ## beat 51  mood=reveal amb=crowd fx=[] silence_after=0
-11:09.4  4.0s [t_cheer]  | The courtroom cheers. They bring her in while people are still cheering
-11:13.5  2.9s [d_hearing]  | and she does not seem to know what it is for.
-11:16.4  1.5s [bnf_h]  | Her husband has to tell her,
-11:17.8  5.2s [t_remains]  | but the death sentence has not been canceled and it will not be for another 19 years.
-11:23.1  1.5s [d_judd33]  | It is waiting for her.
-11:24.5  2.6s [t_regain]  | If she gets better, they will hang her.
+11:12.2  4.0s [t_cheer]  | The courtroom cheers. They bring her in while people are still cheering
+11:16.2  2.9s [d_hearing]  | and she does not seem to know what it is for.
+11:19.1  1.5s [bnf_h]  | Her husband has to tell her,
+11:20.6  5.2s [t_remains]  | but the death sentence has not been canceled and it will not be for another 19 years.
+11:25.8  1.5s [d_judd33]  | It is waiting for her.
+11:27.3  2.6s [t_regain]  | If she gets better, they will hang her.
 
 ## beat 52  mood=dread amb=none fx=[] silence_after=1.5
-11:27.1  3.1s [d_deathdoor]  | And there is somebody who could have told those 12 men more.
-11:30.2  1.7s [box_shut]  | He is one of her own lawyers.
-11:31.9  2.5s [cal6]  | He has had her letter for two weeks now, and he has read it,
-11:34.4  5.2s [key_plain]  | and he has not said a word about it.
+11:29.8  3.1s [d_deathdoor]  | And there is somebody who could have told those 12 men more.
+11:32.9  1.7s [box_shut]  | He is one of her own lawyers.
+11:34.6  2.5s [cal6]  | He has had her letter for two weeks now, and he has read it,
+11:37.2  5.2s [key_plain]  | and he has not said a word about it.
 
 ## beat 53  mood=sorrow amb=room fx=[] silence_after=0
-11:39.7  4.1s [hospital] caption: The Arizona State Hospital building, photographed in 2014  | Six years later, her father is ill and cannot leave his bed.
-11:43.7  4.1s [hospital_r2]  | He and her mother have moved to Phoenix to be near the state hospital.
-11:47.8  1.5s [d_moodc]  | She has been a good patient.
-11:49.2  1.9s [mood_smile]  | She does the other women's hair.
-11:51.1  2.6s [ruth39_f]  | She asks if she may go to him just once.
-11:53.7  1.8s [hospital_n]  | The answer is no.
+11:42.4  4.1s [hospital] caption: The Arizona State Hospital building, photographed in 2014  | Six years later, her father is ill and cannot leave his bed.
+11:46.5  4.1s [hospital_r2]  | He and her mother have moved to Phoenix to be near the state hospital.
+11:50.5  1.5s [d_moodc]  | She has been a good patient.
+11:52.0  1.9s [mood_smile]  | She does the other women's hair.
+11:53.8  2.6s [ruth39_f]  | She asks if she may go to him just once.
+11:56.4  1.8s [hospital_n]  | The answer is no.
 
 ## beat 54  mood=tension amb=night fx=['door'] silence_after=0
-11:55.5  2.2s [n1]  | That is October 1939.
-11:57.7  1.8s [d_ruth39] caption: Washington Daily News, 26 October 1939  | On the Tuesday night, the attendants look
-11:59.5  1.8s [d_ruth39_r2]  | in and see her asleep.
-12:01.3  2.2s [t_bed]  | They see her asleep in the morning too.
-12:03.5  3.3s [hospital]  | It is past nine when they find that there is nobody in the bed.
-12:06.8  2.4s [ruth39_f]  | She has made a woman out of bed clothes, and
-12:09.2  2.4s [ruth39_f_r2]  | she has a start of 12 hours.
+11:58.3  2.2s [n1]  | That is October 1939.
+12:00.5  1.8s [d_ruth39] caption: Washington Daily News, 26 October 1939  | On the Tuesday night, the attendants look
+12:02.3  1.8s [d_ruth39_r2]  | in and see her asleep.
+12:04.0  2.2s [t_bed]  | They see her asleep in the morning too.
+12:06.2  3.3s [hospital]  | It is past nine when they find that there is nobody in the bed.
+12:09.5  2.4s [ruth39_f]  | She has made a woman out of bed clothes, and
+12:12.0  2.4s [ruth39_f_r2]  | she has a start of 12 hours.
 
 ## beat 55  mood=chase amb=night fx=['step', 'step', 'step'] silence_after=0
-12:11.7  3.2s [d_ruth39n]  | At midnight, she had been standing in her parents' house.
-12:14.9  4.7s [t_fifteen]  | She gave them a quarter of an hour. They begged her to wait while they rang the hospital.
-12:19.6  3.3s [door_n]  | She went out again, on foot, into the dark.
+12:14.4  3.2s [d_ruth39n]  | At midnight, she had been standing in her parents' house.
+12:17.6  4.7s [t_fifteen]  | She gave them a quarter of an hour. They begged her to wait while they rang the hospital.
+12:22.3  3.3s [door_n]  | She went out again, on foot, into the dark.
 
 ## beat 56  mood=calm amb=none fx=[] silence_after=0
-12:22.9  4.7s [t_induce]  | The governor of Arizona makes a promise to an escaped murderous in the newspapers.
-12:27.6  1.0s [hospital_d]  | If she comes back,
-12:28.7  2.2s [d_ruth39]  | nobody will try to have her declared sane,
-12:30.8  4.1s [t_beauty]  | and the head of the hospital offers her a beauty parlor of her own.
+12:25.7  4.7s [t_induce]  | The governor of Arizona makes a promise to an escaped murderous in the newspapers.
+12:30.4  1.0s [hospital_d]  | If she comes back,
+12:31.4  2.2s [d_ruth39]  | nobody will try to have her declared sane,
+12:33.6  4.1s [t_beauty]  | and the head of the hospital offers her a beauty parlor of her own.
 
 ## beat 57  mood=dread amb=night fx=['stamp', 'stamp'] silence_after=2.4
-12:34.9  2.1s [hospital_n]  | She sleeps in an orange grove in
-12:37.0  2.1s [hospital_n_r2]  | a maze field in a cemetery.
-12:39.1  2.1s [d_table]  | In an empty house, she cuts her initials
-12:41.1  2.1s [d_table_r2]  | into the windowsill with the date.
-12:43.2  2.2s [hospital_d]  | On the sixth night, the staff are out, closing
-12:45.4  2.2s [hospital_d_r2]  | in on her across the grounds.
-12:47.5  5.3s [door_knock]  | And there is a knock at the door of the ward.
+12:37.6  2.1s [hospital_n]  | She sleeps in an orange grove in
+12:39.7  2.1s [hospital_n_r2]  | a maze field in a cemetery.
+12:41.8  2.1s [d_table]  | In an empty house, she cuts her initials
+12:43.9  2.1s [d_table_r2]  | into the windowsill with the date.
+12:46.0  2.2s [hospital_d]  | On the sixth night, the staff are out, closing
+12:48.1  2.2s [hospital_d_r2]  | in on her across the grounds.
+12:50.3  5.3s [door_knock]  | And there is a knock at the door of the ward.
 
 ## beat 58  mood=reveal amb=room fx=['door'] silence_after=0
-12:52.8  1.1s [door_open]  | They open it.
-12:53.9  1.9s [here_f]  | No shoes. A sprained
-12:55.9  1.9s [here_f_r2]  | ankle tied up in a girdle,
-12:57.8  4.3s [t_hereiam]  | a pillowcase with crusts in it, and a green orange that she has sucked dry.
-13:02.1  2.8s [d_here]  | Well, she says, here I am.
+12:55.5  1.1s [door_open]  | They open it.
+12:56.7  1.9s [here_f]  | No shoes. A sprained
+12:58.6  1.9s [here_f_r2]  | ankle tied up in a girdle,
+13:00.5  4.3s [t_hereiam]  | a pillowcase with crusts in it, and a green orange that she has sucked dry.
+13:04.8  2.8s [d_here]  | Well, she says, here I am.
 
 ## beat 59  mood=chase amb=night fx=['door'] silence_after=0
-13:04.9  4.4s [n2]  | The second time is five weeks later, the ward door is standing open.
-13:09.3  3.5s [t_second]  | While a minister is preaching in his church, she is in his kitchen,
-13:12.8  3.4s [hospital_nw]  | taking a coat, some crackers and his oranges.
-13:16.2  3.2s [mood_smile]  | She leaves him a note to say that she is sorry.
+13:07.6  4.4s [n2]  | The second time is five weeks later, the ward door is standing open.
+13:12.0  3.5s [t_second]  | While a minister is preaching in his church, she is in his kitchen,
+13:15.6  3.4s [hospital_nw]  | taking a coat, some crackers and his oranges.
+13:19.0  3.2s [mood_smile]  | She leaves him a note to say that she is sorry.
 
 ## beat 60  mood= amb=wind fx=[] silence_after=0
-13:19.5  1.6s [t_jitters]  | Bloodhounds find nothing.
-13:21.1  3.7s [d_smile]  | A sheriff in Mississippi locks up a lady from Chicago by mistake.
-13:24.7  4.6s [map_yuma]  | It takes 12 days. They find Ruth Judd in Yuma, nearly 200 miles away,
-13:29.4  2.1s [ruth39_f]  | on the edge of California.
+13:22.2  1.6s [t_jitters]  | Bloodhounds find nothing.
+13:23.8  3.7s [d_smile]  | A sheriff in Mississippi locks up a lady from Chicago by mistake.
+13:27.5  4.6s [map_yuma]  | It takes 12 days. They find Ruth Judd in Yuma, nearly 200 miles away,
+13:32.1  2.1s [ruth39_f]  | on the edge of California.
 
 ## beat 61  mood=calm amb=none fx=['stamp', 'stamp'] silence_after=0
-13:31.5  3.8s [t_joke]  | By now, she is a joke. A newspaper prints a forecast for
-13:35.2  3.8s [t_joke_r2]  | 1940, February. Ruth Judd will escape again.
-13:39.0  0.8s [moods]  | March, Hitler will
-13:39.8  4.7s [d_oval]  | say that his patience is being exhausted, and Ruth Judd will escape again.
-13:44.5  2.0s [t_joke2]  | April, Ruth Judd will escape.
-13:46.5  3.1s [facemap]  | It goes on like that to the end of the year.
+13:34.2  3.8s [t_joke]  | By now, she is a joke. A newspaper prints a forecast for
+13:38.0  3.8s [t_joke_r2]  | 1940, February. Ruth Judd will escape again.
+13:41.7  0.8s [moods]  | March, Hitler will
+13:42.6  4.7s [d_oval]  | say that his patience is being exhausted, and Ruth Judd will escape again.
+13:47.2  2.0s [t_joke2]  | April, Ruth Judd will escape.
+13:49.2  3.1s [facemap]  | It goes on like that to the end of the year.
 
 ## beat 62  mood=tension amb=night fx=['door'] silence_after=0
-13:49.6  4.2s [n3]  | Number three, 1947. It is a Sunday night in May.
-13:53.8  4.3s [t_twodoors]  | There are two locked doors between her and the garden, one upstairs and one down,
-13:58.1  3.3s [hospital_n]  | half past midnight, and she has gone through both.
-14:01.4  6.8s [key_ward]  | The hospital believes that she had a key. No one at the hospital can say who gave it to her, and she does not tell them.
-14:08.2  3.3s [t_conniv]  | They catch her in an orange grove 12 hours later.
+13:52.3  4.2s [n3]  | Number three, 1947. It is a Sunday night in May.
+13:56.5  4.3s [t_twodoors]  | There are two locked doors between her and the garden, one upstairs and one down,
+14:00.8  3.3s [hospital_n]  | half past midnight, and she has gone through both.
+14:04.1  6.8s [key_ward]  | The hospital believes that she had a key. No one at the hospital can say who gave it to her, and she does not tell them.
+14:11.0  3.3s [t_conniv]  | They catch her in an orange grove 12 hours later.
 
 ## beat 63  mood=sorrow amb=room fx=[] silence_after=0
-14:11.5  1.2s [d_moodc]  | By 1951,
-14:12.7  1.7s [bnf_h]  | her husband has died.
-14:14.4  5.7s [hospital_w]  | Her mother is 84 and is a patient in the same hospital, in the room next to hers.
-14:20.0  4.3s [d_white]  | Another patient tells Ruth that the two of them are going to be separated.
+14:14.2  1.2s [d_moodc]  | By 1951,
+14:15.4  1.7s [bnf_h]  | her husband has died.
+14:17.1  5.7s [hospital_w]  | Her mother is 84 and is a patient in the same hospital, in the room next to hers.
+14:22.8  4.3s [d_white]  | Another patient tells Ruth that the two of them are going to be separated.
 
 ## beat 64  mood=tension amb=room fx=['door'] silence_after=0
-14:24.4  0.9s [mood_c]  | It is not true,
-14:25.2  5.0s [t_mother]  | but for weeks she knots rags in yarn and a length of ironing cord. In November she
-14:30.2  5.0s [t_mother_r2]  | goes into her mother, ties one end to the bed, and climbs out of the window.
-14:35.2  0.8s [n4]  | Number four,
-14:36.0  5.6s [t_fourth]  | two policemen see her in the street in somebody else's fur coat and she begs them to let her go.
+14:27.1  0.9s [mood_c]  | It is not true,
+14:28.0  5.0s [t_mother]  | but for weeks she knots rags in yarn and a length of ironing cord. In November she
+14:32.9  5.0s [t_mother_r2]  | goes into her mother, ties one end to the bed, and climbs out of the window.
+14:37.9  0.8s [n4]  | Number four,
+14:38.8  5.6s [t_fourth]  | two policemen see her in the street in somebody else's fur coat and she begs them to let her go.
 
 ## beat 65  mood=chase amb=wind fx=['door'] silence_after=0
-14:41.6  2.5s [n5]  | Number 5 February 1952
-14:44.1  9.1s [rope]  | It is a tower window this time three floors up and a rope made of the straps they used for tying patients down It is 48 feet long.
-14:53.3  2.2s [d_rope] caption: A nurse with the rope · Evening Star, 4 February 1952  | This is a nurse holding it.
-14:55.5  2.6s [rope_f]  | Ruth Judd is on it when it breaks.
+14:44.4  2.5s [n5]  | Number 5 February 1952
+14:46.9  9.1s [rope]  | It is a tower window this time three floors up and a rope made of the straps they used for tying patients down It is 48 feet long.
+14:56.0  2.2s [d_rope] caption: A nurse with the rope · Evening Star, 4 February 1952  | This is a nurse holding it.
+14:58.2  2.6s [rope_f]  | Ruth Judd is on it when it breaks.
 
 ## beat 66  mood=dread amb=night fx=[] silence_after=0
-14:58.1  2.0s [hospital_nw]  | She falls and gets up and
-15:00.1  2.4s [t_rope]  | friends carry her from house to house.
-15:02.5  5.7s [door_shut]  | On the fifth night at midnight, the director of the hospital hears somebody at the door of his own home.
-15:08.2  2.8s [d_judd33]  | There she is with her face cut and bruised.
-15:11.0  2.0s [t_imback]  | I'm back, she says.
+15:00.8  2.0s [hospital_nw]  | She falls and gets up and
+15:02.8  2.4s [t_rope]  | friends carry her from house to house.
+15:05.3  5.7s [door_shut]  | On the fifth night at midnight, the director of the hospital hears somebody at the door of his own home.
+15:10.9  2.8s [d_judd33]  | There she is with her face cut and bruised.
+15:13.7  2.0s [t_imback]  | I'm back, she says.
 
 ## beat 67  mood=reveal amb=none fx=[] silence_after=0
-15:13.0  2.7s [d_white]  | Two men had talked to the director before she knocked.
-15:15.7  6.6s [hospital]  | He would not say who they were. One report, which nobody confirmed, said that it was a bargain. She would come back,
-15:22.3  4.1s [d_stand2]  | and a grand jury would hear her story. A grand jury did hear it.
-15:26.4  1.7s [t_commute]  | In May, the governor signed a paper,
-15:28.2  3.6s [bnf_face]  | and after 19 years, the death sentence was gone.
+15:15.7  2.7s [d_white]  | Two men had talked to the director before she knocked.
+15:18.4  6.6s [hospital]  | He would not say who they were. One report, which nobody confirmed, said that it was a bargain. She would come back,
+15:25.0  4.1s [d_stand2]  | and a grand jury would hear her story. A grand jury did hear it.
+15:29.2  1.7s [t_commute]  | In May, the governor signed a paper,
+15:30.9  3.6s [bnf_face]  | and after 19 years, the death sentence was gone.
 
 ## beat 68  mood=tension amb=water fx=[] silence_after=0
-15:31.7  2.0s [t_friends]  | Now her friend said she would stop.
-15:33.7  1.9s [d_moodc]  | In November, she says that she has a
-15:35.6  1.9s [d_moodc_r2]  | headache and would like a bath.
-15:37.5  2.5s [n6]  | A quarter of an hour later, the bathroom is empty.
-15:40.0  2.2s [screen]  | She had been sawing through the window screen for months
-15:42.2  2.5s [t_gum]  | and filling the cuts with chewing gum.
-15:44.8  1.9s [t_sixth]  | Number six, they bring her back
-15:46.7  2.5s [hospital_w]  | and for ten years she stays.
+15:34.5  2.0s [t_friends]  | Now her friend said she would stop.
+15:36.4  1.9s [d_moodc]  | In November, she says that she has a
+15:38.4  1.9s [d_moodc_r2]  | headache and would like a bath.
+15:40.3  2.5s [n6]  | A quarter of an hour later, the bathroom is empty.
+15:42.8  2.2s [screen]  | She had been sawing through the window screen for months
+15:45.0  2.5s [t_gum]  | and filling the cuts with chewing gum.
+15:47.5  1.9s [t_sixth]  | Number six, they bring her back
+15:49.4  2.5s [hospital_w]  | and for ten years she stays.
 
 ## beat 69  mood=chase amb=night fx=['door'] silence_after=1.8
-15:49.2  3.3s [hospital_nw]  | On a Monday night in October 1962, she is 57
-15:52.5  2.5s [n7]  | and she goes out by the front door.
-15:55.0  2.9s [t_seventh]  | The hospital said that it had been left unlocked.
-15:57.9  3.4s [key_ward]  | In the story that was told later, a friend had given her a key.
-16:01.3  3.0s [hospital_n]  | She walks across the grass to where some men building a motorway
-16:04.3  4.2s [t_fence]  | have knocked down the fence.
+15:51.9  3.3s [hospital_nw]  | On a Monday night in October 1962, she is 57
+15:55.2  2.5s [n7]  | and she goes out by the front door.
+15:57.8  2.9s [t_seventh]  | The hospital said that it had been left unlocked.
+16:00.6  3.4s [key_ward]  | In the story that was told later, a friend had given her a key.
+16:04.1  3.0s [hospital_n]  | She walks across the grass to where some men building a motorway
+16:07.1  4.2s [t_fence]  | have knocked down the fence.
 
 ## beat 70  mood=calm amb=wind fx=[] silence_after=0
-16:08.6  6.7s [bnf_n]  | This time, nobody finds her in an orange grove. In the hills near San Francisco, an old lady takes on a companion.
-16:15.3  5.1s [mood_smile]  | She says her name is Marion Lane, and she is exactly what the family were hoping for.
-16:20.4  2.2s [bnf_face]  | She stays until the old lady dies,
-16:22.6  2.9s [d_smile]  | then they offer her a cottage of her own.
+16:11.3  6.7s [bnf_n]  | This time, nobody finds her in an orange grove. In the hills near San Francisco, an old lady takes on a companion.
+16:18.1  5.1s [mood_smile]  | She says her name is Marion Lane, and she is exactly what the family were hoping for.
+16:23.2  2.2s [bnf_face]  | She stays until the old lady dies,
+16:25.3  2.9s [d_smile]  | then they offer her a cottage of her own.
 
 ## beat 71  mood=tension amb=none fx=[] silence_after=0
-16:25.5  2.4s [moods]  | It lasts for six years and eight months.
-16:27.8  6.5s [d_ruth39]  | In June 1969, the police find out who Marion Lane is and take her back to Arizona.
-16:34.3  1.6s [bnf_n]  | She is 64.
-16:35.9  1.8s [counsel]  | Now she fights it with lawyers.
-16:37.6  4.1s [rails]  | Three days before Christmas, 1971, she is given her parole
-16:41.7  4.1s [judd33_f]  | and she goes home to California.
+16:28.2  2.4s [moods]  | It lasts for six years and eight months.
+16:30.6  6.5s [d_ruth39]  | In June 1969, the police find out who Marion Lane is and take her back to Arizona.
+16:37.1  1.6s [bnf_n]  | She is 64.
+16:38.6  1.8s [counsel]  | Now she fights it with lawyers.
+16:40.4  4.1s [rails]  | Three days before Christmas, 1971, she is given her parole
+16:44.5  4.1s [judd33_f]  | and she goes home to California.
 
 ## beat 72  mood=dread amb=room fx=[] silence_after=0
-16:45.8  4.1s [t_surrender]  | For years, the story that she told in public was self -defense.
-16:49.9  3.1s [rocker]  | Sammy had the gun and somebody else had seen to the bodies.
-16:53.1  4.8s [cal6]  | But on the 6th of April 1933, two weeks before the Cowboys voted,
-16:57.9  4.6s [deathcell]  | she sat in her cell and wrote to one of her lawyers, H .G. Richardson.
-17:02.5  3.2s [hands_n]  | She called it her first and only confession.
+16:48.6  4.1s [t_surrender]  | For years, the story that she told in public was self -defense.
+16:52.7  3.1s [rocker]  | Sammy had the gun and somebody else had seen to the bodies.
+16:55.8  4.8s [cal6]  | But on the 6th of April 1933, two weeks before the Cowboys voted,
+17:00.7  4.6s [deathcell]  | she sat in her cell and wrote to one of her lawyers, H .G. Richardson.
+17:05.3  3.2s [hands_n]  | She called it her first and only confession.
 
 ## beat 73  mood=dread amb=none fx=['door'] silence_after=1.8
-17:05.7  3.1s [box_open]  | A journalist in Phoenix has published what it says.
-17:08.8  3.3s [anne_f]  | She had planned to kill Anne by herself over a man.
-17:12.1  2.3s [dup_n]  | She waited until the milkman had been.
-17:14.4  2.6s [sammy_f]  | She had never dreamt of hurting Sammy.
-17:17.0  2.5s [anne_sammy]  | But Sammy heard the shot and came in.
-17:19.4  7.7s [o_trunks_n]  | And afterwards, nobody helped her, she says. Not with the bodies and not with the trunks.
+17:08.5  3.1s [box_open]  | A journalist in Phoenix has published what it says.
+17:11.6  3.3s [anne_f]  | She had planned to kill Anne by herself over a man.
+17:14.9  2.3s [dup_n]  | She waited until the milkman had been.
+17:17.1  2.6s [sammy_f]  | She had never dreamt of hurting Sammy.
+17:19.7  2.5s [anne_sammy]  | But Sammy heard the shot and came in.
+17:22.2  7.7s [o_trunks_n]  | And afterwards, nobody helped her, she says. Not with the bodies and not with the trunks.
 
 ## beat 74  mood=tension amb= fx=['door'] silence_after=0
-17:27.1  5.8s [cell_f]  | Richardson had just asked for a new trial, and he had asked for it on her other story. He read this one.
-17:32.9  2.1s [key_plain]  | He locked it in a safe deposit box,
-17:35.1  2.3s [deathcell_r]  | and he did not tell the court.
+17:29.9  5.8s [cell_f]  | Richardson had just asked for a new trial, and he had asked for it on her other story. He read this one.
+17:35.7  2.1s [key_plain]  | He locked it in a safe deposit box,
+17:37.8  2.3s [deathcell_r]  | and he did not tell the court.
 
 ## beat 75  mood=sorrow amb= fx=[] silence_after=0
-17:37.4  3.3s [box_shut]  | After he died, she wrote to his widow again and again
-17:40.6  2.1s [cell_f]  | and asked for it back.
-17:42.8  4.7s [hospital_d]  | She was afraid that it would keep her in the hospital. The widow would not send it.
-17:47.5  3.8s [d_bnf2]  | Ruth Judd died in 1998 at 93.
-17:51.3  5.6s [box_open]  | A few years later, somebody handed the letter to the state archives and did not leave a name.
+17:40.1  3.3s [box_shut]  | After he died, she wrote to his widow again and again
+17:43.4  2.1s [cell_f]  | and asked for it back.
+17:45.5  4.7s [hospital_d]  | She was afraid that it would keep her in the hospital. The widow would not send it.
+17:50.2  3.8s [d_bnf2]  | Ruth Judd died in 1998 at 93.
+17:54.0  5.6s [box_open]  | A few years later, somebody handed the letter to the state archives and did not leave a name.
 
 ## beat 76  mood=sorrow amb=wind fx=[] silence_after=0
-17:56.8  0.8s [d_anne]  | Ann LaRoy and
-17:57.7  5.1s [d_sammy]  | Hedvig Samuelson had lived together in Alaska before they came to Phoenix. Hedvig
-18:02.8  5.1s [d_sammy_r2]  | had taught at the school in Juneau, and Ann had been a nurse, and people remembered them.
-18:07.9  4.0s [t_notinsane]  | She's not insane, somebody told the newspaper there two days after the vote.
-18:11.8  0.8s [t_shame]  | It's a shame,
-18:12.7  3.0s [anne_sammy]  | and nobody was ever tried for killing Sammy.
+17:59.6  0.8s [d_anne]  | Ann LaRoy and
+18:00.4  5.1s [d_sammy]  | Hedvig Samuelson had lived together in Alaska before they came to Phoenix. Hedvig
+18:05.5  5.1s [d_sammy_r2]  | had taught at the school in Juneau, and Ann had been a nurse, and people remembered them.
+18:10.6  4.0s [t_notinsane]  | She's not insane, somebody told the newspaper there two days after the vote.
+18:14.6  0.8s [t_shame]  | It's a shame,
+18:15.4  3.0s [anne_sammy]  | and nobody was ever tried for killing Sammy.
 
 ## beat 77  mood=dread amb= fx=[] silence_after=0
-18:15.7  2.1s [torn]  | So is the letter the truth?
-18:17.8  4.2s [cell_f]  | A man who wrote a book about her called it just another of her many confessions.
-18:22.0  4.5s [d_judd33]  | She was fifteen days from the gallows when she wrote it, and she had said other things before.
-18:26.5  5.0s [hallo_f2]  | If it is true, she had accused an innocent man, and a court was right to clear him.
-18:31.5  2.0s [lightsoff]  | If it is false, then we still do not
-18:33.5  2.6s [dup_n]  | know what happened in that house.
+18:18.4  2.1s [torn]  | So is the letter the truth?
+18:20.5  4.2s [cell_f]  | A man who wrote a book about her called it just another of her many confessions.
+18:24.7  4.5s [d_judd33]  | She was fifteen days from the gallows when she wrote it, and she had said other things before.
+18:29.3  5.0s [hallo_f2]  | If it is true, she had accused an innocent man, and a court was right to clear him.
+18:34.2  2.0s [lightsoff]  | If it is false, then we still do not
+18:36.2  2.6s [dup_n]  | know what happened in that house.
 
 ## beat 78  mood=tension amb=none fx=[] silence_after=0
-18:36.0  2.1s [jury]  | One jury sentenced her to hang.
-18:38.2  2.3s [rocker]  | One believed that it was self -defense.
-18:40.5  1.7s [hearing3]  | One found her insane.
-18:42.2  2.4s [box_shut]  | As far as we know, none of them was shown the letter.
-18:44.6  2.2s [d_bnf] caption: Leaving court, 1932 · Agence Mondial, BnF  | So which do you believe, the story that she told
-18:46.8  2.1s [eyes]  | or the one that she wanted back?
-18:48.9  4.0s [d_ruth2]  | Tell me below, subscribe, and I will have another one for you tomorrow.
-18:52.9  4.0s [d_ruth2_r2]  | 
+18:38.8  2.1s [jury]  | One jury sentenced her to hang.
+18:40.9  2.3s [rocker]  | One believed that it was self -defense.
+18:43.2  1.7s [hearing3]  | One found her insane.
+18:44.9  2.4s [box_shut]  | As far as we know, none of them was shown the letter.
+18:47.4  2.2s [d_bnf] caption: Leaving court, 1932 · Agence Mondial, BnF  | So which do you believe, the story that she told
+18:49.6  2.1s [eyes]  | or the one that she wanted back?
+18:51.6  4.0s [d_ruth2]  | Tell me below, subscribe, and I will have another one for you tomorrow.
+18:55.7  4.0s [d_ruth2_r2]  | 

@@ -4,8 +4,8 @@ D=os.path.dirname(os.path.abspath(__file__)); BE=json.load(open(D+'/beats.json')
 def f(n): return f'assets/cards/{n[2:]}.mp4' if n[:2]=='c:' else f'assets/footage/{n[2:]}.mp4' if n[:2]=='v:' else f'assets/img/c_{n}.jpg'
 K=lambda *t,k='step',g=.6: [dict(at=x,kind=k,gain=g) for x in t]; knock=lambda t: [dict(at=t,kind='stamp',gain=.9),dict(at=t+.42,kind='stamp',gain=.9)]
 O={
-'01':dict(mood='tension',amb='crowd',amb_gain=.45),'02':dict(fx=K(1.4,k='paper')),'03':dict(fx=K(.6,1.2,1.8)),'05':dict(mood='dread'),'06':dict(mood='silence',amb='none',breathe=1.6),'07':dict(mood='chase',amb='street'),'08':dict(mood='tension',amb='room',fx=K(6.5,k='door')),'09':dict(),
-'10':dict(mood='chase',amb='none',fx=K(2.6,k='shutter')),'11':dict(mood='calm'),
+'01':dict(mood='tension',amb='crowd',amb_gain=.45),'02':dict(fx=K(1.4,k='paper')),'90':dict(mood='calm',amb='none',breathe=1.0,title_card=True,fx=K(.1,k='door')),'03':dict(fx=K(.6,1.2,1.8)),'05':dict(mood='dread'),'06':dict(mood='silence',amb='none',breathe=1.6),'07':dict(mood='chase',amb='street'),'08':dict(mood='tension',amb='room',fx=K(6.5,k='door')),'09':dict(),
+'10':dict(mood='chase',amb='none',fx=K(2.6,k='shutter')),'11':dict(mood='dread',breathe=1.0),
 '12':dict(mood='dread',amb='night',pause_before=1.2,**{'break':'low'}),'13':dict(fx=K(.5,1.0)),'14':dict(mood='tension'),'15':dict(fx=K(1.0,k='door')),'16':dict(amb='night',fx=K(6.2,6.7)),'17':dict(mood='silence',amb='none',breathe=2.4,fx=[dict(at=.5,kind='shutter',gain=.8)]),'18':dict(mood='tension',amb='night',fx=K(4.2,k='door')),'19':dict(mood='dread',amb='train',breathe=1.8),
 '20':dict(mood='sorrow',amb='none',pause_before=.8,**{'break':'none'}),'21':dict(mood='dread',amb='night'),
 '22':dict(mood='chase',amb='street',pause_before=1.2,**{'break':'riser'}),'23':dict(mood='tension',amb='room'),'24':dict(amb='water',amb_gain=.5),'25':dict(mood='dread',amb='wind'),'26':dict(fx=K(3.6,4.1,k='paper')),'27':dict(mood='tension',amb='street',fx=K(5.4,k='paper')),'28':dict(mood='chase'),'29':dict(mood='reveal',amb='crowd',fx=K(1.6,2.1,2.9,3.3,k='shutter'),breathe=2.2),
@@ -46,11 +46,11 @@ for i,b in enumerate(BE):
             T2.append(round(t+(z-t)*q/m,2))
     caps={}
     for s in S:
-        if s in CAP and s not in seen and b['id']!='11': caps[f(s)]=CAP[s]; seen.add(s)
+        if s in CAP and s not in seen and b['id']!='90': caps[f(s)]=CAP[s]; seen.add(s)
     e=dict(id=b['id'],visual=f(S[0]),shots=[f(s) for s in S2],at=T2,captions=caps,**o)
     if fast: e['pace']='fast'
     out.append(e)
-J=dict(tone='cold',paper='typed',music_db=-17,outro_img='',cta=[{'beat':'11'}],beats=out,chapters={'01':'The leaking trunk','12':'The dark house in Phoenix','22':'The hunt for Winnie Ruth Judd','32':'The trial and the wrong hand','41':'A date with the gallows','53':'The Arizona State Hospital','54':'Seven escapes','72':'The letter her lawyer hid','76':'Anne LeRoi and Hedvig Samuelson'})
+J=dict(tone='cold',paper='typed',music_db=-17,outro_img='',cta=[{'beat':'90'}],outro=False,beats=out,chapters={'01':'The leaking trunk','12':'The dark house in Phoenix','22':'The hunt for Winnie Ruth Judd','32':'The trial and the wrong hand','41':'A date with the gallows','53':'The Arizona State Hospital','54':'Seven escapes','72':'The letter her lawyer hid','76':'Anne LeRoi and Hedvig Samuelson'})
 if __name__=='__main__':
     json.dump(J,open(D+'/edit.json','w'),indent=1,ensure_ascii=False); json.dump(sorted(RF),open(D+'/reframe.json','w')); os.system(os.path.expanduser('~/kvenv/bin/python ')+D+'/reframe.py'); A={s for e in out for s in e['shots']}; print(sum(len(e['shots']) for e in out),'shots; missing',sorted(s for s in A if not os.path.exists(D+'/'+s)))
     from PIL import ImageFont; F=ImageFont.truetype('/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf',44); print('long',[c for c in CAP.values() if F.getlength(c)>1600]); import collections
