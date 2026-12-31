@@ -9,7 +9,7 @@ CUES={
 "06":"t_bodies",
 "07":"d_brother | brother_f@She had better | d_standing@In the middle | t_knew@The police do not | kin@He says",
 "08":"tag1 | o_trunks_n@At half past | trunk@They force | trunk_n@There are bedclothes | clues@Under the",
-"09":"trunk2 | o_hatsuit@And in the ladies | o_hatbox@Inside the hatbox | t_suit@is a small",
+"09":"trunk2 | o_hatsuit@And in the ladies | o_hatbox@Inside the hatbox",
 "10":"close_f | gallows2@A jury will | deathcell_r@They will lock | c:n1@Seven times | c:n5@And twice | here_f@she will walk",
 "11":"eyes | c:cal6@because fifteen | c:box_shut@and her own",
 "12":"dup_n | o_trunk_n@a removal man | dup_nz@All the lights | d_ruth39n@A woman is | dup_n@She wants",

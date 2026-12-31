@@ -57,8 +57,7 @@
 1:28.5  1.9s [trunk2]  | In the second trunk there is another,
 1:30.4  2.3s [o_hatsuit]  | and in the ladies waiting room somebody has
 1:32.7  2.3s [o_hatsuit_r2]  | left a suitcase and a hat box.
-1:34.9  0.9s [o_hatbox]  | Inside the hat box
-1:35.8  2.1s [t_suit]  | is a small pistol.
+1:34.9  3.0s [o_hatbox]  | Inside the hat box is a small pistol.
 
 ## beat 10  mood=chase amb=none fx=['shutter'] silence_after=0
 1:37.9  2.2s [close_f]  | Her name is Winnie Ruth Judd.

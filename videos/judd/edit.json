@@ -243,15 +243,13 @@
     "assets/img/c_trunk2.jpg",
     "assets/img/c_o_hatsuit.jpg",
     "assets/img/c_o_hatsuit_r2.jpg",
-    "assets/img/c_o_hatbox.jpg",
-    "assets/img/c_t_suit.jpg"
+    "assets/img/c_o_hatbox.jpg"
    ],
    "at": [
     0.0,
     1.86,
     4.15,
-    6.44,
-    7.32
+    6.44
    ],
    "captions": {},
    "pace": "fast"
