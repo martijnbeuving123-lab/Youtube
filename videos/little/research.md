@@ -31,3 +31,19 @@ Status checked 1 Jan 2027: convicted Los Angeles 2 Sep 2014 (three murders, sent
 - 31 profiles without a name published 1 Dec 2021 (FBI / CBS).
 - Barros on speaking: "I think it makes me a little stronger each time." "I'm doing it afraid. I'm doing it anyway." (S3)
 - Selection: "I'm not going to go over in the white neighborhood, pick like a little young teenage girl" (S5, police recording).
+
+## Added after the fact check (raw sources read line by line)
+- San Diego: one joint trial for Barros and Jackson; the jury deadlocked, no verdict, no retrial. ⚠ The 9-3 split is in one true-crime source only: "by one account".
+- Wall and hat in the interview film: visible in the FBI video. Where it was filmed is not stated, so not said.
+- Cities on the booking board: readable in the FBI picture (Cleveland 4-18-66, Baltimore 1967, Cincinnati 5-26-73, Macon 4-5-75, Pascagoula 8-11-77, California State Prison 8-14-85).
+- Clara Birdlong was 44 (Wikipedia table; CNN extract). Cemetery "just meters away from the road", five weeks (S3).
+- "Keep going along... Don't let him know you're afraid" and "So I just started having a conversation with him", "I'm a traveler": Barros to the BBC (S3); the first two belong to the later part of the attack.
+- His car, clothes and meats, mice in the trunk, "Did you like him?" "Yeah": Ben Davis, partner of his sister for over 20 years (S3).
+- Most victims black, sex work, drugs: S1, S3, S4, Wikipedia.
+- "Get up, put on something... It's about your mother", "I didn't hear from anyone for a long time": Brenda (S3).
+- Apodaca found by one boy kicking a ball, empty auto repair shop (Wikipedia).
+- "That's a pretty tall order just to do blindly": Bobby Bland (S4). Prison move as the price: FBI (S2). Son Damien was 14 when he was asked to look at the body (S4).
+- "This is all I've ever known": Mindy LaPree's son Will (S3). "I kind of felt like I deserved it... It was my fault": Barros (S3).
+- Zena Jones found by a fisherman near mile marker 722.2 (Wikipedia). The FBI lists the drawing under West Memphis, 1984; the year was Little's mistake. ⚠ No source ties that exact picture file to her by name: our reading, same place, same Jane Doe.
+- Hilda Nelson and Leila McClain "identified Samuel Little from photos": Oxygen extract.
+- First US conviction on DNA: Tommie Lee Andrews, Florida 1987.

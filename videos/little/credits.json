@@ -46,5 +46,37 @@
   "artist": "Ken Lund from Reno, Nevada, USA",
   "credit": "Wikimedia Commons",
   "kind": "case"
+ },
+ "gautier_cem": {
+  "title": "Historic Gautier Cemetery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Historic_Gautier_Cemetery.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Nolabob",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "birdlong_recon": {
+  "title": "1977 Jackson MS BlkFem Skeletal Recon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1977_Jackson_MS_BlkFem_Skeletal_Recon.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "CarlK90245",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "pas_sign": {
+  "title": "Pascagoula sign.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pascagoula_sign.jpg",
+  "license": "Public domain",
+  "artist": "User:Staecker",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "pas_bridge": {
+  "title": "Night Bridge - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Night_Bridge_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "artist": "---=XEON=---",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
  }
 }

@@ -27,14 +27,14 @@
  {
   "id": "04",
   "screen": "description",
-  "text": "She could tell nobody. But a friend talks her into it, and she walks into a police station in San Diego and gives them everything she has. His face. His car. The exact place.",
+  "text": "Hours later, a friend tells her to go to the police. So she does, and she gives them everything she has. His face. His car. The exact place.",
   "scene": "action",
   "turn": "she tells"
  },
  {
   "id": "05",
   "screen": "the lot at night",
-  "text": "October, nineteen eighty-four. A month has gone by. Just before five in the morning, two patrol officers turn in at the spot where he left her, a piece of waste ground near the highway. One of them, Wayne Spees, is still in training. There is a car.",
+  "text": "A month later, just before five in the morning, two patrol officers turn in at that place, a vacant lot near a highway in San Diego. One of them, Wayne Spees, is still in training. There is a car.",
   "scene": "action",
   "turn": "back to the same place"
  },
@@ -68,24 +68,24 @@
  {
   "id": "10",
   "screen": "Little's face",
-  "text": "Samuel Little. Two women, thirty days apart, on the same piece of ground. One of them described him before the police had ever seen him. The other was lying in his car.",
+  "text": "Samuel Little. Two women, about a month apart, on the same piece of ground. One of them had already given the police his description. The other was lying in his car.",
   "turn": "caught in the act"
  },
  {
   "id": "11",
   "screen": "twelve chairs",
-  "text": "He is tried for both of them. Laurie Barros goes to court, and tells twelve people what he did to her. They go out, and they vote. Three of them believe that it was attempted murder. Nine of them do not.",
+  "text": "He is tried for both. Laurie Barros tells twelve people what he did to her. And they can't agree. By one account, three of them believe that it was attempted murder, and nine of them do not. There is no verdict.",
   "turn": "nine to three"
  },
  {
   "id": "12",
   "screen": "her words",
-  "text": "They didn't believe me, she said, years later. According to the jury, I wasn't telling the truth."
+  "text": "I wasn't telling the truth, according to the jury, she said, years later. They didn't believe me."
  },
  {
   "id": "13",
   "screen": "sixteen photographs",
-  "text": "What the jury didn't know is that he had already killed dozens of women. He would kill dozens more. The police of eleven states had taken his picture. So how do you catch a man again and again, for forty years, and keep on letting him go?",
+  "text": "That was nineteen eighty-four. By his own account, he had been killing women for fourteen years, and he had another twenty to go. Police in eleven states had arrested him. So how do you catch a man again and again, and keep on letting him go?",
   "turn": "the question"
  },
  {
@@ -97,7 +97,7 @@
  {
   "id": "15",
   "screen": "FBI film",
-  "text": "This is him, thirty-four years later. A prison in California, a wall of painted blocks, a grey woollen hat. A Texas Ranger has asked him about a woman he met in New Orleans.",
+  "text": "This is him, more than thirty years later. A wall of painted blocks, and a grey woollen hat. A Texas Ranger has asked him about a woman he met in New Orleans.",
   "turn": "the old man"
  },
  {
@@ -116,7 +116,7 @@
  {
   "id": "17",
   "screen": "wall of drawings",
-  "text": "He drew about fifty of them. These are the real drawings. The FBI published them for one reason. Somebody, somewhere, might know a face.",
+  "text": "He drew about fifty women he said he had killed. These are some of the real drawings. The FBI published them for one reason. Somebody, somewhere, might know a face.",
   "turn": "fifty faces"
  },
  {
@@ -129,7 +129,7 @@
  {
   "id": "20",
   "screen": "the car",
-  "text": "The police go out to look for him. He has had time to be a long way off. But the car is still there, and he is in it. He has gone to sleep.",
+  "text": "The police go out to look for him. They don't have to go far. The car is still there, and he is in it. He has gone to sleep.",
   "scene": "action",
   "turn": "he is asleep"
  },
@@ -148,8 +148,8 @@
  {
   "id": "22b",
   "screen": "his car",
-  "text": "He came from Lorain, a steel town in Ohio, and his grandmother had brought him up. He boxed a little, and called himself the Mad Daddy. Now he lived out of his car. It was so full of stolen clothes and stolen meat that there were mice in the boot. His sister's partner knew him for twenty years. And he liked him.",
-  "turn": "who he was"
+  "text": "He lived out of his car, and sold stolen clothes and stolen meat from the boot. There were mice in it. His sister's partner knew him for twenty years. And he liked him.",
+  "turn": "the car"
  },
  {
   "id": "23",
@@ -188,7 +188,7 @@
  {
   "id": "28",
   "screen": "her words",
-  "text": "She did not go to the police. Many years afterwards somebody asked her why, in front of a jury. Because I didn't think anybody would care, she said, or believe me.",
+  "text": "She did not go to the police. Many years afterwards she told a jury why. Because I didn't think anybody would care, she said, or believe me.",
   "turn": "why she told nobody"
  },
  {
@@ -213,13 +213,13 @@
  {
   "id": "33",
   "screen": "turned loose",
-  "text": "In Mississippi, he never stood trial. Decades later the BBC found the detective who had led the case. He had had Little in custody, he told them. And I had to turn him loose.",
+  "text": "In Mississippi, he never stood trial. Decades later the BBC found the detective who had led the case. He had had Little in custody one time, he told them. And that's when I had to turn him loose.",
   "turn": "turned loose"
  },
  {
   "id": "34",
   "screen": "Florida 1984",
-  "text": "But Florida wants him too. Patricia Ann Mount was twenty-six. She was found strangled in a hayfield near Gainesville. People had seen her leave a bar with him. There were hairs on her body that matched his. In January, nineteen eighty-four, for the first time in his life, Samuel Little is on trial for murder.",
+  "text": "But Florida wants him too. Patricia Ann Mount was twenty-six. She was found strangled in a hayfield near Gainesville. People had seen her leave a bar with him. There were hairs on her clothes that matched his. In January, nineteen eighty-four, for the first time in his life, Samuel Little is on trial for murder.",
   "turn": "on trial for murder"
  },
  {
@@ -231,34 +231,33 @@
  {
   "id": "36",
   "screen": "drive west",
-  "text": "So he goes to California. And one night that September, in San Diego, a young woman is walking along Tenth Avenue by herself. He pulls up behind her.",
+  "text": "So he goes to California. And one night that September, in San Diego, a young woman is walking by herself. He pulls up behind her.",
   "scene": "action",
   "turn": "back to the beginning"
  },
  {
   "id": "37",
   "screen": "in the car",
-  "text": "Laurie Barros said that he had her in a headlock before she could move, and shoved her into the car. She decided not to scream. She started a conversation. He told her that he was a traveller. Keep going along, she told herself. Don't let him know you're afraid.",
+  "text": "Laurie Barros said that he had her in a headlock before she could move, and shoved her into the car. So she started having a conversation with him. He told her that he was a traveller. Then it got worse. Keep going along, she told herself. Don't let him know you're afraid.",
   "scene": "action",
   "turn": "she keeps him talking"
  },
  {
   "id": "38",
   "screen": "prison photo 1985",
-  "text": "After that jury, nobody put him on trial for it a second time. He pleaded guilty to less than that. Assault, and false imprisonment. Four years. This is the prison photograph. He did about two and a half.",
+  "text": "After that jury broke up, nobody put him on trial for it a second time. He pleaded guilty to less. Assault, and false imprisonment. Four years. This is the prison photograph. He did about two and a half.",
   "turn": "nobody tries again"
  },
  {
   "id": "39",
   "screen": "his words",
-  "text": "It would be easy to call those jurors fools. But look at what they had. There was no camera. There was no DNA, because no court in America had used it yet. There was what the women said, and there was what he said. And he had chosen the women. I'm not going to go over in the white neighbourhood, he told the police, and pick a little young teenage girl.",
+  "text": "It would be easy to call those jurors fools. But look at what they had. There was no camera. There was no DNA, because no court in America had used it yet. There was what two women said, and there was what two officers had seen. And nobody could ask the others. He had chosen carefully. I'm not going to go over in the white neighbourhood, he told the police, pick like a little young teenage girl.",
   "turn": "how he chose"
  },
  {
   "id": "40",
   "screen": "who they were",
-  "text": "He went to the poor end of town. Most of the women he killed were black. Some of them sold sex, and some used drugs. He thought that nobody would come looking. That was his opinion of them. The trouble is that he was so often right about everybody else.",
-  "turn": "who would be missed"
+  "text": "Most of the women he killed were black. Some of them sold sex, and some used drugs. He thought that nobody would come looking. Too often, he was right."
  },
  {
   "id": "41",
@@ -276,7 +275,7 @@
  {
   "id": "43",
   "screen": "three names",
-  "text": "Two years later, in August, Audrey Nelson is found strangled. She was thirty-five. Three weeks after that some boys are playing with a ball, next to an empty repair shop, and one of them looks in through the window. Guadalupe Apodaca was forty-six.",
+  "text": "Two years later, in August, Audrey Nelson is found strangled. She was thirty-five. Three weeks after that a boy is kicking a ball against an empty repair shop, and he looks in through the window. Guadalupe Apodaca was forty-six.",
   "turn": "three women"
  },
  {
@@ -288,15 +287,13 @@
  {
   "id": "46",
   "screen": "lab",
-  "text": "Los Angeles, two thousand and twelve. Mitzi Roberts is a detective who works on old murders. She has been sending evidence off to the laboratory, case after case. And now two of them come back together. Audrey Nelson. Guadalupe Apodaca. It is the same man.",
-  "scene": "action",
+  "text": "Los Angeles, two thousand and twelve. Mitzi Roberts is a detective who works on old murders. She has sent evidence off to the laboratory. And now two of them come back together. Audrey Nelson. Guadalupe Apodaca. It is the same man.",
   "turn": "one man"
  },
  {
   "id": "47",
   "screen": "sixteen photographs",
-  "text": "So she has a name. She has nearly a hundred arrests to read. What she doesn't have is an address. Samuel Little is seventy-two years old, and he has never really lived anywhere.",
-  "scene": "action",
+  "text": "So she has a name. She has nearly a hundred arrests to read. What she doesn't have is an address. Samuel Little is seventy-two years old, and he has spent his life on the road.",
   "turn": "where is he?"
  },
  {
@@ -335,7 +332,7 @@
  {
   "id": "53",
   "screen": "court",
-  "text": "How he beat her in the car. How he tried to strangle her. How she got out. And then the jury hears about three more, from Mississippi and from San Diego, who had lived through the same thing.",
+  "text": "He beat her in the car, she says, and he tried to strangle her. This time she stays until she has said it. The jury hears about three more women, from Mississippi and from San Diego. All four of them had lived.",
   "scene": "action",
   "turn": "she tells them all of it"
  },
@@ -363,25 +360,24 @@
  {
   "id": "57",
   "screen": "closed door",
-  "text": "He had still not admitted to a single murder.",
-  "turn": "he admits nothing"
+  "text": "He had still not admitted to a single murder."
  },
  {
   "id": "58",
   "screen": "album laid out",
-  "text": "But in Washington, two women have been doing something that nobody had done before. Christie Palazzolo works for the FBI, and Angela Williamson for the Department of Justice. They take every arrest, every town and every date, and they lay them side by side. And next to those they lay the women who were found dead.",
+  "text": "But two women in the government have been looking at his whole life. Christie Palazzolo works for the FBI, and Angela Williamson for the Department of Justice. They have the arrests, the towns and the dates. And next to those they lay the women who were found dead.",
   "turn": "the album"
  },
  {
   "id": "59",
   "screen": "Odessa",
-  "text": "One of them is in Odessa, in Texas. Denise Brothers, nineteen ninety-four. She had two children. There is no DNA. There is no witness. He had been passing through, and that is all.",
+  "text": "One of them is in Odessa, in Texas. Denise Brothers, nineteen ninety-four. She had two children. Her son was fourteen when he had to look at her body. There is no evidence against anybody. But Little had been passing through.",
   "turn": "Odessa, Texas"
  },
  {
   "id": "60",
   "screen": "interview room",
-  "text": "In May, two thousand and eighteen, they go to the prison to ask him. They take a Texas Ranger along, James Holland. He sits down across from Little, and it goes wrong at once. Little is shouting. The court had called him a rapist. For half an hour he shouts that he is no rapist.",
+  "text": "In May, two thousand and eighteen, they go to the prison to ask him. They take a Texas Ranger along, James Holland. He sits down across from Little, and it goes wrong at once. In court, the prosecutors had called him a sexual predator. For half an hour he rages that he is no rapist.",
   "scene": "action",
   "turn": "he rages"
  },
@@ -416,9 +412,9 @@
  {
   "id": "65",
   "screen": "the letter",
-  "text": "He will go on, but he has a price. He wants a promise that Texas will not put him to death. Holland tells him he can have it in writing. Then he goes outside and telephones a district attorney he has never met, and asks for a letter that says so. That's a pretty tall order, the man tells him. But he writes it. The next morning, it is in Little's hands.",
+  "text": "Little wants to be moved to another prison, and for that he will talk. But Texas has the death penalty. Holland tells him that he can get it taken off the table. Then he telephones a district attorney he has never met, and asks for a letter that says so. That's a pretty tall order, the man tells him. But he writes it. The next morning, it is in Little's hands.",
   "scene": "action",
-  "turn": "he wants a letter"
+  "turn": "he needs a letter"
  },
  {
   "id": "66",
@@ -429,14 +425,14 @@
  {
   "id": "67r",
   "screen": "FBI film, his voice",
-  "text": "I met her in a nightclub in New Orleans. Her and her sister, two, she had two sisters. Her younger sister was having a birthday party.",
+  "text": "I met her in a nightclub in New Orleans. Her and her sister, two, she had two sisters. Her youngest sister was having a birthday party.",
   "real": true,
   "turn": "his own voice again"
  },
  {
   "id": "67b",
   "screen": "drawing New Orleans",
-  "text": "A birthday party, with both of her sisters there. And when the FBI published that film, nobody could say who she was.",
+  "text": "It was her sister's birthday. And when the FBI published that film, nobody could say who she was.",
   "turn": "she still has no name"
  },
  {
@@ -448,26 +444,26 @@
  {
   "id": "69",
   "screen": "checking",
-  "text": "Prisoners do say things for pizza. And there is a man in Texas who says that the same Ranger talked him into confessing to a murder that he didn't do. So look at what could be checked. The false teeth. A row of arches near Miami, which detectives drove out and found. And the cases that he turned down. Nope, he would say. That's not mine.",
+  "text": "There is a man in Texas who says that the same Ranger talked him into a false confession. So look at what could be checked. The false teeth. Some unusual arches near Miami, which detectives drove out and found. And there were cases that he turned down. Nope, he would say. That's not mine.",
   "turn": "is it true?"
  },
  {
   "id": "70",
   "screen": "death certificates",
-  "text": "The FBI says that it believes all ninety-three. By two thousand and nineteen it had been able to prove fifty. And it found out why so many had never been looked for. On paper, they had not been murdered. They had died of an overdose. Or by accident. Or of causes unknown.",
+  "text": "The FBI says that it believes all ninety-three. By two thousand and nineteen it had verified fifty. And many of those deaths had never been called murder. An overdose, somebody had written. Or an accident. Or cause unknown.",
   "turn": "no crime on paper"
  },
  {
   "id": "71",
   "screen": "700 hours",
-  "text": "Think of that room, though. A Ranger. Two analysts. Detectives, flying in from all over the country. They listened to him for seven hundred hours, and then they drove out and checked what he had said. In San Diego, Laurie Barros had one turn in a witness box.",
+  "text": "Holland listened to him for seven hundred hours. And detectives drove out to fields and ditches, all over the country, and checked what he had said. In San Diego, Laurie Barros had one turn in a witness box.",
   "turn": "seven hundred hours"
  },
  {
   "id": "72",
   "screen": "green dress",
-  "text": "And they had the drawings. Look at this one. A woman in a green dress. In nineteen ninety, a fisherman had found her at the edge of the Mississippi, and for thirty-two years she had no name.",
-  "turn": "a face in a green dress"
+  "text": "And they had the drawings. Look at this one. A woman in green. In nineteen ninety, a fisherman had found her at the edge of the Mississippi, and for nearly thirty-two years she had no name.",
+  "turn": "a face above a green dress"
  },
  {
   "id": "73",
@@ -514,7 +510,7 @@
  {
   "id": "79",
   "screen": "last photograph",
-  "text": "Samuel Little died in hospital, on the thirtieth of December, two thousand and twenty. He was eighty. A year later, thirty-one of the women he had described still had no name.",
+  "text": "Samuel Little died in hospital, on the thirtieth of December, two thousand and twenty. He was eighty. A year later, thirty-one of the killings that he had described had still not been matched to anybody.",
   "turn": "he dies"
  },
  {
@@ -532,7 +528,7 @@
  {
   "id": "82",
   "screen": "question",
-  "text": "So here is the jury room in San Diego. Two women, one car, and a rule that says you have to be sure. Was that enough to be sure? Tell us how you would have voted, and why.",
+  "text": "So here is the jury room in San Diego. You have heard Laurie Barros. You know that two officers found him with Tonya Jackson. Nobody has told you about any of the others. Is it attempted murder? Tell us how you would have voted, and why.",
   "turn": "the question for the viewer"
  },
  {
@@ -543,6 +539,6 @@
  {
   "id": "84",
   "screen": "the unnamed drawings",
-  "text": "And these are some of the women who were still waiting for a name when the FBI published their faces. If you know one of them, call the FBI. We are back tomorrow with another case. Subscribe, and we will see you then."
+  "text": "And these are some of the women who were still without a name when the FBI published their faces. If you know one of them, call the FBI. We are back tomorrow with another case. Subscribe, and we will see you then."
  }
 ]
