@@ -77,10 +77,50 @@ def torch(t):
     f=f+(m*(22+95*inside))[...,None]*np.array((1,.95,.78),np.float32)+g(x,y,150,34,(1,.95,.8)); return shake(f,t,3)
 @nn(8)
 def seat(t):
-    """the light stops on the back seat"""
-    f=np.zeros((h,w,3),np.float32)+np.array((16,18,26),np.float32)+TEX[...,None]; f=mix(f,poly([(0,210),(w,190),(w,420),(0,440)],3),(44,46,66))
-    for k in range(8): f=mix(f,poly([(60+k*120,205),(66+k*120,205),(72+k*120,425),(64+k*120,425)],2)*.7,(18,20,30))
-    f=mix(f,poly([(0,430),(w,410),(w,h),(0,h)],3),(26,28,40)); x=560+40*math.sin(t*.8)-120*ez(t/3); y=330; d=np.hypot(xx-x,(yy-y)*1.2); m=.10+1.5*np.clip((210-d)/120+.35,0,1); f=f*m[...,None]*np.array((1.1,1.02,.84),np.float32); return shake(f,t,3.5)
+    """through the side window: the light stops on the back seat"""
+    f=np.zeros((h,w,3),np.float32)+np.array((30,33,46),np.float32)+TEX[...,None]*1.3; f=mix(f,poly([(60,150),(900,130),(930,345),(40,365)],4),(70,70,98))
+    for k in range(7): x0=130+k*118; f=mix(f,poly([(x0,148),(x0+7,148),(x0+14,358),(x0+5,358)],1.6)*.75,(30,31,44))
+    f=mix(f,poly([(20,365),(940,345),(w,470),(0,490)],4),(84,82,112)); f=mix(f,poly([(0,362),(w,342),(w,356),(0,378)],3)*.8,(26,27,38))
+    x=620-150*ez(t/2.6)+26*math.sin(t*.9); y=300+9*math.sin(t*1.7); d=np.hypot((xx-x)*.82,(yy-y)*1.1); m=.07+1.35*np.clip((250-d)/170+.25,0,1); f=f*m[...,None]*np.array((1.16,1.04,.82),np.float32)
+    fr=1-poly([(70,40),(890,30),(940,h-30),(30,h-20)],5); f=mix(f,fr,(5,5,7)); return shake(f,t,3.5)
+STARS=[(rg.uniform(0,w),rg.uniform(0,h),rg.uniform(.6,1.5),rg.uniform(40,170)) for _ in range(120)]; SM=np.zeros((h,w,3),np.float32)
+for a_,b_,r_,v_ in STARS: SM+=g(a_,b_,r_,v_/255,(200,210,255))
+@nn(9)
+def skyup(t):
+    """on her back or on her side: only the sky, the wires, the grass at the edge"""
+    f=np.zeros((h,w,3),np.float32)+np.array((10,14,32),np.float32)+(yy/h)[...,None]*np.array((20,18,26),np.float32)+SM*.9
+    for k in (0,26,60): f=mix(f,poly([(0,150+k),(w,90+k*1.3),(w,92.5+k*1.3),(0,152.5+k)],.8),(4,5,8))
+    f=mix(f,poly([(700,0),(716,0),(742,h),(716,h)],1.5),(5,5,8)); s=math.exp(-((t-4.2)/.9)**2); f=f+(np.clip((xx-(-300+500*t*.55))/500,0,1)*s*22)[...,None]*np.array((1,.9,.7),np.float32)
+    f=mix(f,np.rot90(np.clip(cv2.resize(GM,(h,w)),0,1),1)[:h,:w]*np.clip((360-xx)/200,0,1),(3,5,5)); return shake(f,t,2.2,1.06)
+@nn(9)
+def patrol(t):
+    """through the windscreen of the patrol car: turning in, and something is standing there"""
+    k=ez((t-.3)/5); hor=235; pan=260*(1-ez(t/2.4)); f=sky(hor,(8,11,26),(40,40,60))+ground(hor,(38,35,33),(24,22,21))+TEX[...,None]*1.6
+    for i in range(18): f=f+g(30+i*66-pan*.3,hor-22+6*math.sin(i*2.1),2.6,110,(1,.75,.4))+g(30+i*66-pan*.3,hor-22+6*math.sin(i*2.1),10,18,(1,.7,.4))
+    lit=sum(np.exp(-(((xx-(480+s*110-pan*.2))/210)**2+((yy-400)/95)**2)) for s in (-1,1)); z=.20+.36*k; cx=520+pan*1.6; f=mix(f,poly(carsil(cx,hor+70*(.35+k),z),.8),(14,14,18))
+    for p in win(cx,hor+70*(.35+k),z): f=mix(f,poly(p,.6),(30,33,48))
+    f=f+(lit*105)[...,None]*np.array((1,.92,.74),np.float32); f=f+g(cx+405*z,hor+70*(.35+k)-62*z,3+3*k,200*k,(1,.25,.15))
+    d=poly([(0,h),(0,455),(250,438),(700,438),(w,455),(w,h)],3); f=mix(f,d,(7,7,9)); f=mix(f,poly([(0,0),(70,0),(0,300)],3)+poly([(w,0),(890,0),(w,300)],3),(5,5,7)); f=f+g(300,470,60,16,(.3,1,.5),2.4,.4); return shake(f,t,2.5,1.05)
+@nn(9)
+def lampst(t):
+    """a street lamp and nobody"""
+    f=sky(h,(8,10,22),(26,26,38))+TEX[...,None]; f=mix(f,poly([(0,430),(w,410),(w,h),(0,h)],2),(26,25,27)); f=mix(f,poly([(622,120),(632,120),(636,440),(624,440)],1),(8,8,10)); f=mix(f,poly([(540,112),(634,112),(634,122),(540,126)],1),(8,8,10))
+    fl=1 if int(t*9)%23 else .55; c=np.clip(1-np.abs(xx-560)/(26+(yy-122)*.62),0,1)*(yy>122); f=f+(c*np.exp(-(yy-122)/420)*78*fl)[...,None]*np.array((1,.74,.36),np.float32)+g(560,124,9,255*fl,(1,.85,.5))+g(560,124,46,70*fl,(1,.7,.3))+g(560,446,150,70*fl,(1,.72,.35),1.3,.22)
+    return shake(f,t,1.2,1.03+.05*t/9)
+@nn(9)
+def station(t):
+    """the door of a police station at night: a blue lamp, light behind glass"""
+    z=1+.35*ez(t/6); q=lambda a,b:(480+a*z,290+b*z); f=np.zeros((h,w,3),np.float32)+np.array((20,21,28),np.float32)+TEX[...,None]*1.4; f=mix(f,poly([q(-110,-120),q(110,-120),q(110,260),q(-110,260)],1.5),(10,10,13))
+    for a in (-98,8): f=mix(f,poly([q(a,-105),q(a+90,-105),q(a+90,245),q(a,245)],1.5),(224,214,178))
+    f=mix(f,poly([q(-98,70),q(98,70),q(98,84),q(-98,84)],1),(40,38,34)); f=f+g(*q(0,70),190*z,46,(1,.94,.74))+g(*q(0,-172),13*z,255,(.35,.6,1))+g(*q(0,-172),80*z,95,(.25,.45,1)); f=f+g(*q(0,262),170*z,60,(1,.92,.7),1.3,.3); return shake(f,t,2,1.03)
+BK=[(rg.uniform(0,w),rg.uniform(40,500),rg.uniform(12,34),[(1,.75,.35),(1,.35,.2),(.8,.88,1),(1,.9,.7)][int(rg.integers(0,4))],rg.uniform(-26,26),rg.uniform(.25,.75)) for _ in range(34)]
+@nn(9)
+def bokeh(t):
+    """the lights of a city, out of focus"""
+    f=np.zeros((h,w,3),np.float32)+np.array((9,10,18),np.float32)
+    for x,y,r,c,v,a in BK:
+        X=(x+v*t)%w; d=np.hypot(xx-X,yy-y); m=np.clip((r-d)/2.2,0,1)*(.55+.45*np.clip(d/r,0,1)**3); f=f+(m*a*120)[...,None]*np.array(c,np.float32)
+    return shake(f,t,1.5,1.04)
 @nn(6)
 def black(t): return np.zeros((h,w,3),np.float32)+np.array((7,7,9),np.float32)
 @nn(7)

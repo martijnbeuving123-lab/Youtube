@@ -12,7 +12,7 @@ def s(src,c=(.5,.45),z=(1.02,1.14),tag=None,w=1,to=None):
     return d
 W=lambda n,**k: s("w_"+n,**k)
 SH={
-"1":[W("mary_ann",tag="drawn by the killer · FBI",z=(1.0,1.12),w=1.1),W("atlanta84"),W("tampa"),W("savannah84"),s("man1",c=(.42,.4),z=(1.05,1.2),tag="Samuel Little · FBI film",w=1.2)],
+"1":[W("mary_ann",tag="drawn by the killer · FBI",z=(1.0,1.12),w=1.1),W("atlanta84"),W("plant_city"),W("savannah84"),s("man1",c=(.42,.4),z=(1.05,1.2),tag="Samuel Little · FBI film",w=1.2)],
 "2":[s("behind",c=(.5,.5)),s("road",c=(.6,.55),z=(1.0,1.2),tag="our own picture"),s("grass",c=(.55,.55),z=(1.1,1.25))],
 "3":[W("sheila"),W("west_memphis",c=(.5,.5)),W("covington")],
 "4":[s("note",c=(.5,.5),z=(1.0,1.1)),s("lot",c=(.5,.65),z=(1.0,1.25)),s("torch",c=(.36,.5),z=(1.0,1.15)),s("seat",c=(.45,.55),z=(1.1,1.2))],

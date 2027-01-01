@@ -118,7 +118,7 @@ def road1():
     return s.f(lamp(lambda t:(1010+60*ez(t/5),690-250*ez(t/4.5),max(5,40-33*ez(t/4.5))),20,(255,40,30),1.0)).f(lamp(lambda t:(1120-20*ez(t/5),690-250*ez(t/4.5),max(5,40-33*ez(t/4.5))),20,(255,40,30),1.0))
 @sc
 def halfhour():
-    s=S(9); clockface(s,960,540,390); return s.f(hand(960,540,300,0,180,.4,7.5))
+    s=S(9); clockface(s,960,540,390); return s.f(hand(960,540,300,0,120,.1,2.6))
 @sc
 def passby():
     s=S(8); road(s,0,.5); p=lambda o:(lambda t:(960+o*(8+150*ez(t/2.4)**2)+260*ez(t/2.6)**3,432+430*ez(t/2.5)**2,10+90*ez(t/2.5)**2) if t<2.7 else None)

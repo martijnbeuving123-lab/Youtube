@@ -45,8 +45,8 @@ def drawings():
         rows=math.ceil(len(ns)/cols); it=[]
         for q,n in enumerate(ns): it.append((paper(op('w_'+n),h,[-2,1.3,-.8,2,-1.6,.9][q%6],8),1920*((q%cols)+.5)/cols,1080*((q//cols)+.5)/rows))
         lay(name,it)
-    wall('wall_a',['mary_ann','tampa','savannah84','covington','plant_city','la96w','atlanta84','ruth'],4,500); wall('wall_b',['sheila','houston','jo','kendall','fort_myers','monroe','charleston','maryland'],4,500); wall('wall_c',['atlanta81','cincinnati','las_vegas','la87','la92','miami71'],3,510)
-    wall('wall_all',[n[2:] for n in D][:24],8,330); wall('duo1',['west_memphis','pascagoula'],2,960); wall('trio_w',['phoenix','homestead','savannah74'],3,900)
+    wall('wall_a',['mary_ann','monroe','savannah84','covington','plant_city','la96w','atlanta84','ruth'],4,500); wall('wall_b',['sheila','houston','jo','kendall','fort_myers','new_orleans_w','charleston','maryland'],4,500); wall('wall_c',['atlanta81','cincinnati','las_vegas','la87','la92','miami71'],3,510)
+    wall('wall_all',[n[2:] for n in D if 'tampa' not in n][:24],8,330); wall('duo1',['west_memphis','pascagoula'],2,960); wall('trio_w',['phoenix','homestead','savannah74'],3,900)
 def places():
     c=cr.load(V); h=lambda n: n in c and os.path.exists(I+n+'.jpg')
     P=dict(sd94a=('sd94a',.5,.5,1,.72),sd94b=('sd94b',.5,.5,1,.72),sd94c=('sd94c',.5,.5,1,.72),sd94sign=('sd94sign',.5,.45,1.1,.55),sd94e=('sd94e',.5,.5,1,.72),gautier=('gautier_cem',.5,.55,1,.95),gautier2=('gautier_cem',.35,.6,1.7,.95),depot=('pas_depot',.5,.5,1,1),passign=('pas_sign',.5,.5,1,1),pasbridge=('pas_bridge',.5,.5,1,1.1),ingalls=('ingalls',.5,.5,1,1),sunset=('sunset_a',.5,.5,1,1),sunset2=('sunset_b',.5,.5,1,1),lw1=('lw1',.5,.5,1,1),lw2=('lw2',.5,.5,1,1),court=('court_la',.5,.42,1,1),court2=('court_la',.5,.3,1.7,1),fbi=('fbi1',.5,.5,1,1),fbi2=('fbi2',.5,.5,1,1),wise=('wise',.5,.5,1,1),river=('missriver',.5,.5,1,1),river2=('missriver2',.5,.5,1,1),la1=('la1',.5,.5,1,.95),la2=('la2',.5,.5,1,.95),la3=('la3',.5,.5,1,.95),harbor=('harbor',.5,.5,1,.9),sdmarket=('sdmarket',.5,.5,1,.55))
@@ -61,7 +61,7 @@ def texts():
     q('t_believe',['I WASN\'T TELLING THE TRUTH,','ACCORDING TO THE JURY.','*THEY DIDN\'T BELIEVE ME.'],'Laurie Barros, to the BBC'); q('t_care',['I DIDN\'T THINK ANYBODY','WOULD *CARE*'.replace('*',''),'*OR BELIEVE ME.'],'Leila McClain, in court, 2014'); q('t_hood',['I\'M NOT GOING TO GO OVER','IN THE WHITE NEIGHBORHOOD'],'Samuel Little, police recording'); q('t_afraid',['I\'M DOING IT AFRAID.','*I\'M DOING IT ANYWAY.'],'Laurie Barros, to the BBC')
     q('t_three',['SUNSET HILLS, 1976','*3 MONTHS'],'county jail'); q('t_four',['SAN DIEGO','*4 YEARS'],'he served about two and a half'); [q('n_'+n,[a],b) for n,a,b in (('mindy','MELINDA LaPREE','22'),('mount','PATRICIA ANN MOUNT','26'),('alford','CAROL ALFORD','41'),('nelson','AUDREY NELSON','35'),('apodaca','GUADALUPE APODACA','46'),('brothers','DENISE BROTHERS','Odessa, Texas, 1994'),('zena','ZENA MARIE JONES','30'),('hilda','HILDA NELSON','she lived'),('leila','LEILA McCLAIN','1959 - 2018'),('laurie','LAURIE BARROS','she lived'))]; q('t_names',['CAROL ALFORD  ·  AUDREY NELSON','GUADALUPE APODACA  ·  DENISE BROTHERS','MELINDA LaPREE  ·  PATRICIA MOUNT','CLARA BIRDLONG  ·  ZENA JONES'],'')
 def creds():
-    c=cr.load(V); U='https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619'
+    global OUT; OUT=[f[2:-4] for f in os.listdir(I) if re.match(r'c_\w+\.jpg$',f) and not re.search(r'_r\d\.jpg$',f)]; c=cr.load(V); U='https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619'
     for n in OUT:
         if n in ('album','album_l','album_r','timeline','trio','five') or re.match(r'f?[mt]\d\d$',n): c['c_'+n]=dict(title='Booking photographs of Samuel Little, 1966-1995',page=U,license='Public domain (U.S. government publication)',artist='',credit='FBI',kind='case')
         elif re.search(r'_(p|z|t)$',n) or n.startswith(('wall','duo','trio_w')): c['c_'+n]=dict(title='Drawing by Samuel Little, published by the FBI to identify his victims',page=U,license='Public domain (U.S. government publication)',artist='Samuel Little',credit='FBI',kind='case')
@@ -73,6 +73,6 @@ def creds():
         if n.startswith(('t_','n_')): c['c_'+n]=dict(title='Our own typography',page='',license='own work',artist='Precinct Archive',credit='own work',kind='case')
     cr.save(V,c)
 if __name__=='__main__':
-    G=sys.argv[2:] or ['photos','drawings','places','texts']; [globals()[g]() for g in G]; creds(); print(len(OUT),'plates')
+    G=sys.argv[2:] or ['photos','drawings','places','texts']; [globals()[g]() for g in G if g!='creds']; creds(); print(len(OUT),'plates')
     import subprocess
     for q in range(0,len(OUT),42): subprocess.run(['montage',*[I+f'c_{n}.jpg' for n in OUT[q:q+42]],'-resize','300x169','-geometry','+3+3','-tile','7x',sys.argv[1]+f'/pl{q//42}.jpg'])
