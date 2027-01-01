@@ -297,6 +297,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **E13 judged at 7 d (Ardlamont, borrowed famous name): 56 views, 402 s / 35 %.** Better in views than Slater, Blandy and Thurtell (14 / 19 / 7), equal to Pritchard and B&H, which have no borrowed name. The name helped the first two days only. H19 stays a hypothesis; the lesson used today: the famous legend is the subject of a check, not the hook.
 
 - **31 Dec look-back (user_videos 5 cr + retention curve 5 cr).** Long videos at about the same age: Snyder 3 @11 h, Pexton 13 @35 h, Gillette 18 @59 h, **Parkman 110 @83 h (78 yesterday)**, Beck 40, Lamson 40, Brodie 293 (still for four days), Ardlamont 57. Median of the last eight: 40.
+- **1 Jan look-back (user_videos 5 + analytics 5 + comments 5 cr).** Long videos: Judd 2 @12 h, Snyder 40 @36 h (3 the day before), Pexton 15, Gillette 28, Parkman 131 (110 yesterday), Beck 41, Lamson 40, Brodie 293. First whole-case Short (Snyder, 52 s) 23 @18 h. A long video can wake up on its second day (Snyder 3 to 40), so a count before 36 h says little (n=1). Parkman keeps growing: still the best long video after Brodie.
 - **Share still watching at 1:15, Parkman (kd4mpuv8ZvU): 55 %, at half-way 36 %** (11 watches, so one viewer is 9 points). The biggest fall is 0:13-0:50, 100 % to 55 %: the opening described a set of false teeth before anybody did anything. Same place as in the four videos of 29 Dec. The new opening rule (30 Dec) has no data yet.
 - **E14 judged at 6.4 d (Brodie, story date = publication date): 293 views against 57 for Ardlamont (E13) and a median of 40.** It stopped after three days. One case; the date, the double-life story and the owner's title changed together, so the date alone is not proven.
 - **Shorts, 30 Dec (Pexton, modern case, why-questions, 33-37 s): 22 / 13 / 15 at 13-21 h, a dead day** (H17), against 823 / 490 / 113 for Gillette. First likes and a comment did come on the Pexton long video (3 likes on 13 views).
@@ -335,9 +336,12 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - **E21 (2026-12-29) — evidence-photo opening, modern case** (Pexton): the first picture is the police photograph of the phone and its line is read aloud; no date, place or crime first. One variable against E19 (an object described) is the real exhibit on screen. Judge at 7 d (5 Jan) on views and AVD against E16-E19, and as the first modern case against the historical ones.
 - **E22 (2026-12-30) — the opening is told through the unnamed killer** (Snyder): a man waits on a dark bedroom floor; no name, date or place for the first 25 seconds, and the wife's line turns the scene. Judge at 7 d (6 Jan) on views and AVD against E19 and E21. The Short slot experiments (E18 and the 09:00/12:00/17:00 comparisons) are cancelled: one Short a day since 29 Dec.
 - **E23 (2026-12-31) — a statement title with a contradiction, and escapes as seven numbered doors** (Judd): the title is a plain statement that contradicts itself ("She Escaped 7 Times. Twice, She Knocked.") instead of a question or an object, and the middle of the film counts down through seven doors, so a viewer always knows what is still to come. Judge at 7 d (7 Jan) on views and on the share still watching at 12:00–16:00 against Parkman (36% half-way) and Snyder. Second change on the same day, so not separable: the owner's intro ("Welcome to Precinct Archive", 0:22) with the ask at 0:25-0:30 instead of 1:50; compare the share still watching at 0:45 with Snyder and Parkman. Sample: one video, so a hypothesis at most.
+- **E24 (2027-01-01) — the killer's real voice and drawings, told from the survivors' side** (Little): the opening is seen through the eyes of the woman who plays dead, and the question is why a jury did not believe her. Judge at 7 d (8 Jan) on views and AVD against Pexton (modern) and Judd. Second change, not separable: our own night pictures instead of archive film in the first minute.
 - E5–E8 opening experiments judged together on 24–27 Dec (AVD / % viewed at 7 d).
 
 - **E5–E8 and E11 judged (27 Dec, 6–10 d):** Thurtell E8 706 s / 60 % (5 engaged), Wainwright E5 509 s / 44 % (17), Blandy E11 485 s / 41 % (14), Pritchard E7 459 s / 37 % (26), Lefroy E6 357 s / 30 % (28). The order follows the number of engaged views almost exactly, so it says nothing certain about openings. Only the artefact opening (E6) is clearly at the bottom with a comparable sample.
+
+- **E15 judged (1 Jan, 7 d):** Lamson 40 views, 526 s / 42.6 % watched, 24 engaged. Watch time in the upper half, views in the middle: the impossible-crime opening holds people but does not bring them in. One case, so a hypothesis.
 
 ### Log
 | Date | Video | Variable changed | Hypothesis | Judged by | Result |
@@ -416,6 +420,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 | 2026-12-22 (interim 24 Dec, 17–25 h) | Slater Shorts (E9 day 2) | how-q 09:00 / quote 12:00 / tally 17:00 | tally wins whatever its slot | 48 h (25 Dec) | interim **0 / 2 / 1**: dead day (H17), void unless it moves |
 | 2026-12-24 | Deacon Brodie (long) | **E14 story date = publication date**: opens on Christmas morning 1786, published 24 December | a seasonal date makes a new viewer pick the video | views and AVD at 7 d (31 Dec) vs Ardlamont at the same age | **judged 31 Dec: 293 views against 57 for Ardlamont; one case, date and title changed together, so a hypothesis** |
 | 2026-12-31 | Judd (long) | **E23 contradicting statement title and seven numbered doors**, with the new intro (0:22) and the ask at 0:25 | a contradiction gets the click and the countdown holds the middle | views and share watching at 0:45, 1:15 and 12:00 at 7 d (7 Jan) vs Parkman and Snyder | pending |
+| 2027-01-01 | Little (long) | **E24 survivor's eyes, the killer's real voice and drawings** | a question about the jury holds longer than the confessions | views and AVD at 7 d (8 Jan) vs Pexton and Judd | pending |
 | 2026-12-24 | Brodie Shorts ×3 | **seasonal hook** (Christmas) in the 09:00 Short only; famous-name statement 12:00; how-question 17:00 | the Christmas hook wins its day, on Christmas Day | views at 48 h (27 Dec) | pending |
 
 ## Process (what went wrong or cost time, and the fix — follow at the start of every run)
@@ -847,6 +852,14 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P163 (31 Dec): a wider crop of a cutting put a line on screen that we had decided not to show. After every new crop, read all of the text in the frame.
 - P161 (31 Dec): the owner's new intro rule reached the branch while the film was finished; `git fetch` before the full render, and again before the upload.
 - P160 (31 Dec): a photo of 'her lawyers' under a sentence about one lawyer hiding a letter points at people we cannot identify. Use a drawing when the person is not certain.
+- P164 (1 Jan): **the finished film was two minutes short and nothing reported it.** The render tool named shot "b" of beat 75 the same as beat "75b", so one clip was overwritten and the join stopped there. Fixed in `render_cached.py` and `render.py`; `render_cached.py` now refuses to join when a clip is shorter than its beat. Always compare the length of the finished file with the last line of `timeline.json`.
+- P165 (1 Jan): a render worker hung and a wait on one word in the log waited two hours. Wait with a limit on idle time (stop when the machine does nothing for two minutes).
+- P166 (1 Jan): check the loose clips on a contact sheet before the join. A join takes 20 minutes, a clip one minute.
+- P167 (1 Jan): two Short builds ran at once after a command went to the background, and mixed their files. Check `pgrep -af short_story.py` before starting one.
+- P168 (1 Jan): a headline is read together with the face under it. "LAURIE GOT AWAY" over drawings of other women named the wrong person. Read banner and picture together with the sound off.
+- P169 (1 Jan): drawings by a killer can carry insulting notes in his handwriting. Read every word on a picture before it is shown.
+- P170 (1 Jan): fbi.gov is open for photographs, drawings and film; justice.gov answers with a bot page and most news sites refuse us. Commons allows about one picture a minute.
+- P171 (1 Jan): the judge of the whole film found four blockers after all fifteen earlier ones were repaired, because the first round only saw a preview. Show the judge every beat in round one.
 - Time 30 Dec (Amsterdam): start 05:34; case 05:55; gate A done 06:10; voice ready 06:58; preview 07:36, look changed; first full film 08:45; Gate B 1 08:50; Gate B 2 09:35; final film 10:03; everything scheduled 10:20.
 - vidIQ credits 30 Dec: user_videos 5 + analytics 5 + comments 5 + read-back 2 x 5 = 25. Composio: no cost reported.
 
@@ -855,6 +868,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (1 Jan) Step 6: gate B on a contact sheet of all clips, before the join (P166, P171). Compare film length with the timeline before every upload (P164).
+- (1 Jan) `tools/render_cached.py`: a time limit per beat, so that a hung worker is stopped and started again (P165).
+- (1 Jan) Make the night scenes and chalk drawings of `videos/little/` (`night.py`, `chalk.py`) a shared tool, but never in two films within a week (sameness check).
 - (31 Dec) `tools/render_cached.py`: hold the last frame of an own-drawn card that is too short instead of looping it (P156), and end its ffmpeg child when the render is stopped (P162).
 - (31 Dec) `tools/render_cached.py`: fade the last picture out over the final second; the closing picture used to hide the hard stop.
 - (31 Dec) The scheduled task's prompt still names the old time of the ask (1:20-2:30) and the closing picture; the rule of 31 Dec in CLAUDE.md wins. Owner: align the prompt.
