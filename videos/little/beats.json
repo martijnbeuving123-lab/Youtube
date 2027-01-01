@@ -1,0 +1,543 @@
+[
+ {
+  "id": "01",
+  "screen": "road",
+  "text": "She is lying at the side of a road, and she must not move. A man has just pushed her out of his car. He thinks that she is dead. If he sees her move, he will come back and finish it.",
+  "scene": "action",
+  "turn": "a woman who must not move"
+ },
+ {
+  "id": "02",
+  "screen": "road, clock",
+  "text": "So Laurie Barros, who is twenty-two, lies there and listens. Five minutes. Ten. Is he gone? I listened and listened and listened, she said. Twenty minutes. She still does not get up.",
+  "scene": "action"
+ },
+ {
+  "id": "90",
+  "screen": "the name, the ask",
+  "text": "Welcome to Precinct Archive. There is a new true case here every day. If you want to be here for the next one, like this video and subscribe."
+ },
+ {
+  "id": "03",
+  "screen": "road",
+  "text": "After half an hour she stands. A car comes past with two people in it. They look at her, and they drive on.",
+  "scene": "action",
+  "turn": "nobody stops"
+ },
+ {
+  "id": "04",
+  "screen": "description",
+  "text": "She could tell nobody. But a friend talks her into it, and she walks into a police station in San Diego and gives them everything she has. His face. His car. The exact place.",
+  "scene": "action",
+  "turn": "she tells"
+ },
+ {
+  "id": "05",
+  "screen": "the lot at night",
+  "text": "One month later, just before five in the morning, two patrol officers turn in at that same place. One of them, Wayne Spees, is still in training. There is a car.",
+  "scene": "action",
+  "turn": "back to the same place"
+ },
+ {
+  "id": "06",
+  "screen": "torch",
+  "text": "A man climbs out of it, doing up his trousers. Spees walks over, and shines his torch on the back seat.",
+  "scene": "action"
+ },
+ {
+  "id": "07",
+  "screen": "back seat",
+  "text": "There is a woman on it. She has been beaten. She is not moving. Spees thinks that he is looking at a body.",
+  "scene": "action",
+  "turn": "a second woman"
+ },
+ {
+  "id": "08",
+  "screen": "dark",
+  "text": "Then she gasps.",
+  "scene": "action",
+  "turn": "she is alive"
+ },
+ {
+  "id": "09",
+  "screen": "booking photo 1984",
+  "text": "Her name is Tonya Jackson, and she is going to live. The man looks at the gun on the officer's belt, Spees remembered. Then he looks at the other officer. Then he lets them put the handcuffs on.",
+  "scene": "action",
+  "turn": "the look"
+ },
+ {
+  "id": "10",
+  "screen": "Little's face",
+  "text": "His name is Samuel Little. Two women, thirty days apart. One of them described him before the police had ever seen him. The other one was lying in his car.",
+  "turn": "caught in the act"
+ },
+ {
+  "id": "11",
+  "screen": "twelve chairs",
+  "text": "So Laurie Barros goes to court, and tells twelve people what he did to her. They go out, and they vote. Three of them believe that it was attempted murder. Nine of them do not.",
+  "turn": "nine to three"
+ },
+ {
+  "id": "12",
+  "screen": "her words",
+  "text": "So I wasn't telling the truth, she said years later, according to the jury. They didn't believe me."
+ },
+ {
+  "id": "13",
+  "screen": "sixteen photographs",
+  "text": "By then he had already killed dozens of women. He would kill dozens more. The police of eleven states had taken his picture. So how do you catch a man again and again, for forty years, and keep on letting him go?",
+  "turn": "the question"
+ },
+ {
+  "id": "14",
+  "screen": "Florida map",
+  "text": "Stay with this one to the end. Earlier that same year, in Florida, another jury had needed half an hour to decide that he was no murderer. One day a detective is going to ask him whether they were right.",
+  "turn": "the thing to wait for"
+ },
+ {
+  "id": "15",
+  "screen": "FBI film",
+  "text": "This is him, thirty-four years later. A prison in California, a wall of painted blocks, a grey woollen hat. A Texas Ranger has asked him about a woman he met in New Orleans.",
+  "turn": "the old man"
+ },
+ {
+  "id": "15r",
+  "screen": "FBI film, his voice",
+  "text": "She was pretty. Light skinned, brown, honey-colored skin. And she was tall for a woman.",
+  "real": true,
+  "turn": "his own voice"
+ },
+ {
+  "id": "16",
+  "screen": "drawing New Orleans",
+  "text": "He can't tell them her name. But he can still see her. So they give him paper and chalk, and he does this. That is her, as he remembered her, in nineteen eighty-two. In the corner he has written the name of the place where he left her. Little Woods.",
+  "turn": "he draws her"
+ },
+ {
+  "id": "17",
+  "screen": "wall of drawings",
+  "text": "He made about fifty of these. They are real, and the FBI published them for one reason. Somebody, somewhere, might know a face.",
+  "turn": "fifty faces"
+ },
+ {
+  "id": "18",
+  "screen": "drawings against photographs",
+  "text": "So this story has two kinds of witness. There are the women who lived, and who told the truth when it could still have saved somebody. And there is the man who did it, and who told the truth when he was seventy-eight. Watch who gets believed.",
+  "turn": "two kinds of witness"
+ },
+ {
+  "id": "19",
+  "screen": "Missouri 1976",
+  "text": "September, nineteen seventy-six. Sunset Hills, outside Saint Louis. A woman is running for the nearest house. Her name is Pamela Kay Smith, and she has just got away from a man in a car. Somebody opens the door.",
+  "scene": "action",
+  "turn": "the first who got away"
+ },
+ {
+  "id": "20",
+  "screen": "the car",
+  "text": "The police go out to look for him. He has had time to be a long way off. But the car is still there, and he is in it. He has gone to sleep.",
+  "scene": "action",
+  "turn": "he is asleep"
+ },
+ {
+  "id": "21",
+  "screen": "the charge",
+  "text": "He is arrested for rape, for robbery and for assault. What a court finds him guilty of is smaller than that. Assault, with intent to ravish. That was the wording. And the sentence is three months.",
+  "turn": "three months"
+ },
+ {
+  "id": "22",
+  "screen": "booking photographs",
+  "text": "Three months. And look at these. Cleveland, nineteen sixty-six. Baltimore. Cincinnati. Macon, Georgia. Every town has taken its own photograph, hung its own number round his neck, and closed its own drawer. By nineteen seventy-five he had been arrested twenty-six times.",
+  "turn": "an album nobody has"
+ },
+ {
+  "id": "23",
+  "screen": "Pascagoula 1977",
+  "text": "August, nineteen seventy-seven. Here he is in Pascagoula, Mississippi, a shipbuilding town on the Gulf. That December, a woman of forty-four disappears there. When her bones are found, nobody can say whose they are. It will take until two thousand and twenty-one.",
+  "turn": "the coast"
+ },
+ {
+  "id": "24",
+  "screen": "two women screaming",
+  "text": "He keeps coming back to this town. The last night of July, nineteen eighty. He has his hands on a woman called Hilda Nelson, and she is screaming. A neighbour hears it. She comes out, and sees what he is doing, and she starts to scream as well. And he runs.",
+  "scene": "action",
+  "turn": "a neighbour screams"
+ },
+ {
+  "id": "25",
+  "screen": "nightclub, station wagon",
+  "text": "The next year, in November. Leila McClain is twenty-two. She has just come out of a nightclub, and a station wagon pulls up beside her.",
+  "scene": "action",
+  "turn": "Leila gets in"
+ },
+ {
+  "id": "26",
+  "screen": "the car door",
+  "text": "He drives, and then he hits her, and then his hands are round her neck. She gets to the door. He drags her back. She gets to it again. He drags her back in again.",
+  "scene": "action",
+  "turn": "the door"
+ },
+ {
+  "id": "27",
+  "screen": "traffic",
+  "text": "And then she is out. She is half undressed, and she is running across a road with the traffic coming at her. She gets to the other side.",
+  "scene": "action",
+  "turn": "out"
+ },
+ {
+  "id": "28",
+  "screen": "her words",
+  "text": "She did not go to the police. Many years afterwards she had to explain that, in front of a judge. It was because I didn't think anybody would care, she said, or believe me.",
+  "turn": "why she told nobody"
+ },
+ {
+  "id": "29",
+  "screen": "her age counting up",
+  "text": "Remember Leila McClain. She will get one more chance to say it. She will have to wait thirty-three years.",
+  "turn": "a second chance"
+ },
+ {
+  "id": "30",
+  "screen": "Mindy",
+  "text": "Ten months later, a woman vanishes from those same streets. Melinda LaPree, twenty-two. Her family called her Mindy. She had given birth two weeks before. This time somebody makes a fuss. Her brother reports it, and there are two people who saw her go. She got into a station wagon with wood on its sides, and they can describe the man who drove it.",
+  "turn": "a mother goes missing"
+ },
+ {
+  "id": "31",
+  "screen": "cemetery",
+  "text": "She was found about five weeks later, in a small family cemetery, a few yards from the road.",
+  "turn": "found"
+ },
+ {
+  "id": "32",
+  "screen": "witness stand",
+  "text": "The police pick him up. And they bring in the women who lived. Hilda Nelson, who is eight months pregnant, gets as far as the witness stand. She looks up. And she is so frightened that she can't do it. They let her go. Leila McClain gets up, and goes with her.",
+  "scene": "action",
+  "turn": "the witness can't speak"
+ },
+ {
+  "id": "33",
+  "screen": "turned loose",
+  "text": "In Mississippi he is never even charged in front of a jury. Decades later the BBC found the detective who had led the case. He had had Little in custody once, he said. And I had to turn him loose.",
+  "turn": "turned loose"
+ },
+ {
+  "id": "34",
+  "screen": "Florida 1984",
+  "text": "Florida wants him next. Patricia Ann Mount, twenty-six, was found in a hayfield near Gainesville. People had seen her leave a bar with him. There were hairs on her body that matched his. And so in January, nineteen eighty-four, Samuel Little stands trial for murder.",
+  "turn": "on trial for murder"
+ },
+ {
+  "id": "35",
+  "screen": "thirty minutes",
+  "text": "A deputy remembered how long the jury was out. Thirty minutes. Not guilty.",
+  "turn": "not guilty"
+ },
+ {
+  "id": "36",
+  "screen": "drive west",
+  "text": "So he gets in his car and drives west. And in September, on a street in San Diego, he pulls up behind a young woman who is walking by herself.",
+  "scene": "action",
+  "turn": "back to the beginning"
+ },
+ {
+  "id": "37",
+  "screen": "in the car",
+  "text": "He had me in a headlock, Laurie Barros said, and shoved me in his car. She decided not to scream. She started a conversation. And he went along with it. He told her that he was a traveller. Keep going along, she told herself. Don't let him know you're afraid.",
+  "scene": "action",
+  "turn": "she keeps him talking"
+ },
+ {
+  "id": "38",
+  "screen": "nine, three",
+  "text": "You know how that ended. Nine to three, and nobody put him on trial for it a second time. He pleaded guilty to something less. He got four years. This is the prison photograph. He did about two and a half.",
+  "turn": "nobody tries again"
+ },
+ {
+  "id": "39",
+  "screen": "his words",
+  "text": "It would be easy to call those jurors fools. But look at what they had. No camera. No DNA, because no court in America had ever used it. One person's word against another's, and a rule which says that if you are not sure, you let him go. It is a good rule. And he had worked out how to live inside it. I'm not going to go over in the white neighbourhood, he told the police, and pick a young teenage girl.",
+  "turn": "how he chose"
+ },
+ {
+  "id": "40",
+  "screen": "who they were",
+  "text": "He picked women he thought that nobody would look for. Most of them were black. Many were poor, or sold sex, or used drugs. He was counting on what people would think of them. He was counting on a jury.",
+  "turn": "who would be missed"
+ },
+ {
+  "id": "41",
+  "screen": "Los Angeles 1987",
+  "text": "He walks out of prison in February, nineteen eighty-seven, and goes to Los Angeles. Five months later, a young woman called Brenda is woken by somebody banging on her front door. Brenda is pregnant. It is her neighbour. Get up. Put something on. It's about your mother.",
+  "scene": "action",
+  "turn": "a knock on the door"
+ },
+ {
+  "id": "42",
+  "screen": "Carol Alford",
+  "text": "Her mother was Carol Alford. She was forty-one. Somebody had strangled her and left her in an alley. Brenda was asked what the police told her after that. I didn't hear from anyone, she said, for a long time.",
+  "turn": "silence from the police"
+ },
+ {
+  "id": "43",
+  "screen": "three names",
+  "text": "Two years later, in August, Audrey Nelson, who was thirty-five. Three weeks after that, Guadalupe Apodaca, forty-six. Some boys were kicking a ball about. One of them looked in through a window.",
+  "turn": "three women"
+ },
+ {
+  "id": "44",
+  "screen": "fingernails",
+  "text": "Three women, and no suspect. But somebody had been careful with Carol Alford. They had kept what was under her fingernails. It went into a storeroom, with her name on it, and there it stayed. She had already told them who he was. Nobody could read it yet.",
+  "turn": "what Carol Alford kept"
+ },
+ {
+  "id": "45",
+  "screen": "Florida file",
+  "text": "And in Florida, the file on Patricia Mount was closed. A jury had decided. No one was going to ask him about her again until two thousand and eighteen.",
+  "turn": "the file is closed"
+ },
+ {
+  "id": "46",
+  "screen": "lab",
+  "text": "Los Angeles, two thousand and twelve. Mitzi Roberts is a detective who works on old murders. She has been sending evidence off to the laboratory, case after case. And now two of them come back together. Audrey Nelson. Guadalupe Apodaca. It is the same man.",
+  "scene": "action",
+  "turn": "one man"
+ },
+ {
+  "id": "47",
+  "screen": "sixteen photographs",
+  "text": "She has a name now. She has a list of arrests as long as your arm. What she doesn't have is an address. Samuel Little is seventy-two. He has lived out of cars since before she joined the police.",
+  "scene": "action",
+  "turn": "where is he?"
+ },
+ {
+  "id": "48",
+  "screen": "payments",
+  "text": "But he is old, and he is poor, and once a month the government pays him. They follow the money. It is going to Louisville, in Kentucky.",
+  "scene": "action",
+  "turn": "the money"
+ },
+ {
+  "id": "49",
+  "screen": "shelter",
+  "text": "The fifth of September. United States Marshals walk into a shelter for the homeless. There he is. He is wanted on an old drugs charge, and for now that is all that they can tell him. They fly him to California, and they take a sample.",
+  "scene": "action",
+  "turn": "the Marshals go in"
+ },
+ {
+  "id": "50",
+  "screen": "three",
+  "text": "It is him. And it isn't two women. It is three. The third is Carol Alford.",
+  "turn": "not two, three"
+ },
+ {
+  "id": "51",
+  "screen": "Pascagoula again",
+  "text": "DNA can prove that he was there. It can't tell a jury what he is. So Roberts goes looking for the ones who got away. She goes to Pascagoula, and puts a set of photographs in front of two women. Hilda Nelson picks him out. So does Leila McClain. Would they come to Los Angeles, and say it again?",
+  "turn": "who is still alive?"
+ },
+ {
+  "id": "52",
+  "screen": "court 2014",
+  "text": "They said yes. It is the late summer of two thousand and fourteen. He is seventy-four, and he says that he is innocent. Leila McClain is fifty-four. The last time, she walked out of a court without saying a word. Now she sits down, and she starts to talk.",
+  "scene": "action",
+  "turn": "Leila stands up"
+ },
+ {
+  "id": "53",
+  "screen": "court",
+  "text": "How he beat her in the car. How he tried to strangle her. How she got out. And she isn't alone. The jury hears about four women, from Mississippi and from San Diego, who had all lived through the same thing.",
+  "scene": "action",
+  "turn": "she tells them all of it"
+ },
+ {
+  "id": "54",
+  "screen": "counting the juries",
+  "text": "Then the jury goes out. In San Diego it was nine to three for him. In Florida it was thirty minutes, and not guilty. Now it is a third jury, and the door closes, and they wait.",
+  "scene": "action",
+  "turn": "the third jury"
+ },
+ {
+  "id": "55",
+  "screen": "two hours",
+  "text": "Two hours. Guilty, for Carol Alford. Guilty, for Audrey Nelson. Guilty, for Guadalupe Apodaca.",
+  "scene": "action",
+  "turn": "guilty"
+ },
+ {
+  "id": "56",
+  "screen": "sentencing",
+  "text": "Three weeks later they bring him back to be sentenced. Guadalupe Apodaca had a goddaughter, and she gets up to speak. He has no conscience, she says, and no soul. And across the courtroom, he starts to shout. I didn't do it. The judge gives him three life sentences.",
+  "scene": "action",
+  "turn": "he shouts"
+ },
+ {
+  "id": "57",
+  "screen": "closed door",
+  "text": "So the law was finished with him. Three murders. He had not admitted one of them. He had been lying about it for more than forty years.",
+  "turn": "he admits nothing"
+ },
+ {
+  "id": "58",
+  "screen": "album laid out",
+  "text": "But in Washington, two women have been doing something that nobody had done before. Christie Palazzolo works for the FBI, and Angela Williamson for the Department of Justice. They take every arrest, every town and every date, and they lay them side by side. And then, next to those, they lay the women who were found dead.",
+  "turn": "the album"
+ },
+ {
+  "id": "59",
+  "screen": "Odessa",
+  "text": "One of them is in Odessa, in Texas. Denise Brothers, nineteen ninety-four. She had two children. There is no DNA. There is no witness. He had been passing through, and that is all.",
+  "turn": "Odessa, Texas"
+ },
+ {
+  "id": "60",
+  "screen": "interview room",
+  "text": "In May, two thousand and eighteen, they go to the prison to ask him. They take a Texas Ranger along, James Holland. He sits down across from Little, and it goes wrong at once. Little is shouting. The court had called him a rapist. For half an hour he shouts that he is no rapist.",
+  "scene": "action",
+  "turn": "he rages"
+ },
+ {
+  "id": "61",
+  "screen": "interview room",
+  "text": "Holland lets him. And then he agrees. No, he tells him, you are not a rapist. You are a killer.",
+  "scene": "action",
+  "turn": "one word"
+ },
+ {
+  "id": "62",
+  "screen": "his eyes",
+  "text": "And the old man stops shouting, and looks at him.",
+  "scene": "action",
+  "turn": "he stops"
+ },
+ {
+  "id": "63",
+  "screen": "Texas",
+  "text": "He didn't seem to mind it, Holland said. Little sits back. He starts to talk. There might be three, he says, in Texas. One of them was in Odessa.",
+  "scene": "action",
+  "turn": "three in Texas"
+ },
+ {
+  "id": "64",
+  "screen": "across the hall",
+  "text": "Across the hall the two analysts are listening. They grab the file. He is telling Holland that the woman wore false teeth. That had never been in the papers. They turn to the page from the autopsy. Denise Brothers wore a denture.",
+  "scene": "action",
+  "turn": "the false teeth"
+ },
+ {
+  "id": "65",
+  "screen": "the letter",
+  "text": "He will go on, but he has a price. He wants a promise that Texas will not put him to death. Holland tells him he can have it in writing. Then he goes outside and telephones a district attorney he has never met, and asks for a letter that says so. That's a pretty tall order, the man tells him. But he writes it. The next morning, it is in Little's hands.",
+  "scene": "action",
+  "turn": "he wants a letter"
+ },
+ {
+  "id": "66",
+  "screen": "48 days",
+  "text": "They fly him to Texas. And there, for forty-eight days in a row, two men sit in a small room with pizza and Doctor Pepper, and one of them talks. Sixty-five murders.",
+  "turn": "forty-eight days"
+ },
+ {
+  "id": "67r",
+  "screen": "FBI film, his voice",
+  "text": "I met her in a nightclub in New Orleans.",
+  "real": true,
+  "turn": "his own voice again"
+ },
+ {
+  "id": "68",
+  "screen": "map of ninety-three",
+  "text": "In the end it was ninety-three. The first was in nineteen seventy. The last was in two thousand and five. If that is true, no one in the history of the United States is known to have killed more people.",
+  "turn": "ninety-three"
+ },
+ {
+  "id": "69",
+  "screen": "checking",
+  "text": "If it is true. Prisoners do say things for pizza. And there is a man in Texas who says that the same Ranger talked him into confessing to a murder that he didn't do. So look at what could be checked. The denture. A row of arches near Miami, which detectives drove out and found. And there were the ones he sent back. Nope, he would say, that's not mine.",
+  "turn": "is it true?"
+ },
+ {
+  "id": "70",
+  "screen": "death certificates",
+  "text": "The FBI says that it believes all ninety-three. By two thousand and nineteen it had been able to prove fifty. And it found out why so many had never been looked for. On paper, they had not been murdered. They had died of an overdose. Or by accident. Or of causes unknown.",
+  "turn": "no crime on paper"
+ },
+ {
+  "id": "71",
+  "screen": "700 hours",
+  "text": "Now count the people in that room. A Ranger. Two analysts. Detectives, flying in from all over the country. They listened to him for seven hundred hours. They wrote down every word, and drove out to check it. Nobody ever gave Laurie Barros seven hundred hours.",
+  "turn": "seven hundred hours"
+ },
+ {
+  "id": "72",
+  "screen": "green dress",
+  "text": "But they did have the drawings. Look at this one. A woman in a green dress. In nineteen ninety, a fisherman had found her at the edge of the Mississippi, and for thirty-two years she had no name.",
+  "turn": "a face in a green dress"
+ },
+ {
+  "id": "73",
+  "screen": "her name",
+  "text": "Then a family in Memphis saw this picture. They knew her at once.",
+  "turn": "her family knows her"
+ },
+ {
+  "id": "74",
+  "screen": "Zena Jones",
+  "text": "Her name was Zena Marie Jones. She was thirty.",
+  "turn": "Zena"
+ },
+ {
+  "id": "75",
+  "screen": "Clara Birdlong",
+  "text": "This is the woman from Pascagoula, from nineteen seventy-seven. Her name was Clara Birdlong. And Mindy LaPree's family got their answer as well. He told them where she had got into his car, and where he had left her. Her little boy was a grown man by then.",
+  "turn": "Clara"
+ },
+ {
+  "id": "76",
+  "screen": "Florida",
+  "text": "And so at last somebody came from Florida. He sat down across from Little, and he asked him about Patricia Mount.",
+  "turn": "the question"
+ },
+ {
+  "id": "77",
+  "screen": "his words",
+  "text": "He remembered her. He remembered what he had been thinking, with her beside him in the front of the car. My mind, he said, was on killing her.",
+  "turn": "the answer"
+ },
+ {
+  "id": "78",
+  "screen": "scales",
+  "text": "So there it is. The jury that needed thirty minutes had got it wrong. And it made no difference. You can't be tried twice for the same murder. He went to his grave not guilty of that one. And everyone he ever met after that trial, he met because of it.",
+  "turn": "the jury was wrong"
+ },
+ {
+  "id": "79",
+  "screen": "last photograph",
+  "text": "Samuel Little died in hospital, on the thirtieth of December, two thousand and twenty. He was eighty. A year later, thirty-one of the women he had described still had no name.",
+  "turn": "he dies"
+ },
+ {
+  "id": "80",
+  "screen": "Leila",
+  "text": "Leila McClain never heard any of this. She died in January, two thousand and eighteen. It was four months before he started to talk. She had been right about him for thirty-six years.",
+  "turn": "Leila never knew"
+ },
+ {
+  "id": "81",
+  "screen": "Laurie",
+  "text": "Laurie Barros did hear it. For a long time she had thought that it was her own fault. Now she goes and tells it out loud, to strangers. I'm doing it afraid, she says. I'm doing it anyway.",
+  "turn": "doing it afraid"
+ },
+ {
+  "id": "82",
+  "screen": "question",
+  "text": "So put yourself in that jury room in San Diego. Two women, one car, and a rule that says you have to be sure. Would you have been one of the nine, or one of the three? I would like to read your reasons, below this video.",
+  "turn": "the question for the viewer"
+ },
+ {
+  "id": "83",
+  "screen": "names, drawings",
+  "text": "Carol Alford. Audrey Nelson. Guadalupe Apodaca. Denise Brothers. Melinda LaPree. Patricia Mount. Clara Birdlong. Zena Jones. And these are some of the others. If you know one of these faces, the FBI would still like to hear from you. Subscribe, and come back tomorrow for the next case."
+ }
+]
