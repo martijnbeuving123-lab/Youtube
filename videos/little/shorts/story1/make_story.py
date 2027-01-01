@@ -1,0 +1,32 @@
+"""story.json of the Short: real drawings, photographs and film stills; night frames and cards are ours. Run from the repo root."""
+import json,os,subprocess,re
+V="videos/little/"; I=V+"assets/img/"
+def fr(name,src,t,vf=""):
+    o=I+f"asis_{name}.jpg"; subprocess.run(["ffmpeg","-v","error","-y","-ss",str(t),"-i",V+src,"-frames:v","1",*(["-vf",vf] if vf else []),"-q:v","2",o],check=True); return o
+F="assets/casefootage/"; C="assets/cards/"
+P=dict(man1=fr("man1",F+"fbi_a.mp4",2.2),man2=fr("man2",F+"fbi_f.mp4",2.5),man3=fr("man3",F+"fbi_d.mp4",3),road=fr("road",C+"road1.mp4",1.0,"eq=gamma=1.5"),grass=fr("grass",C+"grass.mp4",3,"eq=gamma=1.6"),behind=fr("behind",C+"behind.mp4",3.2,"eq=gamma=1.15"),torch=fr("torch",C+"torch.mp4",3,"eq=gamma=1.4"),seat=fr("seat",C+"seat.mp4",2.5,"eq=gamma=1.4"),lot=fr("lot",C+"lot.mp4",2,"eq=gamma=1.6"),shelter=fr("shelter",C+"doorshelter.mp4",2.4),note=fr("note",C+"note.mp4",5),thirty=fr("thirty",C+"thirty.mp4",3,"crop=900:1080:900:0"),jury=fr("jury",C+"ninethree.mp4",6),nails=fr("dna",C+"dna.mp4",5),map93=fr("map93",C+"map_93.mp4",8),cert=fr("frame",C+"frame.mp4",2))
+def s(src,c=(.5,.45),z=(1.02,1.14),tag=None,w=1,to=None):
+    d=dict(src=P.get(src) or (I+src+".jpg"),c=list(c),z=list(z),w=w)
+    if tag: d["tag"]=tag
+    if to: d["to"]=list(to)
+    return d
+W=lambda n,**k: s("w_"+n,**k)
+SH={
+"1":[W("mary_ann",tag="drawn by the killer · FBI",z=(1.0,1.12),w=1.1),W("atlanta84"),W("tampa"),W("savannah84"),s("man1",c=(.42,.4),z=(1.05,1.2),tag="Samuel Little · FBI film",w=1.2)],
+"2":[s("behind",c=(.5,.5)),s("road",c=(.6,.55),z=(1.0,1.2),tag="our own picture"),s("grass",c=(.55,.55),z=(1.1,1.25))],
+"3":[W("sheila"),W("west_memphis",c=(.5,.5)),W("covington")],
+"4":[s("note",c=(.5,.5),z=(1.0,1.1)),s("lot",c=(.5,.65),z=(1.0,1.25)),s("torch",c=(.36,.5),z=(1.0,1.15)),s("seat",c=(.45,.55),z=(1.1,1.2))],
+"5":[s("jury",c=(.3,.4),z=(1.0,1.05),to=(.75,.4),w=1.3),s("t84x",c=(.5,.45),z=(1.0,1.15),tag="police photo, 1984 · FBI")],
+"6":[s("m75x",tag="police photo, 1975 · FBI"),s("m77x",tag="police photo, 1977 · FBI"),s("thirty",c=(.55,.5),z=(1.0,1.08),w=1.4)],
+"7":[s("m85x",tag="prison, 1985 · FBI"),s("m94x",tag="1994 · FBI",z=(1.02,1.2)),s("m95x",tag="Los Angeles, 1995 · FBI")],
+"8":[s("nails",c=(.29,.55),z=(1.0,1.08)),s("nails",c=(.71,.55),z=(1.0,1.08)),W("la87")],
+"9":[s("shelter",c=(.5,.5),z=(1.0,1.15)),s("m94x",z=(1.25,1.45)),s("court_la",c=(.5,.45),z=(1.05,1.15),tag="the court in Los Angeles")],
+"10":[s("man2",c=(.5,.45),z=(1.0,1.12),tag="FBI film"),s("map93",c=(.62,.5),z=(1.0,1.1)),W("little_woods"),W("houston"),W("miami71")],
+"11":[W("west_memphis",z=(1.0,1.25),tag="FBI: West Memphis",w=1.6),s("missriver2",c=(.5,.5),z=(1.05,1.15),tag="the Mississippi"),W("west_memphis",z=(1.5,1.35),c=(.5,.46),w=1.3)],
+"12":[s("grass",c=(.45,.5),z=(1.2,1.05)),s("seat",c=(.5,.55),z=(1.2,1.1)),s("jury",c=(.72,.4),z=(1.05,1.0),to=(.3,.4),w=1.4),s("man3",c=(.48,.45),z=(1.0,1.15))]}
+# police photographs: clean crops, colours untouched
+import sys; sys.path.insert(0,V); import plates
+for n,src in dict(t84x="t84",m75x="m75",m77x="m77",m85x="m85",m94x="m94",m95x="m95").items():
+    im=plates.M[src]; h=1900; im=im.resize((int(im.width*h/im.height),h)); bg=plates.Image.new("RGB",(max(1080,im.width),1920),(16,18,22)); bg.paste(im,((bg.width-im.width)//2,10)); bg.save(I+n+".jpg",quality=92)
+J=dict(speed=1.12,cta="3",hits=["1","6","11"],heads=[dict(line="1",text="HE DREW *50* FACES.|HE KILLED THEM ALL?"),dict(line="5",text="THE JURY|*COULDN'T AGREE*"),dict(line="8",text="WHAT FINALLY|*CAUGHT* HIM"),dict(line="11",text="SHE GOT HER|*NAME* BACK")],shots=SH,moods={"1":"dread","2":"tension","4":"chase","5":"dread","8":"chase","10":"dread","11":"reveal","12":"tension"},amb={"2":"night","12":"room"},fx={"2":[dict(at=1.9,kind="door")],"4":[dict(at=.3,kind="door")],"9":[dict(at=.6,kind="door")],"10":[dict(at=3.6,kind="paper")]})
+json.dump(J,open(V+"shorts/story1/story.json","w"),indent=1,ensure_ascii=False); print(sum(len(v) for v in SH.values()),"shots; missing",[x["src"] for v in SH.values() for x in v if not os.path.exists(x["src"])])

@@ -4,24 +4,48 @@
 **Search terms (YouTube autocomplete, 1 Jan):** samuel little; samuel little full documentary; samuel little serial killer interview; sam little documentary; serial killer survivor stories; most prolific serial killer in history; most prolific serial killer documentary; true crime documentary serial killers. Main: **Samuel Little**. Supporting: serial killer survivor, most prolific serial killer, true crime documentary, FBI.
 
 ## Titles (15)
-1. **She Played Dead. The Jury Didn't Believe Her.** (45; title form: statement)
-2. He Drew 50 Faces. He Had Killed Them All. (41)
-3. The Women Who Got Away Told. Nobody Listened. (45)
+1. **She Played Dead. The Jury Didn't Believe Her.** (45, chosen; title form: statement)
+2. He Drew 50 Faces. He Said He Had Killed Them All. (49)
+3. He Forgot Their Names. He Drew Their Faces. (43)
 4. Why Did the Jury Not Believe Her?
 5. Why Did a Killer Draw the Women He Killed?
 6. Why Was He Arrested Nearly 100 Times and Let Go?
 7. How Did He Get Away With It for 35 Years?
 8. Why Did It Take 30 Minutes to Let a Killer Go?
-9. They Caught Him With Her in the Car. He Still Walked.
-10. He Forgot Their Names. He Drew Their Faces.
+9. They Caught Him With Her in the Car. He Still Got Out.
+10. The Women Who Got Away Told. Nobody Listened.
 11. She Ran Through Traffic to Get Away. Then She Faced Him.
 12. Her Killer Drew Her. Her Family Knew the Face.
 13. A Jury Cleared Him in 30 Minutes. Then He Confessed.
-14. Nine Jurors Said No. He Killed Again.
+14. The Jury Could Not Agree. He Killed Again.
 15. He Was Believed. The Women Were Not.
-## Thumbnail concepts
-A. his real 1994 booking photo, large, beside one of his own drawings of a woman: "HE DREW THE OTHERS".
-B. the wall: nine of the real drawings, one frame left empty in the middle with the words "SHE GOT AWAY".
-C. only his drawing of the woman in the blue headband, full height, and in small type "drawn by her killer".
-## Description (first lines)
-She played dead at the side of a road until Samuel Little drove away. Then a jury could not agree that it was attempted murder. This is a true crime documentary about the most prolific serial killer in American history, told through the women who got away from him.
+## Thumbnail
+A. his real 1994 police photograph beside one of his own drawings: "HE DREW THE OTHERS". B. eight of the real drawings around an empty place: "SHE GOT AWAY".
+## Description
+She played dead at the side of a road until Samuel Little had gone. Then a jury could not agree that it was attempted murder. This is a true crime documentary about the most prolific serial killer in American history, told through the women who got away from him.
+
+Laurie Barros survived in San Diego in 1984. Hilda Nelson and Leila McClain survived in Pascagoula, Mississippi. Pamela Kay Smith survived in Missouri. All of them told the truth about Samuel Little long before the FBI, the DNA and the Texas Ranger. In 2018 he began to confess, and to draw the women he had killed from memory. This film uses the real drawings, the real police photographs and his own recorded voice. It follows a cold case detective in Los Angeles, a serial killer survivor who came back to face him in court, and one old question from Florida: was the first jury right?
+
+▶ Watch next: She Wrote It in Her Reminders. Then She Did It. https://www.youtube.com/watch?v=8sE_ofcERUc
+
+CHAPTERS
+
+If you know one of these faces: FBI, 1-800-CALL-FBI or tips.fbi.gov. All the drawings: https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+
+Research and method
+Samuel Little was convicted of eight murders. He confessed to ninety-three; the FBI believes all of them and had verified fifty by October 2019. Where the film says what he did in other cases, it rests on his confessions. The nine to three split of the San Diego jury comes from one account only. Ranger James Holland's methods have been criticised in another case. The drawing we show for Zena Marie Jones is the one the FBI lists under West Memphis; linking the two is our reading.
+
+Sources
+- FBI: "Samuel Little: Confessions of a Killer" (2019), "ViCAP Links Murders to Prolific Serial Killer" (2018), filmed interviews and transcripts
+- BBC documentary with Ben Zand: interviews with Laurie Barros, Brenda (daughter of Carol Alford), Det. Darren Versiga and the family of Melinda LaPree
+- CBS 60 Minutes (2019, 2020); Law&Crime; reports by Oxygen, Police1, 10News San Diego, Fox News, Los Angeles Times, WKRG, News4Jax; jillianlauren.com; Wikipedia
+
+Pictures
+- Police photographs, drawings by Samuel Little, interview film: FBI, public domain
+- Reconstruction of Clara Birdlong: Carl Koppelman, CC BY-SA 4.0 (cropped)
+- Places (cropped, some darkened), Wikimedia Commons: PLACES
+- Night scenes, chalk drawings and maps: our own work. They show no real person
+
+Sound is recreated, except Samuel Little's own voice. The narration is AI-generated. No AI pictures.
+
+#truecrime #samuellittle #serialkiller
