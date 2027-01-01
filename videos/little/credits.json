@@ -1598,5 +1598,29 @@
   "artist": "",
   "credit": "FBI",
   "kind": "case"
+ },
+ "c_n_leila2": {
+  "title": "Our own typography",
+  "page": "",
+  "license": "own work",
+  "artist": "Precinct Archive",
+  "credit": "own work",
+  "kind": "case"
+ },
+ "c_n_tonya": {
+  "title": "Our own typography",
+  "page": "",
+  "license": "own work",
+  "artist": "Precinct Archive",
+  "credit": "own work",
+  "kind": "case"
+ },
+ "c_court2_r2": {
+  "title": "Clarashortridgefoltzcriminaljusticecenter.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Clarashortridgefoltzcriminaljusticecenter.JPG",
+  "license": "CC BY-SA 4.0",
+  "artist": "Coolcaesar",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
  }
 }

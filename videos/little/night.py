@@ -162,6 +162,29 @@ def handle(t):
 @nn(8)
 def doorshelter(t):
     k=ez((t-1.2)/.9); f=np.zeros((h,w,3),np.float32)+np.array((16,17,20),np.float32)+TEX[...,None]; f=mix(f,poly([(330,40),(630,40),(630,h),(330,h)],1),(34,36,42)); f=mix(f,poly([(330,40),(330+300*k,40+26*k),(330+300*k,h),(330,h)],1.5),(250,240,214)); f=f+g(330+150*k,300,160,140*k,(1,.96,.85)); fl=poly([(330,h-60),(330+300*k,h-60),(330+560*k,h),(330-120*k,h)],6); f=f+(fl*60*k)[...,None]; return shake(f,t,1.2)
+_GR={}
+def gravel_base():
+    """a ground of small stones seen from the height of a face lying on it: height map -> normals -> perspective"""
+    if _GR: return _GR
+    r=np.random.default_rng(21); N=1400; H_=np.zeros((N,N),np.float32); A_=np.full((N,N),.5,np.float32); ys,xs=np.mgrid[0:61,0:61].astype(np.float32)
+    for _ in range(15000):
+        R=r.choice([4,5,7,9,13,19],p=[.3,.26,.2,.13,.08,.03]); x,y=int(r.integers(31,N-31)),int(r.integers(31,N-31)); sx,sy=r.uniform(.75,1.3),r.uniform(.75,1.3); th=r.uniform(0,3.1); u,v=xs-30,ys-30; q=((u*math.cos(th)+v*math.sin(th))/(R*sx))**2+((v*math.cos(th)-u*math.sin(th))/(R*sy))**2; d=np.sqrt(np.clip(1-q**1.35,0,1))*R*.85+r.uniform(0,2); sl=(slice(y-30,y+31),slice(x-30,x+31)); m=(q<1)&(d>H_[sl]); H_[sl]=np.where(m,d,H_[sl]); A_[sl]=np.where(m,r.uniform(.32,1.0),A_[sl])
+    H_=cv2.GaussianBlur(H_,(0,0),.8)+r.normal(0,.10,(N,N)).astype(np.float32); gx=cv2.Sobel(H_,cv2.CV_32F,1,0)/8; gy=cv2.Sobel(H_,cv2.CV_32F,0,1)/8
+    hor=150; src=np.float32([[-900,0],[2300,0],[905,1180],[495,1180]]); dst=np.float32([[0,hor+2],[w,hor+2],[w,h],[0,h]]); M=cv2.getPerspectiveTransform(src,dst); W_=lambda a:cv2.warpPerspective(a,M,(w,h),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT)
+    k=np.clip((yy-hor)/(h-hor),0,1); far=lambda a:cv2.GaussianBlur(a,(0,0),2.6); near=lambda a:cv2.GaussianBlur(a,(0,0),3.4)
+    def dof(a): f_,n_=far(a),near(a); u=np.clip((.30-k)/.22,0,1); v=np.clip((k-.74)/.24,0,1); return a*(1-u)*(1-v)+f_*u+n_*v
+    _GR.update(gx=W_(gx),gy=W_(gy),al=W_(A_),hh=W_(H_),dof=dof,hor=hor,k=k); return _GR
+def gravel(t,lx,ly,lz,c,inten,amb=.10,rad=420,fx_=480,fy_=150):
+    G=gravel_base(); nz=1/np.sqrt(1+G['gx']**2+G['gy']**2); L=np.array((lx,ly,lz),np.float32); L/=np.linalg.norm(L); dif=np.clip((-G['gx']*L[0]-G['gy']*L[1]+L[2])*nz,0,1); ao=.45+.55*np.clip(G['hh']/9,0,1); fall=np.exp(-(((xx-fx_)/rad)**2+((yy-fy_)/(rad*.95))**2)); sh=G['al']*ao*(dif**1.15)
+    f=(sh*fall*inten*255)[...,None]*np.array(c,np.float32)+(G['al']*ao*amb*(.5+.5*nz)*255)[...,None]*np.array((.42,.50,.78),np.float32); f=np.dstack([G['dof'](f[...,i].astype(np.float32)) for i in range(3)]); s_=sky(G['hor'],(8,11,26),(26,28,48)); return np.where((yy>=G['hor'])[...,None],f,s_)
+@nn(8)
+def gravred(t):
+    """her eyes, an inch above the ground: the red light on the stones gets weaker"""
+    k=ez(t/5.2); f=gravel(t,.15,-1,.34,(1,.16,.09),1.9*(1-k)+.10,.085,520-120*k,520,165); x=540-20*k; f=lights(f,x,158-4*k,20*(1-k)+2,9*(1-k)+1.2,(1.,.14,.08),1.0); return shake(f,t,2.6,1.06)
+@nn(8)
+def gravsweep(t):
+    """a car goes by: white light runs over the stones, and it is dark again"""
+    q=(t-.5)/2.1; x=-500+1950*q; a=math.exp(-((q-.5)/.34)**2); f=gravel(t,(x-480)/300,-.75,.36,(1,.93,.78),2.0*a,.085,430,x,170); f=f+g(x,150,16,255*a,(1,.95,.82),2.4,.7)+g(x,152,90,60*a,(1,.92,.75),2,.5); return shake(f,t,2.6,1.06)
 def title():
     """the name of the channel in chalk, lit by a passing car"""
     im=Image.new('L',(W,H),0); d=ImageDraw.Draw(im); d.text((960,490),'PRECINCT ARCHIVE',font=F(250),fill=255,anchor='mm'); A=np.asarray(im).astype(np.float32)/255*np.clip(chalk.GRAIN+.22,0,1); im=Image.new('L',(W,H),0); ImageDraw.Draw(im).text((960,700),'THE WOMEN WHO GOT AWAY  ·  SAN DIEGO, 1984',font=F(62),fill=255,anchor='mm'); B=np.asarray(im).astype(np.float32)/255*np.clip(chalk.GRAIN+.22,0,1)

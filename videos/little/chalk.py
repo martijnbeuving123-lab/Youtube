@@ -270,6 +270,13 @@ def map_93():
     for k in range(len(D)): s.d(arc(D[k][0],D[k][1],9),RED,11,1.0+k*.12,.1)
     s.text(330,800,'93',300,YEL,5.0); s.text(330,965,'CONFESSED',62,WH,5.3); return s
 @sc
+def four():
+    s=S(11); s.d(L((180,800),(1740,800)),GR,6,0,.3)
+    for k in range(4): chair(s,360+k*400,560,1.75,GR,.05*k,.3)
+    for k in range(4): chair(s,360+k*400,560,1.75,YEL,.9+k*.75,.35,12)
+    for k in range(4): s.f(lamp((lambda k:lambda t:(360+k*400,520,170) if t>1.1+k*.75 else None)(k),170,(255,225,150),.16))
+    return s
+@sc
 def names():
     s=S(16); N=['CAROL ALFORD','AUDREY NELSON','GUADALUPE APODACA','DENISE BROTHERS','MELINDA LaPREE','PATRICIA MOUNT','CLARA BIRDLONG','ZENA JONES']
     for k,n in enumerate(N): s.text(960 if 0 else (500 if k<4 else 1420),230+(k%4)*205,n,104,WH,.05+k*1.27,d=.35)

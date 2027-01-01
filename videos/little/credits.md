@@ -17,6 +17,7 @@
 - **c_clara**: 1977 Jackson MS BlkFem Skeletal Recon.jpg — CarlK90245. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:1977_Jackson_MS_BlkFem_Skeletal_Recon.jpg
 - **c_court**: Clarashortridgefoltzcriminaljusticecenter.JPG — Coolcaesar. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Clarashortridgefoltzcriminaljusticecenter.JPG
 - **c_court2**: Clarashortridgefoltzcriminaljusticecenter.JPG — Coolcaesar. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Clarashortridgefoltzcriminaljusticecenter.JPG
+- **c_court2_r2**: Clarashortridgefoltzcriminaljusticecenter.JPG — Coolcaesar. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Clarashortridgefoltzcriminaljusticecenter.JPG
 - **c_covington_p**: Drawing by Samuel Little, published by the FBI to identify his victims — Samuel Little. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
 - **c_covington_z**: Drawing by Samuel Little, published by the FBI to identify his victims — Samuel Little. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
 - **c_duo1**: Drawing by Samuel Little, published by the FBI to identify his victims — Samuel Little. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
@@ -99,11 +100,13 @@
 - **c_n_hilda_r2**: Our own typography — Precinct Archive. own work. own work. 
 - **c_n_laurie**: Our own typography — Precinct Archive. own work. own work. 
 - **c_n_leila**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_leila2**: Our own typography — Precinct Archive. own work. own work. 
 - **c_n_leila_r2**: Our own typography — Precinct Archive. own work. own work. 
 - **c_n_leila_r3**: Our own typography — Precinct Archive. own work. own work. 
 - **c_n_mindy**: Our own typography — Precinct Archive. own work. own work. 
 - **c_n_mount**: Our own typography — Precinct Archive. own work. own work. 
 - **c_n_nelson**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_tonya**: Our own typography — Precinct Archive. own work. own work. 
 - **c_n_zena**: Our own typography — Precinct Archive. own work. own work. 
 - **c_new_orleans_w_p**: Drawing by Samuel Little, published by the FBI to identify his victims — Samuel Little. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
 - **c_new_orleans_w_z**: Drawing by Samuel Little, published by the FBI to identify his victims — Samuel Little. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619

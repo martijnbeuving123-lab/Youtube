@@ -1,21 +1,21 @@
 [0:01] 01 | mood tension amb night breathe 0 ACTION
   SAYS: She is lying at the side of a road, and she must not move. A man has just pushed her out of his car. He thinks that she is dead. If he sees her move, he will come back and finish it.
-  SHOWS: 0.0s road1 | 5.68s grass (caption: Our own pictures, where there are none) | 7.5s skyup
+  SHOWS: 0.0s gravred (caption: Drawn by us: no photograph exists) | 3.32s road1 | 7.5s skyup
 [0:12] 02 | mood - amb - breathe 0 ACTION
   SAYS: So Laurie Barros, who is twenty-two, lies there and listens. Ten minutes. Is he gone? She said later that she listened, and listened, and listened. Twenty minutes. She still does not get up.
-  SHOWS: 0.0s grass | 4.76s halfhour | 7.22s skyup | 10.44s grass
+  SHOWS: 0.0s grass | 4.76s halfhour | 7.22s gravsweep | 10.44s skyup | 12.06s grass
 [0:26] 03 | mood - amb - breathe 0 ACTION
   SAYS: After half an hour she stands. A car comes past with two people in it. They look at her, and they drive on.
-  SHOWS: 0.0s lampst | 2.22s passby | 4.54s lampst
+  SHOWS: 0.0s lampst | 2.22s passby | 5.16s road1
 [0:34] 90 | mood calm amb none breathe 0.8 
   SAYS: Welcome to Precinct Archive. There is a new true case here every day. If you want to be here for the next one, like this video and subscribe.
-  SHOWS: 0.0s title | 1.82s bokeh | 5.94s c_sd94a (caption: San Diego · aerial, darkened)
+  SHOWS: 0.0s title | 1.82s c_sd94a (caption: San Diego · aerial, darkened) | 5.02s lampst | 5.94s c_sd94a (caption: San Diego · aerial, darkened)
 [0:43] 04 | mood tension amb none breathe 0 ACTION
   SAYS: Hours later, a friend tells her to go to the police. So she does, and she gives them everything she has. His face. His car. The exact place.
   SHOWS: 0.0s lampst | 3.28s station | 4.13s note
 [0:53] 05 | mood dread amb night breathe 0 ACTION
   SAYS: A month later, just before five in the morning, two patrol officers turn in at that place, a vacant lot near a highway in San Diego. One of them, Wayne Spees, is still in training. There is a car.
-  SHOWS: 0.0s bokeh | 2.16s patrol | 4.56s c_sd94sign | 7.42s patrol | 10.22s lot
+  SHOWS: 0.0s c_sd94c (caption: San Diego, Highway 94 · aerial, darkened) | 0.85s lampst | 2.16s patrol | 7.42s lot
 [1:06] 06 | mood - amb - breathe 0 ACTION
   SAYS: A man climbs out of it, doing up his trousers. Spees walks over, and shines his torch on the back seat.
   SHOWS: 0.0s lot | 0.85s c_ft84 (caption: Samuel Little, 1984 · FBI) | 3.04s torch
@@ -27,7 +27,7 @@
   SHOWS: 0.0s black
 [1:24] 09 | mood chase amb night breathe 0 ACTION
   SAYS: Her name is Tonya Jackson, and she is going to live. Spees never forgot what the man did next. He looked at the gun on Spees's belt. Then he looked at the other officer. And then it was over, and he was under arrest.
-  SHOWS: 0.0s station | 3.08s c_ft84 | 5.74s torch | 8.02s lot | 9.6s c_t84 (caption: Police photograph, 1984 · FBI)
+  SHOWS: 0.0s c_n_tonya | 3.08s c_ft84 | 5.74s torch | 8.02s lot | 9.6s c_t84 (caption: Police photograph, 1984 · FBI)
 [1:37] 10 | mood dread amb - breathe 0 
   SAYS: Samuel Little. Two women, about a month apart, on the same piece of ground. One of them had already given the police his description. The other was lying in his car.
   SHOWS: 0.0s c_t84 | 1.38s lot | 4.92s c_ft84 | 7.82s seat
@@ -60,13 +60,13 @@
   SHOWS: 0.0s map_south | 6.62s c_sunset (caption: Sunset Hills, Missouri · photographed in 1991) | 9.02s housedoor
 [3:43] 20 | mood dread amb - breathe 0 ACTION
   SAYS: The police go out to look for him. They find the car, and he is in it. He has gone to sleep.
-  SHOWS: 0.0s c_sunset2 | 1.96s sleepcar
+  SHOWS: 0.0s c_sunset2 (caption: Sunset Hills, Missouri · photographed in 1989) | 1.96s sleepcar
 [3:50] 21 | mood tension amb none breathe 0 
   SAYS: He is arrested for rape, for robbery and for assault. What a court finds him guilty of is smaller than that. Assault, with intent to ravish. That was the wording. And the sentence is three months.
-  SHOWS: 0.0s c_t74 | 4.64s c_t74_r2 | 9.28s c_t_three
+  SHOWS: 0.0s c_t74 (caption: Photographed in 1974 · FBI) | 4.64s c_t74_r2 | 9.28s c_t_three
 [4:02] 22 | mood chase amb - breathe 0 
   SAYS: These are police photographs. Cleveland, nineteen sixty-six. Baltimore. Cincinnati. Macon, Georgia. By nineteen seventy-five he had been arrested twenty-six times. Shoplifting. Fraud. Assault. Each town kept its own picture, and sent him on his way.
-  SHOWS: 0.0s c_m68 | 1.92s c_m68_r2 | 3.84s c_m67 | 5.16s c_m73 (caption: Cincinnati, 26 May 1973 · FBI) | 6.14s c_m75 | 7.26s c_five | 9.0s c_five_r2 | 10.74s c_fm75 | 13.18s c_album_l | 15.13s c_album_l_r2
+  SHOWS: 0.0s c_m68 | 1.92s c_m68_r2 | 3.84s c_m67 | 5.16s c_m73 (caption: Cincinnati, 26 May 1973 · FBI) | 6.14s c_m75 | 7.26s c_trio | 9.0s c_trio_r2 | 10.74s c_fm75 | 13.18s c_album_l | 15.13s c_album_l_r2
 [4:19] 22b | mood calm amb street breathe 0 
   SAYS: He lived out of his car, and sold stolen clothes and stolen meat from the boot. There were mice in it. His sister's partner knew him for twenty years. And he liked him.
   SHOWS: 0.0s sleepcar | 4.54s c_m72 | 7.68s c_fm72
@@ -90,52 +90,52 @@
   SHOWS: 0.0s traffic | 4.82s c_t_care
 [5:41] 30 | mood sorrow amb water breathe 0 
   SAYS: The next September, a woman vanishes from those same streets. Melinda LaPree was twenty-two. Her family called her Mindy. Her baby was two weeks old. Her brother reports her missing, and this time there are two people who saw her go. She got into a station wagon with wood on its sides. They can describe the man who was driving.
-  SHOWS: 0.0s c_passign | 4.36s c_n_mindy | 10.32s c_ingalls | 15.0s wagon
+  SHOWS: 0.0s c_pasbridge | 4.36s c_n_mindy | 10.32s c_ingalls | 15.0s wagon
 [6:02] 31 | mood - amb wind breathe 1.8 
   SAYS: They found her about five weeks later. She was in a small family cemetery, a few yards from the road.
   SHOWS: 0.0s c_gautier (caption: The family cemetery at Gautier, Mississippi) | 2.2s c_gautier2
 [6:10] 32 | mood tension amb room breathe 0 ACTION
   SAYS: The police pick him up. And now they go and find the women who lived, and they bring them to court. Hilda Nelson is eight months pregnant. She gets as far as the witness stand, and she is so frightened that she can't do it. They excuse her. Leila McClain is waiting for her turn. She gets up, and she leaves with Hilda.
-  SHOWS: 0.0s c_m77 | 1.89s c_m77_r2 | 3.78s stand | 8.0s c_n_hilda | 9.96s c_n_hilda_r2 | 11.92s chairs | 13.6s c_n_leila | 16.02s c_n_leila_r2
+  SHOWS: 0.0s c_m77 | 1.89s c_m77_r2 | 3.78s c_passign | 5.66s c_n_hilda | 8.0s stand | 11.92s chairs | 13.6s c_n_leila | 16.02s c_n_leila_r2
 [6:28] 33 | mood dread amb - breathe 0 
   SAYS: In Mississippi, he never stood trial. Decades later the BBC found the detective who had led the case. He had had Little in custody one time, he told them. And that's when I had to turn him loose.
-  SHOWS: 0.0s c_passign | 6.28s c_m78 | 9.08s c_fm77
+  SHOWS: 0.0s c_passign | 6.28s c_m77 | 9.08s c_fm77
 [6:41] 34 | mood tension amb none breathe 0 
   SAYS: But Florida wants him too. Patricia Ann Mount was twenty-six. She was found strangled in a hayfield near Gainesville. People had seen her leave a bar with him. There were hairs on her clothes that matched his. In January, nineteen eighty-four, for the first time in his life, Samuel Little is on trial for murder.
-  SHOWS: 0.0s map_fla | 2.12s c_n_mount | 7.02s c_m78 | 9.04s lot | 11.36s stand
+  SHOWS: 0.0s map_fla | 2.12s c_n_mount | 7.02s c_fm77 | 9.04s chairs | 11.36s stand
 [6:58] 35 | mood silence amb clock breathe 1.6 
   SAYS: A deputy remembered how long the jury was out. Thirty minutes. Not guilty.
   SHOWS: 0.0s thirty
 [7:06] 36 | mood chase amb street breathe 0 ACTION
   SAYS: So he goes to California. And one night that September, in San Diego, a young woman is walking by herself. He pulls up behind her.
-  SHOWS: 0.0s map_west | 4.7s behind
+  SHOWS: 0.0s map_west | 4.7s lampst | 6.98s passby
 [7:15] 37 | mood tension amb night breathe 0 ACTION
   SAYS: Laurie Barros said that he had her in a headlock before she could move, and shoved her into the car. So she started having a conversation with him. He told her that he was a traveller. Then it got worse. Keep going along, she told herself. Don't let him know you're afraid.
-  SHOWS: 0.0s behind | 3.42s handle | 5.62s road1 | 8.12s c_ft84 | 10.22s lampst | 11.3s grass
+  SHOWS: 0.0s handle | 5.62s gravred | 8.12s c_ft84 | 10.22s lampst | 11.3s grass
 [7:31] 38 | mood dread amb room breathe 0 
   SAYS: After that jury broke up, nobody put him on trial for it a second time. He pleaded guilty to less. Assault, and false imprisonment. Four years. This is the prison photograph. He did about two and a half.
   SHOWS: 0.0s chairs | 3.82s lot | 7.94s c_t_four | 9.06s c_m85 (caption: California prison photograph, 14 August 1985 · FBI)
 [7:45] 39 | mood calm amb none breathe 0 
   SAYS: It would be easy to call those jurors fools. But look at what they had. There was no camera. There was no DNA, because no court in America had used it yet. There was what Laurie Barros said, and there was what two officers had seen. And he had chosen carefully. I'm not going to go over in the white neighbourhood, he told the police, pick like a little young teenage girl.
-  SHOWS: 0.0s ninethree | 4.56s bokeh | 10.1s c_n_laurie | 12.2s torch | 14.4s c_fm85 | 16.54s c_t_hood
+  SHOWS: 0.0s ninethree | 4.56s chairs | 10.1s c_n_laurie | 12.2s torch | 14.4s c_m85 | 16.54s c_t_hood
 [8:07] 40 | mood sorrow amb - breathe 1.5 
   SAYS: Most of the women he killed were black. Some of them sold sex, and some used drugs. He thought that nobody would come looking. Too often, he was right.
-  SHOWS: 0.0s c_wall_b | 2.36s c_wall_c | 5.22s c_fm85
+  SHOWS: 0.0s c_wall_c | 2.36s c_wall_b | 5.22s c_fm75
 [8:19] 41 | mood chase amb street breathe 0 ACTION
   SAYS: He walks out of prison in February, nineteen eighty-seven, and goes to Los Angeles. Five months later, a young woman called Brenda is woken by somebody banging on her front door. Brenda is pregnant. It is her neighbour. Get up. Put something on. It's about your mother.
-  SHOWS: 0.0s c_m88 | 2.18s c_harbor (caption: Los Angeles) | 5.26s c_la1 | 7.08s c_la1_r2 | 8.9s knock | 12.5s c_la3 | 15.58s c_la3_r2
+  SHOWS: 0.0s c_m85 | 2.18s c_harbor (caption: Los Angeles) | 5.26s c_la1 (caption: South Los Angeles, photographed later) | 7.08s c_la1_r2 | 8.9s knock
 [8:38] 42 | mood sorrow amb - breathe 1.8 
   SAYS: Her mother was Carol Alford. She was forty-one. Somebody had strangled her and left her in an alley. Brenda was asked what the police told her after that. I didn't hear from anyone, she said, for a long time.
-  SHOWS: 0.0s c_n_alford | 3.58s c_la2 | 6.72s c_la1 | 9.3s c_la3
+  SHOWS: 0.0s c_n_alford | 3.58s c_harbor | 6.72s c_la1
 [8:53] 43 | mood dread amb - breathe 0 
   SAYS: Two years later, in August, Audrey Nelson is found strangled. She was thirty-five. Three weeks after that a boy is kicking a ball against an empty repair shop, and he looks in through the window. Guadalupe Apodaca was forty-six.
-  SHOWS: 0.0s c_n_nelson | 5.0s c_la2 | 9.64s c_la1 | 11.48s c_n_apodaca
+  SHOWS: 0.0s c_n_nelson | 5.0s c_la1 | 11.48s c_n_apodaca
 [9:07] 44 | mood tension amb clock breathe 1.2 
   SAYS: Three women, and nobody is arrested. But somebody had been careful with Carol Alford. They had kept what was under her fingernails. It went into a storeroom, and it stayed there for twenty-five years.
   SHOWS: 0.0s c_m95 (caption: Los Angeles police, 24 February 1995 · FBI) | 5.02s nails
 [9:22] 46 | mood chase amb room breathe 0 
   SAYS: Los Angeles, two thousand and twelve. Mitzi Roberts is a detective who works on old murders. She has sent evidence off to the laboratory. And now two of them come back together. Audrey Nelson. Guadalupe Apodaca. It is the same man.
-  SHOWS: 0.0s c_harbor | 2.5s c_la2 | 7.62s dna
+  SHOWS: 0.0s c_harbor | 5.86s nails | 7.62s dna
 [9:37] 47 | mood tension amb - breathe 0 
   SAYS: So she has a name. She has nearly a hundred arrests to read. What she doesn't have is an address. Samuel Little is seventy-two years old, and he has spent his life on the road.
   SHOWS: 0.0s c_m95 | 1.28s c_album_r | 3.56s c_fm95 | 7.66s c_album
@@ -144,115 +144,115 @@
   SHOWS: 0.0s c_fm94 (caption: Samuel Little, 1994 · FBI) | 2.07s c_fm94_r2 | 4.14s map_money
 [9:57] 49 | mood chase amb street breathe 0 ACTION
   SAYS: The fifth of September. United States Marshals walk into a shelter for the homeless. There he is. He is wanted on an old drugs charge, and for now that is all that they can hold him for. They take him to California, and there they get a sample of his own.
-  SHOWS: 0.0s doorshelter | 5.04s c_m94 | 8.46s c_fm94 | 10.96s c_harbor | 13.04s c_harbor_r2
+  SHOWS: 0.0s doorshelter | 5.04s c_m94 | 8.46s c_fm94 | 10.96s c_court2 | 13.04s c_court2_r2
 [10:12] 50 | mood reveal amb none breathe 1.0 
   SAYS: It is him. And it isn't two women. It is three. It was his DNA under Carol Alford's fingernails.
-  SHOWS: 0.0s dna | 3.6s nails
-[10:21] 51 | mood tension amb water breathe 0 
+  SHOWS: 0.0s dna | 2.58s nails
+[10:21] 51 | mood tension amb room breathe 0 
   SAYS: Roberts wants a jury to hear more than a laboratory. She goes looking for the ones who got away. In Pascagoula she puts a set of photographs in front of two women. Hilda Nelson picks him out. So does Leila McClain. Would they come to Los Angeles, and say it again?
-  SHOWS: 0.0s c_court2 | 5.5s c_passign | 6.4s c_trio | 9.58s c_m77 | 11.44s c_n_leila | 12.36s stand
+  SHOWS: 0.0s c_court2 | 5.5s c_passign | 9.58s c_n_hilda | 11.44s c_n_leila | 12.36s stand
 [10:38] 52 | mood dread amb room breathe 0 ACTION
   SAYS: The late summer of two thousand and fourteen. He is seventy-four, and he says that he is innocent. Leila McClain walks in. She is fifty-four now. The last time, she left the court without saying a word. This time she sits down, and she starts to talk.
-  SHOWS: 0.0s c_court (caption: The criminal courts building, Los Angeles) | 2.46s c_m94 | 4.48s c_m94_r2 | 6.5s c_n_leila | 8.71s c_n_leila_r2 | 10.93s c_n_leila_r3 | 13.14s stand
-[10:54] 53 | mood tension amb - breathe 0 ACTION
+  SHOWS: 0.0s c_court (caption: The criminal courts building, Los Angeles) | 2.46s c_m94 | 4.48s c_m94_r2 | 6.5s c_n_leila | 8.29s c_n_leila_r2 | 10.08s chairs | 13.14s stand
+[10:54] 53 | mood tension amb - breathe 1.0 ACTION
   SAYS: He beat her in the car, she says, and he tried to strangle her. This time she stays until she has said it. The jury hears about three more women, from Mississippi and from San Diego. All four of them had lived.
-  SHOWS: 0.0s handle | 3.22s stand | 6.2s c_trio | 8.7s c_trio_r2 | 11.2s traffic
-[11:08] 54 | mood dread amb clock breathe 0 ACTION
+  SHOWS: 0.0s handle | 3.22s stand | 6.2s four
+[11:09] 54 | mood dread amb clock breathe 0 ACTION
   SAYS: The jury goes out. The last time that he was tried for murder, this took thirty minutes.
   SHOWS: 0.0s chairs | 0.88s thirty
-[11:14] 55 | mood reveal amb none breathe 1.0 ACTION
+[11:15] 55 | mood reveal amb none breathe 1.0 ACTION
   SAYS: Two hours. Guilty, for Carol Alford. Guilty, for Audrey Nelson. Guilty, for Guadalupe Apodaca.
   SHOWS: 0.0s twohours | 1.3s guilty
-[11:25] 56 | mood chase amb crowd breathe 0 ACTION
+[11:26] 56 | mood sorrow amb room breathe 0 ACTION
   SAYS: Three weeks later they bring him back to be sentenced. Guadalupe Apodaca had a goddaughter, and she gets up to speak. He has no conscience, she says, and no soul. And across the courtroom, he starts to shout. I didn't do it. The judge gives him three life sentences.
-  SHOWS: 0.0s c_court2 | 3.0s c_n_apodaca | 5.52s c_n_apodaca_r2 | 8.04s c_n_apodaca_r3 | 10.56s c_fm95 | 12.6s c_fm95_r2 | 14.64s c_court
-[11:43] 57 | mood silence amb none breathe 2.2 
+  SHOWS: 0.0s c_court2 | 3.0s c_n_apodaca | 4.97s c_n_apodaca_r2 | 6.94s stand | 10.56s c_fm95 | 12.6s c_fm95_r2 | 14.64s c_court
+[11:44] 57 | mood silence amb none breathe 2.2 
   SAYS: He had still not admitted to a single murder.
-  SHOWS: 0.0s fbi_h
-[11:50] 58 | mood calm amb room breathe 0 
+  SHOWS: 0.0s fbi_c
+[11:51] 58 | mood calm amb room breathe 0 
   SAYS: But two women in the government have been looking at his whole life. Christie Palazzolo works for the FBI, and Angela Williamson for the Department of Justice. They have the arrests, the towns and the dates. And next to those they lay the women who were found dead.
   SHOWS: 0.0s c_fbi (caption: FBI headquarters, Washington) | 3.58s c_fbi2 | 9.1s c_album_l | 12.36s c_wall_a
-[12:06] 59 | mood dread amb wind breathe 0 
+[12:07] 59 | mood dread amb wind breathe 0 
   SAYS: One of them is in Odessa, in Texas. Denise Brothers, nineteen ninety-four. She had two children. There is nothing that ties Little to her. But he had been passing through.
   SHOWS: 0.0s c_n_brothers | 5.76s c_m94
-[12:16] 60 | mood chase amb room breathe 0 ACTION
+[12:17] 60 | mood chase amb room breathe 0 ACTION
   SAYS: In May, two thousand and eighteen, they go to the prison to ask him. They take a Texas Ranger along, James Holland. He sits down across from Little, and it goes wrong at once. In court, the prosecutors had called him a sexual predator. For half an hour he rages that he is no rapist.
-  SHOWS: 0.0s table | 6.52s fbi_b | 10.1s c_court2 | 13.52s fbi_e
-[12:33] 61 | mood tension amb - breathe 0 ACTION
+  SHOWS: 0.0s table | 6.52s fbi_b (caption: From a later FBI interview film) | 10.1s c_court2 | 13.52s fbi_e
+[12:34] 61 | mood tension amb - breathe 0 ACTION
   SAYS: Holland lets him. And then he agrees. No, he tells him, you are not a rapist. You are a killer.
   SHOWS: 0.0s fbi_d (caption: Filmed interview · FBI) | 2.64s killer
-[12:40] 62 | mood silence amb none breathe 1.8 ACTION
+[12:41] 62 | mood silence amb none breathe 1.8 ACTION
   SAYS: And the old man stops shouting, and looks at him.
-  SHOWS: 0.0s fbi_f
-[12:46] 63 | mood dread amb room breathe 0 ACTION
+  SHOWS: 0.0s fbi_f (caption: From a later FBI interview film)
+[12:47] 63 | mood dread amb room breathe 0 ACTION
   SAYS: He didn't seem to mind it, Holland said. Little sits back. He starts to talk. There might be three, he says, in Texas. One of them was in Odessa.
   SHOWS: 0.0s fbi_c | 4.12s map_texas | 6.28s c_n_brothers
-[12:54] 64 | mood reveal amb - breathe 0 ACTION
+[12:55] 64 | mood reveal amb - breathe 0 ACTION
   SAYS: Across the hall the two analysts are listening. They grab the file. He is telling Holland that the woman wore false teeth. That had never been in the papers. They turn to the page from the autopsy. Denise Brothers wore a denture.
   SHOWS: 0.0s table | 2.9s c_n_brothers | 4.32s denture
-[13:08] 65 | mood chase amb none breathe 0 ACTION
+[13:09] 65 | mood chase amb none breathe 0 ACTION
   SAYS: Little wants to be moved to another prison, and for that he will talk. But Texas has the death penalty. Holland tells him that he can ask for it to be taken off the table, and that he believes the answer will be yes. Then he telephones a district attorney he has never met, and asks for a letter that says so. That's a pretty tall order, the man tells him. But he writes it. The next morning, it is in Little's hands.
   SHOWS: 0.0s fbi_h | 3.46s map_texas | 5.74s table | 11.42s phone | 13.9s letter
-[13:31] 66 | mood dread amb room breathe 0 
+[13:32] 66 | mood dread amb room breathe 0 
   SAYS: They fly him to Texas. And for forty-eight days in a row, two men sit in a small room with pizza and Doctor Pepper, and one of them talks. Sixty-five murders. This is the woman from the first drawing.
   SHOWS: 0.0s map_texas | 1.48s c_wise (caption: Wise County, Texas) | 8.78s tally65 | 9.94s c_little_woods_p
-[13:44] 67r | mood silence amb none breathe 0 
+[13:45] 67r | mood silence amb none breathe 0 
   SAYS: I met her in a nightclub in New Orleans. Her and her sister, two, she had two sisters. Her younger sister was having a birthday party.
   SHOWS: 0.0s fbi_real2
-[13:59] 67b | mood sorrow amb - breathe 1.5 
+[14:00] 67b | mood sorrow amb - breathe 1.5 
   SAYS: It was her sister's birthday. And when the FBI published that film, nobody could say who she was.
   SHOWS: 0.0s c_little_woods_z | 3.84s frame
-[14:07] 68 | mood reveal amb none breathe 0 
+[14:08] 68 | mood reveal amb none breathe 0 
   SAYS: In the end it came to ninety-three. The first was in nineteen seventy, and the last in two thousand and five. No one in the history of the United States is known to have killed more people. If it is true.
   SHOWS: 0.0s map_93 (caption: The places we could put on a map) | 5.54s c_fm94
-[14:18] 69 | mood calm amb - breathe 0 
+[14:19] 69 | mood calm amb - breathe 0 
   SAYS: There is a man in Texas who says that the same Ranger talked him into a false confession. So look at what could be checked. The false teeth. Some unusual arches near Miami, which detectives drove out and found. And there were cases that he turned down. Nope, he would say. That's not mine.
-  SHOWS: 0.0s table | 4.78s denture | 7.66s fbi_g | 14.74s fbi_h
-[14:36] 70 | mood tension amb - breathe 0 
+  SHOWS: 0.0s table | 4.78s denture | 7.66s fbi_g
+[14:37] 70 | mood tension amb - breathe 0 
   SAYS: The FBI says that it believes all ninety-three. By two thousand and nineteen it had verified fifty. And many of those deaths had never been called murder. An overdose, somebody had written. Or an accident. Or cause unknown.
-  SHOWS: 0.0s c_fbi2 | 3.04s c_wall_b | 6.0s certificate
-[14:50] 71 | mood dread amb - breathe 1.2 
+  SHOWS: 0.0s c_fbi2 | 3.04s c_wall_a | 6.0s certificate
+[14:51] 71 | mood dread amb - breathe 1.2 
   SAYS: Holland listened to him for seven hundred hours. And detectives all over the country went out and checked what he had said. In San Diego, Laurie Barros had one turn in a witness box.
   SHOWS: 0.0s fbi_b | 2.14s c_album_r | 6.68s c_n_laurie
-[15:04] 72 | mood sorrow amb water breathe 0 
+[15:05] 72 | mood sorrow amb water breathe 0 
   SAYS: And they had the drawings. The FBI lists this one under West Memphis. In nineteen ninety, a fisherman had found a woman near there, at the edge of the Mississippi, and for nearly thirty-two years she had no name.
-  SHOWS: 0.0s c_west_memphis_p (caption: His drawing, listed by the FBI under West Memphis) | 4.08s c_river (caption: The Mississippi) | 8.86s c_west_memphis_z
-[15:17] 73 | mood silence amb none breathe 1.6 
+  SHOWS: 0.0s c_west_memphis_p (caption: His drawing, listed by the FBI under West Memphis) | 4.08s c_river2 (caption: The Mississippi at Memphis) | 8.86s c_west_memphis_z
+[15:18] 73 | mood silence amb none breathe 1.6 
   SAYS: Then a family saw the drawing he had made of her, and knew who it was.
   SHOWS: 0.0s c_west_memphis_z
-[15:23] 74 | mood reveal amb - breathe 1.6 
+[15:24] 74 | mood reveal amb - breathe 1.6 
   SAYS: Her name was Zena Marie Jones. She was thirty.
   SHOWS: 0.0s c_n_zena
-[15:28] 75 | mood sorrow amb - breathe 0 
+[15:29] 75 | mood sorrow amb - breathe 0 
   SAYS: He drew this one as well. These are the bones from Pascagoula, from nineteen seventy-seven. She was Clara Birdlong.
-  SHOWS: 0.0s c_pascagoula_p | 1.7s c_pascagoula_z | 5.76s c_clara (caption: Clara Birdlong · reconstruction by Carl Koppelman, and his drawing)
-[15:37] 75b | mood - amb wind breathe 0 
+  SHOWS: 0.0s c_pascagoula_p | 1.7s c_pascagoula_z | 5.76s c_clara (caption: Clara Birdlong · reconstruction by Carl Koppelman, CC BY-SA 4.0)
+[15:38] 75b | mood - amb wind breathe 0 
   SAYS: And he told the police about Mindy LaPree. Where she had got into his car, and where he had left her. Her baby was in his thirties by then. This is all I've ever known, he said.
   SHOWS: 0.0s c_n_mindy | 1.98s c_gautier | 5.36s c_ingalls
-[15:47] 76 | mood tension amb room breathe 0 
+[15:48] 76 | mood tension amb room breathe 0 
   SAYS: And so at last somebody came from Florida. He sat down across from Little, and he asked him about Patricia Mount.
-  SHOWS: 0.0s map_fla | 2.66s fbi_e
-[15:54] 77 | mood silence amb none breathe 1.8 
+  SHOWS: 0.0s c_n_mount | 2.66s fbi_e
+[15:55] 77 | mood silence amb none breathe 1.8 
   SAYS: He remembered her. He remembered what he had been thinking, with her beside him in the front of the car. My mind, he said, was on killing her.
-  SHOWS: 0.0s fbi_d | 2.76s c_n_mount | 5.02s fbi_f
-[16:04] 78 | mood reveal amb - breathe 0 
+  SHOWS: 0.0s fbi_d (caption: From a later FBI interview film) | 2.76s c_n_mount | 5.02s fbi_f
+[16:05] 78 | mood reveal amb - breathe 0 
   SAYS: The jury that needed thirty minutes was wrong. And it made no difference. You can't be tried twice for the same murder. He did plead guilty to five others, in Texas and in Ohio. But he died not guilty of killing Patricia Mount.
-  SHOWS: 0.0s thirty | 2.6s c_n_mount | 6.48s guilty | 10.24s c_fm94
-[16:18] 79 | mood dread amb - breathe 0 
+  SHOWS: 0.0s thirty | 2.6s c_n_mount | 6.48s c_wise | 10.24s c_fm94
+[16:19] 79 | mood dread amb - breathe 0 
   SAYS: Samuel Little died in hospital, on the thirtieth of December, two thousand and twenty. He was eighty. A year later, thirty-one of the killings that he had described had still not been matched to anybody.
-  SHOWS: 0.0s fbi_h | 4.82s c_timeline (caption: Booking photographs, 1966-1995 · FBI) | 5.9s c_wall_all (caption: Who were they?  FBI tip line 1-800-225-5324)
-[16:30] 80 | mood sorrow amb none breathe 1.5 
+  SHOWS: 0.0s c_fm95 | 4.82s c_timeline (caption: Booking photographs, 1966-1995 · FBI) | 5.9s c_wall_all (caption: Who were they?  FBI tip line 1-800-225-5324)
+[16:31] 80 | mood sorrow amb none breathe 1.5 
   SAYS: Leila McClain never heard any of this. She died in January, two thousand and eighteen. It was four months before he started to talk. She had been right about him for thirty-six years.
-  SHOWS: 0.0s c_n_leila | 2.38s traffic | 7.74s wagon
-[16:42] 81 | mood - amb night breathe 1.6 
+  SHOWS: 0.0s c_n_leila2 | 2.38s traffic | 7.74s four
+[16:43] 81 | mood - amb night breathe 1.6 
   SAYS: Laurie Barros did hear it. For a long time she had thought that it was her own fault. Now she goes and tells it out loud, to strangers. I'm doing it afraid, she says. I'm doing it anyway.
-  SHOWS: 0.0s c_n_laurie | 1.32s road1 | 4.56s grass | 7.66s c_t_afraid
-[16:55] 82 | mood tension amb none breathe 0 
+  SHOWS: 0.0s c_n_laurie | 1.32s road1 | 4.56s lampst | 7.66s c_t_afraid
+[16:56] 82 | mood tension amb none breathe 0 
   SAYS: So here is the jury room in San Diego. You have heard Laurie Barros. You know that two officers found him with Tonya Jackson. You can't know what he will say as an old man. Is it attempted murder? Tell us how you would have voted, and why.
   SHOWS: 0.0s chairs | 2.72s c_n_laurie | 4.36s torch | 7.36s fbi_a | 9.94s ninethree
-[17:10] 83 | mood sorrow amb - breathe 1.2 
+[17:11] 83 | mood sorrow amb - breathe 1.2 
   SAYS: Carol Alford. Audrey Nelson. Guadalupe Apodaca. Denise Brothers. Melinda LaPree. Patricia Mount. Clara Birdlong. Zena Jones.
   SHOWS: 0.0s names
-[17:24] 84 | mood calm amb - breathe 0 
+[17:25] 84 | mood calm amb - breathe 0 
   SAYS: And these are some of the women who were still without a name when the FBI published their faces. If you know one of them, call the FBI. We are back tomorrow with another case. Subscribe, and we will see you then.
   SHOWS: 0.0s c_wall_all | 2.22s c_plant_city_z | 5.48s c_covington_z | 6.91s c_savannah84_z | 7.76s c_sheila_z | 9.99s c_wall_a
