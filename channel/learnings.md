@@ -861,6 +861,8 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P170 (1 Jan): fbi.gov is open for photographs, drawings and film; justice.gov answers with a bot page and most news sites refuse us. Commons allows about one picture a minute.
 - P171 (1 Jan): the judge of the whole film found four blockers after all fifteen earlier ones were repaired, because the first round only saw a preview. Show the judge every beat in round one.
 - Time 30 Dec (Amsterdam): start 05:34; case 05:55; gate A done 06:10; voice ready 06:58; preview 07:36, look changed; first full film 08:45; Gate B 1 08:50; Gate B 2 09:35; final film 10:03; everything scheduled 10:20.
+- Time 1 Jan (Amsterdam): start 05:34; voice ready 07:00; first render hung 07:58-09:38; film found two minutes short 10:12; Gate B 2 10:18; final film 10:37; everything scheduled 10:55.
+- vidIQ credits 1 Jan: user_videos 5 + analytics 5 + comments 5 + read-back 5 = 20. Composio: no cost reported.
 - vidIQ credits 30 Dec: user_videos 5 + analytics 5 + comments 5 + read-back 2 x 5 = 25. Composio: no cost reported.
 
 ## Audience
