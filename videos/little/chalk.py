@@ -281,6 +281,20 @@ def names():
     s=S(16); N=['CAROL ALFORD','AUDREY NELSON','GUADALUPE APODACA','DENISE BROTHERS','MELINDA LaPREE','PATRICIA MOUNT','CLARA BIRDLONG','ZENA JONES']
     for k,n in enumerate(N): s.text(960 if 0 else (500 if k<4 else 1420),230+(k%4)*205,n,104,WH,.05+k*1.27,d=.35)
     return s
+@sc
+def silent():
+    s=S(9); s.d([(960+a,420+b) for a,b in [(-250,40),(-270,-30),(-190,-80),(190,-80),(270,-30),(250,40),(160,40),(140,-10),(-140,-10),(-160,40),(-250,40)]],WH,10,.1,.7)
+    s.d([(960+a,420+b) for a,b in [(-130,10),(-250,230),(250,230),(130,10)]],WH,10,.7,.4); s.d(arc(960,545,78),WH,8,1.0,.3); s.many([arc(960+52*math.cos(k*.63),545+52*math.sin(k*.63),11,n=10) for k in range(10)],GR,5,1.2,.4)
+    s.text(960,790,"I DIDN'T HEAR FROM ANYONE",112,WH,1.9); s.text(960,930,'FOR A LONG TIME.',112,YEL,3.4); return s
+@sc
+def repair():
+    s=S(9); G=850; s.d(L((0,G),(W,G)),GR,7,0,.3); s.d(L((560,G),(560,250),(1720,250),(1720,G)),WH,9,.1,.6); s.text(1140,325,'REPAIRS',92,WH,.6); s.d(rect(650,430,520,280),WH,9,.5,.4); s.d(L((910,430),(910,710)),WH,6,.9,.1); s.d(rect(1280,430,330,420),WH,8,.7,.3); s.many([L((1280,430+j*60),(1610,430+j*60)) for j in range(1,7)],GR,5,.9,.3)
+    def ball(f,t):
+        u=max(0,t-.5); q=u%1.3/1.3; x=470-300*abs(1-2*q) if u<3.9 else 470-300+190*ez((u-3.9)/2); h=abs(math.sin(math.pi*2*q))*170 if u<3.9 else 0
+        f=f.copy(); cv2.circle(f,(int(x),int(G-38-h)),34,RED,-1,cv2.LINE_AA)
+        if t>4.6: a=ez((t-4.6)/1.2); g=glow(910,570,150,(255,214,70),.5*a); m=np.zeros((H,W,1),np.float32); m[435:706,655:1166]=1; f=f+g*m
+        return f
+    return s.f(ball)
 def job(x,st): write(x,SC[x](),st); return x
 if __name__=='__main__':
     from concurrent.futures import ProcessPoolExecutor
