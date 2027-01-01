@@ -16,6 +16,4 @@
 - 2026-12-29: still 1 comment on the channel (@ThePaperTrail1828, Burke & Hare, 17 Dec); unanswered: vidiq_comment_reply_permission says canReply false (YouTube verification, owner action). Replies: 0.
 - 2026-12-30: still 1 comment on the channel (@ThePaperTrail1828, Burke & Hare, 17 Dec), unanswered: vidiq_comment_reply_permission says canReply false (YouTube verification, owner action). Replies: 0.
 - 2026-12-31: 2 comments on the channel, both unanswered: @ThePaperTrail1828 (Burke & Hare, 17 Dec) and new @jennifer-annfarrugia3019 (Pexton, 30 Dec: "What a load of ballyhoo... throw her into jail for life"). vidiq_comment_reply_permission says canReply false (YouTube verification, owner action). Replies: 0.
-
-| 2027-01-01 | Q0gsB1qvbN0 (Gutteridge) | @NigelBarrett | five comments in half an hour: Robert Churchill, Brown's yard, and Peter Manuel (Glasgow, hanged 1958, a gun thrown into the Clyde) | **not answered: canReply is still false (YouTube check, owner)**. Manuel goes on the list of cases |
-| 2027-01-01 | 8sE_ofcERUc (Pexton) | @jennifer-annfarrugia3019 | wants a life sentence; 1 like | not answered: same block |
+- 2027-01-01: 7 comments on the channel, all unanswered: five new ones from @NigelBarrett on Gutteridge (Q0gsB1qvbN0: Robert Churchill, Brown's yard, and a tip: Peter Manuel, Glasgow, hanged 1958, a gun thrown into the Clyde), plus the two older ones. canReply is still false (YouTube verification, owner action). Replies: 0. Peter Manuel goes on the list of cases.
