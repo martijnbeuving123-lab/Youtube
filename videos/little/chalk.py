@@ -295,6 +295,33 @@ def repair():
         if t>4.6: a=ez((t-4.6)/1.2); g=glow(910,570,150,(255,214,70),.5*a); m=np.zeros((H,W,1),np.float32); m[435:706,655:1166]=1; f=f+g*m
         return f
     return s.f(ball)
+@sc
+def cradle():
+    s=S(9); s.d([(560,430),(640,720),(1280,720),(1360,430)],WH,11,.1,.5); s.d([(560,430),(560,330),(660,250),(740,330),(740,430)],WH,9,.4,.3); s.d(L((560,430),(1360,430)),WH,9,.5,.3); s.d(arc(960,420,470,430,40,140),WH,11,.8,.4); s.many([L((690+k*135,450),(715+k*122,705)) for k in range(5)],GR,5,1.0,.3)
+    s.d([(760,430),(840,380),(1010,372),(1180,392),(1320,430)],YEL,9,1.3,.5); return s.f(lamp(lambda t:(960,420),250,(255,225,160),.14))
+@sc
+def twosaw():
+    s=S(9); [face(s,x,430,2.3,YEL,.1+.5*k,.5) for k,x in enumerate((640,1280))]; s.text(960,930,'TWO PEOPLE SAW HER GO',92,WH,1.2); return s
+@sc
+def hay():
+    s=S(9); s.d(L((0,560),(W,540)),WH,7,0,.3); r=np.random.default_rng(4)
+    for k,(x,y,q) in enumerate(((380,640,80),(820,600,48),(1180,590,40),(1520,690,120))): s.d(arc(x,y,q),YEL,9,.3+k*.2,.25); s.d([(x+q*.8*(1-j/40)*math.cos(j*.5),y+q*.8*(1-j/40)*math.sin(j*.5)) for j in range(40)],YEL,5,.5+k*.2,.3)
+    s.many([L((int(x),int(y)),(int(x)+r.integers(-10,10),int(y)-r.integers(18,46))) for x,y in zip(r.integers(0,W,120),r.integers(780,1060,120))],GR,5,.9,.8); return s
+@sc
+def nostand():
+    s=S(10); s.d(L((480,540),(1440,540)),GR,10,0,.3); s.many([L((520,545),(520,920)),L((1400,545),(1400,920))],GR,8,.2,.2); s.many([rect(570,600,340,270),rect(1010,600,340,270)],GR,4,.4,.3); chair(s,960,400,1.15,GR,.6,.5); return s.f(dark(330,.35,lambda t:(960,330)))
+@sc
+def files():
+    s=S(12); s.text(500,150,'HIS LIFE',110,YEL,0); s.text(1420,150,'WOMEN FOUND DEAD',78,WH,1.6)
+    for k,n in enumerate(('ARRESTS','TOWNS','DATES')): y=330+k*220; s.d(rect(250,y-75,500,150),YEL,8,.2+k*.35,.3); s.text(500,y,n,84,YEL,.35+k*.35)
+    for k in range(3): y=330+k*220; s.d([(1170,y+75),(1170,y-75),(1300,y-75),(1325,y-48),(1670,y-48),(1670,y+75),(1170,y+75)],WH,8,1.7+k*.3,.3); s.many([L((1210,y+d),(1210+w_,y+d)) for d,w_ in ((-10,380),(25,300))],GR,5,1.9+k*.3,.2)
+    s.many([L((760,330+a*220),(1160,330+b*220)) for a,b in ((0,1),(1,0),(1,2),(2,1))],RED,8,3.4,1.2); return s
+@sc
+def hall():
+    s=S(10); door(s,330,210,380,720,WH,0,.5); door(s,1210,210,380,720,YEL,.3,.5); s.text(520,130,'THE RANGER',76,WH,.5); s.text(1400,130,'THE ANALYSTS',76,YEL,.8); s.many([arc(720,560,70+k*75,70+k*75,-38,38) for k in range(5)],RED,9,1.1,1.2); return s
+@sc
+def pleas():
+    s=S(9); P,_=us(s); pin(s,P['decatur'],'TEXAS',.7,YEL,-26,'rm',70); pin(s,P['lorain'],'OHIO',1.2,YEL,26,'lm',70); s.text(960,965,'5 GUILTY PLEAS',96,WH,1.7); return s
 def job(x,st): write(x,SC[x](),st); return x
 if __name__=='__main__':
     from concurrent.futures import ProcessPoolExecutor

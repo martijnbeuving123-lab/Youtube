@@ -29,6 +29,17 @@ Laurie Barros survived in San Diego in 1984. Hilda Nelson and Leila McClain surv
 ▶ Watch next: She Wrote It in Her Reminders. Then She Did It. https://www.youtube.com/watch?v=8sE_ofcERUc
 
 CHAPTERS
+0:00 She played dead
+1:48 Nine to three
+2:40 The drawings of Samuel Little
+3:26 The women who got away
+6:41 On trial for murder, 1984
+8:19 Los Angeles, 1987
+9:22 The cold case detective
+10:38 Leila McClain in court
+11:51 The Texas Ranger and the confessions
+15:05 A family sees the drawing
+15:48 The question from Florida
 
 If you know one of these faces: FBI, 1-800-CALL-FBI or tips.fbi.gov. All the drawings: https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
 
@@ -60,3 +71,5 @@ You are in that San Diego jury room. You have heard Laurie Barros and the two of
 Gate A round 1: greenlight 8, director's page 8.5, first 90 s 8, script 7.5, Short hook 8.5, Short script 7, title 9, thumbnail 7.5, description 8; ethics FAIL (repaired), originality PASS. Round 2: first 90 s 9, script 8, Short hook 9, Short script 7 (8 with the fixes, made). Fact check: two FAILs, then PASS once nine replacements were made (made).
 Originality gate: passed: angle = three juries and the women who got away, not the confessions; own night pictures, chalk drawings and maps, his own drawings and voice from the FBI.
 Gate B round 1 (preview): opening 6, pacing 6.5, picture-to-voice 6, look 7, whole 6.5; facts and ethics in the pictures FAIL; fifteen repairs made, with a new opening.
+Gate B round 2 (stills of the whole film): first 90 s 7, pacing 7, picture-to-voice 6, look 6, ending 8, whole 7, below the bar of 8. Four blockers, all repaired: the West Memphis drawing under the family's recognition (now the river and the name card), a wrong Texas courthouse (now a map of Texas and Ohio), drawings of 2018 shown as the analysts' earlier files (now a files card), later FBI film without a caption (captions added). Also repaired: the three weakest minutes, with seven new own drawings. Not judged again (two rounds is the maximum).
+Short judge: round 1 hook 8, whole 7, four blockers; round 2 hook 8, whole 7.5, one blocker; round 3 hook 9, script 8, pace 8, look 7.5, whole 8, no blockers.
