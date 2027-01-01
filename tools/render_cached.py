@@ -277,7 +277,7 @@ def main():
             c["motion"] = b.get("motion", "in") if j == 0 else MOVES[(MOVES.index(b.get("motion", "in")) + j) % 4]
             c["_seed"] = j
             c["_focus"] = (0.5, 0.4) if j % 2 == 0 else (0.5, 0.25)
-            parts.append(one_clip(c, ds[j], f"{b['id']}{chr(97 + j)}"))
+            parts.append(one_clip(c, ds[j], f"{b['id']}_{chr(97 + j)}"))   # the _ keeps shot b of beat 75 away from beat 75b (1 Jan 2027)
         out = f"{work}/clip_{b['id']}.mp4"
         ins, fc, last, off = [], [], "0:v", 0.0
         for c in parts:
@@ -391,6 +391,12 @@ def main():
             "-vf", "format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", oc])
         clips.append(oc)
 
+    # a clip shorter than its beat silently ends the whole film there (1 Jan 2027: two minutes lost), so check before the join
+    for b_, tl_, c_ in zip(beats, timeline, clips):
+        dur_ = float(sh(["ffprobe", "-v", "error", "-show_entries", "stream=duration", "-of", "csv=p=0", c_]).split()[0])
+        if dur_ < tl_["vis"] - 0.1:
+            if os.path.exists(f"{work}/clip_{b_['id']}.key"): os.remove(f"{work}/clip_{b_['id']}.key")
+            sys.exit(f"SHORT CLIP {b_['id']}: {dur_:.2f}s, needs {tl_['vis']:.2f}s; its key is removed, run again")
     # 3. cross-dissolve chain
     inputs, fc, last, off = [], [], "0:v", 0.0
     for c in clips:

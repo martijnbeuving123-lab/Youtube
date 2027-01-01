@@ -43,9 +43,20 @@ Sources
 Pictures
 - Police photographs, drawings by Samuel Little, interview film: FBI, public domain
 - Reconstruction of Clara Birdlong: Carl Koppelman, CC BY-SA 4.0 (cropped)
-- Places (cropped, some darkened), Wikimedia Commons: PLACES
+- Places (cropped, some darkened), Wikimedia Commons: Alfred Twu (CC0); Dwaynep2018, Nolabob, Levi Clancy, Coolcaesar, WalterFish, Michael Barera (CC BY-SA 4.0); =XEON= (CC BY 3.0); Matthew Nichols (CC BY 2.0); Adrian104, Staecker, John Bouvia/U.S. Navy, FBI, U.S. National Archives (public domain). File links: commons.wikimedia.org
 - Night scenes, chalk drawings and maps: our own work. They show no real person
 
 Sound is recreated, except Samuel Little's own voice. The narration is AI-generated. No AI pictures.
 
 #truecrime #samuellittle #serialkiller
+
+## Tags
+samuel little, samuel little documentary, samuel little full documentary, sam little, samuel little drawings, samuel little survivor, most prolific serial killer, serial killer survivor, survivor stories, laurie barros, mitzi roberts, james holland texas ranger, los angeles cold case, pascagoula mississippi, cold case dna, fbi vicap, true crime documentary, modern true crime, american true crime, precinct archive
+
+## Pinned comment
+You are in that San Diego jury room. You have heard Laurie Barros and the two officers. How do you vote, and why?
+
+## Gates
+Gate A round 1: greenlight 8, director's page 8.5, first 90 s 8, script 7.5, Short hook 8.5, Short script 7, title 9, thumbnail 7.5, description 8; ethics FAIL (repaired), originality PASS. Round 2: first 90 s 9, script 8, Short hook 9, Short script 7 (8 with the fixes, made). Fact check: two FAILs, then PASS once nine replacements were made (made).
+Originality gate: passed: angle = three juries and the women who got away, not the confessions; own night pictures, chalk drawings and maps, his own drawings and voice from the FBI.
+Gate B round 1 (preview): opening 6, pacing 6.5, picture-to-voice 6, look 7, whole 6.5; facts and ethics in the pictures FAIL; fifteen repairs made, with a new opening.

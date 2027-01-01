@@ -902,7 +902,9 @@
     14.4,
     16.54
    ],
-   "captions": {},
+   "captions": {
+    "assets/cards/ninethree.mp4": "By one account"
+   },
    "mood": "calm",
    "amb": "none",
    "pause_before": 0.8,
@@ -1827,7 +1829,9 @@
     7.36,
     9.94
    ],
-   "captions": {},
+   "captions": {
+    "assets/cards/ninethree.mp4": "By one account"
+   },
    "mood": "tension",
    "amb": "none"
   },

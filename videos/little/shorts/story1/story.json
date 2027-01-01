@@ -9,7 +9,15 @@
  "heads": [
   {
    "line": "1",
-   "text": "HE DREW *50* FACES.|HE KILLED THEM ALL?"
+   "text": "HE DREW THE *WOMEN*|HE SAID HE *KILLED*"
+  },
+  {
+   "line": "2",
+   "text": "*LAURIE*|GOT AWAY"
+  },
+  {
+   "line": "3",
+   "text": "WHO GOT HER|*NAME* BACK?"
   },
   {
    "line": "5",
@@ -22,6 +30,10 @@
   {
    "line": "11",
    "text": "SHE GOT HER|*NAME* BACK"
+  },
+  {
+   "line": "12",
+   "text": "WOULD YOU|*BELIEVE* HER?"
   }
  ],
  "shots": {
@@ -30,11 +42,11 @@
     "src": "videos/little/assets/img/w_mary_ann.jpg",
     "c": [
      0.5,
-     0.45
+     0.58
     ],
     "z": [
-     1.0,
-     1.12
+     1.1,
+     1.16
     ],
     "w": 1.1,
     "tag": "drawn by the killer · FBI"
@@ -43,11 +55,11 @@
     "src": "videos/little/assets/img/w_atlanta84.jpg",
     "c": [
      0.5,
-     0.45
+     0.55
     ],
     "z": [
-     1.02,
-     1.14
+     1.06,
+     1.12
     ],
     "w": 1
    },
@@ -55,11 +67,11 @@
     "src": "videos/little/assets/img/w_plant_city.jpg",
     "c": [
      0.5,
-     0.45
+     0.66
     ],
     "z": [
-     1.02,
-     1.14
+     1.2,
+     1.3
     ],
     "w": 1
    },
@@ -67,23 +79,23 @@
     "src": "videos/little/assets/img/w_savannah84.jpg",
     "c": [
      0.5,
-     0.45
+     0.5
     ],
     "z": [
-     1.02,
-     1.14
+     1.0,
+     1.06
     ],
     "w": 1
    },
    {
     "src": "videos/little/assets/img/asis_man1.jpg",
     "c": [
-     0.42,
-     0.4
+     0.37,
+     0.5
     ],
     "z": [
-     1.05,
-     1.2
+     1.0,
+     1.12
     ],
     "w": 1.2,
     "tag": "Samuel Little · FBI film"
@@ -130,14 +142,26 @@
   ],
   "3": [
    {
-    "src": "videos/little/assets/img/w_homestead.jpg",
+    "src": "videos/little/assets/img/asis_grass.jpg",
     "c": [
-     0.5,
-     0.45
+     0.35,
+     0.5
     ],
     "z": [
-     1.02,
-     1.14
+     1.0,
+     1.15
+    ],
+    "w": 1
+   },
+   {
+    "src": "videos/little/assets/img/asis_road.jpg",
+    "c": [
+     0.4,
+     0.5
+    ],
+    "z": [
+     1.1,
+     1.0
     ],
     "w": 1
    },
@@ -148,22 +172,10 @@
      0.5
     ],
     "z": [
-     1.02,
-     1.14
+     1.0,
+     1.12
     ],
-    "w": 1
-   },
-   {
-    "src": "videos/little/assets/img/w_covington.jpg",
-    "c": [
-     0.5,
-     0.45
-    ],
-    "z": [
-     1.02,
-     1.14
-    ],
-    "w": 1
+    "w": 1.3
    }
   ],
   "4": [
@@ -277,12 +289,12 @@
    {
     "src": "videos/little/assets/img/asis_thirty.jpg",
     "c": [
-     0.55,
-     0.62
+     0.5,
+     0.5
     ],
     "z": [
-     1.15,
-     1.22
+     1.0,
+     1.05
     ],
     "w": 1.4
    }
@@ -354,14 +366,14 @@
     "w": 1
    },
    {
-    "src": "videos/little/assets/img/w_la87.jpg",
+    "src": "videos/little/assets/img/asis_dna.jpg",
     "c": [
      0.5,
-     0.45
+     0.55
     ],
     "z": [
-     1.02,
-     1.14
+     1.25,
+     1.1
     ],
     "w": 1
    }
@@ -409,7 +421,7 @@
    {
     "src": "videos/little/assets/img/asis_man2.jpg",
     "c": [
-     0.42,
+     0.37,
      0.5
     ],
     "z": [
@@ -480,7 +492,7 @@
      1.25
     ],
     "w": 1.6,
-    "tag": "FBI: West Memphis"
+    "tag": "FBI: West Memphis drawing"
    },
    {
     "src": "videos/little/assets/img/missriver2.jpg",
@@ -496,14 +508,14 @@
     "tag": "the Mississippi"
    },
    {
-    "src": "videos/little/assets/img/w_west_memphis.jpg",
+    "src": "videos/little/assets/img/asis_zena.jpg",
     "c": [
      0.5,
-     0.46
+     0.5
     ],
     "z": [
-     1.5,
-     1.35
+     1.0,
+     1.06
     ],
     "w": 1.3
    }

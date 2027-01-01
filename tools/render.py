@@ -253,7 +253,7 @@ def main():
             c["motion"] = b.get("motion", "in") if j == 0 else MOVES[(MOVES.index(b.get("motion", "in")) + j) % 4]
             c["_seed"] = j
             c["_focus"] = (0.5, 0.4) if j % 2 == 0 else (0.5, 0.25)
-            parts.append(one_clip(c, ds[j], f"{b['id']}{chr(97 + j)}"))
+            parts.append(one_clip(c, ds[j], f"{b['id']}_{chr(97 + j)}"))
         out = f"{work}/clip_{b['id']}.mp4"
         ins, fc, last, off = [], [], "0:v", 0.0
         for c in parts:
