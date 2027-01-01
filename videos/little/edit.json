@@ -13,18 +13,15 @@
    "visual": "assets/cards/road1.mp4",
    "shots": [
     "assets/cards/road1.mp4",
-    "assets/img/c_sd94c.jpg",
-    "assets/cards/road1.mp4",
-    "assets/cards/grass.mp4"
+    "assets/cards/grass.mp4",
+    "assets/cards/skyup.mp4"
    ],
    "at": [
     0.0,
-    3.32,
-    4.66,
+    5.68,
     7.5
    ],
    "captions": {
-    "assets/img/c_sd94c.jpg": "San Diego, Highway 94 · aerial, darkened",
     "assets/cards/grass.mp4": "Our own pictures, where there are none"
    },
    "mood": "tension",
@@ -37,7 +34,7 @@
    "shots": [
     "assets/cards/grass.mp4",
     "assets/cards/halfhour.mp4",
-    "assets/img/c_sd94a.jpg",
+    "assets/cards/skyup.mp4",
     "assets/cards/grass.mp4"
    ],
    "at": [
@@ -46,18 +43,16 @@
     7.22,
     10.44
    ],
-   "captions": {
-    "assets/img/c_sd94a.jpg": "San Diego · aerial, darkened"
-   },
+   "captions": {},
    "pace": "fast"
   },
   {
    "id": "03",
-   "visual": "assets/img/c_sd94e.jpg",
+   "visual": "assets/cards/lampst.mp4",
    "shots": [
-    "assets/img/c_sd94e.jpg",
+    "assets/cards/lampst.mp4",
     "assets/cards/passby.mp4",
-    "assets/img/c_sd94b.jpg"
+    "assets/cards/lampst.mp4"
    ],
    "at": [
     0.0,
@@ -73,17 +68,17 @@
    "visual": "assets/cards/title.mp4",
    "shots": [
     "assets/cards/title.mp4",
-    "assets/img/c_sdmarket.jpg",
-    "assets/img/c_sd94e.jpg",
+    "assets/cards/bokeh.mp4",
     "assets/img/c_sd94a.jpg"
    ],
    "at": [
     0.0,
     1.82,
-    4.16,
     5.94
    ],
-   "captions": {},
+   "captions": {
+    "assets/img/c_sd94a.jpg": "San Diego · aerial, darkened"
+   },
    "mood": "calm",
    "amb": "none",
    "breathe": 0.8,
@@ -91,16 +86,16 @@
   },
   {
    "id": "04",
-   "visual": "assets/img/c_sd94b.jpg",
+   "visual": "assets/cards/lampst.mp4",
    "shots": [
-    "assets/img/c_sd94b.jpg",
-    "assets/img/c_sd94b_r2.jpg",
+    "assets/cards/lampst.mp4",
+    "assets/cards/station.mp4",
     "assets/cards/note.mp4"
    ],
    "at": [
     0.0,
-    1.87,
-    3.74
+    3.28,
+    4.13
    ],
    "captions": {},
    "mood": "tension",
@@ -116,16 +111,20 @@
   },
   {
    "id": "05",
-   "visual": "assets/img/c_sd94sign.jpg",
+   "visual": "assets/cards/bokeh.mp4",
    "shots": [
+    "assets/cards/bokeh.mp4",
+    "assets/cards/patrol.mp4",
     "assets/img/c_sd94sign.jpg",
-    "assets/img/c_sd94a.jpg",
+    "assets/cards/patrol.mp4",
     "assets/cards/lot.mp4"
    ],
    "at": [
     0.0,
     2.16,
-    4.56
+    4.56,
+    7.42,
+    10.22
    ],
    "captions": {},
    "mood": "dread",
@@ -201,9 +200,9 @@
   },
   {
    "id": "09",
-   "visual": "assets/img/c_sd94c.jpg",
+   "visual": "assets/cards/station.mp4",
    "shots": [
-    "assets/img/c_sd94c.jpg",
+    "assets/cards/station.mp4",
     "assets/img/c_ft84.jpg",
     "assets/cards/torch.mp4",
     "assets/cards/lot.mp4",
@@ -832,7 +831,7 @@
     "assets/cards/handle.mp4",
     "assets/cards/road1.mp4",
     "assets/img/c_ft84.jpg",
-    "assets/img/c_sd94b.jpg",
+    "assets/cards/lampst.mp4",
     "assets/cards/grass.mp4"
    ],
    "at": [
@@ -881,7 +880,7 @@
    "visual": "assets/cards/ninethree.mp4",
    "shots": [
     "assets/cards/ninethree.mp4",
-    "assets/img/c_sdmarket.jpg",
+    "assets/cards/bokeh.mp4",
     "assets/img/c_n_laurie.jpg",
     "assets/cards/torch.mp4",
     "assets/img/c_fm85.jpg",
@@ -1225,8 +1224,8 @@
    "shots": [
     "assets/cards/handle.mp4",
     "assets/cards/stand.mp4",
-    "assets/img/c_sdmarket.jpg",
-    "assets/img/c_sdmarket_r2.jpg",
+    "assets/img/c_trio.jpg",
+    "assets/img/c_trio_r2.jpg",
     "assets/cards/traffic.mp4"
    ],
    "at": [
@@ -1850,7 +1849,7 @@
    "visual": "assets/img/c_wall_all.jpg",
    "shots": [
     "assets/img/c_wall_all.jpg",
-    "assets/img/c_tampa_z.jpg",
+    "assets/img/c_plant_city_z.jpg",
     "assets/img/c_covington_z.jpg",
     "assets/img/c_savannah84_z.jpg",
     "assets/img/c_sheila_z.jpg",

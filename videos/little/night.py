@@ -171,7 +171,7 @@ def title():
 def frames(n):
     fn,d=N[n]
     for i in range(int(d*FPS)):
-        t=i/FPS; f=fn(t); vig=1-.42*(((xx/w-.5)*1.15)**2+((yy/h-.5))**2)*1.8; f=f*vig[...,None]+NO[i%8][...,None]*3.0; f=cv2.resize(np.clip(f,0,255).astype(np.uint8),(W,H),interpolation=cv2.INTER_CUBIC); yield f
+        t=i/FPS; f=fn(t); vig=1-.42*(((xx/w-.5)*1.15)**2+((yy/h-.5))**2)*1.8; f=f*vig[...,None]; f=255*(np.clip(f,0,255)/255)**.74*1.04+NO[i%8][...,None]*3.0; f=cv2.resize(np.clip(f,0,255).astype(np.uint8),(W,H),interpolation=cv2.INTER_CUBIC); yield f
 def job(n,st):
     it=title() if n=='title' else frames(n); o=f'{V}/assets/cards/{n}.mp4'
     if st:

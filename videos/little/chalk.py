@@ -257,7 +257,7 @@ def trip(s,a,b,c,t,d=1.2,h=70): s.d([(a[0]+(b[0]-a[0])*k/30,a[1]+(b[1]-a[1])*k/3
 @sc
 def map_west(): s=S(9); P,_=us(s); pin(s,P['gainesville'],'GAINESVILLE',.5,GR,-26,'rm'); trip(s,P['gainesville'],P['sd'],RED,.9,1.8); pin(s,P['sd'],'SAN DIEGO',2.7,RED); return s
 @sc
-def map_south(): s=S(9); P,_=us(s); pin(s,P['stlouis'],'ST LOUIS',.5,GR); pin(s,P['pascagoula'],'PASCAGOULA',1.1,RED,-26,'rm'); s.zoom=(1.05,1.5); s.c=(.72,.8); return s
+def map_south(): s=S(9); P,_=us(s); pin(s,P['stlouis'],'ST LOUIS',.9,RED); s.zoom=(1.05,1.6); s.c=(.66,.5); return s
 @sc
 def map_money(): s=S(9); P,_=us(s); pin(s,P['louisville'],'LOUISVILLE',2.6,YEL); s.many([L((P['la'][0]+(P['louisville'][0]-P['la'][0])*k/16,P['la'][1]+(P['louisville'][1]-P['la'][1])*k/16-60*math.sin(math.pi*k/16)),(P['la'][0]+(P['louisville'][0]-P['la'][0])*(k+.55)/16,P['la'][1]+(P['louisville'][1]-P['la'][1])*(k+.55)/16-60*math.sin(math.pi*(k+.55)/16))) for k in range(16)],YEL,10,.7,1.8); return s
 @sc

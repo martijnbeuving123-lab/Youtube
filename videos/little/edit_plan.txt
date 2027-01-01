@@ -1,21 +1,21 @@
 [0:01] 01 | mood tension amb night breathe 0 ACTION
   SAYS: She is lying at the side of a road, and she must not move. A man has just pushed her out of his car. He thinks that she is dead. If he sees her move, he will come back and finish it.
-  SHOWS: 0.0s road1 | 3.32s c_sd94c (caption: San Diego, Highway 94 · aerial, darkened) | 4.66s road1 | 7.5s grass (caption: Our own pictures, where there are none)
+  SHOWS: 0.0s road1 | 5.68s grass (caption: Our own pictures, where there are none) | 7.5s skyup
 [0:12] 02 | mood - amb - breathe 0 ACTION
   SAYS: So Laurie Barros, who is twenty-two, lies there and listens. Ten minutes. Is he gone? She said later that she listened, and listened, and listened. Twenty minutes. She still does not get up.
-  SHOWS: 0.0s grass | 4.76s halfhour | 7.22s c_sd94a (caption: San Diego · aerial, darkened) | 10.44s grass
+  SHOWS: 0.0s grass | 4.76s halfhour | 7.22s skyup | 10.44s grass
 [0:26] 03 | mood - amb - breathe 0 ACTION
   SAYS: After half an hour she stands. A car comes past with two people in it. They look at her, and they drive on.
-  SHOWS: 0.0s c_sd94e | 2.22s passby | 4.54s c_sd94b
+  SHOWS: 0.0s lampst | 2.22s passby | 4.54s lampst
 [0:34] 90 | mood calm amb none breathe 0.8 
   SAYS: Welcome to Precinct Archive. There is a new true case here every day. If you want to be here for the next one, like this video and subscribe.
-  SHOWS: 0.0s title | 1.82s c_sdmarket | 4.16s c_sd94e | 5.94s c_sd94a
+  SHOWS: 0.0s title | 1.82s bokeh | 5.94s c_sd94a (caption: San Diego · aerial, darkened)
 [0:43] 04 | mood tension amb none breathe 0 ACTION
   SAYS: Hours later, a friend tells her to go to the police. So she does, and she gives them everything she has. His face. His car. The exact place.
-  SHOWS: 0.0s c_sd94b | 1.87s c_sd94b_r2 | 3.74s note
+  SHOWS: 0.0s lampst | 3.28s station | 4.13s note
 [0:53] 05 | mood dread amb night breathe 0 ACTION
   SAYS: A month later, just before five in the morning, two patrol officers turn in at that place, a vacant lot near a highway in San Diego. One of them, Wayne Spees, is still in training. There is a car.
-  SHOWS: 0.0s c_sd94sign | 2.16s c_sd94a | 4.56s lot
+  SHOWS: 0.0s bokeh | 2.16s patrol | 4.56s c_sd94sign | 7.42s patrol | 10.22s lot
 [1:06] 06 | mood - amb - breathe 0 ACTION
   SAYS: A man climbs out of it, doing up his trousers. Spees walks over, and shines his torch on the back seat.
   SHOWS: 0.0s lot | 0.85s c_ft84 (caption: Samuel Little, 1984 · FBI) | 3.04s torch
@@ -27,7 +27,7 @@
   SHOWS: 0.0s black
 [1:24] 09 | mood chase amb night breathe 0 ACTION
   SAYS: Her name is Tonya Jackson, and she is going to live. Spees never forgot what the man did next. He looked at the gun on Spees's belt. Then he looked at the other officer. And then it was over, and he was under arrest.
-  SHOWS: 0.0s c_sd94c | 3.08s c_ft84 | 5.74s torch | 8.02s lot | 9.6s c_t84 (caption: Police photograph, 1984 · FBI)
+  SHOWS: 0.0s station | 3.08s c_ft84 | 5.74s torch | 8.02s lot | 9.6s c_t84 (caption: Police photograph, 1984 · FBI)
 [1:37] 10 | mood dread amb - breathe 0 
   SAYS: Samuel Little. Two women, about a month apart, on the same piece of ground. One of them had already given the police his description. The other was lying in his car.
   SHOWS: 0.0s c_t84 | 1.38s lot | 4.92s c_ft84 | 7.82s seat
@@ -111,13 +111,13 @@
   SHOWS: 0.0s map_west | 4.7s behind
 [7:15] 37 | mood tension amb night breathe 0 ACTION
   SAYS: Laurie Barros said that he had her in a headlock before she could move, and shoved her into the car. So she started having a conversation with him. He told her that he was a traveller. Then it got worse. Keep going along, she told herself. Don't let him know you're afraid.
-  SHOWS: 0.0s behind | 3.42s handle | 5.62s road1 | 8.12s c_ft84 | 10.22s c_sd94b | 11.3s grass
+  SHOWS: 0.0s behind | 3.42s handle | 5.62s road1 | 8.12s c_ft84 | 10.22s lampst | 11.3s grass
 [7:31] 38 | mood dread amb room breathe 0 
   SAYS: After that jury broke up, nobody put him on trial for it a second time. He pleaded guilty to less. Assault, and false imprisonment. Four years. This is the prison photograph. He did about two and a half.
   SHOWS: 0.0s chairs | 3.82s lot | 7.94s c_t_four | 9.06s c_m85 (caption: California prison photograph, 14 August 1985 · FBI)
 [7:45] 39 | mood calm amb none breathe 0 
   SAYS: It would be easy to call those jurors fools. But look at what they had. There was no camera. There was no DNA, because no court in America had used it yet. There was what Laurie Barros said, and there was what two officers had seen. And he had chosen carefully. I'm not going to go over in the white neighbourhood, he told the police, pick like a little young teenage girl.
-  SHOWS: 0.0s ninethree | 4.56s c_sdmarket | 10.1s c_n_laurie | 12.2s torch | 14.4s c_fm85 | 16.54s c_t_hood
+  SHOWS: 0.0s ninethree | 4.56s bokeh | 10.1s c_n_laurie | 12.2s torch | 14.4s c_fm85 | 16.54s c_t_hood
 [8:07] 40 | mood sorrow amb - breathe 1.5 
   SAYS: Most of the women he killed were black. Some of them sold sex, and some used drugs. He thought that nobody would come looking. Too often, he was right.
   SHOWS: 0.0s c_wall_b | 2.36s c_wall_c | 5.22s c_fm85
@@ -156,7 +156,7 @@
   SHOWS: 0.0s c_court (caption: The criminal courts building, Los Angeles) | 2.46s c_m94 | 4.48s c_m94_r2 | 6.5s c_n_leila | 8.71s c_n_leila_r2 | 10.93s c_n_leila_r3 | 13.14s stand
 [10:54] 53 | mood tension amb - breathe 0 ACTION
   SAYS: He beat her in the car, she says, and he tried to strangle her. This time she stays until she has said it. The jury hears about three more women, from Mississippi and from San Diego. All four of them had lived.
-  SHOWS: 0.0s handle | 3.22s stand | 6.2s c_sdmarket | 8.7s c_sdmarket_r2 | 11.2s traffic
+  SHOWS: 0.0s handle | 3.22s stand | 6.2s c_trio | 8.7s c_trio_r2 | 11.2s traffic
 [11:08] 54 | mood dread amb clock breathe 0 ACTION
   SAYS: The jury goes out. The last time that he was tried for murder, this took thirty minutes.
   SHOWS: 0.0s chairs | 0.88s thirty
@@ -255,4 +255,4 @@
   SHOWS: 0.0s names
 [17:24] 84 | mood calm amb - breathe 0 
   SAYS: And these are some of the women who were still without a name when the FBI published their faces. If you know one of them, call the FBI. We are back tomorrow with another case. Subscribe, and we will see you then.
-  SHOWS: 0.0s c_wall_all | 2.22s c_tampa_z | 5.48s c_covington_z | 6.91s c_savannah84_z | 7.76s c_sheila_z | 9.99s c_wall_a
+  SHOWS: 0.0s c_wall_all | 2.22s c_plant_city_z | 5.48s c_covington_z | 6.91s c_savannah84_z | 7.76s c_sheila_z | 9.99s c_wall_a

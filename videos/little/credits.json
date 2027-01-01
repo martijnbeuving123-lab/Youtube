@@ -1590,5 +1590,13 @@
   "artist": "",
   "credit": "FBI",
   "kind": "case"
+ },
+ "c_trio_r2": {
+  "title": "Booking photographs of Samuel Little, 1966-1995",
+  "page": "https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619",
+  "license": "Public domain (U.S. government publication)",
+  "artist": "",
+  "credit": "FBI",
+  "kind": "case"
  }
 }
