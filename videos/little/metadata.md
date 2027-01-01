@@ -24,4 +24,4 @@ A. his real 1994 booking photo, large, beside one of his own drawings of a woman
 B. the wall: nine of the real drawings, one frame left empty in the middle with the words "SHE GOT AWAY".
 C. only his drawing of the woman in the blue headband, full height, and in small type "drawn by her killer".
 ## Description (first lines)
-She played dead at the side of a road until Samuel Little drove away. Then a jury didn't believe her. This is the true crime documentary of the most prolific serial killer in American history, told through the women who got away from him.
+She played dead at the side of a road until Samuel Little drove away. Then a jury could not agree that it was attempted murder. This is a true crime documentary about the most prolific serial killer in American history, told through the women who got away from him.

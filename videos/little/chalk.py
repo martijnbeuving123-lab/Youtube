@@ -40,18 +40,23 @@ def frames(s):
     for x,y,t_,size,c,t,k,anc,d in s.tx:
         im=Image.new('L',(W,H),0); ImageDraw.Draw(im).text((x,y),t_,font=F(size,k),fill=255,anchor=anc); txt.append((np.asarray(im).astype(np.float32)/255*np.clip(GRAIN+.25,0,1),c,t,d))
     prog=[0]*len(lay); n=int(s.dur*FPS); M=np.zeros((H,W),np.uint8)
+    last=None
     for i in range(n):
-        t=i/FPS
+        t=i/FPS; dirty=last is None or bool(s.fx) or any(t0<=t<=t0+d+.08 for _,_,t0,d in txt)
         for k,(p,c,w,t0,d,a) in enumerate(lay):
             e=min(1,max(0,(t-t0)/max(d,.04))); m=int(round(e*(len(p)-1)))
             if m>prog[k]:
+                dirty=True
                 M[:]=0; cv2.polylines(M,[np.round(p[prog[k]:m+1]*8).astype(np.int32)],False,255,w,cv2.LINE_AA,3); x0,y0=np.maximum(p[prog[k]:m+1].min(0)-w-2,0).astype(int); x1,y1=(p[prog[k]:m+1].max(0)+w+3).astype(int); x0,y0=min(x0,W-1),min(y0,H-1); x1,y1=max(x1,x0+1),max(y1,y0+1)
                 sl=(slice(y0,y1),slice(x0,x1)); al=M[sl].astype(np.float32)/255*np.clip(GRAIN[sl],0,1)*a; base[sl]=base[sl]*(1-al[...,None])+np.array(c,np.float32)*al[...,None]; cov[sl]=np.maximum(cov[sl],al); prog[k]=m
-        f=PAPER*(1-cov[...,None])+base*1.0
-        for al,c,t0,d in txt:
-            e=min(1,max(0,(t-t0)/d))
-            if e>0: f=f*(1-(al*e)[...,None])+np.array(c,np.float32)*(al*e)[...,None]
-        for fn in s.fx: f=fn(f,t)
+        if dirty:
+            f=PAPER*(1-cov[...,None])+base*1.0
+            for al,c,t0,d in txt:
+                e=min(1,max(0,(t-t0)/d))
+                if e>0: f=f*(1-(al*e)[...,None])+np.array(c,np.float32)*(al*e)[...,None]
+            for fn in s.fx: f=fn(f,t)
+            last=np.clip(f,0,255).astype(np.uint8)
+        f=last
         z=s.zoom[0]+(s.zoom[1]-s.zoom[0])*min(1,t/s.dur)
         if abs(z-1)>1e-3: ww,hh=W/z,H/z; x=(W-ww)*s.c[0]; y=(H-hh)*s.c[1]; f=cv2.warpAffine(f,np.float32([[z,0,-x*z],[0,z,-y*z]]),(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
         yield np.clip(f,0,255).astype(np.uint8)
@@ -243,9 +248,35 @@ def frame():
 @sc
 def sleeper():
     s=S(8); s.d(rect(300,480,1320,420),WH,10,0,.4); s.many([L((300,620),(1620,620)),L((300,760),(1620,760))],GR,5,.3,.2); s.d(L((960,150),(960,410)),WH,8,.3,.2); s.text(960,300,'SHELTER',150,YEL,.5); return s
+import json
+def us(s,t=0,d=.8):
+    M=json.load(open(V+'/us.json')); k=1620/M['w']; ox,oy=150,1000; q=lambda p:(ox+p[0]*k,oy-p[1]*k)
+    s.many([[q(p) for p in c[::max(1,len(c)//160)]] for c in M['coast']],WH,6,t,d); s.many([[q(p) for p in c] for c in M['countries']],WH,5,t,d); s.many([[q(p) for p in c[::2]+c[-1:]] for c in M['states']],GR,3,t+.1,d,.55); return {a:q(b) for a,b in M['P'].items()},[q(b) for b in M['D']]
+def pin(s,p,name,t,c=RED,dx=26,an='lm',size=52): s.d(arc(p[0],p[1],11),c,13,t,.15); s.text(p[0]+dx,p[1],name,size,WH,t+.1,'a',an)
+def trip(s,a,b,c,t,d=1.2,h=70): s.d([(a[0]+(b[0]-a[0])*k/30,a[1]+(b[1]-a[1])*k/30-h*math.sin(math.pi*k/30)) for k in range(31)],c,9,t,d)
+@sc
+def map_west(): s=S(9); P,_=us(s); pin(s,P['gainesville'],'GAINESVILLE',.5,GR,-26,'rm'); trip(s,P['gainesville'],P['sd'],RED,.9,1.8); pin(s,P['sd'],'SAN DIEGO',2.7,RED); return s
+@sc
+def map_south(): s=S(9); P,_=us(s); pin(s,P['stlouis'],'ST LOUIS',.5,GR); pin(s,P['pascagoula'],'PASCAGOULA',1.1,RED,-26,'rm'); s.zoom=(1.05,1.5); s.c=(.72,.8); return s
+@sc
+def map_money(): s=S(9); P,_=us(s); pin(s,P['louisville'],'LOUISVILLE',2.6,YEL); s.many([L((P['la'][0]+(P['louisville'][0]-P['la'][0])*k/16,P['la'][1]+(P['louisville'][1]-P['la'][1])*k/16-60*math.sin(math.pi*k/16)),(P['la'][0]+(P['louisville'][0]-P['la'][0])*(k+.55)/16,P['la'][1]+(P['louisville'][1]-P['la'][1])*(k+.55)/16-60*math.sin(math.pi*(k+.55)/16))) for k in range(16)],YEL,10,.7,1.8); return s
+@sc
+def map_texas(): s=S(8); P,_=us(s); pin(s,P['la'],'CALIFORNIA',.4,GR); trip(s,P['la'],P['decatur'],YEL,.8,1.5); pin(s,P['decatur'],'TEXAS',2.3,YEL); return s
+@sc
+def map_fla(): s=S(9); P,_=us(s); pin(s,P['gainesville'],'JANUARY 1984',.8,RED,-26,'rm',60); s.zoom=(1.05,1.55); s.c=(.85,.92); return s
+@sc
+def map_93():
+    s=S(13); P,D=us(s); r=np.random.default_rng(2)
+    for k in range(len(D)): s.d(arc(D[k][0],D[k][1],9),RED,11,1.0+k*.12,.1)
+    s.text(330,800,'93',300,YEL,5.0); s.text(330,965,'CONFESSED',62,WH,5.3); return s
+@sc
+def names():
+    s=S(16); N=['CAROL ALFORD','AUDREY NELSON','GUADALUPE APODACA','DENISE BROTHERS','MELINDA LaPREE','PATRICIA MOUNT','CLARA BIRDLONG','ZENA JONES']
+    for k,n in enumerate(N): s.text(960 if 0 else (500 if k<4 else 1420),230+(k%4)*205,n,104,WH,.05+k*1.27,d=.35)
+    return s
 def job(x,st): write(x,SC[x](),st); return x
 if __name__=='__main__':
     from concurrent.futures import ProcessPoolExecutor
     a=[x for x in sys.argv[1:] if x[0]!='-'] or list(SC); st='--still' in sys.argv
-    with ProcessPoolExecutor(4) as ex:
+    with ProcessPoolExecutor(int(os.environ.get('J',4))) as ex:
         for r in ex.map(job,a,[st]*len(a)): print(r,end=' ',flush=True)

@@ -1,7 +1,83 @@
 # Image credits
 
 - **birdlong_recon**: 1977 Jackson MS BlkFem Skeletal Recon.jpg — CarlK90245. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:1977_Jackson_MS_BlkFem_Skeletal_Recon.jpg
+- **c_album**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_album_l**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_album_l_r2**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_album_r**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_five**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_fm72**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_fm73**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_fm75**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_fm77**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_fm85**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_fm94**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_fm94_r2**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_fm95**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_fm95_r2**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_ft84**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_m67**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_m68**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_m72**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_m73**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_m75**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_m77**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_m77_r2**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_m78**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_m85**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_m88**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_m94**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_m95**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_n_alford**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_apodaca**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_apodaca_r2**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_brothers**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_hilda**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_hilda_r2**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_laurie**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_leila**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_leila_r2**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_mindy**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_mount**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_nelson**: Our own typography — Precinct Archive. own work. own work. 
+- **c_n_zena**: Our own typography — Precinct Archive. own work. own work. 
+- **c_t74**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_t74_r2**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_t84**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_t90**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_t_afraid**: Our own typography — Precinct Archive. own work. own work. 
+- **c_t_believe**: Our own typography — Precinct Archive. own work. own work. 
+- **c_t_care**: Our own typography — Precinct Archive. own work. own work. 
+- **c_t_four**: Our own typography — Precinct Archive. own work. own work. 
+- **c_t_hood**: Our own typography — Precinct Archive. own work. own work. 
+- **c_t_names**: Our own typography — Precinct Archive. own work. own work. 
+- **c_t_three**: Our own typography — Precinct Archive. own work. own work. 
+- **c_timeline**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **c_trio**: Booking photographs of Samuel Little, 1966-1995. FBI. Public domain (U.S. government publication). https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619
+- **court_la**: Clarashortridgefoltzcriminaljusticecenter.JPG — Coolcaesar. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Clarashortridgefoltzcriminaljusticecenter.JPG
+- **court_la2**: C.S. Foltz Criminal Justice Center.jpg — Amin Eshaker. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:C.S._Foltz_Criminal_Justice_Center.jpg
+- **fbi1**: FBI Headquarters.jpg — FBI. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:FBI_Headquarters.jpg
+- **fbi2**: Edgar Hoover Building in Washington DC at sunset.jpg — WalterFish. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Edgar_Hoover_Building_in_Washington_DC_at_sunset.jpg
+- **fbi_a**: Samuel Little Confession: New Orleans, Louisiana, 1982. FBI. Public domain (U.S. government publication). https://www.fbi.gov/video-repository/vicap-samuel-little-confession-new-orleans-1982.mp4/view
+- **fbi_b**: Samuel Little Confession: New Orleans, Louisiana, 1982. FBI. Public domain (U.S. government publication). https://www.fbi.gov/video-repository/vicap-samuel-little-confession-new-orleans-1982.mp4/view
+- **fbi_c**: Samuel Little Confession: New Orleans, Louisiana, 1982. FBI. Public domain (U.S. government publication). https://www.fbi.gov/video-repository/vicap-samuel-little-confession-new-orleans-1982.mp4/view
+- **fbi_d**: Samuel Little Confession: New Orleans, Louisiana, 1982. FBI. Public domain (U.S. government publication). https://www.fbi.gov/video-repository/vicap-samuel-little-confession-new-orleans-1982.mp4/view
+- **fbi_e**: Samuel Little Confession: New Orleans, Louisiana, 1982. FBI. Public domain (U.S. government publication). https://www.fbi.gov/video-repository/vicap-samuel-little-confession-new-orleans-1982.mp4/view
+- **fbi_f**: Samuel Little Confession: New Orleans, Louisiana, 1982. FBI. Public domain (U.S. government publication). https://www.fbi.gov/video-repository/vicap-samuel-little-confession-new-orleans-1982.mp4/view
+- **fbi_g**: Samuel Little Confession: New Orleans, Louisiana, 1982. FBI. Public domain (U.S. government publication). https://www.fbi.gov/video-repository/vicap-samuel-little-confession-new-orleans-1982.mp4/view
+- **fbi_h**: Samuel Little Confession: New Orleans, Louisiana, 1982. FBI. Public domain (U.S. government publication). https://www.fbi.gov/video-repository/vicap-samuel-little-confession-new-orleans-1982.mp4/view
+- **fbi_real1**: Samuel Little Confession: New Orleans, Louisiana, 1982. FBI. Public domain (U.S. government publication). https://www.fbi.gov/video-repository/vicap-samuel-little-confession-new-orleans-1982.mp4/view
+- **fbi_real2**: Samuel Little Confession: New Orleans, Louisiana, 1982. FBI. Public domain (U.S. government publication). https://www.fbi.gov/video-repository/vicap-samuel-little-confession-new-orleans-1982.mp4/view
 - **gautier_cem**: Historic Gautier Cemetery.jpg — Nolabob. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Historic_Gautier_Cemetery.jpg
+- **ingalls**: Ingalls Shipbuilding.JPEG — JOHN BOUVIA, USN (RET). Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Ingalls_Shipbuilding.JPEG
+- **la1**: Florence, Los Angeles, California 01.jpg — Levi Clancy. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Florence%2C_Los_Angeles%2C_California_01.jpg
+- **la2**: Hooper and 20th.jpg — Central and Adams. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hooper_and_20th.jpg
+- **la3**: Florence, Los Angeles, California 02.jpg — Levi Clancy. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Florence%2C_Los_Angeles%2C_California_02.jpg
+- **lw1**: LITTLE WOODS AREA - NARA - 544302.jpg — .mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:LITTLE_WOODS_AREA_-_NARA_-_544302.jpg
+- **lw2**: LittleWoodsCamps1972.jpg — John Messina. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:LittleWoodsCamps1972.jpg
+- **lw3**: Little Woods.jpg — Infrogmation of New Orleans. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Little_Woods.jpg
+- **missriver**: Fog on Mississippi River.jpg — Magnolia677. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Fog_on_Mississippi_River.jpg
+- **missriver2**: Record Lows of the Mississippi River by Memphis.jpg — Matthew Nichols. Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Record_Lows_of_the_Mississippi_River_by_Memphis.jpg
 - **pas_bridge**: Night Bridge - panoramio.jpg — ---=XEON=---. Wikimedia Commons. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Night_Bridge_-_panoramio.jpg
 - **pas_sign**: Pascagoula sign.jpg — User:Staecker. Wikimedia Commons. Public domain. https://commons.wikimedia.org/wiki/File:Pascagoula_sign.jpg
 - **sd94a**: 28-san-diego-highway-94.jpg — Alfred Twu. Wikimedia Commons. CC0. https://commons.wikimedia.org/wiki/File:28-san-diego-highway-94.jpg
@@ -10,3 +86,7 @@
 - **sd94d**: California State Route 94, San Diego, California (15632693006).jpg — Ken Lund from Reno, Nevada, USA. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:California_State_Route_94%2C_San_Diego%2C_California_%2815632693006%29.jpg
 - **sd94e**: Junction of Interstate 805 and California State Route 94, San Diego, California (15470848740).jpg — Ken Lund from Reno, Nevada, USA. Wikimedia Commons. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Junction_of_Interstate_805_and_California_State_Route_94%2C_San_Diego%2C_California_%2815470848740%29.jpg
 - **sd94sign**: California 94 Sign.jpg — akampfer. Wikimedia Commons. CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:California_94_Sign.jpg
+- **sunset_a**: Interstate 44 East at Exit 277A, Route 366 East, Watson Rd exit (1991).jpg — Dwaynep2018. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Interstate_44_East_at_Exit_277A%2C_Route_366_East%2C_Watson_Rd_exit_%281991%29.jpg
+- **sunset_b**: Interstate 270 North at Exits 5B-A, Interstate 44 & US 50, Route 366 East exits (1989).jpg — Dwaynep2018. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Interstate_270_North_at_Exits_5B-A%2C_Interstate_44_%26_US_50%2C_Route_366_East_exits_%281989%29.jpg
+- **wise**: Decatur June 2018 01 (Wise County Courthouse).jpg — Michael Barera. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Decatur_June_2018_01_%28Wise_County_Courthouse%29.jpg
+- **wise2**: Wise County Courthouse Decatur, TX.JPG — Travis K. Witt. Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Wise_County_Courthouse_Decatur%2C_TX.JPG

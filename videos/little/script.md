@@ -43,7 +43,7 @@ He is tried for both. Laurie Barros tells twelve people what he did to her. And 
 I wasn't telling the truth, according to the jury, she said, years later. They didn't believe me.
 
 **13** [ON SCREEN: sixteen photographs]
-That was nineteen eighty-four. By his own account, he had been killing women for fourteen years, and he had another twenty to go. Police in eleven states had arrested him. So how do you catch a man again and again, and keep on letting him go?
+He had been arrested there in nineteen eighty-four. By his own account, he had been killing women for fourteen years, and he had another twenty to go. Police in eleven states had arrested him. So how do you catch a man again and again, and keep on letting him go?
 
 **14** [ON SCREEN: Florida map]
 In January of that year, another jury had looked at the same man. That was in Florida, and it was for murder. They needed half an hour to let him go. Stay to the end, because one day a detective will ask him whether they were right.
@@ -52,7 +52,7 @@ In January of that year, another jury had looked at the same man. That was in Fl
 This is him, more than thirty years later. A wall of painted blocks, and a grey woollen hat. A Texas Ranger has asked him about a woman he met in New Orleans.
 
 **15r** [ON SCREEN: FBI film, his voice] [HIS RECORDED VOICE, FBI film]
-She was pretty. Light skinned, brown, honey-colored skin. And she was tall for a woman.
+She was pretty. Light skinned, brown, honey-colored skin.
 
 **16** [ON SCREEN: drawing New Orleans]
 He can't tell them her name. But he can still see her. So they give him paper and chalk, and he does this. That is her, as he remembered her. And in the corner he has written the name of the place where he left her. Little Woods.
@@ -64,7 +64,7 @@ He drew about fifty women he said he had killed. These are some of the real draw
 To see how he got that far, go back eight years before San Diego. September, nineteen seventy-six. Sunset Hills, outside Saint Louis. A woman is running for the nearest house. Her name is Pamela Kay Smith, and she has just got away from a man in a car. Somebody opens the door.
 
 **20** [ON SCREEN: the car]
-The police go out to look for him. They don't have to go far. The car is still there, and he is in it. He has gone to sleep.
+The police go out to look for him. They find the car, and he is in it. He has gone to sleep.
 
 **21** [ON SCREEN: the charge]
 He is arrested for rape, for robbery and for assault. What a court finds him guilty of is smaller than that. Assault, with intent to ravish. That was the wording. And the sentence is three months.
@@ -121,7 +121,7 @@ Laurie Barros said that he had her in a headlock before she could move, and shov
 After that jury broke up, nobody put him on trial for it a second time. He pleaded guilty to less. Assault, and false imprisonment. Four years. This is the prison photograph. He did about two and a half.
 
 **39** [ON SCREEN: his words]
-It would be easy to call those jurors fools. But look at what they had. There was no camera. There was no DNA, because no court in America had used it yet. There was what two women said, and there was what two officers had seen. And nobody could ask the others. He had chosen carefully. I'm not going to go over in the white neighbourhood, he told the police, pick like a little young teenage girl.
+It would be easy to call those jurors fools. But look at what they had. There was no camera. There was no DNA, because no court in America had used it yet. There was what Laurie Barros said, and there was what two officers had seen. And he had chosen carefully. I'm not going to go over in the white neighbourhood, he told the police, pick like a little young teenage girl.
 
 **40** [ON SCREEN: who they were]
 Most of the women he killed were black. Some of them sold sex, and some used drugs. He thought that nobody would come looking. Too often, he was right.
@@ -178,7 +178,7 @@ He had still not admitted to a single murder.
 But two women in the government have been looking at his whole life. Christie Palazzolo works for the FBI, and Angela Williamson for the Department of Justice. They have the arrests, the towns and the dates. And next to those they lay the women who were found dead.
 
 **59** [ON SCREEN: Odessa]
-One of them is in Odessa, in Texas. Denise Brothers, nineteen ninety-four. She had two children. Her son was fourteen when he had to look at her body. There is no evidence against anybody. But Little had been passing through.
+One of them is in Odessa, in Texas. Denise Brothers, nineteen ninety-four. She had two children. There is nothing that ties Little to her. But he had been passing through.
 
 **60** [ON SCREEN: interview room]
 In May, two thousand and eighteen, they go to the prison to ask him. They take a Texas Ranger along, James Holland. He sits down across from Little, and it goes wrong at once. In court, the prosecutors had called him a sexual predator. For half an hour he rages that he is no rapist.
@@ -196,13 +196,13 @@ He didn't seem to mind it, Holland said. Little sits back. He starts to talk. Th
 Across the hall the two analysts are listening. They grab the file. He is telling Holland that the woman wore false teeth. That had never been in the papers. They turn to the page from the autopsy. Denise Brothers wore a denture.
 
 **65** [ON SCREEN: the letter]
-Little wants to be moved to another prison, and for that he will talk. But Texas has the death penalty. Holland tells him that he can get it taken off the table. Then he telephones a district attorney he has never met, and asks for a letter that says so. That's a pretty tall order, the man tells him. But he writes it. The next morning, it is in Little's hands.
+Little wants to be moved to another prison, and for that he will talk. But Texas has the death penalty. Holland tells him that he can ask for it to be taken off the table, and that he believes the answer will be yes. Then he telephones a district attorney he has never met, and asks for a letter that says so. That's a pretty tall order, the man tells him. But he writes it. The next morning, it is in Little's hands.
 
 **66** [ON SCREEN: 48 days]
 They fly him to Texas. And for forty-eight days in a row, two men sit in a small room with pizza and Doctor Pepper, and one of them talks. Sixty-five murders. This is the woman from the first drawing.
 
 **67r** [ON SCREEN: FBI film, his voice] [HIS RECORDED VOICE, FBI film]
-I met her in a nightclub in New Orleans. Her and her sister, two, she had two sisters. Her youngest sister was having a birthday party.
+I met her in a nightclub in New Orleans. Her and her sister, two, she had two sisters. Her younger sister was having a birthday party.
 
 **67b** [ON SCREEN: drawing New Orleans]
 It was her sister's birthday. And when the FBI published that film, nobody could say who she was.
@@ -217,13 +217,13 @@ There is a man in Texas who says that the same Ranger talked him into a false co
 The FBI says that it believes all ninety-three. By two thousand and nineteen it had verified fifty. And many of those deaths had never been called murder. An overdose, somebody had written. Or an accident. Or cause unknown.
 
 **71** [ON SCREEN: 700 hours]
-Holland listened to him for seven hundred hours. And detectives drove out to fields and ditches, all over the country, and checked what he had said. In San Diego, Laurie Barros had one turn in a witness box.
+Holland listened to him for seven hundred hours. And detectives all over the country went out and checked what he had said. In San Diego, Laurie Barros had one turn in a witness box.
 
-**72** [ON SCREEN: green dress]
-And they had the drawings. Look at this one. A woman in green. In nineteen ninety, a fisherman had found her at the edge of the Mississippi, and for nearly thirty-two years she had no name.
+**72** [ON SCREEN: West Memphis drawing]
+And they had the drawings. The FBI lists this one under West Memphis. In nineteen ninety, a fisherman had found a woman near there, at the edge of the Mississippi, and for nearly thirty-two years she had no name.
 
 **73** [ON SCREEN: her name]
-Then a family saw this picture, and knew who it was.
+Then a family saw the drawing he had made of her, and knew who it was.
 
 **74** [ON SCREEN: Zena Jones]
 Her name was Zena Marie Jones. She was thirty.
@@ -253,7 +253,7 @@ Leila McClain never heard any of this. She died in January, two thousand and eig
 Laurie Barros did hear it. For a long time she had thought that it was her own fault. Now she goes and tells it out loud, to strangers. I'm doing it afraid, she says. I'm doing it anyway.
 
 **82** [ON SCREEN: question]
-So here is the jury room in San Diego. You have heard Laurie Barros. You know that two officers found him with Tonya Jackson. Nobody has told you about any of the others. Is it attempted murder? Tell us how you would have voted, and why.
+So here is the jury room in San Diego. You have heard Laurie Barros. You know that two officers found him with Tonya Jackson. You can't know what he will say as an old man. Is it attempted murder? Tell us how you would have voted, and why.
 
 **83** [ON SCREEN: names, drawings]
 Carol Alford. Audrey Nelson. Guadalupe Apodaca. Denise Brothers. Melinda LaPree. Patricia Mount. Clara Birdlong. Zena Jones.

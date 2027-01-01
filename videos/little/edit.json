@@ -1,0 +1,1872 @@
+{
+ "look": "modern",
+ "music_db": -17,
+ "outro": false,
+ "cta": [
+  {
+   "beat": "90"
+  }
+ ],
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/road1.mp4",
+   "shots": [
+    "assets/cards/road1.mp4",
+    "assets/img/c_sd94c.jpg",
+    "assets/cards/road1.mp4",
+    "assets/cards/grass.mp4"
+   ],
+   "at": [
+    0.0,
+    3.25,
+    4.74,
+    7.25
+   ],
+   "captions": {
+    "assets/img/c_sd94c.jpg": "San Diego, Highway 94 · aerial, darkened",
+    "assets/cards/grass.mp4": "Our own pictures, where there are none"
+   },
+   "mood": "tension",
+   "amb": "night",
+   "pace": "fast"
+  },
+  {
+   "id": "02",
+   "visual": "assets/cards/grass.mp4",
+   "shots": [
+    "assets/cards/grass.mp4",
+    "assets/cards/halfhour.mp4",
+    "assets/img/c_sd94a.jpg",
+    "assets/img/c_sd94a_r2.jpg",
+    "assets/cards/grass.mp4"
+   ],
+   "at": [
+    0.0,
+    3.37,
+    4.79,
+    6.56,
+    8.34
+   ],
+   "captions": {
+    "assets/img/c_sd94a.jpg": "San Diego · aerial, darkened"
+   },
+   "pace": "fast"
+  },
+  {
+   "id": "03",
+   "visual": "assets/img/c_sd94e.jpg",
+   "shots": [
+    "assets/img/c_sd94e.jpg",
+    "assets/cards/passby.mp4"
+   ],
+   "at": [
+    0.0,
+    1.65
+   ],
+   "captions": {},
+   "fx": [],
+   "pace": "fast"
+  },
+  {
+   "id": "90",
+   "visual": "assets/cards/title.mp4",
+   "shots": [
+    "assets/cards/title.mp4",
+    "assets/img/c_sdmarket.jpg",
+    "assets/img/c_sd94e.jpg",
+    "assets/img/c_sd94a.jpg"
+   ],
+   "at": [
+    0.0,
+    1.54,
+    3.88,
+    6.22
+   ],
+   "captions": {},
+   "mood": "calm",
+   "amb": "none",
+   "breathe": 0.8,
+   "title_card": true
+  },
+  {
+   "id": "04",
+   "visual": "assets/img/c_sd94b.jpg",
+   "shots": [
+    "assets/img/c_sd94b.jpg",
+    "assets/img/c_sd94b_r2.jpg",
+    "assets/cards/note.mp4"
+   ],
+   "at": [
+    0.0,
+    1.82,
+    3.65
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "none",
+   "fx": [
+    {
+     "at": 1.0,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "05",
+   "visual": "assets/img/c_sd94sign.jpg",
+   "shots": [
+    "assets/img/c_sd94sign.jpg",
+    "assets/img/c_sd94a.jpg",
+    "assets/cards/lot.mp4"
+   ],
+   "at": [
+    0.0,
+    2.62,
+    5.08
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "night",
+   "pace": "fast"
+  },
+  {
+   "id": "06",
+   "visual": "assets/cards/lot.mp4",
+   "shots": [
+    "assets/cards/lot.mp4",
+    "assets/img/c_ft84.jpg",
+    "assets/cards/torch.mp4"
+   ],
+   "at": [
+    0.0,
+    0.85,
+    2.57
+   ],
+   "captions": {
+    "assets/img/c_ft84.jpg": "Samuel Little, 1984 · FBI"
+   },
+   "fx": [
+    {
+     "at": 0.3,
+     "kind": "door",
+     "gain": 0.6
+    },
+    {
+     "at": 4.0,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 4.6,
+     "kind": "step",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "07",
+   "visual": "assets/cards/seat.mp4",
+   "shots": [
+    "assets/cards/seat.mp4",
+    "assets/cards/torch.mp4",
+    "assets/cards/seat.mp4"
+   ],
+   "at": [
+    0.0,
+    2.45,
+    3.54
+   ],
+   "captions": {},
+   "mood": "tension",
+   "pace": "fast"
+  },
+  {
+   "id": "08",
+   "visual": "assets/cards/black.mp4",
+   "shots": [
+    "assets/cards/black.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 1.3,
+   "pace": "fast"
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/c_sd94c.jpg",
+   "shots": [
+    "assets/img/c_sd94c.jpg",
+    "assets/img/c_ft84.jpg",
+    "assets/cards/torch.mp4",
+    "assets/cards/lot.mp4",
+    "assets/img/c_t84.jpg"
+   ],
+   "at": [
+    0.0,
+    2.91,
+    5.31,
+    7.48,
+    9.59
+   ],
+   "captions": {
+    "assets/img/c_t84.jpg": "Police photograph, 1984 · FBI"
+   },
+   "mood": "chase",
+   "amb": "night",
+   "pace": "fast"
+  },
+  {
+   "id": "10",
+   "visual": "assets/img/c_t84.jpg",
+   "shots": [
+    "assets/img/c_t84.jpg",
+    "assets/cards/lot.mp4",
+    "assets/img/c_ft84.jpg",
+    "assets/cards/seat.mp4"
+   ],
+   "at": [
+    0.0,
+    0.85,
+    4.22,
+    7.54
+   ],
+   "captions": {},
+   "mood": "dread",
+   "fx": [
+    {
+     "at": 0.3,
+     "kind": "shutter",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "11",
+   "visual": "assets/cards/chairs.mp4",
+   "shots": [
+    "assets/cards/chairs.mp4",
+    "assets/cards/stand.mp4",
+    "assets/cards/ninethree.mp4"
+   ],
+   "at": [
+    0.0,
+    1.14,
+    5.48
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "room",
+   "pause_before": 0.6,
+   "break": "none"
+  },
+  {
+   "id": "12",
+   "visual": "assets/img/c_t_believe.jpg",
+   "shots": [
+    "assets/img/c_t_believe.jpg"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 1.8
+  },
+  {
+   "id": "13",
+   "visual": "assets/img/c_t84.jpg",
+   "shots": [
+    "assets/img/c_t84.jpg",
+    "assets/img/c_trio.jpg",
+    "assets/img/c_five.jpg",
+    "assets/img/c_album.jpg"
+   ],
+   "at": [
+    0.0,
+    2.85,
+    8.51,
+    10.91
+   ],
+   "captions": {
+    "assets/img/c_five.jpg": "Police photographs, 1966-1984 · FBI",
+    "assets/img/c_album.jpg": "FBI"
+   },
+   "mood": "chase",
+   "amb": "none",
+   "fx": [
+    {
+     "at": 3.1,
+     "kind": "shutter",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/map_fla.mp4",
+   "shots": [
+    "assets/cards/map_fla.mp4",
+    "assets/cards/thirty.mp4",
+    "assets/casefootage/fbi_a.mp4"
+   ],
+   "at": [
+    0.0,
+    6.17,
+    8.45
+   ],
+   "captions": {
+    "assets/casefootage/fbi_a.mp4": "Filmed interview · FBI"
+   },
+   "mood": "dread",
+   "breathe": 0.8
+  },
+  {
+   "id": "15",
+   "visual": "assets/casefootage/fbi_a.mp4",
+   "shots": [
+    "assets/casefootage/fbi_a.mp4",
+    "assets/casefootage/fbi_b.mp4"
+   ],
+   "at": [
+    0.0,
+    5.19
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "room",
+   "pause_before": 1.2,
+   "break": "low"
+  },
+  {
+   "id": "15r",
+   "visual": "assets/casefootage/fbi_real1.mp4",
+   "shots": [
+    "assets/casefootage/fbi_real1.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 1.0
+  },
+  {
+   "id": "16",
+   "visual": "assets/casefootage/fbi_c.mp4",
+   "shots": [
+    "assets/casefootage/fbi_c.mp4",
+    "assets/img/c_little_woods_p.jpg",
+    "assets/img/c_little_woods_z.jpg",
+    "assets/img/c_little_woods_t.jpg",
+    "assets/img/c_lw1.jpg"
+   ],
+   "at": [
+    0.0,
+    3.02,
+    5.99,
+    7.99,
+    12.22
+   ],
+   "captions": {
+    "assets/img/c_little_woods_p.jpg": "His drawing · published by the FBI",
+    "assets/img/c_lw1.jpg": "Little Woods, New Orleans, 1973 · U.S. National Archives"
+   },
+   "mood": "sorrow",
+   "amb": "none",
+   "breathe": 2.0
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/c_wall_a.jpg",
+   "shots": [
+    "assets/img/c_wall_a.jpg",
+    "assets/img/c_wall_b.jpg",
+    "assets/img/c_wall_c.jpg"
+   ],
+   "at": [
+    0.0,
+    2.68,
+    7.02
+   ],
+   "captions": {
+    "assets/img/c_wall_a.jpg": "Drawings by Samuel Little · published by the FBI"
+   },
+   "mood": "reveal",
+   "breathe": 1.6
+  },
+  {
+   "id": "19",
+   "visual": "assets/cards/map_south.mp4",
+   "shots": [
+    "assets/cards/map_south.mp4",
+    "assets/img/c_sunset.jpg",
+    "assets/cards/housedoor.mp4"
+   ],
+   "at": [
+    0.0,
+    5.54,
+    7.54
+   ],
+   "captions": {
+    "assets/img/c_sunset.jpg": "Sunset Hills, Missouri · photographed in 1991"
+   },
+   "mood": "chase",
+   "amb": "night",
+   "pause_before": 1.0,
+   "fx": [
+    {
+     "at": 9.3,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 9.9,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 10.5,
+     "kind": "step",
+     "gain": 0.6
+    }
+   ],
+   "break": "riser",
+   "pace": "fast"
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/c_sunset2.jpg",
+   "shots": [
+    "assets/img/c_sunset2.jpg",
+    "assets/cards/sleepcar.mp4"
+   ],
+   "at": [
+    0.0,
+    1.88
+   ],
+   "captions": {},
+   "mood": "dread",
+   "pace": "fast"
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/c_t74.jpg",
+   "shots": [
+    "assets/img/c_t74.jpg",
+    "assets/img/c_t74_r2.jpg",
+    "assets/img/c_t_three.jpg"
+   ],
+   "at": [
+    0.0,
+    4.59,
+    9.19
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "none",
+   "fx": [
+    {
+     "at": 11.0,
+     "kind": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/c_m68.jpg",
+   "shots": [
+    "assets/img/c_m68.jpg",
+    "assets/img/c_m67.jpg",
+    "assets/img/c_m73.jpg",
+    "assets/img/c_m75.jpg",
+    "assets/img/c_five.jpg",
+    "assets/img/c_fm75.jpg",
+    "assets/img/c_album_l.jpg",
+    "assets/img/c_album_l_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    3.37,
+    4.22,
+    5.07,
+    5.92,
+    9.25,
+    10.91,
+    12.79
+   ],
+   "captions": {
+    "assets/img/c_m73.jpg": "Cincinnati, 26 May 1973 · FBI"
+   },
+   "mood": "chase",
+   "fx": [
+    {
+     "at": 0.1,
+     "kind": "shutter",
+     "gain": 0.6
+    },
+    {
+     "at": 2.6,
+     "kind": "shutter",
+     "gain": 0.6
+    },
+    {
+     "at": 4.0,
+     "kind": "shutter",
+     "gain": 0.6
+    },
+    {
+     "at": 5.0,
+     "kind": "shutter",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "22b",
+   "visual": "assets/cards/sleepcar.mp4",
+   "shots": [
+    "assets/cards/sleepcar.mp4",
+    "assets/img/c_m72.jpg",
+    "assets/img/c_fm72.jpg"
+   ],
+   "at": [
+    0.0,
+    4.45,
+    8.51
+   ],
+   "captions": {},
+   "mood": "calm",
+   "amb": "street",
+   "amb_gain": 0.5
+  },
+  {
+   "id": "23",
+   "visual": "assets/img/c_m77.jpg",
+   "shots": [
+    "assets/img/c_m77.jpg",
+    "assets/img/c_passign.jpg",
+    "assets/img/c_fm77.jpg",
+    "assets/img/c_ingalls.jpg",
+    "assets/img/c_recon.jpg"
+   ],
+   "at": [
+    0.0,
+    2.51,
+    5.82,
+    6.97,
+    10.68
+   ],
+   "captions": {
+    "assets/img/c_m77.jpg": "Pascagoula police, 11 August 1977 · FBI",
+    "assets/img/c_passign.jpg": "Pascagoula, Mississippi",
+    "assets/img/c_ingalls.jpg": "The shipyard at Pascagoula · U.S. Navy",
+    "assets/img/c_recon.jpg": "Reconstruction by Carl Koppelman · CC BY-SA 4.0"
+   },
+   "mood": "dread",
+   "amb": "water"
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/c_ingalls.jpg",
+   "shots": [
+    "assets/img/c_ingalls.jpg",
+    "assets/img/c_m77.jpg",
+    "assets/img/c_m77_r2.jpg",
+    "assets/cards/windows.mp4",
+    "assets/img/c_pasbridge.jpg"
+   ],
+   "at": [
+    0.0,
+    1.42,
+    4.0,
+    6.57,
+    12.57
+   ],
+   "captions": {
+    "assets/img/c_pasbridge.jpg": "Pascagoula at night"
+   },
+   "mood": "chase",
+   "amb": "night",
+   "pace": "fast"
+  },
+  {
+   "id": "25",
+   "visual": "assets/img/c_pasbridge.jpg",
+   "shots": [
+    "assets/img/c_pasbridge.jpg",
+    "assets/cards/wagon.mp4"
+   ],
+   "at": [
+    0.0,
+    3.14
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "crowd",
+   "amb_gain": 0.4,
+   "pace": "fast"
+  },
+  {
+   "id": "26",
+   "visual": "assets/cards/handle.mp4",
+   "shots": [
+    "assets/cards/handle.mp4",
+    "assets/img/c_fm77.jpg",
+    "assets/cards/handle.mp4",
+    "assets/cards/road1.mp4"
+   ],
+   "at": [
+    0.0,
+    1.77,
+    3.99,
+    6.34
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "none",
+   "fx": [
+    {
+     "at": 6.9,
+     "kind": "door",
+     "gain": 0.6
+    },
+    {
+     "at": 9.2,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "27",
+   "visual": "assets/cards/traffic.mp4",
+   "shots": [
+    "assets/cards/traffic.mp4",
+    "assets/img/c_pasbridge.jpg"
+   ],
+   "at": [
+    0.0,
+    6.11
+   ],
+   "captions": {},
+   "amb": "street",
+   "amb_gain": 1.2,
+   "pace": "fast"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/traffic.mp4",
+   "shots": [
+    "assets/cards/traffic.mp4",
+    "assets/img/c_t_care.jpg"
+   ],
+   "at": [
+    0.0,
+    4.05
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 2.0
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/c_passign.jpg",
+   "shots": [
+    "assets/img/c_passign.jpg",
+    "assets/img/c_n_mindy.jpg",
+    "assets/img/c_ingalls.jpg",
+    "assets/cards/wagon.mp4"
+   ],
+   "at": [
+    0.0,
+    3.42,
+    8.45,
+    13.25
+   ],
+   "captions": {},
+   "mood": "sorrow",
+   "amb": "water",
+   "amb_gain": 0.6
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/c_gautier.jpg",
+   "shots": [
+    "assets/img/c_gautier.jpg",
+    "assets/img/c_gautier2.jpg"
+   ],
+   "at": [
+    0.0,
+    2.11
+   ],
+   "captions": {
+    "assets/img/c_gautier.jpg": "The family cemetery at Gautier, Mississippi"
+   },
+   "amb": "wind",
+   "breathe": 1.8
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/c_m77.jpg",
+   "shots": [
+    "assets/img/c_m77.jpg",
+    "assets/img/c_m77_r2.jpg",
+    "assets/cards/stand.mp4",
+    "assets/img/c_n_hilda.jpg",
+    "assets/img/c_n_hilda_r2.jpg",
+    "assets/cards/chairs.mp4",
+    "assets/img/c_n_leila.jpg",
+    "assets/img/c_n_leila_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    1.94,
+    3.88,
+    7.82,
+    10.25,
+    12.68,
+    13.65,
+    16.16
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "room",
+   "pace": "fast"
+  },
+  {
+   "id": "33",
+   "visual": "assets/img/c_passign.jpg",
+   "shots": [
+    "assets/img/c_passign.jpg",
+    "assets/img/c_m78.jpg",
+    "assets/img/c_fm77.jpg"
+   ],
+   "at": [
+    0.0,
+    5.71,
+    8.74
+   ],
+   "captions": {},
+   "mood": "dread"
+  },
+  {
+   "id": "34",
+   "visual": "assets/cards/map_fla.mp4",
+   "shots": [
+    "assets/cards/map_fla.mp4",
+    "assets/img/c_n_mount.jpg",
+    "assets/img/c_m78.jpg",
+    "assets/cards/lot.mp4",
+    "assets/cards/stand.mp4"
+   ],
+   "at": [
+    0.0,
+    1.42,
+    6.62,
+    9.02,
+    11.88
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "none",
+   "pause_before": 0.8,
+   "break": "none"
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/thirty.mp4",
+   "shots": [
+    "assets/cards/thirty.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "clock",
+   "breathe": 1.6
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/map_west.mp4",
+   "shots": [
+    "assets/cards/map_west.mp4",
+    "assets/cards/behind.mp4"
+   ],
+   "at": [
+    0.0,
+    3.88
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "street",
+   "amb_gain": 0.6,
+   "pace": "fast"
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/behind.mp4",
+   "shots": [
+    "assets/cards/behind.mp4",
+    "assets/cards/handle.mp4",
+    "assets/cards/road1.mp4",
+    "assets/img/c_ft84.jpg",
+    "assets/img/c_sd94b.jpg",
+    "assets/cards/grass.mp4"
+   ],
+   "at": [
+    0.0,
+    3.99,
+    5.65,
+    8.34,
+    10.45,
+    11.54
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "night",
+   "pace": "fast"
+  },
+  {
+   "id": "38",
+   "visual": "assets/cards/chairs.mp4",
+   "shots": [
+    "assets/cards/chairs.mp4",
+    "assets/cards/lot.mp4",
+    "assets/img/c_t_four.jpg",
+    "assets/img/c_m85.jpg"
+   ],
+   "at": [
+    0.0,
+    3.99,
+    7.42,
+    8.27
+   ],
+   "captions": {
+    "assets/img/c_m85.jpg": "California prison photograph, 14 August 1985 · FBI"
+   },
+   "mood": "dread",
+   "amb": "room",
+   "fx": [
+    {
+     "at": 11.0,
+     "kind": "shutter",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/ninethree.mp4",
+   "shots": [
+    "assets/cards/ninethree.mp4",
+    "assets/img/c_sdmarket.jpg",
+    "assets/img/c_n_laurie.jpg",
+    "assets/cards/torch.mp4",
+    "assets/img/c_fm85.jpg",
+    "assets/img/c_t_hood.jpg"
+   ],
+   "at": [
+    0.0,
+    3.99,
+    8.79,
+    10.79,
+    13.19,
+    14.85
+   ],
+   "captions": {},
+   "mood": "calm",
+   "amb": "none",
+   "pause_before": 0.8,
+   "break": "none"
+  },
+  {
+   "id": "40",
+   "visual": "assets/img/c_wall_b.jpg",
+   "shots": [
+    "assets/img/c_wall_b.jpg",
+    "assets/img/c_wall_c.jpg",
+    "assets/img/c_fm85.jpg"
+   ],
+   "at": [
+    0.0,
+    2.17,
+    4.68
+   ],
+   "captions": {},
+   "mood": "sorrow",
+   "breathe": 1.5
+  },
+  {
+   "id": "41",
+   "visual": "assets/img/c_m88.jpg",
+   "shots": [
+    "assets/img/c_m88.jpg",
+    "assets/img/c_harbor.jpg",
+    "assets/img/c_la1.jpg",
+    "assets/img/c_la1_r2.jpg",
+    "assets/cards/knock.mp4",
+    "assets/img/c_la3.jpg",
+    "assets/img/c_la3_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    3.25,
+    4.68,
+    6.62,
+    8.57,
+    11.25,
+    13.54
+   ],
+   "captions": {
+    "assets/img/c_harbor.jpg": "Los Angeles"
+   },
+   "mood": "chase",
+   "amb": "street",
+   "pause_before": 1.2,
+   "fx": [
+    {
+     "at": 9.2,
+     "kind": "stamp",
+     "gain": 0.8
+    },
+    {
+     "at": 9.45,
+     "kind": "stamp",
+     "gain": 0.8
+    },
+    {
+     "at": 9.7,
+     "kind": "stamp",
+     "gain": 0.8
+    },
+    {
+     "at": 9.95,
+     "kind": "stamp",
+     "gain": 0.8
+    }
+   ],
+   "break": "hit",
+   "pace": "fast"
+  },
+  {
+   "id": "42",
+   "visual": "assets/img/c_n_alford.jpg",
+   "shots": [
+    "assets/img/c_n_alford.jpg",
+    "assets/img/c_la2.jpg",
+    "assets/img/c_la1.jpg",
+    "assets/img/c_la3.jpg"
+   ],
+   "at": [
+    0.0,
+    2.62,
+    5.65,
+    8.74
+   ],
+   "captions": {},
+   "mood": "sorrow",
+   "breathe": 1.8
+  },
+  {
+   "id": "43",
+   "visual": "assets/img/c_n_nelson.jpg",
+   "shots": [
+    "assets/img/c_n_nelson.jpg",
+    "assets/img/c_la2.jpg",
+    "assets/img/c_la1.jpg",
+    "assets/img/c_n_apodaca.jpg"
+   ],
+   "at": [
+    0.0,
+    4.62,
+    9.02,
+    11.08
+   ],
+   "captions": {},
+   "mood": "dread"
+  },
+  {
+   "id": "44",
+   "visual": "assets/img/c_m95.jpg",
+   "shots": [
+    "assets/img/c_m95.jpg",
+    "assets/cards/nails.mp4"
+   ],
+   "at": [
+    0.0,
+    4.79
+   ],
+   "captions": {
+    "assets/img/c_m95.jpg": "Los Angeles police, 24 February 1995 · FBI"
+   },
+   "mood": "tension",
+   "amb": "clock",
+   "amb_gain": 0.5,
+   "breathe": 1.2
+  },
+  {
+   "id": "46",
+   "visual": "assets/img/c_harbor.jpg",
+   "shots": [
+    "assets/img/c_harbor.jpg",
+    "assets/img/c_la2.jpg",
+    "assets/cards/dna.mp4"
+   ],
+   "at": [
+    0.0,
+    2.05,
+    7.77
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "room",
+   "pause_before": 1.2,
+   "break": "riser"
+  },
+  {
+   "id": "47",
+   "visual": "assets/img/c_m95.jpg",
+   "shots": [
+    "assets/img/c_m95.jpg",
+    "assets/img/c_album_r.jpg",
+    "assets/img/c_fm95.jpg",
+    "assets/img/c_album.jpg"
+   ],
+   "at": [
+    0.0,
+    0.97,
+    3.37,
+    7.77
+   ],
+   "captions": {},
+   "mood": "tension"
+  },
+  {
+   "id": "48",
+   "visual": "assets/img/c_fm94.jpg",
+   "shots": [
+    "assets/img/c_fm94.jpg",
+    "assets/img/c_fm94_r2.jpg",
+    "assets/cards/map_money.mp4"
+   ],
+   "at": [
+    0.0,
+    2.02,
+    4.05
+   ],
+   "captions": {
+    "assets/img/c_fm94.jpg": "Samuel Little, 1994 · FBI"
+   },
+   "fx": [
+    {
+     "at": 4.2,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/doorshelter.mp4",
+   "shots": [
+    "assets/cards/doorshelter.mp4",
+    "assets/img/c_m94.jpg",
+    "assets/img/c_fm94.jpg",
+    "assets/img/c_harbor.jpg",
+    "assets/img/c_harbor_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    4.74,
+    7.59,
+    10.57,
+    12.8
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "street",
+   "fx": [
+    {
+     "at": 1.5,
+     "kind": "door",
+     "gain": 0.6
+    },
+    {
+     "at": 3.1,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 3.7,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 4.3,
+     "kind": "step",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/dna.mp4",
+   "shots": [
+    "assets/cards/dna.mp4",
+    "assets/cards/nails.mp4"
+   ],
+   "at": [
+    0.0,
+    2.62
+   ],
+   "captions": {},
+   "mood": "reveal",
+   "amb": "none",
+   "breathe": 1.0
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/c_court2.jpg",
+   "shots": [
+    "assets/img/c_court2.jpg",
+    "assets/img/c_passign.jpg",
+    "assets/img/c_trio.jpg",
+    "assets/img/c_m77.jpg",
+    "assets/img/c_n_leila.jpg",
+    "assets/cards/stand.mp4"
+   ],
+   "at": [
+    0.0,
+    5.42,
+    6.27,
+    9.25,
+    10.85,
+    12.17
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "water",
+   "amb_gain": 0.5
+  },
+  {
+   "id": "52",
+   "visual": "assets/img/c_court.jpg",
+   "shots": [
+    "assets/img/c_court.jpg",
+    "assets/img/c_m94.jpg",
+    "assets/img/c_n_leila.jpg",
+    "assets/img/c_n_leila_r2.jpg",
+    "assets/cards/stand.mp4"
+   ],
+   "at": [
+    0.0,
+    2.51,
+    5.54,
+    8.51,
+    11.48
+   ],
+   "captions": {
+    "assets/img/c_court.jpg": "The criminal courts building, Los Angeles"
+   },
+   "mood": "dread",
+   "amb": "room",
+   "pause_before": 1.0,
+   "fx": [
+    {
+     "at": 6.3,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 6.9,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 7.5,
+     "kind": "step",
+     "gain": 0.6
+    }
+   ],
+   "break": "low",
+   "pace": "fast"
+  },
+  {
+   "id": "53",
+   "visual": "assets/cards/handle.mp4",
+   "shots": [
+    "assets/cards/handle.mp4",
+    "assets/cards/stand.mp4",
+    "assets/img/c_sdmarket.jpg",
+    "assets/img/c_sdmarket_r2.jpg",
+    "assets/cards/traffic.mp4"
+   ],
+   "at": [
+    0.0,
+    3.54,
+    5.99,
+    8.16,
+    10.34
+   ],
+   "captions": {},
+   "mood": "tension",
+   "pace": "fast"
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/chairs.mp4",
+   "shots": [
+    "assets/cards/chairs.mp4",
+    "assets/cards/thirty.mp4"
+   ],
+   "at": [
+    0.0,
+    0.97
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "clock",
+   "pace": "fast"
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/twohours.mp4",
+   "shots": [
+    "assets/cards/twohours.mp4",
+    "assets/cards/guilty.mp4"
+   ],
+   "at": [
+    0.0,
+    0.85
+   ],
+   "captions": {},
+   "mood": "reveal",
+   "amb": "none",
+   "breathe": 1.0,
+   "pace": "fast"
+  },
+  {
+   "id": "56",
+   "visual": "assets/img/c_court2.jpg",
+   "shots": [
+    "assets/img/c_court2.jpg",
+    "assets/img/c_n_apodaca.jpg",
+    "assets/img/c_n_apodaca_r2.jpg",
+    "assets/img/c_fm95.jpg",
+    "assets/img/c_fm95_r2.jpg",
+    "assets/img/c_court.jpg"
+   ],
+   "at": [
+    0.0,
+    3.02,
+    6.11,
+    9.19,
+    10.96,
+    12.74
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "crowd",
+   "amb_gain": 0.5,
+   "pace": "fast"
+  },
+  {
+   "id": "57",
+   "visual": "assets/casefootage/fbi_h.mp4",
+   "shots": [
+    "assets/casefootage/fbi_h.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 2.2
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/c_fbi.jpg",
+   "shots": [
+    "assets/img/c_fbi.jpg",
+    "assets/img/c_fbi2.jpg",
+    "assets/img/c_album_l.jpg",
+    "assets/img/c_wall_a.jpg"
+   ],
+   "at": [
+    0.0,
+    3.82,
+    9.02,
+    11.77
+   ],
+   "captions": {
+    "assets/img/c_fbi.jpg": "FBI headquarters, Washington"
+   },
+   "mood": "calm",
+   "amb": "room",
+   "pause_before": 1.2,
+   "fx": [
+    {
+     "at": 8.0,
+     "kind": "paper",
+     "gain": 0.6
+    },
+    {
+     "at": 9.0,
+     "kind": "paper",
+     "gain": 0.6
+    },
+    {
+     "at": 10.0,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ],
+   "break": "none"
+  },
+  {
+   "id": "59",
+   "visual": "assets/img/c_n_brothers.jpg",
+   "shots": [
+    "assets/img/c_n_brothers.jpg",
+    "assets/img/c_m94.jpg"
+   ],
+   "at": [
+    0.0,
+    5.42
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "wind",
+   "amb_gain": 0.6
+  },
+  {
+   "id": "60",
+   "visual": "assets/cards/table.mp4",
+   "shots": [
+    "assets/cards/table.mp4",
+    "assets/casefootage/fbi_b.mp4",
+    "assets/img/c_court2.jpg",
+    "assets/casefootage/fbi_e.mp4"
+   ],
+   "at": [
+    0.0,
+    6.51,
+    9.94,
+    13.37
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "room",
+   "pace": "fast"
+  },
+  {
+   "id": "61",
+   "visual": "assets/casefootage/fbi_d.mp4",
+   "shots": [
+    "assets/casefootage/fbi_d.mp4",
+    "assets/cards/killer.mp4"
+   ],
+   "at": [
+    0.0,
+    2.05
+   ],
+   "captions": {
+    "assets/casefootage/fbi_d.mp4": "Filmed interview · FBI"
+   },
+   "mood": "tension",
+   "pace": "fast"
+  },
+  {
+   "id": "62",
+   "visual": "assets/casefootage/fbi_f.mp4",
+   "shots": [
+    "assets/casefootage/fbi_f.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 1.8,
+   "pace": "fast"
+  },
+  {
+   "id": "63",
+   "visual": "assets/casefootage/fbi_c.mp4",
+   "shots": [
+    "assets/casefootage/fbi_c.mp4",
+    "assets/cards/map_texas.mp4",
+    "assets/img/c_n_brothers.jpg"
+   ],
+   "at": [
+    0.0,
+    4.34,
+    6.68
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "room",
+   "pace": "fast"
+  },
+  {
+   "id": "64",
+   "visual": "assets/cards/table.mp4",
+   "shots": [
+    "assets/cards/table.mp4",
+    "assets/img/c_n_brothers.jpg",
+    "assets/cards/denture.mp4"
+   ],
+   "at": [
+    0.0,
+    2.62,
+    3.77
+   ],
+   "captions": {},
+   "mood": "reveal",
+   "fx": [
+    {
+     "at": 2.3,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "65",
+   "visual": "assets/casefootage/fbi_h.mp4",
+   "shots": [
+    "assets/casefootage/fbi_h.mp4",
+    "assets/cards/map_texas.mp4",
+    "assets/cards/table.mp4",
+    "assets/cards/phone.mp4",
+    "assets/cards/letter.mp4"
+   ],
+   "at": [
+    0.0,
+    3.94,
+    5.82,
+    12.28,
+    15.54
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "none",
+   "fx": [
+    {
+     "at": 20.0,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "66",
+   "visual": "assets/cards/map_texas.mp4",
+   "shots": [
+    "assets/cards/map_texas.mp4",
+    "assets/img/c_wise.jpg",
+    "assets/cards/tally65.mp4",
+    "assets/img/c_little_woods_p.jpg"
+   ],
+   "at": [
+    0.0,
+    1.19,
+    7.82,
+    8.97
+   ],
+   "captions": {
+    "assets/img/c_wise.jpg": "Wise County, Texas"
+   },
+   "mood": "dread",
+   "amb": "room"
+  },
+  {
+   "id": "67r",
+   "visual": "assets/casefootage/fbi_real2.mp4",
+   "shots": [
+    "assets/casefootage/fbi_real2.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none"
+  },
+  {
+   "id": "67b",
+   "visual": "assets/img/c_little_woods_z.jpg",
+   "shots": [
+    "assets/img/c_little_woods_z.jpg",
+    "assets/cards/frame.mp4"
+   ],
+   "at": [
+    0.0,
+    3.77
+   ],
+   "captions": {},
+   "mood": "sorrow",
+   "breathe": 1.5
+  },
+  {
+   "id": "68",
+   "visual": "assets/cards/map_93.mp4",
+   "shots": [
+    "assets/cards/map_93.mp4",
+    "assets/img/c_fm94.jpg"
+   ],
+   "at": [
+    0.0,
+    6.17
+   ],
+   "captions": {
+    "assets/cards/map_93.mp4": "The places we could put on a map"
+   },
+   "mood": "reveal",
+   "amb": "none"
+  },
+  {
+   "id": "69",
+   "visual": "assets/cards/table.mp4",
+   "shots": [
+    "assets/cards/table.mp4",
+    "assets/cards/denture.mp4",
+    "assets/casefootage/fbi_g.mp4",
+    "assets/casefootage/fbi_h.mp4"
+   ],
+   "at": [
+    0.0,
+    5.02,
+    7.94,
+    14.34
+   ],
+   "captions": {},
+   "mood": "calm"
+  },
+  {
+   "id": "70",
+   "visual": "assets/img/c_fbi2.jpg",
+   "shots": [
+    "assets/img/c_fbi2.jpg",
+    "assets/img/c_wall_b.jpg",
+    "assets/cards/certificate.mp4"
+   ],
+   "at": [
+    0.0,
+    2.62,
+    5.59
+   ],
+   "captions": {},
+   "mood": "tension",
+   "fx": [
+    {
+     "at": 9.5,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "71",
+   "visual": "assets/casefootage/fbi_b.mp4",
+   "shots": [
+    "assets/casefootage/fbi_b.mp4",
+    "assets/img/c_album_r.jpg",
+    "assets/img/c_n_laurie.jpg"
+   ],
+   "at": [
+    0.0,
+    2.68,
+    6.97
+   ],
+   "captions": {},
+   "mood": "dread",
+   "breathe": 1.2
+  },
+  {
+   "id": "72",
+   "visual": "assets/img/c_west_memphis_p.jpg",
+   "shots": [
+    "assets/img/c_west_memphis_p.jpg",
+    "assets/img/c_river.jpg",
+    "assets/img/c_west_memphis_z.jpg"
+   ],
+   "at": [
+    0.0,
+    3.88,
+    9.25
+   ],
+   "captions": {
+    "assets/img/c_west_memphis_p.jpg": "His drawing, listed by the FBI under West Memphis",
+    "assets/img/c_river.jpg": "The Mississippi"
+   },
+   "mood": "sorrow",
+   "amb": "water",
+   "pause_before": 1.0,
+   "break": "none"
+  },
+  {
+   "id": "73",
+   "visual": "assets/img/c_west_memphis_z.jpg",
+   "shots": [
+    "assets/img/c_west_memphis_z.jpg"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 1.6
+  },
+  {
+   "id": "74",
+   "visual": "assets/img/c_n_zena.jpg",
+   "shots": [
+    "assets/img/c_n_zena.jpg"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "reveal",
+   "breathe": 1.6
+  },
+  {
+   "id": "75",
+   "visual": "assets/img/c_pascagoula_p.jpg",
+   "shots": [
+    "assets/img/c_pascagoula_p.jpg",
+    "assets/img/c_pascagoula_z.jpg",
+    "assets/img/c_clara.jpg"
+   ],
+   "at": [
+    0.0,
+    1.37,
+    5.14
+   ],
+   "captions": {
+    "assets/img/c_clara.jpg": "Clara Birdlong · reconstruction by Carl Koppelman, and his drawing"
+   },
+   "mood": "sorrow"
+  },
+  {
+   "id": "75b",
+   "visual": "assets/img/c_n_mindy.jpg",
+   "shots": [
+    "assets/img/c_n_mindy.jpg",
+    "assets/img/c_gautier.jpg",
+    "assets/img/c_ingalls.jpg"
+   ],
+   "at": [
+    0.0,
+    2.34,
+    5.71
+   ],
+   "captions": {},
+   "amb": "wind",
+   "amb_gain": 0.5
+  },
+  {
+   "id": "76",
+   "visual": "assets/cards/map_fla.mp4",
+   "shots": [
+    "assets/cards/map_fla.mp4",
+    "assets/casefootage/fbi_e.mp4"
+   ],
+   "at": [
+    0.0,
+    2.34
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "room",
+   "pause_before": 0.8,
+   "break": "low"
+  },
+  {
+   "id": "77",
+   "visual": "assets/casefootage/fbi_d.mp4",
+   "shots": [
+    "assets/casefootage/fbi_d.mp4",
+    "assets/img/c_n_mount.jpg",
+    "assets/casefootage/fbi_f.mp4"
+   ],
+   "at": [
+    0.0,
+    3.31,
+    5.88
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 1.8
+  },
+  {
+   "id": "78",
+   "visual": "assets/cards/thirty.mp4",
+   "shots": [
+    "assets/cards/thirty.mp4",
+    "assets/img/c_n_mount.jpg",
+    "assets/cards/guilty.mp4",
+    "assets/img/c_fm94.jpg"
+   ],
+   "at": [
+    0.0,
+    2.57,
+    6.74,
+    10.05
+   ],
+   "captions": {},
+   "mood": "reveal"
+  },
+  {
+   "id": "79",
+   "visual": "assets/casefootage/fbi_h.mp4",
+   "shots": [
+    "assets/casefootage/fbi_h.mp4",
+    "assets/img/c_timeline.jpg",
+    "assets/img/c_wall_all.jpg"
+   ],
+   "at": [
+    0.0,
+    4.85,
+    5.71
+   ],
+   "captions": {
+    "assets/img/c_timeline.jpg": "Booking photographs, 1966-1995 · FBI",
+    "assets/img/c_wall_all.jpg": "Who were they?  FBI tip line 1-800-225-5324"
+   },
+   "mood": "dread"
+  },
+  {
+   "id": "80",
+   "visual": "assets/img/c_n_leila.jpg",
+   "shots": [
+    "assets/img/c_n_leila.jpg",
+    "assets/cards/traffic.mp4",
+    "assets/cards/wagon.mp4"
+   ],
+   "at": [
+    0.0,
+    2.11,
+    7.48
+   ],
+   "captions": {},
+   "mood": "sorrow",
+   "amb": "none",
+   "breathe": 1.5
+  },
+  {
+   "id": "81",
+   "visual": "assets/img/c_n_laurie.jpg",
+   "shots": [
+    "assets/img/c_n_laurie.jpg",
+    "assets/cards/road1.mp4",
+    "assets/cards/grass.mp4",
+    "assets/img/c_t_afraid.jpg"
+   ],
+   "at": [
+    0.0,
+    1.42,
+    4.79,
+    7.65
+   ],
+   "captions": {},
+   "amb": "night",
+   "amb_gain": 0.5,
+   "breathe": 1.6
+  },
+  {
+   "id": "82",
+   "visual": "assets/cards/chairs.mp4",
+   "shots": [
+    "assets/cards/chairs.mp4",
+    "assets/img/c_n_laurie.jpg",
+    "assets/cards/torch.mp4",
+    "assets/casefootage/fbi_a.mp4",
+    "assets/cards/ninethree.mp4"
+   ],
+   "at": [
+    0.0,
+    2.11,
+    3.82,
+    7.08,
+    9.77
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "none"
+  },
+  {
+   "id": "83",
+   "visual": "assets/cards/names.mp4",
+   "shots": [
+    "assets/cards/names.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "sorrow",
+   "breathe": 1.2
+  },
+  {
+   "id": "84",
+   "visual": "assets/img/c_wall_all.jpg",
+   "shots": [
+    "assets/img/c_wall_all.jpg",
+    "assets/img/c_tampa_z.jpg",
+    "assets/img/c_covington_z.jpg",
+    "assets/img/c_savannah84_z.jpg",
+    "assets/img/c_sheila_z.jpg",
+    "assets/img/c_wall_a.jpg"
+   ],
+   "at": [
+    0.0,
+    2.22,
+    5.48,
+    6.91,
+    7.76,
+    9.99
+   ],
+   "captions": {},
+   "mood": "calm"
+  }
+ ],
+ "chapters": {
+  "01": "She played dead",
+  "11": "Nine to three",
+  "15": "The drawings of Samuel Little",
+  "19": "The women who got away",
+  "34": "On trial for murder, 1984",
+  "41": "Los Angeles, 1987",
+  "46": "The cold case detective",
+  "52": "Leila McClain in court",
+  "58": "The Texas Ranger and the confessions",
+  "72": "A family sees the drawing",
+  "76": "The question from Florida"
+ }
+}

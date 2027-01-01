@@ -85,7 +85,7 @@
  {
   "id": "13",
   "screen": "sixteen photographs",
-  "text": "That was nineteen eighty-four. By his own account, he had been killing women for fourteen years, and he had another twenty to go. Police in eleven states had arrested him. So how do you catch a man again and again, and keep on letting him go?",
+  "text": "He had been arrested there in nineteen eighty-four. By his own account, he had been killing women for fourteen years, and he had another twenty to go. Police in eleven states had arrested him. So how do you catch a man again and again, and keep on letting him go?",
   "turn": "the question"
  },
  {
@@ -103,7 +103,7 @@
  {
   "id": "15r",
   "screen": "FBI film, his voice",
-  "text": "She was pretty. Light skinned, brown, honey-colored skin. And she was tall for a woman.",
+  "text": "She was pretty. Light skinned, brown, honey-colored skin.",
   "real": true,
   "turn": "his own voice"
  },
@@ -129,7 +129,7 @@
  {
   "id": "20",
   "screen": "the car",
-  "text": "The police go out to look for him. They don't have to go far. The car is still there, and he is in it. He has gone to sleep.",
+  "text": "The police go out to look for him. They find the car, and he is in it. He has gone to sleep.",
   "scene": "action",
   "turn": "he is asleep"
  },
@@ -251,7 +251,7 @@
  {
   "id": "39",
   "screen": "his words",
-  "text": "It would be easy to call those jurors fools. But look at what they had. There was no camera. There was no DNA, because no court in America had used it yet. There was what two women said, and there was what two officers had seen. And nobody could ask the others. He had chosen carefully. I'm not going to go over in the white neighbourhood, he told the police, pick like a little young teenage girl.",
+  "text": "It would be easy to call those jurors fools. But look at what they had. There was no camera. There was no DNA, because no court in America had used it yet. There was what Laurie Barros said, and there was what two officers had seen. And he had chosen carefully. I'm not going to go over in the white neighbourhood, he told the police, pick like a little young teenage girl.",
   "turn": "how he chose"
  },
  {
@@ -371,7 +371,7 @@
  {
   "id": "59",
   "screen": "Odessa",
-  "text": "One of them is in Odessa, in Texas. Denise Brothers, nineteen ninety-four. She had two children. Her son was fourteen when he had to look at her body. There is no evidence against anybody. But Little had been passing through.",
+  "text": "One of them is in Odessa, in Texas. Denise Brothers, nineteen ninety-four. She had two children. There is nothing that ties Little to her. But he had been passing through.",
   "turn": "Odessa, Texas"
  },
  {
@@ -412,7 +412,7 @@
  {
   "id": "65",
   "screen": "the letter",
-  "text": "Little wants to be moved to another prison, and for that he will talk. But Texas has the death penalty. Holland tells him that he can get it taken off the table. Then he telephones a district attorney he has never met, and asks for a letter that says so. That's a pretty tall order, the man tells him. But he writes it. The next morning, it is in Little's hands.",
+  "text": "Little wants to be moved to another prison, and for that he will talk. But Texas has the death penalty. Holland tells him that he can ask for it to be taken off the table, and that he believes the answer will be yes. Then he telephones a district attorney he has never met, and asks for a letter that says so. That's a pretty tall order, the man tells him. But he writes it. The next morning, it is in Little's hands.",
   "scene": "action",
   "turn": "he needs a letter"
  },
@@ -425,7 +425,7 @@
  {
   "id": "67r",
   "screen": "FBI film, his voice",
-  "text": "I met her in a nightclub in New Orleans. Her and her sister, two, she had two sisters. Her youngest sister was having a birthday party.",
+  "text": "I met her in a nightclub in New Orleans. Her and her sister, two, she had two sisters. Her younger sister was having a birthday party.",
   "real": true,
   "turn": "his own voice again"
  },
@@ -456,19 +456,19 @@
  {
   "id": "71",
   "screen": "700 hours",
-  "text": "Holland listened to him for seven hundred hours. And detectives drove out to fields and ditches, all over the country, and checked what he had said. In San Diego, Laurie Barros had one turn in a witness box.",
+  "text": "Holland listened to him for seven hundred hours. And detectives all over the country went out and checked what he had said. In San Diego, Laurie Barros had one turn in a witness box.",
   "turn": "seven hundred hours"
  },
  {
   "id": "72",
-  "screen": "green dress",
-  "text": "And they had the drawings. Look at this one. A woman in green. In nineteen ninety, a fisherman had found her at the edge of the Mississippi, and for nearly thirty-two years she had no name.",
-  "turn": "a face above a green dress"
+  "screen": "West Memphis drawing",
+  "text": "And they had the drawings. The FBI lists this one under West Memphis. In nineteen ninety, a fisherman had found a woman near there, at the edge of the Mississippi, and for nearly thirty-two years she had no name.",
+  "turn": "a face from West Memphis"
  },
  {
   "id": "73",
   "screen": "her name",
-  "text": "Then a family saw this picture, and knew who it was.",
+  "text": "Then a family saw the drawing he had made of her, and knew who it was.",
   "turn": "her family knows her"
  },
  {
@@ -528,7 +528,7 @@
  {
   "id": "82",
   "screen": "question",
-  "text": "So here is the jury room in San Diego. You have heard Laurie Barros. You know that two officers found him with Tonya Jackson. Nobody has told you about any of the others. Is it attempted murder? Tell us how you would have voted, and why.",
+  "text": "So here is the jury room in San Diego. You have heard Laurie Barros. You know that two officers found him with Tonya Jackson. You can't know what he will say as an old man. Is it attempted murder? Tell us how you would have voted, and why.",
   "turn": "the question for the viewer"
  },
  {
