@@ -1,0 +1,50 @@
+{
+ "sd94a": {
+  "title": "28-san-diego-highway-94.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:28-san-diego-highway-94.jpg",
+  "license": "CC0",
+  "artist": "Alfred Twu",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "sd94b": {
+  "title": "36-san-diego-highway-94-805-interchange.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:36-san-diego-highway-94-805-interchange.jpg",
+  "license": "CC0",
+  "artist": "Alfred Twu",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "sd94c": {
+  "title": "37-san-diego-fairmount-park-ridgeview-webster-highway-94-805.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:37-san-diego-fairmount-park-ridgeview-webster-highway-94-805.jpg",
+  "license": "CC0",
+  "artist": "Alfred Twu",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "sd94d": {
+  "title": "California State Route 94, San Diego, California (15632693006).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:California_State_Route_94%2C_San_Diego%2C_California_%2815632693006%29.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Ken Lund from Reno, Nevada, USA",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "sd94sign": {
+  "title": "California 94 Sign.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:California_94_Sign.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "akampfer",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ },
+ "sd94e": {
+  "title": "Junction of Interstate 805 and California State Route 94, San Diego, California (15470848740).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Junction_of_Interstate_805_and_California_State_Route_94%2C_San_Diego%2C_California_%2815470848740%29.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Ken Lund from Reno, Nevada, USA",
+  "credit": "Wikimedia Commons",
+  "kind": "case"
+ }
+}
