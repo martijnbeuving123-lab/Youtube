@@ -3,6 +3,7 @@
  "tone": "faded",
  "paper": "file",
  "music_db": -17,
+ "sfx_db": -10,
  "outro": false,
  "cta": [
   {
@@ -106,10 +107,7 @@
     1.62,
     3.92
    ],
-   "captions": {
-    "assets/img/c_entrance.jpg": "Washington airport, 1941 · illustrative · Library of Congress",
-    "assets/img/c_plane.jpg": "Washington airport, 1941 · illustrative · Library of Congress"
-   },
+   "captions": {},
    "mood": "calm",
    "amb": "none",
    "breathe": 0.5,
@@ -163,6 +161,7 @@
    ],
    "captions": {
     "assets/img/c_hall.jpg": "Washington airport, 1941 · illustrative · Library of Congress",
+    "assets/img/c_plane.jpg": "Washington airport, 1941 · illustrative · Library of Congress",
     "assets/img/c_cafe.jpg": "Washington airport, 1941 · illustrative · Library of Congress"
    },
    "amb": "clock",

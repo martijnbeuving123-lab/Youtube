@@ -46,13 +46,13 @@ for i,b in enumerate(BE):
             T2.append(round(t+(z-t)*q/m,2))
     caps={}
     for s in S:
-        if s in CAP and s not in seen and i!='90': caps[f(s)]=CAP[s]; seen.add(s)
+        if s in CAP and s not in seen and b['id']!='90': caps[f(s)]=CAP[s]; seen.add(s)
     for (i_,n),v in CAP2.items():
         if i_==b['id'] and n in S: caps[f(n)]=v
     e=dict(id=b['id'],visual=f(S[0]),shots=[f(s) for s in S2],at=T2,captions=caps,**o)
     if fast: e['pace']='fast'
     out.append(e)
-J=dict(look='modern',tone='faded',paper='file',music_db=-17,outro=False,cta=[{'beat':'90'}],beats=out,chapters={'01':'The suitcase on the scale','10':'United Flight 629 over Longmont','19':'The search in the beet fields','25':'Her son, Jack Gilbert Graham','33':'The FBI log: a Sunday in November','41':'The search of the house','49':'A glass of water','55':'What happened on 1 November 1955','63':'One murder out of forty-four','69':'The trial in Denver','77':'The reason he gave at 1:33 a.m.','81':'Forty-four names'})
+J=dict(look='modern',tone='faded',paper='file',music_db=-17,sfx_db=-10,outro=False,cta=[{'beat':'90'}],beats=out,chapters={'01':'The suitcase on the scale','10':'United Flight 629 over Longmont','19':'The search in the beet fields','25':'Her son, Jack Gilbert Graham','33':'The FBI log: a Sunday in November','41':'The search of the house','49':'A glass of water','55':'What happened on 1 November 1955','63':'One murder out of forty-four','69':'The trial in Denver','77':'The reason he gave at 1:33 a.m.','81':'Forty-four names'})
 for e in out:
     if e['id']=='90': e['title_card']=True
 if __name__=='__main__':
