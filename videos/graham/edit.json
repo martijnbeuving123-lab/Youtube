@@ -3,7 +3,7 @@
  "tone": "faded",
  "paper": "file",
  "music_db": -17,
- "sfx_db": -10,
+ "sfx_db": -13,
  "outro": false,
  "cta": [
   {
@@ -1247,7 +1247,7 @@
    "amb": "street",
    "amb_gain": 0.4,
    "pause_before": 1.0,
-   "break": "low",
+   "break": "none",
    "pace": "fast"
   },
   {
@@ -1681,7 +1681,7 @@
    "mood": "dread",
    "amb": "none",
    "pause_before": 1.0,
-   "break": "low"
+   "break": "none"
   },
   {
    "id": "78",
@@ -1754,9 +1754,9 @@
   },
   {
    "id": "81",
-   "visual": "assets/img/c_beet.jpg",
+   "visual": "assets/img/c_crashfield.jpg",
    "shots": [
-    "assets/img/c_beet.jpg",
+    "assets/img/c_crashfield.jpg",
     "assets/cards/stone.mp4",
     "assets/img/c_case2.jpg",
     "assets/img/c_counter_a.jpg"
@@ -1767,9 +1767,7 @@
     12.16,
     14.08
    ],
-   "captions": {
-    "assets/img/c_beet.jpg": "A Colorado beet field, 1930s · illustrative"
-   },
+   "captions": {},
    "mood": "sorrow",
    "amb": "wind",
    "amb_gain": 0.5,

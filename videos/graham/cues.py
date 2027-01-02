@@ -79,6 +79,6 @@ CUES={
 "78":"c:l_reason | eyes_l@I intended",
 "79":"c:twopages | range_n@He had hoped | t_innocent@and even after | c:cellwin@But there is also | t_accept@And there is the | c:ponyalone@On one page | c:gift@On another | c:twopages@The file draws",
 "80":"c:prison | t_calmest@The deputy | t_executed@He said",
-"81":"beet | c:stone@It was unveiled | case2@She had asked | counter_a@And then",
+"81":"crashfield | c:stone@It was unveiled | case2@She had asked | counter_a@And then",
 "82":"c:rest43 | court@Should he",
 "83":"hall2 | taxi@This file"}
