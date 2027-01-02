@@ -16,6 +16,7 @@ P=dict(
  cust=('custcorner',.0,.10,.999,'night'),custdoor=('custdoor',.0,.20,.999,'night'),custsign=('custsign',.0,.0,.999,'night'),corridor=('custhall',.0,.14,.999,'lamp'),lift=('custlift',.0,.10,.999,'lamp'),lobby=('custlobby',.0,.14,.999,'lamp'),clockwall=('custclock',.06,.05,.88,'lamp'),
  typer=('typer',.05,.16,.90,'lamp'),typist=('typist',.10,.12,.84,'lamp'),steno=('steno',.06,.12,.88,'lamp'),secret=('secret',.06,.14,.88,'lamp'),denver=('denver',.05,.14,.90,'cold'),snow=('snow1',.05,.12,.90,'cold'),snow_n=('snow2',.05,.12,.90,'night'),range=('range1',.05,.10,.90,'warm'),
  court=('courtroom',.06,.18,.88,'cold'),jurors=('jury',.06,.28,.88,'cold'),jurybox=('jurybox',.05,.14,.90,'cold'),jurybox_b=('jurybox2',.05,.14,.90,'cold'),judge=('judge',.06,.24,.88,'cold'),
+ trial=('court_still',.02,.21,.95,'bw'),trial_b=('court_still',.30,.24,.56,'bw'),
  drive=('drive50',.02,.10,.96,'warm'),beettruck=('beettruck',.06,.30,.88,'cold'),dicta=('dicta',.06,.14,.88,'eve'),colonnade=('colonnade',.05,.30,.90,'night'),supperhands=('supper2',.10,.44,.50,'lamp'))
 def go(n):
     s,x,y,w,g=P[n]; im=cv2.imread(I+s+'.jpg',0); h,wd=im.shape; cw=int(w*wd); ch=int(cw*H/W); x0=min(int(x*wd),wd-cw); y0=max(0,min(int(y*h),h-ch))
