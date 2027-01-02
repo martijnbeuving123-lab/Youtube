@@ -153,16 +153,29 @@
     "src": "videos/graham/assets/img/asis_v_reason.jpg",
     "c": [
      0.5,
-     0.55
+     0.4
     ],
     "z": [
-     1.2,
-     1.4
+     1.25,
+     1.32
     ],
     "w": 1
    }
   ],
   "4": [
+   {
+    "src": "videos/graham/assets/img/asis_v_plane.jpg",
+    "c": [
+     0.5,
+     0.55
+    ],
+    "z": [
+     1.1,
+     1.0
+    ],
+    "w": 1,
+    "tag": "illustrative, 1941"
+   },
    {
     "src": "videos/graham/assets/img/asis_v_fire.jpg",
     "c": [
@@ -171,11 +184,13 @@
     ],
     "z": [
      1.0,
-     1.18
+     1.2
     ],
     "w": 1.3,
     "tag": "our own picture"
-   },
+   }
+  ],
+  "5": [
    {
     "src": "videos/graham/assets/img/asis_v_tail.jpg",
     "c": [
@@ -186,11 +201,9 @@
      1.0,
      1.1
     ],
-    "w": 1,
+    "w": 0.8,
     "tag": "the tail of Flight 629 · FBI"
-   }
-  ],
-  "5": [
+   },
    {
     "src": "videos/graham/assets/img/asis_v_wreck.jpg",
     "c": [
@@ -201,7 +214,7 @@
      1.0,
      1.12
     ],
-    "w": 1,
+    "w": 0.8,
     "tag": "FBI"
    },
    {
@@ -362,12 +375,12 @@
    {
     "src": "videos/graham/assets/img/asis_v_one.jpg",
     "c": [
-     0.33,
-     0.68
+     0.45,
+     0.5
     ],
     "z": [
      1.0,
-     1.2
+     1.06
     ],
     "w": 1.4
    }

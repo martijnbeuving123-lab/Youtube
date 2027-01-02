@@ -7,9 +7,9 @@ def b(i,screen,text,act=0,turn=None):
     if turn: d["turn"]=turn
     B.append(d)
 A=1
-b("01","baggage scale","""The suitcase is too heavy. It stands on the scale at Denver airport, thirty-seven pounds over the limit. That will cost twenty-seven dollars.""",A,"the case is too heavy")
+b("01","baggage scale","""The luggage is too heavy. It stands on the scale at Denver airport, thirty-seven pounds over the limit. That will cost twenty-seven dollars.""",A,"the case is too heavy")
 b("02","ticket counter","""The woman turns to her son. Thirty-seven pounds, she says. Do you think I'll need all this?""",A)
-b("03","the son","""He carried it in from the car himself. He put two straps around it. Yes, Mother, he says. I'm sure you will need it.
+b("03","the son","""He carried the big case in from the car himself. He put two straps around it. Yes, Mother, he says. I'm sure you will need it.
 Nine days later, the FBI will want to know what was in it.""",A,"he says she will need it; what was in it?")
 b("90","PRECINCT ARCHIVE, then the ask","""Welcome to Precinct Archive. If you want one true case a day, straight from the file, like this video and subscribe.""")
 b("04","insurance machine, policy","""While she is at the counter, he is at a machine in the hall. It sells insurance on a passenger's life. She asked him to buy it, he will say later. Six quarters buy thirty-seven thousand, five hundred dollars, payable to him.
@@ -101,7 +101,7 @@ Jack will bring the luggage. He waits until they have gone.""",A,"what he told t
 b("56","suitcase, timer","""There never was a set of tools. There were twenty-five sticks of dynamite, and a timer. Ninety minutes, he said, was the most that it could do. He sets it. He puts it in the big tan suitcase, with her clothes, and he shuts the lid.""",A,"no tools")
 b("57","car across Denver","""From that moment, he is in a hurry. He stops at a surplus store for the two straps. Then he picks them up. His mother, his wife, and his little boy.
 And they drive across Denver, all four of them, with the suitcase in the back.""",A,"his son is in the car")
-b("58","airport, scale","""At the airport, he lets them out at the entrance, and parks. He carries the case in. There is less than an hour left on it. And then the airline says that it is too heavy.""",A,"back at the scale")
+b("58","airport, scale","""At the airport, he lets them out at the entrance, and parks. He carries the case in. There is less than an hour left on it. And then the airline says that her luggage is too heavy.""",A,"back at the scale")
 b("59","open suitcase question","""Thirty-seven pounds. Do you think I'll need all this? She only had to open it.""",0)
 b("60","gate, clock, mountains","""Half past six, and the plane is still on the ground. That was not the plan. He had hoped, he told the FBI, that it would be over the mountains when it happened.
 Seven minutes go by. Fifteen. Twenty. He is standing at the gate, with the clock running, and there is nothing he can do about it.""",A,"the plane does not leave")

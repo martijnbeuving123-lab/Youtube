@@ -2,7 +2,7 @@
  {
   "id": "01",
   "screen": "baggage scale",
-  "text": "The suitcase is too heavy. It stands on the scale at Denver airport, thirty-seven pounds over the limit. That will cost twenty-seven dollars.",
+  "text": "The luggage is too heavy. It stands on the scale at Denver airport, thirty-seven pounds over the limit. That will cost twenty-seven dollars.",
   "scene": "action",
   "turn": "the case is too heavy"
  },
@@ -15,7 +15,7 @@
  {
   "id": "03",
   "screen": "the son",
-  "text": "He carried it in from the car himself. He put two straps around it. Yes, Mother, he says. I'm sure you will need it. Nine days later, the FBI will want to know what was in it.",
+  "text": "He carried the big case in from the car himself. He put two straps around it. Yes, Mother, he says. I'm sure you will need it. Nine days later, the FBI will want to know what was in it.",
   "scene": "action",
   "turn": "he says she will need it; what was in it?"
  },
@@ -369,7 +369,7 @@
  {
   "id": "58",
   "screen": "airport, scale",
-  "text": "At the airport, he lets them out at the entrance, and parks. He carries the case in. There is less than an hour left on it. And then the airline says that it is too heavy.",
+  "text": "At the airport, he lets them out at the entrance, and parks. He carries the case in. There is less than an hour left on it. And then the airline says that her luggage is too heavy.",
   "scene": "action",
   "turn": "back at the scale"
  },

@@ -82,7 +82,9 @@ def airliner(w=1300,c=WHITE):
     k=w/1300; q=lambda P:[(x*k,y*k) for x,y in P]
     a=Cut(w,int(430*k)).poly(q([(20,232),(70,190),(150,172),(1010,172),(1180,205),(1290,205),(1290,216),(1100,262),(940,286),(150,286),(60,266)]),c).poly(q([(1010,176),(1150,20),(1235,20),(1222,210)]),c).poly(q([(1120,214),(1270,190),(1296,202),(1160,232)]),SKY).poly(q([(430,262),(640,262),(560,360),(380,372)]),SKY).poly(q([(1118,56),(1230,56),(1229,72),(1104,72)]),NAVY)
     for i in range(18): a.rect((210+i*42)*k,200*k,(228+i*42)*k,222*k,NAVY,3)
-    a.rect(150*k,240*k,1020*k,250*k,NAVY); return a
+    a.rect(150*k,240*k,1020*k,250*k,NAVY)
+    for x,y in ((452,280),(412,332)): a.rect((x-20)*k,(y-15)*k,(x+104)*k,(y+15)*k,GREY,13*k).poly(q([(x-28,y-60),(x-20,y-60),(x-17,y),(x-20,y+60),(x-28,y+60),(x-31,y)]),INK).ell((x-24)*k,y*k,9*k,9*k,RED)      # DC-6B: propellers
+    return a
 C={}
 def card(f): C[f.__name__]=f; return f
 @card
@@ -95,9 +97,9 @@ def title():
 def scale():
     st=Show(sheet(SKY,2)); b=bag(880); base=Cut(1060,300).rect(0,0,1060,70,GREY,12).rect(120,70,940,300,INK,8).done(5); R=190; face=Cut(2*R,2*R).ell(R,R,R,R,INK).ell(R,R,R*.92,R*.92,WHITE)
     for i in range(21): a=math.radians(-130+13*i); face.line([(R+math.sin(a)*R*.85,R-math.cos(a)*R*.85),(R+math.sin(a)*R*(.7 if i%5==0 else .77),R-math.cos(a)*R*(.7 if i%5==0 else .77))],RED if i>9 else INK,7 if i%5==0 else 3)
-    face=face.text(R,R*1.5,'POUNDS',BE,44).done(6); nd=Cut(20,2*R).poly([(4,R+30),(16,R+30),(12,30),(8,30)],RED).ell(10,R,14,14,INK).done(0,.4); over=label('37 LB OVER',104,YEL,INK,AN)
+    face=face.text(R,R*1.5,'POUNDS',BE,44).done(6); sm=Cut(330,260).line([(120,40),(120,8),(210,8),(210,40)],(70,44,30),12).rect(0,36,330,260,(112,66,40),18).rect(0,60,330,70,(70,44,30)).rect(150,120,180,150,YEL,4).done(5); nd=Cut(20,2*R).poly([(4,R+30),(16,R+30),(12,30),(8,30)],RED).ell(10,R,14,14,INK).done(0,.4); over=label('37 LB OVER',104,YEL,INK,AN)
     def f(fr,t):
-        st.put(fr,b,760,430+min(0,-400+900*t) if t<.45 else 430+abs(math.sin(t*9))*6*max(0,1.3-t),0,1,1,1); st.put(fr,base,680,930); st.put(fr,face,1540,420,0,1,1,2); q=1-math.exp(-2.6*max(0,t-.4))*math.cos(7*max(0,t-.4)); st.put(fr,nd,1540,420,-(-130+205*q) if t>.4 else 130,1,1,3)
+        st.put(fr,b,760,430+min(0,-400+900*t) if t<.45 else 430+abs(math.sin(t*9))*6*max(0,1.3-t),0,1,1,1); st.put(fr,sm,335,735+min(0,-700+1500*max(0,t-.1)),0,1,1,8); st.put(fr,base,680,930); st.put(fr,face,1540,420,0,1,1,2); q=1-math.exp(-2.6*max(0,t-.4))*math.cos(7*max(0,t-.4)); st.put(fr,nd,1540,420,-(-130+205*q) if t>.4 else 130,1,1,3)
         if t>1.5: st.put(fr,over,1540,770,3,1+.25*(1-drop(t,1.5,.25)),1,4)
     st.run('scale',f)
 @card
@@ -125,14 +127,14 @@ def coins():
         if t>2.1: st.put(fr,b,960,860,1.5,1+.2*(1-drop(t,2.1,.22)),1,10)
     st.run('coins',f)
 @card
-def dial():
+def gauge():
     R=400; face=Cut(2*R,2*R).ell(R,R,R,R,INK).ell(R,R,R*.93,R*.93,WHITE)
     for i in range(41): a=math.radians(-130+6.5*i); m=i%5==0; face.line([(R+math.sin(a)*R*.87,R-math.cos(a)*R*.87),(R+math.sin(a)*R*(.72 if m else .8),R-math.cos(a)*R*(.72 if m else .8))],RED if i>19 else INK,10 if m else 4)
     face=face.text(R,R*1.5,'POUNDS',BE,80).done(8); nd=Cut(36,2*R).poly([(8,R+60),(28,R+60),(21,70),(15,70)],RED).ell(18,R,28,28,INK).done(0,.4); st=Show(sheet(SKY,2)); o=label('+37 LB',230,YEL,INK,AN)
     def f(fr,t):
         st.put(fr,face,700,560,0,1,1,1); q=1-math.exp(-3*t)*math.cos(8*t); st.put(fr,nd,700,560,-(-20+95*q),1,1,2)
         if t>.35: st.put(fr,o,1480,560,-4,1+.3*(1-drop(t,.35,.22)),1,3)
-    st.run('dial',f)
+    st.run('gauge',f)
 @card
 def stamp():
     st=Show(plate('stand',.42,6)); p=Cut(980,600).rect(0,0,980,600,CREAM,8).rect(0,0,980,96,NAVY,8).text(490,50,'AIR TRIP POLICY  No. 3171',AN,58,WHITE).text(70,180,'LIFE OF      DAISIE E. KING',MO,38,INK,'lm').text(70,260,'PAYABLE TO   JACK G. GRAHAM',MO,38,INK,'lm').text(70,340,'AMOUNT       $37,500',MO,38,INK,'lm').text(70,420,'PREMIUM      $1.50',MO,38,INK,'lm').done(8); s=Cut(560,190).rect(0,0,560,190,RED+(0,)).line([(6,6),(554,6),(554,184),(6,184),(6,6)],RED,9).text(280,70,'NOV 1 1955',AN,62,RED).text(280,142,'6:16 PM',AN,62,RED).done(0,0); cap=label('REDRAWN FROM THE FBI REPORT',30)
@@ -158,7 +160,7 @@ def clk(name,h0,m0,h1,m1,t0,t1,bgc=None,pl=None,note=None,r=330):
 @card
 def clock_gate(): clk('clock_gate',6,30,6,52,.4,5.2,pl='hall2',note='22 MINUTES LATE')
 @card
-def clock_gate2(): clk('clock_gate2',6,30,6,52,.2,7.5,pl='field')
+def clock_gate2(): clk('clock_gate2',6,30,6,52,.0,.95,pl='field')
 @card
 def clock_seven(): clk('clock_seven',7,0,7,3,.5,6,pl='beetnight',note='7:00 PM')
 @card
@@ -199,7 +201,7 @@ def sky(name,bgn,pts,flash=None,dur=12,dark=.75):
         return fr
     st.run(name,f)
 @card
-def firesky(): sky('firesky','beetnight',[(1180,60,1000,560,.0,3.4,46,(255,150,60)),(1240,70,1420,520,.2,3.9,26,(255,200,120)),(1130,90,760,540,.3,3.7,20,(255,170,90))],(1010,590,3.4,420))
+def firesky(): sky('firesky','ranchnight_r2',[(1180,60,1000,560,.0,3.4,46,(255,150,60)),(1240,70,1420,520,.2,3.9,26,(255,200,120)),(1130,90,760,540,.3,3.7,20,(255,170,90))],(1010,590,3.4,420))
 @card
 def twolights(): sky('twolights','field',[(560,150,520,660,.3,4.6,20,(255,214,150)),(700,160,742,655,.5,4.7,14,(255,236,200))],(630,690,4.7,300))
 @card
@@ -348,24 +350,32 @@ def water():
     def f(fr,t): st.put(fr,tb,960,980,0,1,1,1); st.put(fr,g,960,620,0,1+.02*t,1,2); e=Cut(290,40).ell(145,20,134+2*math.sin(t*5),11+2*math.sin(t*5+1),(196,222,234,255)).done(0,0); st.put(fr,e,960,510-.0*t,0,1+.02*t,.9,3); return glow(fr,960,200,520,(70,52,26),.9)
     st.run('water',f)
 @card
-def drivein():
-    st=Show(sheet((30,36,62),19)); b=Cut(1100,420).rect(0,60,1100,420,CREAM,6).poly([(-20,60),(40,0),(1060,0),(1120,60)],RED); [b.rect(60+i*205,130,230+i*205,330,YEL,4) for i in range(5)]; b=b.done(6); sg=Cut(460,200).rect(0,0,460,200,YEL,20).text(230,70,'CROWN-A',AN,90).text(230,154,'DRIVE-IN',BE,62).done(6); r=random.Random(4); G=[(Cut(50,50).poly([(r.randint(0,15),r.randint(0,15)),(r.randint(30,50),r.randint(0,20)),(r.randint(10,50),r.randint(30,50))],SKY).done(1),r.uniform(0,6.28),r.uniform(260,1100),r.randint(360,1560)) for _ in range(46)]; cap=label('OUR DRAWING',30); A=3.4
+def drivein(): drive("drivein",99)
+@card
+def blast(): drive("blast",4.15)
+def drive(nm,A):
+    st=Show(sheet((30,36,62),19)); b=Cut(1100,420).rect(0,60,1100,420,CREAM,6).poly([(-20,60),(40,0),(1060,0),(1120,60)],RED); [b.rect(60+i*205,130,230+i*205,330,YEL,4) for i in range(5)]; b=b.done(6); sg=Cut(460,200).rect(0,0,460,200,YEL,20).text(230,70,'CROWN-A',AN,90).text(230,154,'DRIVE-IN',BE,62).done(6); r=random.Random(4); G=[(Cut(50,50).poly([(r.randint(0,15),r.randint(0,15)),(r.randint(30,50),r.randint(0,20)),(r.randint(10,50),r.randint(30,50))],SKY).done(1),r.uniform(0,6.28),r.uniform(260,1100),r.randint(360,1560)) for _ in range(46)]; cap=label('OUR DRAWING',30); sm=Cut(1100,420); [sm.poly([(60+i*205,130),(110+i*205,150),(150+i*205,130),(200+i*205,160),(230+i*205,130),(222+i*205,240),(230+i*205,330),(150+i*205,310),(90+i*205,330),(70+i*205,250)],(18,18,24)) for i in range(5)]; sm=sm.done(0,0); dk=Cut(1100,420); [dk.rect(60+i*205,130,230+i*205,330,(60,62,80),4) for i in range(5)]; dk=dk.done(0,0)
     def f(fr,t):
         st.put(fr,sg,960,330,0,1,1,2); st.put(fr,b,960,700,0,1+(.03*math.exp(-(t-A)*3) if t>A else 0),1,1)
+        if A<50: st.put(fr,dk,960,700,0,1,1,1)
         if t>A:
+            st.put(fr,sm,960,700,0,1,1,1)
             q=t-A
             for i in range(5): fr=glow(fr,960-410+i*205,700,120+80*min(1,q*4),(255,150,50),1.5*math.exp(-q*.9))
             for g,a,v,x in G: st.put(fr,g,x+math.cos(a)*v*q,690-abs(math.sin(a))*v*q+420*q*q,q*400,1,1 if q<1.8 else 0,0)
         st.put(fr,cap,1770,1030,0,1,.8); return fr
-    st.run('drivein',f)
+    st.run(nm,f)
 @card
-def train():
-    st=Show(sheet((22,28,48),20),12,1.6); rail=Cut(1920,560).poly([(900,0),(1020,0),(1700,560),(220,560)],(60,52,46)).done(0,0); d=ImageDraw.Draw(rail)
+def train(): rail("train",0,.47)
+@card
+def train2(): rail("train2",4.3,2.6)
+def rail(nm,T0,sp):
+    st=Show(sheet((22,28,48),20),12,1.6); rl=Cut(1920,560).poly([(900,0),(1020,0),(1700,560),(220,560)],(60,52,46)).done(0,0); d=ImageDraw.Draw(rl)
     for i in range(14): y=40+int(520*(i/13)**1.7); w=70+int(700*(i/13)**1.7); d.line((1000-w,y+40,1000+w,y+40),fill=(98,76,56),width=6+i)
     d.line((960,40,420,600),fill=(200,204,210),width=9); d.line((1040,40,1580,600),fill=(200,204,210),width=9); tk=truck(); lo=Cut(300,330).rect(40,40,260,300,INK,20).ell(150,120,80,80,(70,74,84)).ell(150,120,34,34,YEL).poly([(30,300),(270,300),(300,330),(0,330)],GREY).done(0,0)
     def f(fr,t):
-        st._p(fr,rail,-40,420); k=.16+.055*t**1.75; y=470+t*t*2.2; st.put(fr,lo,960,y,math.sin(t*20)*.6,k*1.5,1,1); st.put(fr,tk,980,800,math.sin(t*26)*.4,1.15,1,2); return glow(fr,960,y-35*k*1.5,70+95*k,(255,240,190),1.15)
-    st.run('train',f)
+        t=min(9.0,t*sp+T0); st._p(fr,rl,-40,420); k=.16+.055*t**1.75; y=470+t*t*2.2; st.put(fr,lo,960,y,math.sin(t*20)*.6,k*1.5,1,1); st.put(fr,tk,980,800,math.sin(t*26)*.4,1.15,1,2); return glow(fr,960,y-35*k*1.5,70+95*k,(255,240,190),1.15)
+    st.run(nm,f)
 @card
 def lineup():
     st=Show(sheet((206,200,186),21)); d=ImageDraw.Draw(st.bg); [d.line((0,180+i*110,W,180+i*110),fill=(160,154,140),width=3) for i in range(7)]; a=man(640,NAVY); b=man(640,RED); ar=Cut(130,170).poly([(40,0),(90,0),(90,90),(130,90),(65,170),(0,90),(40,90)],YEL).done(5)
@@ -391,13 +401,13 @@ def timer_run():
 @card
 def timer_gate():
     st=Show(plate('field',.5,4))
-    def f(fr,t): dial(st,fr,34-ease(t,0,10)*23,1)
+    def f(fr,t): dial(st,fr,13-t*.25,1)
     st.run('timer_gate',f)
 @card
 def carboot():
     st=Show(sheet((24,30,54),23),12,1.2); c=car((58,84,110)); 
     for x in (168,232,318,378): c.ell(x,62,15,17,INK).rect(x-20,76,x+20,92,INK,8)
-    c=c.done(4); b=bag(120); road=Cut(1920,240).rect(0,0,1920,240,(48,50,60)).done(0,0); ln=[Cut(120,14).rect(0,0,120,14,YEL).done(0,0)]; bl=[Cut(r.randint(120,260),r.randint(200,520)).rect(0,0,260,520,(38,46,78)).done(0,0) for r in map(random.Random,range(9))]
+    c=c.done(4); b=Cut(150,104).line([(50,24),(50,4),(100,4),(100,24)],(80,48,30),8).rect(0,20,150,104,BROWN,14).rect(34,20,44,104,GREEN).rect(106,20,116,104,GREEN).done(4); road=Cut(1920,240).rect(0,0,1920,240,(48,50,60)).done(0,0); ln=[Cut(120,14).rect(0,0,120,14,YEL).done(0,0)]; bl=[Cut(r.randint(120,260),r.randint(200,520)).rect(0,0,260,520,(38,46,78)).done(0,0) for r in map(random.Random,range(9))]
     def f(fr,t):
         for i,q in enumerate(bl): st._p(fr,q,int((i*260-t*120)%2340-300),780-q.height+40)
         st._p(fr,road,-40,780)
@@ -432,7 +442,7 @@ def cellwin():
     st.run('cellwin',f)
 @card
 def paperpen():
-    st=Show(sheet((58,62,74),27)); p=Cut(1180,760).rect(0,0,1180,760,CREAM,6); T=['"I accept the verdict of the jury','and desire that it be carried out','with all convenient speed.','This is my wish."']; cap=label('FROM THE AFFIDAVIT · EVENING STAR, 7 MAY 1956',34); p=p.done(7); ims=[Cut(1080,80).text(20,40,s,MO,46,INK,'lm').done(0,0) for s in T]
+    st=Show(sheet((58,62,74),27)); p=Cut(1180,760).rect(0,0,1180,760,CREAM,6); T=['"I accept the verdict of the jury','and desire that it be carried out','with all convenient speed."']; cap=label('FROM THE AFFIDAVIT · EVENING STAR, 7 MAY 1956',34); p=p.done(7); ims=[Cut(1080,80).text(20,40,s,MO,46,INK,'lm').done(0,0) for s in T]
     def f(fr,t):
         st.put(fr,p,960,510,-1,1,1,1)
         for i,s in enumerate(ims):
@@ -589,11 +599,11 @@ def buriedbox():
 def twopages():
     st=Show(sheet((52,56,68),40),14)
     def crop(n,b):
-        im=Image.open(I+'log_'+n+'.jpg').convert('L'); k=im.width/1000; im=im.crop([int(v*k) for v in b]); im=im.resize((860,int(860*im.height/im.width)),Image.LANCZOS); a=np.asarray(im).astype(np.float32)[...,None]/255; a=np.array([30,32,40])+(np.array([240,234,220])-np.array([30,32,40]))*a; return Image.fromarray(a.astype(np.uint8)).convert('RGBA')
+        im=Image.open(I+'log_'+n+'.jpg').convert('L'); k=im.width/1000; im=im.crop([int(v*k) for v in b]); im=im.resize((1560,int(1560*im.height/im.width)),Image.LANCZOS); a=np.asarray(im).astype(np.float32)[...,None]/255; a=np.array([30,32,40])+(np.array([240,234,220])-np.array([30,32,40]))*a; return Image.fromarray(a.astype(np.uint8)).convert('RGBA')
     A=crop('memo',(356,260,920,304)); B=crop('0143',(112,318,880,424)); 
-    def pg(im): c=Cut(860,im.height+40).rect(0,0,860,im.height+40,CREAM); c.paste(im,0,20); return c.done(6)
-    A,B=pg(A),pg(B); la=label('TOLD TO WASHINGTON, THAT NIGHT',48,YEL,INK,AN); lb=label('DICTATED AT 1:33 A.M.',48,YEL,INK,AN)
-    def f(fr,t): st.put(fr,A,490,480+(1-drop(t,0))*-600,-1.5,1,1,1); st.put(fr,la,490,260,-1.5,1,drop(t,.3),2); st.put(fr,B,1430,620+(1-drop(t,.5))*600,1.2,1,1,3); st.put(fr,lb,1430,400,1.2,1,drop(t,.9),4)
+    def pg(im): c=Cut(1560,im.height+40).rect(0,0,1560,im.height+40,CREAM); c.paste(im,0,20); return c.done(6)
+    A,B=pg(A),pg(B); la=label('TOLD TO WASHINGTON, THAT NIGHT',72,YEL,INK,AN); lb=label('DICTATED AT 1:33 A.M.',72,YEL,INK,AN)
+    def f(fr,t): st.put(fr,A,960,262+(1-drop(t,0))*-500,-1,1,1,1); st.put(fr,la,560,80,-1.5,1,drop(t,.3),2); st.put(fr,B,960,775+(1-drop(t,.5))*700,.8,1,1,3); st.put(fr,lb,1400,515,1.2,1,drop(t,.9),4)
     st.run('twopages',f)
 @card
 def prison():
@@ -606,7 +616,59 @@ def hesays():
     def f(fr,t): st.put(fr,p,960,300,-4,1,1,1); st.put(fr,a,960,640,-1,1,drop(t,.1),2); st.put(fr,b,960,840,1,1,drop(t,1.2),3)
     st.run('hesays',f)
 def go(n): C[n](); return n
+@card
+def clock_late():
+    st=Show(plate('field',.5,5))
+    def f(fr,t): m=30+7*ease(t,.0,.3)+8*ease(t,1.1,1.35)+5*ease(t,1.55,1.8); st.put(fr,clock(330,18,m),960,500,0,1,1,1)
+    st.run('clock_late',f)
+@card
+def claim():
+    st=Show(sheet((206,190,150),21)); tk=Cut(700,330).poly([(0,150),(120,120),(250,170),(330,120),(330,250),(20,262)],RED).poly([(300,80),(390,40),(470,96),(500,190),(480,262),(310,262)],RED).poly([(470,150),(600,190),(640,230),(560,262),(470,262)],RED).poly([(338,100),(390,66),(440,110),(420,150),(345,150)],INK).ell(110,266,46,40,INK).ell(110,266,18,14,GREY).ell(560,276,44,36,INK).ell(560,276,16,12,GREY).line([(20,160),(200,200)],INK,6).line([(480,170),(600,240)],INK,6).done(6)
+    p=Cut(700,520).rect(0,0,700,520,CREAM,8).rect(0,0,700,90,NAVY,8).text(350,47,'INSURANCE CLAIM',AN,56,WHITE)
+    for i,w in enumerate((520,440,560,300)): p.rect(60,140+i*58,60+w,154+i*58,GREY)
+    p=p.done(7); sp=label('PAID',190,RED,WHITE,AN); cap=label('OUR DRAWING',30)
+    def f(fr,t): st.put(fr,tk,560,600,-5,1.25,1,1); st.put(fr,p,1370,500+(1-drop(t,.1))*700,3,1,1,2); (st.put(fr,sp,1400,640,-10,1+.5*(1-drop(t,1.3,.2)),1,3) if t>1.3 else None); st.put(fr,cap,1770,1030,0,1,.8)
+    st.run('claim',f)
+@card
+def parcelhome():
+    st,h=house('day',SKY); g=Cut(1920,200).rect(0,0,1920,200,(120,140,104)).done(0,0); pc=parcel(230,180,False); m=man(300,NAVY)
+    def f(fr,t): st._p(fr,g,-40,900); st.put(fr,h,1080,640,0,1,1,1); q=ease(t,.6,4.2); st.put(fr,m,210+780*q,800+abs(math.sin(t*7))*-10*(q<1),0,1,1,2); st.put(fr,pc,310+780*q,800,-4,.62,1,3)
+    st.run('parcelhome',f)
+@card
+def gossip():
+    st=Show(sheet((206,190,150),21)); 
+    def hs(c): h=Cut(480,360).poly([(-10,150),(240,10),(490,150)],(92,44,40)).rect(20,142,460,360,c).rect(210,220,270,360,(110,52,40),4)
+    def hs(c): return Cut(480,360).poly([(0,150),(240,10),(480,150)],(92,44,40)).rect(24,146,456,360,c).rect(210,230,270,360,(110,52,40),4).rect(70,200,150,280,SKY,3).rect(330,200,410,280,SKY,3).done(6)
+    a,b=hs((206,190,160)),hs((150,170,150)); la,lb=label("GLORIA'S MOTHER",54,NAVY,WHITE,AN),label('A NEIGHBOUR',54,NAVY,WHITE,AN); pc=parcel(150,118,False)
+    def f(fr,t):
+        st.put(fr,a,430,620,0,1.15,1,1); st.put(fr,b,1490,620,0,1.15,1,2); st.put(fr,la,430,910,-1,1,1,3); st.put(fr,lb,1490,910,1,1,1,4); d=ImageDraw.Draw(fr); q=ease(t,.5,2.6)
+        for i in range(int(16*q)): u=i/15; x=700+520*u; y=430-220*math.sin(math.pi*u); d.ellipse((x-7,y-7,x+7,y+7),fill=INK)
+        u=q; st.put(fr,pc,700+520*u,430-220*math.sin(math.pi*u),6,1,1,5)
+    st.run('gossip',f)
+@card
+def scraps():
+    st=Show(sheet((196,190,176),12)); a=Cut(560,420).poly([(30,120),(150,30),(330,70),(420,20),(530,140),(500,300),(380,390),(240,340),(110,400),(20,260)],(120,70,42)).line([(60,150),(200,70),(330,100),(430,60)],(210,170,120),5).ell(300,240,20,20,(190,160,90)).done(6)
+    t_=Cut(560,420); t_.poly([(40,60),(200,20),(330,60),(520,40),(500,230),(540,360),(360,390),(220,350),(60,400),(20,220)],RED); b=t_.im; d=Image.new('RGBA',b.size,(0,0,0,0)); e=ImageDraw.Draw(d)
+    for i in range(0,700,90): e.rectangle((i*S,0,(i+26)*S,b.height),fill=(28,60,44,150)); e.rectangle((0,i*S,b.width,(i+26)*S),fill=(28,60,44,150)); e.rectangle(((i+52)*S,0,(i+57)*S,b.height),fill=(250,214,90,220)); e.rectangle((0,(i+52)*S,b.width,(i+57)*S),fill=(250,214,90,220))
+    d.putalpha(Image.composite(d.getchannel('A'),Image.new('L',b.size,0),b.getchannel('A'))); b.alpha_composite(d); b=t_.done(6); la,lb=label('BROWN SUITCASE',70,INK,YEL,AN),label('RED TARTAN CANVAS',70,INK,YEL,AN); cap=label('OUR DRAWING',30)
+    def f(fr,t):
+        st.put(fr,a,560,440,-4,1.2*(1+.2*(1-drop(t,0,.3))),1,1); st.put(fr,la,560,820,-1,1,1,2)
+        if t>2.0: st.put(fr,b,1360,440,5,1.2*(1+.2*(1-drop(t,2.0,.3))),1,3); st.put(fr,lb,1360,820,1,1,1,4)
+        st.put(fr,cap,1770,1030,0,1,.8)
+    st.run('scraps',f)
+@card
+def takenback():
+    st=Show(sheet((52,56,68),40)); im=Image.open(I+'log_0117.jpg').convert('L'); k=im.width/1000; im=im.crop([int(v*k) for v in (100,860,880,1112)]); im=im.resize((1560,int(1560*im.height/im.width)),Image.LANCZOS); a=np.asarray(im).astype(np.float32)[...,None]/255; a=np.array([30,32,40])+(np.array([240,234,220])-np.array([30,32,40]))*a; z=1560/780; y0,y1=int((926-860)*z),int((951-860)*z); a[y0:y1,int(8*z):int(620*z)]*=np.array([1,.86,.3]); c=Cut(1560,im.height+40).rect(0,0,1560,im.height+40,CREAM); c.paste(Image.fromarray(a.clip(0,255).astype(np.uint8)).convert('RGBA'),0,20); c=c.done(6); sp=label('TAKEN BACK',240,RED,WHITE,AN)
+    def f(fr,t): st.put(fr,c,960,500,-1,1,1,1); (st.put(fr,sp,1020,640,-8,1+.6*(1-drop(t,1.15,.2)),1,2) if t>1.15 else None)
+    st.run('takenback',f)
+@card
+def thousand():
+    st=Show(sheet(NAVY,24),8); a=man(104,CREAM); P=[(60+i*64,70+j*118) for j in range(9) for i in range(29)]; c=[p for p in P]; c.sort(key=lambda p:((p[0]-960)/1.8)**2+(p[1]-540)**2)
+    def f(fr,t):
+        n=int(44+(len(P)-44)*ease(t,.35,1.9))
+        for i,(x,y) in enumerate(c[:n]): st._p(fr,a,x-a.width//2,y-a.height//2)
+    st.run('thousand',f)
 if __name__=='__main__':
     os.makedirs(O,exist_ok=True); t=sys.argv[1:] or [n for n in C if not os.path.exists(O+n+'.mp4')]
-    with ProcessPoolExecutor(1) as e:
+    with ProcessPoolExecutor(4) as e:
         for n in e.map(go,t): print(n,end=' ',flush=True)

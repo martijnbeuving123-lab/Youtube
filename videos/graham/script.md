@@ -6,13 +6,13 @@
 **Analysis passages (rule 2):** 61, 71, 79.
 
 **01** [ON SCREEN: baggage scale] *action*
-The suitcase is too heavy. It stands on the scale at Denver airport, thirty-seven pounds over the limit. That will cost twenty-seven dollars.
+The luggage is too heavy. It stands on the scale at Denver airport, thirty-seven pounds over the limit. That will cost twenty-seven dollars.
 
 **02** [ON SCREEN: ticket counter] *action*
 The woman turns to her son. Thirty-seven pounds, she says. Do you think I'll need all this?
 
 **03** [ON SCREEN: the son] *action*
-He carried it in from the car himself. He put two straps around it. Yes, Mother, he says. I'm sure you will need it. Nine days later, the FBI will want to know what was in it.
+He carried the big case in from the car himself. He put two straps around it. Yes, Mother, he says. I'm sure you will need it. Nine days later, the FBI will want to know what was in it.
 
 **90** [ON SCREEN: PRECINCT ARCHIVE, then the ask]
 Welcome to Precinct Archive. If you want one true case a day, straight from the file, like this video and subscribe.
@@ -183,7 +183,7 @@ There never was a set of tools. There were twenty-five sticks of dynamite, and a
 From that moment, he is in a hurry. He stops at a surplus store for the two straps. Then he picks them up. His mother, his wife, and his little boy. And they drive across Denver, all four of them, with the suitcase in the back.
 
 **58** [ON SCREEN: airport, scale] *action*
-At the airport, he lets them out at the entrance, and parks. He carries the case in. There is less than an hour left on it. And then the airline says that it is too heavy.
+At the airport, he lets them out at the entrance, and parks. He carries the case in. There is less than an hour left on it. And then the airline says that her luggage is too heavy.
 
 **59** [ON SCREEN: open suitcase question]
 Thirty-seven pounds. Do you think I'll need all this? She only had to open it.

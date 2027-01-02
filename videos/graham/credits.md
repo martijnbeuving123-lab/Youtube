@@ -6,6 +6,7 @@
 - **c_beetnight**: Topping sugar beets. August Ehlen Farm. Adams County, Colorado, 1939. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017779000/
 - **c_beetnight_r2**: Topping sugar beets. August Ehlen Farm. Adams County, Colorado, 1939. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017779000/
 - **c_beetrows**: Sugar beet field before the harvest. Adams County, Colorado, 1939. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017778940/
+- **c_beetrows_r2**: Sugar beet field before the harvest. Adams County, Colorado, 1939. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017778940/
 - **c_beettruck**: Farmers with load of sugar beets waiting at sugar beet dump. Adams County, Colorado, 1939. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017778995/
 - **c_cafe**: In the cafe at the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749941/
 - **c_cafe_b**: In the cafeteria at the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749936/
@@ -35,6 +36,7 @@
 - **c_drive**: [Image from LOOK - Job 57-7201 titled Houston air conditioning], 1957. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2021683610/
 - **c_entrance**: At the entrance to the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017750003/
 - **c_entrance_d**: At the entrance to the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749968/
+- **c_entrance_d_r2**: At the entrance to the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749968/
 - **c_eyes**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
 - **c_eyes_l**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
 - **c_face**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham

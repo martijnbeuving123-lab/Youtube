@@ -17,17 +17,18 @@
    "shots": [
     "assets/cards/scale.mp4",
     "assets/img/c_weigh.jpg",
-    "assets/cards/dial.mp4",
+    "assets/cards/gauge.mp4",
     "assets/img/c_counter_a.jpg"
    ],
    "at": [
     0.0,
-    1.86,
-    4.16,
-    5.86
+    1.82,
+    4.0,
+    6.14
    ],
    "captions": {
-    "assets/img/c_weigh.jpg": "Washington airport, 1941 · illustrative · Library of Congress"
+    "assets/img/c_weigh.jpg": "Washington airport, 1941 · illustrative · Library of Congress",
+    "assets/cards/gauge.mp4": "All her bags together: 87 pounds, 37 over"
    },
    "mood": "tension",
    "amb": "crowd",
@@ -70,9 +71,9 @@
    ],
    "at": [
     0.0,
-    2.36,
-    4.18,
-    6.9
+    2.72,
+    4.36,
+    7.24
    ],
    "captions": {},
    "fx": [
@@ -125,7 +126,7 @@
    "visual": "assets/cards/machine.mp4",
    "shots": [
     "assets/cards/machine.mp4",
-    "assets/img/c_counter_d.jpg",
+    "assets/img/c_mouth.jpg",
     "assets/cards/coins.mp4",
     "assets/cards/stamp.mp4"
    ],
@@ -317,8 +318,8 @@
     "assets/img/c_ranchnight.jpg",
     "assets/img/c_ranchnight_r2.jpg",
     "assets/cards/firesky.mp4",
-    "assets/img/c_beetnight.jpg",
-    "assets/img/c_beetnight_r2.jpg",
+    "assets/img/c_beetrows.jpg",
+    "assets/img/c_beetrows_r2.jpg",
     "assets/cards/firesky2.mp4"
    ],
    "at": [
@@ -400,23 +401,24 @@
   },
   {
    "id": "15",
-   "visual": "assets/img/c_crashfield.jpg",
+   "visual": "assets/img/c_tail_n.jpg",
    "shots": [
-    "assets/img/c_crashfield.jpg",
+    "assets/img/c_tail_n.jpg",
     "assets/cards/who44.mp4",
     "assets/img/c_t_crash.jpg",
-    "assets/img/c_beet.jpg"
+    "assets/img/c_crashfield.jpg",
+    "assets/img/c_crashtail.jpg"
    ],
    "at": [
     0.0,
     1.34,
     4.42,
-    7.04
+    7.04,
+    9.64
    ],
    "captions": {
-    "assets/img/c_crashfield.jpg": "The field near Longmont, Colorado · FBI",
     "assets/img/c_t_crash.jpg": "Evening Star, 2 November 1955",
-    "assets/img/c_beet.jpg": "A Colorado beet field, 1930s · illustrative"
+    "assets/img/c_crashfield.jpg": "The field near Longmont, Colorado · FBI"
    },
    "mood": "sorrow",
    "amb": "wind",
@@ -450,7 +452,7 @@
    "shots": [
     "assets/img/c_beettruck.jpg",
     "assets/img/c_crashfield.jpg",
-    "assets/img/c_hands.jpg"
+    "assets/img/c_face.jpg"
    ],
    "at": [
     0.0,
@@ -491,12 +493,10 @@
    "visual": "assets/img/c_wreck.jpg",
    "shots": [
     "assets/img/c_wreck.jpg",
-    "assets/img/c_wreck_b.jpg",
     "assets/cards/hold4.mp4"
    ],
    "at": [
     0.0,
-    2.72,
     6.4
    ],
    "captions": {},
@@ -598,7 +598,7 @@
    "visual": "assets/img/c_denver.jpg",
    "shots": [
     "assets/img/c_denver.jpg",
-    "assets/img/c_typer.jpg",
+    "assets/img/c_typist.jpg",
     "assets/cards/cheques.mp4",
     "assets/cards/car_day.mp4"
    ],
@@ -610,7 +610,7 @@
    ],
    "captions": {
     "assets/img/c_denver.jpg": "Denver, 1942",
-    "assets/img/c_typer.jpg": "Illustrative"
+    "assets/img/c_typist.jpg": "Illustrative"
    },
    "mood": "chase",
    "amb": "street",
@@ -708,18 +708,16 @@
   },
   {
    "id": "30",
-   "visual": "assets/img/c_supper_b.jpg",
+   "visual": "assets/img/c_custdoor.jpg",
    "shots": [
-    "assets/img/c_supper_b.jpg",
-    "assets/cards/gift.mp4",
-    "assets/cards/giftcase.mp4",
+    "assets/img/c_custdoor.jpg",
+    "assets/cards/parcelhome.mp4",
     "assets/cards/gift.mp4",
     "assets/cards/tools.mp4"
    ],
    "at": [
     0.0,
-    4.98,
-    7.14,
+    2.84,
     10.76,
     12.58
    ],
@@ -729,9 +727,9 @@
   },
   {
    "id": "31",
-   "visual": "assets/img/c_supper.jpg",
+   "visual": "assets/cards/gossip.mp4",
    "shots": [
-    "assets/img/c_supper.jpg",
+    "assets/cards/gossip.mp4",
     "assets/cards/giftcase.mp4",
     "assets/cards/firesky.mp4",
     "assets/cards/big_thatisit.mp4"
@@ -773,7 +771,7 @@
    "shots": [
     "assets/cards/l_head.mp4",
     "assets/img/c_clockwall.jpg",
-    "assets/img/c_wreck_b.jpg",
+    "assets/cards/scraps.mp4",
     "assets/img/c_lift.jpg",
     "assets/img/c_man_l.jpg"
    ],
@@ -871,12 +869,14 @@
   },
   {
    "id": "38",
-   "visual": "assets/cards/story2.mp4",
+   "visual": "assets/img/c_face_l.jpg",
    "shots": [
+    "assets/img/c_face_l.jpg",
     "assets/cards/story2.mp4"
    ],
    "at": [
-    0.0
+    0.0,
+    1.82
    ],
    "captions": {},
    "fx": [
@@ -928,13 +928,11 @@
    "visual": "assets/cards/house_night.mp4",
    "shots": [
     "assets/cards/house_night.mp4",
-    "assets/img/c_supperhands.jpg",
     "assets/cards/house_night2.mp4"
    ],
    "at": [
     0.0,
-    5.54,
-    7.22
+    5.54
    ],
    "captions": {},
    "mood": "chase",
@@ -1149,11 +1147,15 @@
    "visual": "assets/img/c_half_l.jpg",
    "shots": [
     "assets/img/c_half_l.jpg",
-    "assets/cards/drivein.mp4"
+    "assets/cards/drivein.mp4",
+    "assets/img/c_mouth_l.jpg",
+    "assets/cards/blast.mp4"
    ],
    "at": [
     0.0,
-    3.18
+    3.18,
+    8.5,
+    10.7
    ],
    "captions": {},
    "mood": "dread",
@@ -1163,10 +1165,16 @@
    "id": "52",
    "visual": "assets/cards/train.mp4",
    "shots": [
-    "assets/cards/train.mp4"
+    "assets/cards/train.mp4",
+    "assets/img/c_eyes_l.jpg",
+    "assets/cards/train2.mp4",
+    "assets/cards/claim.mp4"
    ],
    "at": [
-    0.0
+    0.0,
+    9.08,
+    10.7,
+    12.7
    ],
    "captions": {
     "assets/cards/train.mp4": "Our drawing"
@@ -1204,11 +1212,13 @@
    "visual": "assets/cards/bar.mp4",
    "shots": [
     "assets/cards/bar.mp4",
+    "assets/img/c_half_l.jpg",
     "assets/cards/lineup.mp4",
     "assets/cards/store.mp4"
    ],
    "at": [
     0.0,
+    2.56,
     6.78,
     13.9
    ],
@@ -1282,15 +1292,17 @@
    "visual": "assets/img/c_entrance_d.jpg",
    "shots": [
     "assets/img/c_entrance_d.jpg",
+    "assets/img/c_entrance_d_r2.jpg",
     "assets/img/c_case.jpg",
     "assets/cards/timer_air.mp4",
     "assets/cards/scale.mp4"
    ],
    "at": [
     0.0,
-    3.34,
-    4.92,
-    6.72
+    1.9,
+    3.8,
+    5.44,
+    7.28
    ],
    "captions": {},
    "amb": "crowd",
@@ -1322,7 +1334,7 @@
     "assets/cards/board.mp4",
     "assets/img/c_plane.jpg",
     "assets/cards/map_mtn.mp4",
-    "assets/cards/clock_gate2.mp4",
+    "assets/cards/clock_late.mp4",
     "assets/img/c_hall.jpg",
     "assets/cards/timer_gate.mp4"
    ],
@@ -1448,25 +1460,23 @@
   },
   {
    "id": "65",
-   "visual": "assets/img/c_t_airbias.jpg",
+   "visual": "assets/img/c_secret.jpg",
    "shots": [
-    "assets/img/c_t_airbias.jpg",
+    "assets/img/c_secret.jpg",
     "assets/img/c_t_gaschamber.jpg"
    ],
    "at": [
     0.0,
     4.64
    ],
-   "captions": {
-    "assets/img/c_t_airbias.jpg": "Evening Star, 26 April 1956"
-   },
+   "captions": {},
    "mood": "tension"
   },
   {
    "id": "66",
-   "visual": "assets/img/c_t_saboteur.jpg",
+   "visual": "assets/cards/takenback.mp4",
    "shots": [
-    "assets/img/c_t_saboteur.jpg",
+    "assets/cards/takenback.mp4",
     "assets/img/c_dicta.jpg",
     "assets/img/c_custsign.jpg",
     "assets/cards/buriedbox.mp4"
@@ -1478,7 +1488,6 @@
     7.94
    ],
    "captions": {
-    "assets/img/c_t_saboteur.jpg": "Evening Star, 14 November 1955",
     "assets/img/c_dicta.jpg": "Recording machines, 1941 · illustrative"
    },
    "mood": "calm",
@@ -1491,7 +1500,7 @@
     "assets/cards/cellwin.mp4",
     "assets/img/c_corridor.jpg",
     "assets/img/c_half.jpg",
-    "assets/cards/who44.mp4"
+    "assets/cards/thousand.mp4"
    ],
    "at": [
     0.0,
@@ -1512,7 +1521,7 @@
     "assets/img/c_jurors.jpg",
     "assets/img/c_jurybox.jpg",
     "assets/img/c_jurybox_r2.jpg",
-    "assets/img/c_prop.jpg",
+    "assets/img/c_tail.jpg",
     "assets/img/c_trial_b.jpg"
    ],
    "at": [
@@ -1667,8 +1676,7 @@
    ],
    "captions": {
     "assets/cards/l_memo.mp4": "FBI memorandum · 2:15 a.m. in Washington, 12:15 in Denver",
-    "assets/cards/l_denied.mp4": "FBI interview notes, 1:33 a.m.",
-    "assets/img/c_typist.jpg": "Illustrative"
+    "assets/cards/l_denied.mp4": "FBI interview notes, 1:33 a.m."
    },
    "mood": "dread",
    "amb": "none",
@@ -1679,13 +1687,15 @@
    "id": "78",
    "visual": "assets/cards/l_reason.mp4",
    "shots": [
-    "assets/cards/l_reason.mp4"
+    "assets/cards/l_reason.mp4",
+    "assets/img/c_eyes_l.jpg"
    ],
    "at": [
-    0.0
+    0.0,
+    14.1
    ],
    "captions": {
-    "assets/cards/l_reason.mp4": "Stenographer's notes · FBI file"
+    "assets/cards/l_reason.mp4": "Stenographer's notes · FBI file · shortened in the reading"
    },
    "mood": "silence",
    "amb": "none",
@@ -1757,7 +1767,9 @@
     12.16,
     14.08
    ],
-   "captions": {},
+   "captions": {
+    "assets/img/c_beet.jpg": "A Colorado beet field, 1930s · illustrative"
+   },
    "mood": "sorrow",
    "amb": "wind",
    "amb_gain": 0.5,
