@@ -22,6 +22,8 @@ def pad(im,m,n=20):
     a=Image.new('RGB',(im.width+2*n,im.height+2*n)); a.paste(im,(n,n)); b=Image.new('L',a.size,0); b.paste(m,(n,n)); return a,b
 if __name__=='__main__':
   f=Image.open('assets/img/beet3.jpg'); bg=ImageOps.fit(f.crop((int(.05*f.width),int(.08*f.height),int(.93*f.width),int(.66*f.height))),(W,H)); bg=tint(bg,(96,138,172),(168,202,222),(244,248,246)).convert('RGBA')
+  for x in (612,500):                                                                      # the field without its workers
+   pt=bg.crop((1150,470,1216,536)) if 0 else bg.crop((546,470,612,536)); mk=Image.new('L',pt.size,0); mk.paste(255,(7,7,59,59)); mk=mk.filter(ImageFilter.GaussianBlur(4)); bg.paste(pt,(x,470),mk)
   b,m=bag(); h=690; b=b.resize((int(b.width*h/b.height),h),Image.LANCZOS); m=m.resize(b.size,Image.LANCZOS); b,m=pad(b,m); bg=sticker(bg,b,m,600,-60,13)
   g,m=graham(900); g=tint(g,(22,20,26),(158,126,106),(255,248,238)); h=740; g=g.resize((int(g.width*h/g.height),h),Image.LANCZOS); m=m.resize(g.size,Image.LANCZOS); bg=sticker(bg,g,m,-235,-4,17)
   F=ImageFont.truetype(A,118); d=ImageDraw.Draw(bg); t="WHAT'S IN IT?"; tw=d.textlength(t,font=F); x,y=W-tw-62,562

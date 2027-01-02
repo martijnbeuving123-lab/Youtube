@@ -33,7 +33,18 @@ No federal law covered blowing up an airliner in 1955, so Colorado tried him for
 ▶ Watch next: She Was Tied Up. But the Knots Told Another Story. https://www.youtube.com/watch?v=Ud1w3udOLUk
 
 CHAPTERS
-{{CHAPTERS}}
+0:00 The suitcase on the scale
+1:51 United Flight 629 over Longmont
+3:38 The search in the beet fields
+4:54 Her son, Jack Gilbert Graham
+7:26 The FBI log: a Sunday in November
+9:03 The search of the house
+10:42 A glass of water
+12:07 What happened on 1 November 1955
+13:55 One murder out of forty-four
+15:01 The trial in Denver
+16:27 The reason he gave at 1:33 a.m.
+17:51 Forty-four names
 
 Sources
 - FBI file 98-43035 on Jack Gilbert Graham, with the interview log, the signed statement and the stenographer's notes of 13-14 November 1955 (Internet Archive, public domain): https://archive.org/details/JackGilbertGraham
@@ -56,3 +67,7 @@ united flight 629, flight 629, flight 629 documentary, jack gilbert graham, jack
 ## Gates
 Originality gate: passed; angle: the FBI's own log of the confession night and the reason he gave at 1:33 a.m. (rules 1-6, 8 checked: analysis passages 61, 71, 79; opening unlike the last ten; seven kinds of pictures; no boilerplate; sources listed).
 Gate A: round one 7/8/8/6/6/7/6 (opening, script, title, thumbnail, description, Short hook, Short script); round two 8/8/9/8/8/9/8, with exact wording that would bring opening and script to 9; that wording is in. Fact check by a second judge: 3 errors and 9 overstatements corrected.
+Gate B (all 280 shots before the join, then the finished film): round one opening 8, pacing 7, picture-to-voice 6, look 7, sound plan 7, ending 8, Short hook 8, Short 8; facts and ethics failed on eight pictures. Round two 8 / 8 / 8 / 8 / - / 8 / 9 / 8; facts, licences, originality pass; ethics passed after the last two repairs (the page on the device blanked, no beet pickers under the memorial), checked on the finished file. The opening stays at 8, below the 9 asked for.
+## Short
+Title: His Wife Thought It Was a Christmas Present #Shorts
+Hook: "His wife thought it was a Christmas present. It killed forty-four people." 52.6 s.
