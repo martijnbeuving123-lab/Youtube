@@ -1,0 +1,118 @@
+# Image credits
+
+- **c_bagroom**: The baggage department. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795432/
+- **c_beet**: Topping sugar beets. August Ehlen Farm. Adams County, Colorado, 1939. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017779000/
+- **c_beet5**: Farmers in sugar beet field. August Ehlen Farm. Adams County, Colorado, 1939. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017778952/
+- **c_beetnight**: Topping sugar beets. August Ehlen Farm. Adams County, Colorado, 1939. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017779000/
+- **c_beetnight_r2**: Topping sugar beets. August Ehlen Farm. Adams County, Colorado, 1939. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017779000/
+- **c_beetrows**: Sugar beet field before the harvest. Adams County, Colorado, 1939. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017778940/
+- **c_beettruck**: Farmers with load of sugar beets waiting at sugar beet dump. Adams County, Colorado, 1939. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017778995/
+- **c_cafe**: In the cafe at the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749941/
+- **c_cafe_b**: In the cafeteria at the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749936/
+- **c_cafe_c**: In the cafe at the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749934/
+- **c_cafe_d**: In the cafeteria at the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749936/
+- **c_cafe_d_r2**: In the cafeteria at the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749936/
+- **c_case**: The baggage, after being weighed at the ticket counter, goes down a chute to the baggage department. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795329/
+- **c_case2**: The baggage, after being weighed at the ticket counter, goes down a chute to the baggage department. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795329/
+- **c_case_r2**: The baggage, after being weighed at the ticket counter, goes down a chute to the baggage department. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795329/
+- **c_chute**: Checking the bags in the baggage department. The baggage comes down the chutes from the ticket counters directly above. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795454/
+- **c_chutecase**: The baggage, after being weighed at the ticket counter, goes down a chute to the baggage department. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795329/
+- **c_clockwall**: Elevator detail, Byron R. White U.S. Courthouse, Denver, Colorado, 2008. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2010719083/
+- **c_colonnade**: Through the colonnade at the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749970/
+- **c_corridor**: Corridor, Federal Building and U.S. Custom House, Denver, Colorado, 2008. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2010719095/
+- **c_counter_a**: At the ticket counter in the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749921/
+- **c_counter_b**: At the ticket counter in the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749921/
+- **c_counter_c**: Washington, D.C. Passenger at the ticket office of the municipal airport, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749782/
+- **c_counter_d**: Washington, D.C. Passenger at the ticket office of the municipal airport, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749782/
+- **c_court**: A courtroom scene, showing a photographer in the foreground, during the filming of "Black Marketing," a motion picture produced by the U.S. Office of War Information (OWI), and released August 19, 1943, 1943. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017857245/
+- **c_crashfield**: The crash area near Longmont, Colorado, November 1955 — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_crashtail**: The crash area near Longmont, Colorado, November 1955 — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_cust**: Side view, Federal Building and U.S. Custom House, Denver, Colorado, 2008. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2010719110/
+- **c_custdoor**: Front view, Federal Building and U.S. Custom House, Denver, Colorado, 2008. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2010719106/
+- **c_custsign**: Eagle detail, Federal Building and U.S. Custom House, Denver, Colorado, 2008. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2010719100/
+- **c_denver**: Denver, Colorado, 1942. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017815310/
+- **c_dicta**: All conversations between airliners and airport control room are recorded on these dictaphones. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795321/
+- **c_drive**: [Image from LOOK - Job 57-7201 titled Houston air conditioning], 1957. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2021683610/
+- **c_entrance**: At the entrance to the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017750003/
+- **c_entrance_d**: At the entrance to the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017749968/
+- **c_eyes**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_eyes_l**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_face**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_face_c**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_face_l**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_face_l_r2**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_field**: Airliners on field. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795441/
+- **c_fuel**: An airliner taking on baggage and fuel. Washington, D.C. municipal airport, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795424/
+- **c_half**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_half_l**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_half_r2**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_hall**: In the main waiting room at municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017750018/
+- **c_hall2**: The main waiting room of the municipal airport in Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017750021/
+- **c_hands**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_judge**: A courtroom scene from the filming of "Black Marketing," a motion picture produced by the U.S. Office of War Information (OWI), and released August 19, 1943, 1943. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017857244/
+- **c_jurors**: The jury in a courtroom scene during the filming of "Black Marketing," a motion picture produced by the U.S. Office of War Information (OWI) and released August 19, 1943, 1943. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017857248/
+- **c_jurybox**: Jury section in the courtroom in Franklin. Heard County, Georgia, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017794306/
+- **c_jurybox_b**: Jury section in the courtroom in Franklin. Heard County, Georgia, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017794307/
+- **c_jurybox_b_r2**: Jury section in the courtroom in Franklin. Heard County, Georgia, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017794307/
+- **c_jurybox_b_r3**: Jury section in the courtroom in Franklin. Heard County, Georgia, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017794307/
+- **c_jurybox_r2**: Jury section in the courtroom in Franklin. Heard County, Georgia, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017794306/
+- **c_lift**: Elevator doors, Federal Building and U.S. Custom House, Denver, Colorado, 2008. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2010719102/
+- **c_load**: Loading baggage aboard an airliner. Washington D.C. municipal airport, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795377/
+- **c_lobby**: Lobby, Federal Building and U.S. Custom House, Denver, Colorado, 2008. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2010719108/
+- **c_man**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_man_l**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_mouth**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_mouth_l**: Jack Gilbert Graham — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_nose**: Airliner about to take off. Washington, D.C. municipal airport, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795373/
+- **c_plane**: Passengers boarding an airliner. Washington, D.C. municipal airport, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795403/
+- **c_prop**: Waiting for the signal to take off. Washington, D.C. municipal airport, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795386/
+- **c_ranch**: Sugar beets and ranch buildings near Fort Collins, Colorado, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017808874/
+- **c_ranchnight**: Sugar beets and ranch buildings near Fort Collins, Colorado, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017808874/
+- **c_ranchnight_r2**: Sugar beets and ranch buildings near Fort Collins, Colorado, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017808874/
+- **c_range**: Snow-capped mountain near Buena Vista, Colorado, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017809291/
+- **c_range_n**: Snow-capped mountain near Buena Vista, Colorado, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017809291/
+- **c_receive**: The baggage receiving department. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795455/
+- **c_secret**: [Untitled photo, possibly related to: An interview between two men, concerning black marketing, while a stenographer takes notes], 1943. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017857257/
+- **c_snow**: Snow-covered mountains. Grand County, Colorado, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017789222/
+- **c_snow_n**: [Untitled photo, possibly related to: Snow-covered mountains. Grand County, Colorado], 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017789193/
+- **c_stand**: The newsstand in the waiting room. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795339/
+- **c_steno**: Philadelphia, Pennsylvania. An executive dictating to a stenographer at the W. Atlee Burpee Company, seed dealers, 1943. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017850010/
+- **c_steno_r2**: Philadelphia, Pennsylvania. An executive dictating to a stenographer at the W. Atlee Burpee Company, seed dealers, 1943. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017850010/
+- **c_supper**: Lancaster County, Pennsylvania. The Royer family at supper in the house on the Enos Royer farm, 1938. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017790520/
+- **c_supper_b**: Barto, Berks County, Pennsylvania. The Evans family at supper on the farm of Thomas G. Evans, a FSA (Farm Security Administration) client, 1938. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017790512/
+- **c_supperhands**: Barto, Berks County, Pennsylvania. The Evans family at supper on the farm of Thomas G. Evans, a FSA (Farm Security Administration) client, 1938. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017790512/
+- **c_t_accept**: Evening Star (Washington, D.C.), 1956-05-07, page 8. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1956-05-07/ed-1/?sp=8
+- **c_t_airbias**: Evening Star (Washington, D.C.), 1956-04-26, page 12. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1956-04-26/ed-1/?sp=12
+- **c_t_calmest**: Evening Star (Washington, D.C.), 1957-01-12, page 2. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1957-01-12/ed-1/?sp=2
+- **c_t_coldly**: Evening Star (Washington, D.C.), 1956-04-24, page 2. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1956-04-24/ed-1/?sp=2
+- **c_t_crash**: Evening Star (Washington, D.C.), 1955-11-02, page 1. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1955-11-02/ed-1/?sp=1
+- **c_t_deathcell**: Evening Star (Washington, D.C.), 1956-05-16, page 18. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1956-05-16/ed-1/?sp=18
+- **c_t_executed**: Evening Star (Washington, D.C.), 1957-01-12, page 2. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1957-01-12/ed-1/?sp=2
+- **c_t_gaschamber**: Evening Star (Washington, D.C.), 1956-04-26, page 12. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1956-04-26/ed-1/?sp=12
+- **c_t_guilty**: Evening Star (Washington, D.C.), 1956-05-05, page 2. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1956-05-05/ed-1/?sp=2
+- **c_t_heji**: Evening Star (Washington, D.C.), 1955-11-02, page 1. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1955-11-02/ed-1/?sp=1
+- **c_t_hisconf**: Evening Star (Washington, D.C.), 1956-04-28, page 2. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1956-04-28/ed-1/?sp=2
+- **c_t_innocent**: Evening Star (Washington, D.C.), 1956-05-05, page 2. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1956-05-05/ed-1/?sp=2
+- **c_t_life**: Evening Star (Washington, D.C.), 1956-04-24, page 2. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1956-04-24/ed-1/?sp=2
+- **c_t_medicine**: Evening Star (Washington, D.C.), 1955-10-07, page 1. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1955-10-07/ed-1/?sp=1
+- **c_t_medicine2**: Evening Star (Washington, D.C.), 1955-10-07, page 1. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1955-10-07/ed-1/?sp=1
+- **c_t_neverdis**: Evening Star (Washington, D.C.), 1957-01-12, page 2. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1957-01-12/ed-1/?sp=2
+- **c_t_papers**: Evening Star (Washington, D.C.), 1956-05-07, page 8. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1956-05-07/ed-1/?sp=8
+- **c_t_saboteur**: Evening Star (Washington, D.C.), 1955-11-14, page 1. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1955-11-14/ed-1/?sp=1
+- **c_t_ten**: Evening Star (Washington, D.C.), 1955-11-14, page 1. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1955-11-14/ed-1/?sp=1
+- **c_t_yessir**: Evening Star (Washington, D.C.), 1956-04-28, page 2. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1956-04-28/ed-1/?sp=2
+- **c_t_youmean**: Evening Star (Washington, D.C.), 1956-04-28, page 2. Library of Congress. Library of Congress, Chronicling America. https://www.loc.gov/resource/sn83045462/1956-04-28/ed-1/?sp=2
+- **c_tags**: Baggage tags behind the ticket counter. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795338/
+- **c_tags2**: Baggage tags behind the ticket counter. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795338/
+- **c_tail**: Tail of United Air Lines Flight 629, Colorado, November 1955 — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_tail_n**: Tail of United Air Lines Flight 629, Colorado, November 1955 — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_tail_n_r2**: Tail of United Air Lines Flight 629, Colorado, November 1955 — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_tailnum**: Tail of United Air Lines Flight 629, Colorado, November 1955 — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_tailnum_r2**: Tail of United Air Lines Flight 629, Colorado, November 1955 — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_taxi**: An airliner taxiing down the field. Washington.,D.C. municipal airport, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795405/
+- **c_typer**: Battle-scarred typewriter. Veteran of World War II, this typewriter has been through a Japanese bombing at sea. Everything in the room in which it was located was completely demolished except the typewriter, including the table on which it was standing. Note damaged carriage--the result of a bomb, 1942. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017694250/
+- **c_typist**: Typewriter, 1942. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017698702/
+- **c_weigh**: The baggage, after being weighed at the ticket counter, goes down a chute to the baggage department. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795329/
+- **c_wreck**: The wreckage of Flight 629 in a Denver warehouse — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_wreck_b**: The wreckage of Flight 629 in a Denver warehouse — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- **c_wreck_c**: The wreckage of Flight 629 in a Denver warehouse — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham

@@ -125,7 +125,7 @@ b("72","empty witness chair","""Graham had promised the reporters that he would 
 b("73","verdict","""They were out for a little over an hour. Guilty, and death. Gloria broke down. He bit his lip, and told the reporters that he was innocent.""",0,"guilty")
 b("74","affidavit","""And the very next day he signed a paper in his cell. I accept the verdict of the jury, and desire that it be carried out with all convenient speed.
 His lawyers appealed all the same. He told the judge that nobody had asked him.""",0,"he wants it done")
-b("77","1:33 AM","""So why did he do it? He stood to inherit, and he had hidden that policy. On the night itself, the man in charge of the interview rang Washington, and somebody made a note. Graham did this in order to collect the insurance.
+b("77","1:33 AM","""So why did he do it? He stood to inherit, and he had hidden that policy. On the night itself, the man in charge of the interview rang Washington, and somebody made a note. He did this in order to collect the insurance.
 But now look at the log again. One thirty-three in the morning. They ask him once more. Was it for the money? No, he says. He doesn't know why. And then a secretary takes this down.""",0,"two reasons in one night")
 b("78","stenographer's notes","""I would like to state that my reason for causing this plane crash was because I just wanted to end my own life, and I was scared to do it myself. I knew I would be found out. And my life would be ended, because of what I did. If it was not found out, I intended to tell somebody.""",0,"his own words")
 b("79","analysis","""That makes two reasons, in one night. It could be one more story. He had hoped for the mountains, and even after the verdict he was telling reporters that he was innocent.

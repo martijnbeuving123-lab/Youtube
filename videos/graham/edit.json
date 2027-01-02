@@ -1,0 +1,1806 @@
+{
+ "look": "modern",
+ "tone": "faded",
+ "paper": "file",
+ "music_db": -17,
+ "outro": false,
+ "cta": [
+  {
+   "beat": "90"
+  }
+ ],
+ "beats": [
+  {
+   "id": "01",
+   "visual": "assets/cards/scale.mp4",
+   "shots": [
+    "assets/cards/scale.mp4",
+    "assets/img/c_weigh.jpg",
+    "assets/img/c_case.jpg",
+    "assets/img/c_counter_a.jpg"
+   ],
+   "at": [
+    0.0,
+    1.42,
+    3.82,
+    5.88
+   ],
+   "captions": {
+    "assets/img/c_weigh.jpg": "Washington airport, 1941 · illustrative · Library of Congress"
+   },
+   "mood": "tension",
+   "amb": "crowd",
+   "amb_gain": 0.5,
+   "fx": [
+    {
+     "at": 0.45,
+     "kind": "stamp",
+     "gain": 0.9
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "02",
+   "visual": "assets/img/c_counter_c.jpg",
+   "shots": [
+    "assets/img/c_counter_c.jpg",
+    "assets/img/c_counter_b.jpg",
+    "assets/img/c_case2.jpg"
+   ],
+   "at": [
+    0.0,
+    1.48,
+    3.25
+   ],
+   "captions": {
+    "assets/img/c_counter_c.jpg": "The words are from Time magazine, 28 November 1955"
+   },
+   "pace": "fast"
+  },
+  {
+   "id": "03",
+   "visual": "assets/cards/straps.mp4",
+   "shots": [
+    "assets/cards/straps.mp4",
+    "assets/img/c_weigh.jpg",
+    "assets/img/c_eyes.jpg",
+    "assets/cards/tagq.mp4"
+   ],
+   "at": [
+    0.0,
+    2.11,
+    3.77,
+    6.57
+   ],
+   "captions": {},
+   "fx": [
+    {
+     "at": 0.5,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 1.1,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 1.7,
+     "kind": "step",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "90",
+   "visual": "assets/cards/title.mp4",
+   "shots": [
+    "assets/cards/title.mp4",
+    "assets/img/c_entrance.jpg",
+    "assets/img/c_plane.jpg"
+   ],
+   "at": [
+    0.0,
+    1.54,
+    4.79
+   ],
+   "captions": {
+    "assets/img/c_entrance.jpg": "Washington airport, 1941 · illustrative · Library of Congress",
+    "assets/img/c_plane.jpg": "Washington airport, 1941 · illustrative · Library of Congress"
+   },
+   "mood": "calm",
+   "amb": "none",
+   "breathe": 0.5,
+   "fx": [
+    {
+     "at": 0.2,
+     "kind": "stamp",
+     "gain": 0.8
+    }
+   ],
+   "title_card": true
+  },
+  {
+   "id": "04",
+   "visual": "assets/cards/machine.mp4",
+   "shots": [
+    "assets/cards/machine.mp4",
+    "assets/cards/stamp.mp4"
+   ],
+   "at": [
+    0.0,
+    11.82
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "crowd",
+   "amb_gain": 0.4
+  },
+  {
+   "id": "05",
+   "visual": "assets/cards/board.mp4",
+   "shots": [
+    "assets/cards/board.mp4",
+    "assets/img/c_hall.jpg",
+    "assets/img/c_plane.jpg",
+    "assets/cards/clock_gate2.mp4",
+    "assets/img/c_taxi.jpg",
+    "assets/img/c_cafe.jpg"
+   ],
+   "at": [
+    0.0,
+    4.11,
+    4.96,
+    7.94,
+    9.37,
+    11.65
+   ],
+   "captions": {
+    "assets/img/c_hall.jpg": "Washington airport, 1941 · illustrative · Library of Congress",
+    "assets/img/c_cafe.jpg": "Washington airport, 1941 · illustrative · Library of Congress"
+   },
+   "amb": "clock",
+   "amb_gain": 0.7,
+   "pace": "fast"
+  },
+  {
+   "id": "06",
+   "visual": "assets/img/c_cafe_b.jpg",
+   "shots": [
+    "assets/img/c_cafe_b.jpg",
+    "assets/img/c_colonnade.jpg",
+    "assets/img/c_cafe_d.jpg",
+    "assets/img/c_cafe_d_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    2.45,
+    4.91,
+    6.65
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "room",
+   "fx": [
+    {
+     "at": 2.4,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 2.9,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 3.4,
+     "kind": "step",
+     "gain": 0.6
+    },
+    {
+     "at": 4.2,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "07",
+   "visual": "assets/img/c_stand.jpg",
+   "shots": [
+    "assets/img/c_stand.jpg",
+    "assets/img/c_cafe_c.jpg",
+    "assets/cards/firesky.mp4"
+   ],
+   "at": [
+    0.0,
+    2.91,
+    7.48
+   ],
+   "captions": {
+    "assets/cards/firesky.mp4": "Our picture"
+   },
+   "mood": "tension",
+   "amb": "crowd",
+   "amb_gain": 0.35
+  },
+  {
+   "id": "08",
+   "visual": "assets/img/c_custsign.jpg",
+   "shots": [
+    "assets/img/c_custsign.jpg",
+    "assets/img/c_half.jpg",
+    "assets/img/c_half_r2.jpg",
+    "assets/cards/gift.mp4"
+   ],
+   "at": [
+    0.0,
+    2.68,
+    4.85,
+    7.02
+   ],
+   "captions": {
+    "assets/img/c_custsign.jpg": "The Denver building where the FBI had its office",
+    "assets/img/c_half.jpg": "Jack Graham · FBI photograph, 1955",
+    "assets/cards/gift.mp4": "Our drawing · the paper as he described it"
+   },
+   "mood": "reveal",
+   "amb": "none",
+   "breathe": 1.0,
+   "pace": "fast"
+  },
+  {
+   "id": "09",
+   "visual": "assets/img/c_wreck.jpg",
+   "shots": [
+    "assets/img/c_wreck.jpg",
+    "assets/cards/l_head.mp4",
+    "assets/cards/l_133.mp4",
+    "assets/img/c_eyes.jpg"
+   ],
+   "at": [
+    0.0,
+    2.05,
+    6.74,
+    8.57
+   ],
+   "captions": {
+    "assets/img/c_wreck.jpg": "The wreckage in a Denver warehouse · FBI",
+    "assets/cards/l_head.mp4": "The FBI log · 13 November 1955",
+    "assets/cards/l_133.mp4": "The FBI log"
+   },
+   "mood": "dread",
+   "fx": [
+    {
+     "at": 5.0,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "visual": "assets/cards/map_field.mp4",
+   "shots": [
+    "assets/cards/map_field.mp4",
+    "assets/img/c_ranchnight.jpg",
+    "assets/img/c_supper.jpg",
+    "assets/img/c_supperhands.jpg",
+    "assets/cards/clock_seven.mp4"
+   ],
+   "at": [
+    0.0,
+    3.77,
+    5.42,
+    7.88,
+    9.31
+   ],
+   "captions": {
+    "assets/cards/map_field.mp4": "Our map",
+    "assets/img/c_ranchnight.jpg": "Colorado farmland, darkened · illustrative",
+    "assets/img/c_supper.jpg": "A farm family at supper, 1938 · illustrative"
+   },
+   "mood": "tension",
+   "amb": "wind",
+   "pause_before": 0.8,
+   "break": "none",
+   "pace": "fast"
+  },
+  {
+   "id": "11",
+   "visual": "assets/img/c_ranchnight.jpg",
+   "shots": [
+    "assets/img/c_ranchnight.jpg",
+    "assets/img/c_ranchnight_r2.jpg",
+    "assets/cards/firesky.mp4",
+    "assets/img/c_beetnight.jpg",
+    "assets/img/c_beetnight_r2.jpg",
+    "assets/cards/firesky2.mp4"
+   ],
+   "at": [
+    0.0,
+    2.57,
+    5.14,
+    8.28,
+    10.82,
+    13.37
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "fire",
+   "pace": "fast"
+  },
+  {
+   "id": "12",
+   "visual": "assets/cards/headlights.mp4",
+   "shots": [
+    "assets/cards/headlights.mp4",
+    "assets/img/c_beetrows.jpg",
+    "assets/cards/headlights.mp4"
+   ],
+   "at": [
+    0.0,
+    4.17,
+    5.77
+   ],
+   "captions": {},
+   "amb": "wind",
+   "amb_gain": 1.1,
+   "pace": "fast"
+  },
+  {
+   "id": "13",
+   "visual": "assets/cards/torchtail.mp4",
+   "shots": [
+    "assets/cards/torchtail.mp4",
+    "assets/img/c_tailnum.jpg",
+    "assets/img/c_tailnum_r2.jpg",
+    "assets/img/c_tail_n.jpg",
+    "assets/img/c_tail_n_r2.jpg",
+    "assets/cards/big_dynamite.mp4"
+   ],
+   "at": [
+    0.0,
+    2.85,
+    4.71,
+    6.57,
+    9.31,
+    12.05
+   ],
+   "captions": {
+    "assets/img/c_tailnum.jpg": "The tail of Flight 629 · FBI"
+   },
+   "mood": "dread",
+   "amb": "fire",
+   "amb_gain": 0.6,
+   "pace": "fast"
+  },
+  {
+   "id": "14",
+   "visual": "assets/cards/twolights.mp4",
+   "shots": [
+    "assets/cards/twolights.mp4",
+    "assets/cards/rollcall.mp4"
+   ],
+   "at": [
+    0.0,
+    4.22
+   ],
+   "captions": {
+    "assets/cards/twolights.mp4": "Our picture"
+   },
+   "mood": "tension",
+   "amb": "none",
+   "breathe": 1.5,
+   "pace": "fast"
+  },
+  {
+   "id": "15",
+   "visual": "assets/img/c_crashfield.jpg",
+   "shots": [
+    "assets/img/c_crashfield.jpg",
+    "assets/cards/who44.mp4",
+    "assets/img/c_t_crash.jpg",
+    "assets/img/c_beet.jpg"
+   ],
+   "at": [
+    0.0,
+    0.85,
+    3.48,
+    5.99
+   ],
+   "captions": {
+    "assets/img/c_crashfield.jpg": "The field near Longmont, Colorado · FBI",
+    "assets/img/c_t_crash.jpg": "Evening Star, 2 November 1955",
+    "assets/img/c_beet.jpg": "A Colorado beet field, 1930s · illustrative"
+   },
+   "mood": "sorrow",
+   "amb": "wind",
+   "breathe": 2.4
+  },
+  {
+   "id": "16",
+   "visual": "assets/cards/scale.mp4",
+   "shots": [
+    "assets/cards/scale.mp4",
+    "assets/img/c_snow.jpg",
+    "assets/cards/phone_night.mp4",
+    "assets/img/c_man.jpg"
+   ],
+   "at": [
+    0.0,
+    4.62,
+    8.22,
+    13.82
+   ],
+   "captions": {
+    "assets/img/c_snow.jpg": "Illustrative",
+    "assets/img/c_man.jpg": "Jack Graham, photographed by the FBI"
+   },
+   "mood": "sorrow",
+   "amb": "none"
+  },
+  {
+   "id": "17",
+   "visual": "assets/img/c_beettruck.jpg",
+   "shots": [
+    "assets/img/c_beettruck.jpg",
+    "assets/img/c_crashfield.jpg",
+    "assets/img/c_hands.jpg"
+   ],
+   "at": [
+    0.0,
+    2.62,
+    5.59
+   ],
+   "captions": {
+    "assets/img/c_beettruck.jpg": "Colorado, 1930s · illustrative"
+   },
+   "mood": "dread",
+   "amb": "wind",
+   "breathe": 1.5
+  },
+  {
+   "id": "19",
+   "visual": "assets/cards/grid.mp4",
+   "shots": [
+    "assets/cards/grid.mp4",
+    "assets/img/c_crashtail.jpg",
+    "assets/img/c_tail.jpg",
+    "assets/img/c_wreck_c.jpg"
+   ],
+   "at": [
+    0.0,
+    5.99,
+    9.54,
+    15.71
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "wind",
+   "amb_gain": 0.5,
+   "pause_before": 0.9,
+   "break": "low"
+  },
+  {
+   "id": "20",
+   "visual": "assets/img/c_wreck.jpg",
+   "shots": [
+    "assets/img/c_wreck.jpg",
+    "assets/img/c_wreck_b.jpg",
+    "assets/cards/hold4.mp4"
+   ],
+   "at": [
+    0.0,
+    3.19,
+    7.02
+   ],
+   "captions": {},
+   "amb": "room"
+  },
+  {
+   "id": "21",
+   "visual": "assets/img/c_wreck_b.jpg",
+   "shots": [
+    "assets/img/c_wreck_b.jpg",
+    "assets/cards/frag.mp4"
+   ],
+   "at": [
+    0.0,
+    6.11
+   ],
+   "captions": {},
+   "mood": "reveal",
+   "amb": "none"
+  },
+  {
+   "id": "22",
+   "visual": "assets/img/c_tags.jpg",
+   "shots": [
+    "assets/img/c_tags.jpg",
+    "assets/img/c_receive.jpg",
+    "assets/cards/who44.mp4"
+   ],
+   "at": [
+    0.0,
+    1.82,
+    3.94
+   ],
+   "captions": {
+    "assets/img/c_tags.jpg": "Washington airport, 1941 · illustrative · Library of Congress"
+   },
+   "mood": "dread"
+  },
+  {
+   "id": "23",
+   "visual": "assets/cards/who44.mp4",
+   "shots": [
+    "assets/cards/who44.mp4",
+    "assets/img/c_tags2.jpg",
+    "assets/img/c_bagroom.jpg"
+   ],
+   "at": [
+    0.0,
+    2.74,
+    6.39
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "room"
+  },
+  {
+   "id": "24",
+   "visual": "assets/img/c_chutecase.jpg",
+   "shots": [
+    "assets/img/c_chutecase.jpg",
+    "assets/cards/emptyspace.mp4"
+   ],
+   "at": [
+    0.0,
+    2.57
+   ],
+   "captions": {
+    "assets/img/c_chutecase.jpg": "Washington airport, 1941 · illustrative · Library of Congress"
+   },
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 1.6
+  },
+  {
+   "id": "25",
+   "visual": "assets/cards/handbag.mp4",
+   "shots": [
+    "assets/cards/handbag.mp4",
+    "assets/cards/wanted.mp4"
+   ],
+   "at": [
+    0.0,
+    6.62
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "none",
+   "fx": [
+    {
+     "at": 6.0,
+     "kind": "stamp",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "26",
+   "visual": "assets/img/c_denver.jpg",
+   "shots": [
+    "assets/img/c_denver.jpg",
+    "assets/img/c_typer.jpg",
+    "assets/cards/cheques.mp4",
+    "assets/cards/car_day.mp4"
+   ],
+   "at": [
+    0.0,
+    2.91,
+    4.17,
+    11.88
+   ],
+   "captions": {
+    "assets/img/c_denver.jpg": "Denver, 1942",
+    "assets/img/c_typer.jpg": "Illustrative"
+   },
+   "mood": "chase",
+   "amb": "street",
+   "amb_gain": 0.5,
+   "pace": "fast"
+  },
+  {
+   "id": "27",
+   "visual": "assets/cards/roadblock.mp4",
+   "shots": [
+    "assets/cards/roadblock.mp4",
+    "assets/cards/flash.mp4"
+   ],
+   "at": [
+    0.0,
+    7.99
+   ],
+   "captions": {
+    "assets/cards/roadblock.mp4": "Our drawing"
+   },
+   "amb": "none",
+   "pace": "fast"
+  },
+  {
+   "id": "28",
+   "visual": "assets/cards/probation.mp4",
+   "shots": [
+    "assets/cards/probation.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "calm",
+   "breathe": 0.6
+  },
+  {
+   "id": "67",
+   "visual": "assets/img/c_ranch.jpg",
+   "shots": [
+    "assets/img/c_ranch.jpg",
+    "assets/cards/l_schoolwide.mp4",
+    "assets/cards/l_school.mp4"
+   ],
+   "at": [
+    0.0,
+    7.37,
+    11.37
+   ],
+   "captions": {
+    "assets/img/c_ranch.jpg": "Northern Colorado · illustrative",
+    "assets/cards/l_schoolwide.mp4": "FBI report, November 1955"
+   },
+   "mood": "sorrow",
+   "amb": "none",
+   "pause_before": 0.6,
+   "break": "none"
+  },
+  {
+   "id": "68",
+   "visual": "assets/cards/l_june.mp4",
+   "shots": [
+    "assets/cards/l_june.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 2.0
+  },
+  {
+   "id": "29",
+   "visual": "assets/img/c_lobby.jpg",
+   "shots": [
+    "assets/img/c_lobby.jpg",
+    "assets/img/c_face.jpg",
+    "assets/img/c_case2.jpg",
+    "assets/cards/shells.mp4"
+   ],
+   "at": [
+    0.0,
+    4.28,
+    7.82,
+    9.94
+   ],
+   "captions": {
+    "assets/img/c_lobby.jpg": "The Denver Custom House"
+   },
+   "mood": "tension",
+   "amb": "room"
+  },
+  {
+   "id": "30",
+   "visual": "assets/img/c_supper_b.jpg",
+   "shots": [
+    "assets/img/c_supper_b.jpg",
+    "assets/cards/gift.mp4",
+    "assets/cards/giftcase.mp4",
+    "assets/cards/gift.mp4",
+    "assets/cards/tools.mp4"
+   ],
+   "at": [
+    0.0,
+    5.59,
+    7.99,
+    11.48,
+    13.14
+   ],
+   "captions": {},
+   "mood": "calm",
+   "amb": "room"
+  },
+  {
+   "id": "31",
+   "visual": "assets/img/c_supper.jpg",
+   "shots": [
+    "assets/img/c_supper.jpg",
+    "assets/cards/giftcase.mp4",
+    "assets/cards/firesky.mp4",
+    "assets/cards/big_thatisit.mp4"
+   ],
+   "at": [
+    0.0,
+    3.59,
+    7.19,
+    10.97
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "none",
+   "breathe": 1.2
+  },
+  {
+   "id": "32",
+   "visual": "assets/img/c_cust.jpg",
+   "shots": [
+    "assets/img/c_cust.jpg",
+    "assets/cards/hesays.mp4",
+    "assets/img/c_custdoor.jpg",
+    "assets/img/c_wreck_b.jpg"
+   ],
+   "at": [
+    0.0,
+    1.88,
+    6.22,
+    9.42
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "street",
+   "amb_gain": 0.5
+  },
+  {
+   "id": "33",
+   "visual": "assets/cards/l_head.mp4",
+   "shots": [
+    "assets/cards/l_head.mp4",
+    "assets/img/c_clockwall.jpg",
+    "assets/img/c_wreck_b.jpg",
+    "assets/img/c_lift.jpg",
+    "assets/img/c_man_l.jpg"
+   ],
+   "at": [
+    0.0,
+    2.62,
+    5.08,
+    11.02,
+    12.97
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "clock",
+   "pause_before": 1.2,
+   "break": "hit"
+  },
+  {
+   "id": "34",
+   "visual": "assets/img/c_corridor.jpg",
+   "shots": [
+    "assets/img/c_corridor.jpg"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {
+    "assets/img/c_corridor.jpg": "The Denver Custom House, where the FBI had its office"
+   },
+   "amb": "clock",
+   "breathe": 1.5
+  },
+  {
+   "id": "35",
+   "visual": "assets/cards/l_640.mp4",
+   "shots": [
+    "assets/cards/l_640.mp4",
+    "assets/cards/phone_desk.mp4",
+    "assets/img/c_corridor.jpg",
+    "assets/img/c_face_l.jpg"
+   ],
+   "at": [
+    0.0,
+    8.91,
+    10.97,
+    13.59
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "clock",
+   "amb_gain": 0.8
+  },
+  {
+   "id": "36",
+   "visual": "assets/cards/l_726.mp4",
+   "shots": [
+    "assets/cards/l_726.mp4",
+    "assets/img/c_secret.jpg",
+    "assets/cards/l_726.mp4"
+   ],
+   "at": [
+    0.0,
+    0.85,
+    4.39
+   ],
+   "captions": {
+    "assets/img/c_secret.jpg": "Illustrative, 1943"
+   },
+   "fx": [
+    {
+     "at": 6.6,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "37",
+   "visual": "assets/cards/story1.mp4",
+   "shots": [
+    "assets/cards/story1.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "clock",
+   "fx": [
+    {
+     "at": 0.9,
+     "kind": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "38",
+   "visual": "assets/cards/story2.mp4",
+   "shots": [
+    "assets/cards/story2.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "fx": [
+    {
+     "at": 0.9,
+     "kind": "stamp",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "39",
+   "visual": "assets/cards/story3.mp4",
+   "shots": [
+    "assets/cards/story3.mp4",
+    "assets/img/c_corridor.jpg",
+    "assets/cards/gift.mp4",
+    "assets/cards/fromus.mp4"
+   ],
+   "at": [
+    0.0,
+    8.91,
+    12.79,
+    17.71
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "clock",
+   "amb_gain": 0.6
+  },
+  {
+   "id": "40",
+   "visual": "assets/cards/stories.mp4",
+   "shots": [
+    "assets/cards/stories.mp4",
+    "assets/img/c_eyes_l.jpg"
+   ],
+   "at": [
+    0.0,
+    5.37
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "clock",
+   "breathe": 1.0
+  },
+  {
+   "id": "41",
+   "visual": "assets/cards/house_night.mp4",
+   "shots": [
+    "assets/cards/house_night.mp4",
+    "assets/img/c_supperhands.jpg",
+    "assets/cards/house_night2.mp4"
+   ],
+   "at": [
+    0.0,
+    5.19,
+    6.74
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "night",
+   "pause_before": 0.5,
+   "break": "riser",
+   "pace": "fast"
+  },
+  {
+   "id": "42",
+   "visual": "assets/cards/shells.mp4",
+   "shots": [
+    "assets/cards/shells.mp4",
+    "assets/img/c_case.jpg",
+    "assets/img/c_case_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    4.74,
+    6.71
+   ],
+   "captions": {},
+   "fx": [
+    {
+     "at": 0.9,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "43",
+   "visual": "assets/cards/chest.mp4",
+   "shots": [
+    "assets/cards/chest.mp4",
+    "assets/cards/stamp.mp4",
+    "assets/img/c_mouth_l.jpg"
+   ],
+   "at": [
+    0.0,
+    8.22,
+    13.77
+   ],
+   "captions": {},
+   "amb": "none",
+   "fx": [
+    {
+     "at": 4.0,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "44",
+   "visual": "assets/cards/house_night2.mp4",
+   "shots": [
+    "assets/cards/house_night2.mp4",
+    "assets/cards/wire.mp4"
+   ],
+   "at": [
+    0.0,
+    3.65
+   ],
+   "captions": {},
+   "amb": "none",
+   "pace": "fast"
+  },
+  {
+   "id": "45",
+   "visual": "assets/cards/l_1106.mp4",
+   "shots": [
+    "assets/cards/l_1106.mp4",
+    "assets/cards/shells.mp4",
+    "assets/cards/l_1127.mp4",
+    "assets/img/c_eyes_l.jpg"
+   ],
+   "at": [
+    0.0,
+    2.79,
+    4.22,
+    12.45
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "clock",
+   "fx": [
+    {
+     "at": 0.9,
+     "kind": "door",
+     "gain": 0.6
+    },
+    {
+     "at": 7.2,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "46",
+   "visual": "assets/cards/l_1136.mp4",
+   "shots": [
+    "assets/cards/l_1136.mp4",
+    "assets/img/c_steno.jpg",
+    "assets/img/c_steno_r2.jpg",
+    "assets/cards/giftcase.mp4",
+    "assets/img/c_face_l.jpg",
+    "assets/img/c_face_l_r2.jpg"
+   ],
+   "at": [
+    0.0,
+    3.19,
+    5.3,
+    7.42,
+    9.19,
+    11.33
+   ],
+   "captions": {
+    "assets/img/c_steno.jpg": "Illustrative, 1943"
+   },
+   "mood": "dread",
+   "amb": "clock",
+   "amb_gain": 0.6,
+   "pace": "fast"
+  },
+  {
+   "id": "47",
+   "visual": "assets/cards/l_1149.mp4",
+   "shots": [
+    "assets/cards/l_1149.mp4",
+    "assets/cards/l_prosec.mp4"
+   ],
+   "at": [
+    0.0,
+    3.25
+   ],
+   "captions": {
+    "assets/cards/l_prosec.mp4": "FBI summary for Washington"
+   },
+   "mood": "silence",
+   "amb": "clock",
+   "breathe": 1.4,
+   "pace": "fast"
+  },
+  {
+   "id": "48",
+   "visual": "assets/cards/l_1153.mp4",
+   "shots": [
+    "assets/cards/l_1153.mp4",
+    "assets/cards/l_1157.mp4",
+    "assets/cards/l_1201.mp4"
+   ],
+   "at": [
+    0.0,
+    2.45,
+    5.19
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "clock",
+   "amb_gain": 1.0,
+   "fx": [
+    {
+     "at": 3.2,
+     "kind": "door",
+     "gain": 0.6
+    },
+    {
+     "at": 5.6,
+     "kind": "door",
+     "gain": 0.6
+    }
+   ],
+   "pace": "fast"
+  },
+  {
+   "id": "49",
+   "visual": "assets/cards/water.mp4",
+   "shots": [
+    "assets/cards/water.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "clock",
+   "amb_gain": 0.8,
+   "breathe": 2.6,
+   "pace": "fast"
+  },
+  {
+   "id": "50",
+   "visual": "assets/cards/l_1207.mp4",
+   "shots": [
+    "assets/cards/l_1207.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 2.4
+  },
+  {
+   "id": "51",
+   "visual": "assets/img/c_half_l.jpg",
+   "shots": [
+    "assets/img/c_half_l.jpg",
+    "assets/cards/drivein.mp4"
+   ],
+   "at": [
+    0.0,
+    3.54
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "none"
+  },
+  {
+   "id": "52",
+   "visual": "assets/cards/train.mp4",
+   "shots": [
+    "assets/cards/train.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {
+    "assets/cards/train.mp4": "Our drawing"
+   },
+   "mood": "chase",
+   "amb": "train",
+   "pace": "fast"
+  },
+  {
+   "id": "53",
+   "visual": "assets/img/c_t_medicine.jpg",
+   "shots": [
+    "assets/img/c_t_medicine.jpg",
+    "assets/img/c_snow.jpg",
+    "assets/img/c_t_medicine2.jpg",
+    "assets/cards/bar.mp4",
+    "assets/img/c_mouth_l.jpg"
+   ],
+   "at": [
+    0.0,
+    3.77,
+    6.62,
+    9.59,
+    13.65
+   ],
+   "captions": {
+    "assets/img/c_t_medicine.jpg": "Evening Star, 7 October 1955"
+   },
+   "mood": "dread",
+   "amb": "crowd",
+   "amb_gain": 0.35
+  },
+  {
+   "id": "54",
+   "visual": "assets/cards/bar.mp4",
+   "shots": [
+    "assets/cards/bar.mp4",
+    "assets/cards/lineup.mp4",
+    "assets/cards/store.mp4"
+   ],
+   "at": [
+    0.0,
+    6.22,
+    13.02
+   ],
+   "captions": {
+    "assets/cards/lineup.mp4": "Our drawing"
+   },
+   "mood": "tension",
+   "amb": "room",
+   "breathe": 0.8
+  },
+  {
+   "id": "55",
+   "visual": "assets/cards/clock_515.mp4",
+   "shots": [
+    "assets/cards/clock_515.mp4",
+    "assets/cards/house_day.mp4",
+    "assets/cards/house_day2.mp4"
+   ],
+   "at": [
+    0.0,
+    4.57,
+    10.57
+   ],
+   "captions": {},
+   "mood": "tension",
+   "amb": "street",
+   "amb_gain": 0.4,
+   "pause_before": 1.0,
+   "break": "low",
+   "pace": "fast"
+  },
+  {
+   "id": "56",
+   "visual": "assets/cards/toolsx.mp4",
+   "shots": [
+    "assets/cards/toolsx.mp4",
+    "assets/cards/timer.mp4",
+    "assets/cards/giftcase2.mp4"
+   ],
+   "at": [
+    0.0,
+    4.17,
+    8.79
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "none",
+   "breathe": 1.2,
+   "pace": "fast"
+  },
+  {
+   "id": "57",
+   "visual": "assets/cards/timer_run.mp4",
+   "shots": [
+    "assets/cards/timer_run.mp4",
+    "assets/cards/straps.mp4",
+    "assets/cards/carboot.mp4"
+   ],
+   "at": [
+    0.0,
+    1.94,
+    4.68
+   ],
+   "captions": {},
+   "mood": "chase",
+   "amb": "street",
+   "pace": "fast"
+  },
+  {
+   "id": "58",
+   "visual": "assets/img/c_entrance_d.jpg",
+   "shots": [
+    "assets/img/c_entrance_d.jpg",
+    "assets/img/c_case.jpg",
+    "assets/cards/timer_air.mp4",
+    "assets/cards/scale.mp4"
+   ],
+   "at": [
+    0.0,
+    3.37,
+    4.74,
+    6.97
+   ],
+   "captions": {},
+   "amb": "crowd",
+   "amb_gain": 0.5,
+   "pace": "fast"
+  },
+  {
+   "id": "59",
+   "visual": "assets/img/c_counter_a.jpg",
+   "shots": [
+    "assets/img/c_counter_a.jpg",
+    "assets/img/c_case2.jpg",
+    "assets/cards/tagq.mp4"
+   ],
+   "at": [
+    0.0,
+    1.08,
+    2.97
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 2.0
+  },
+  {
+   "id": "60",
+   "visual": "assets/cards/board.mp4",
+   "shots": [
+    "assets/cards/board.mp4",
+    "assets/img/c_plane.jpg",
+    "assets/cards/map_mtn.mp4",
+    "assets/cards/clock_gate2.mp4",
+    "assets/img/c_hall.jpg",
+    "assets/cards/timer_gate.mp4"
+   ],
+   "at": [
+    0.0,
+    2.91,
+    4.22,
+    9.08,
+    11.25,
+    12.85
+   ],
+   "captions": {
+    "assets/cards/map_mtn.mp4": "Our map"
+   },
+   "mood": "chase",
+   "amb": "clock",
+   "pace": "fast"
+  },
+  {
+   "id": "61",
+   "visual": "assets/img/c_taxi.jpg",
+   "shots": [
+    "assets/img/c_taxi.jpg",
+    "assets/img/c_snow_n.jpg",
+    "assets/cards/map_field.mp4",
+    "assets/img/c_crashfield.jpg",
+    "assets/cards/frag.mp4",
+    "assets/img/c_range_n.jpg"
+   ],
+   "at": [
+    0.0,
+    1.77,
+    4.74,
+    6.51,
+    8.45,
+    11.25
+   ],
+   "captions": {
+    "assets/img/c_range_n.jpg": "The mountains of Colorado · illustrative"
+   },
+   "mood": "reveal",
+   "amb": "wind",
+   "amb_gain": 0.5
+  },
+  {
+   "id": "62",
+   "visual": "assets/cards/l_321.mp4",
+   "shots": [
+    "assets/cards/l_321.mp4",
+    "assets/cards/l_342.mp4",
+    "assets/img/c_man.jpg",
+    "assets/img/c_face.jpg",
+    "assets/cards/l_133.mp4"
+   ],
+   "at": [
+    0.0,
+    3.25,
+    4.97,
+    6.68,
+    9.71
+   ],
+   "captions": {},
+   "mood": "dread",
+   "amb": "none",
+   "fx": [
+    {
+     "at": 6.4,
+     "kind": "shutter",
+     "gain": 0.6
+    }
+   ],
+   "breathe": 1.2
+  },
+  {
+   "id": "63",
+   "visual": "assets/cards/quarter.mp4",
+   "shots": [
+    "assets/cards/quarter.mp4",
+    "assets/img/c_t_ten.jpg",
+    "assets/cards/lawbook.mp4"
+   ],
+   "at": [
+    0.0,
+    4.68,
+    5.53
+   ],
+   "captions": {
+    "assets/img/c_t_ten.jpg": "Evening Star, 14 November 1955"
+   },
+   "mood": "tension",
+   "amb": "none",
+   "pause_before": 1.0,
+   "fx": [
+    {
+     "at": 0.3,
+     "kind": "stamp",
+     "gain": 0.6
+    },
+    {
+     "at": 1.7,
+     "kind": "stamp",
+     "gain": 0.6
+    }
+   ],
+   "break": "hit"
+  },
+  {
+   "id": "64",
+   "visual": "assets/img/c_court.jpg",
+   "shots": [
+    "assets/img/c_court.jpg",
+    "assets/cards/one44.mp4"
+   ],
+   "at": [
+    0.0,
+    3.48
+   ],
+   "captions": {
+    "assets/img/c_court.jpg": "Illustrative, 1943"
+   },
+   "mood": "dread",
+   "breathe": 1.3
+  },
+  {
+   "id": "65",
+   "visual": "assets/img/c_t_airbias.jpg",
+   "shots": [
+    "assets/img/c_t_airbias.jpg",
+    "assets/img/c_t_gaschamber.jpg"
+   ],
+   "at": [
+    0.0,
+    4.11
+   ],
+   "captions": {
+    "assets/img/c_t_airbias.jpg": "Evening Star, 26 April 1956"
+   },
+   "mood": "tension"
+  },
+  {
+   "id": "66",
+   "visual": "assets/img/c_t_saboteur.jpg",
+   "shots": [
+    "assets/img/c_t_saboteur.jpg",
+    "assets/img/c_dicta.jpg",
+    "assets/img/c_custsign.jpg",
+    "assets/cards/buriedbox.mp4"
+   ],
+   "at": [
+    0.0,
+    2.51,
+    5.08,
+    8.17
+   ],
+   "captions": {
+    "assets/img/c_t_saboteur.jpg": "Evening Star, 14 November 1955",
+    "assets/img/c_dicta.jpg": "Recording machines, 1941 · illustrative"
+   },
+   "mood": "calm",
+   "amb": "room"
+  },
+  {
+   "id": "76",
+   "visual": "assets/cards/cellwin.mp4",
+   "shots": [
+    "assets/cards/cellwin.mp4",
+    "assets/img/c_corridor.jpg",
+    "assets/img/c_half.jpg",
+    "assets/cards/who44.mp4"
+   ],
+   "at": [
+    0.0,
+    4.97,
+    8.62,
+    14.85
+   ],
+   "captions": {},
+   "mood": "sorrow",
+   "amb": "none",
+   "breathe": 1.5
+  },
+  {
+   "id": "69",
+   "visual": "assets/img/c_t_life.jpg",
+   "shots": [
+    "assets/img/c_t_life.jpg",
+    "assets/img/c_court.jpg",
+    "assets/img/c_jurybox.jpg",
+    "assets/img/c_jurybox_r2.jpg",
+    "assets/img/c_prop.jpg",
+    "assets/img/c_hands.jpg"
+   ],
+   "at": [
+    0.0,
+    1.37,
+    5.37,
+    9.11,
+    12.85,
+    14.39
+   ],
+   "captions": {
+    "assets/img/c_t_life.jpg": "Evening Star, 24 April 1956",
+    "assets/img/c_jurybox.jpg": "Illustrative"
+   },
+   "mood": "tension",
+   "amb": "crowd",
+   "amb_gain": 0.5
+  },
+  {
+   "id": "70",
+   "visual": "assets/img/c_jurybox_b.jpg",
+   "shots": [
+    "assets/img/c_jurybox_b.jpg",
+    "assets/img/c_jurybox_b_r2.jpg",
+    "assets/img/c_jurybox_b_r3.jpg",
+    "assets/img/c_jurybox_b_r3.jpg",
+    "assets/img/c_t_youmean.jpg",
+    "assets/img/c_eyes.jpg",
+    "assets/img/c_t_yessir.jpg"
+   ],
+   "at": [
+    0.0,
+    2.4,
+    4.79,
+    7.19,
+    9.59,
+    14.34,
+    17.65
+   ],
+   "captions": {
+    "assets/img/c_t_youmean.jpg": "Evening Star, 28 April 1956"
+   },
+   "mood": "chase",
+   "amb": "room",
+   "pace": "fast"
+  },
+  {
+   "id": "71",
+   "visual": "assets/cards/l_prosec.mp4",
+   "shots": [
+    "assets/cards/l_prosec.mp4",
+    "assets/img/c_judge.jpg",
+    "assets/img/c_t_hisconf.jpg"
+   ],
+   "at": [
+    0.0,
+    6.39,
+    12.68
+   ],
+   "captions": {
+    "assets/img/c_judge.jpg": "Illustrative, 1943",
+    "assets/img/c_t_hisconf.jpg": "Evening Star, 28 April 1956"
+   },
+   "mood": "calm",
+   "amb": "room"
+  },
+  {
+   "id": "72",
+   "visual": "assets/img/c_jurors.jpg",
+   "shots": [
+    "assets/img/c_jurors.jpg",
+    "assets/img/c_jurybox_b.jpg",
+    "assets/img/c_court.jpg"
+   ],
+   "at": [
+    0.0,
+    3.54,
+    7.42
+   ],
+   "captions": {
+    "assets/img/c_jurors.jpg": "Illustrative, 1943"
+   },
+   "mood": "dread",
+   "breathe": 0.8
+  },
+  {
+   "id": "73",
+   "visual": "assets/img/c_jurors.jpg",
+   "shots": [
+    "assets/img/c_jurors.jpg",
+    "assets/img/c_t_guilty.jpg",
+    "assets/img/c_t_innocent.jpg"
+   ],
+   "at": [
+    0.0,
+    2.22,
+    4.39
+   ],
+   "captions": {
+    "assets/img/c_t_guilty.jpg": "Evening Star, 5 May 1956"
+   },
+   "mood": "reveal",
+   "amb": "none"
+  },
+  {
+   "id": "74",
+   "visual": "assets/cards/cellwin.mp4",
+   "shots": [
+    "assets/cards/cellwin.mp4",
+    "assets/cards/paperpen.mp4",
+    "assets/img/c_judge.jpg"
+   ],
+   "at": [
+    0.0,
+    2.91,
+    8.34
+   ],
+   "captions": {},
+   "mood": "silence",
+   "amb": "none",
+   "fx": [
+    {
+     "at": 3.0,
+     "kind": "paper",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "id": "77",
+   "visual": "assets/img/c_face_c.jpg",
+   "shots": [
+    "assets/img/c_face_c.jpg",
+    "assets/cards/chest.mp4",
+    "assets/cards/phone_desk.mp4",
+    "assets/cards/l_memo.mp4",
+    "assets/cards/l_133.mp4",
+    "assets/cards/l_doesnt.mp4",
+    "assets/cards/l_denied.mp4",
+    "assets/img/c_typist.jpg"
+   ],
+   "at": [
+    0.0,
+    1.08,
+    4.05,
+    9.71,
+    12.39,
+    16.05,
+    17.42,
+    20.62
+   ],
+   "captions": {
+    "assets/cards/l_memo.mp4": "FBI memorandum · 2:15 a.m. in Washington, 12:15 in Denver",
+    "assets/cards/l_denied.mp4": "FBI interview notes, 1:33 a.m.",
+    "assets/img/c_typist.jpg": "Illustrative"
+   },
+   "mood": "dread",
+   "amb": "none",
+   "pause_before": 1.0,
+   "break": "low"
+  },
+  {
+   "id": "78",
+   "visual": "assets/cards/l_reason.mp4",
+   "shots": [
+    "assets/cards/l_reason.mp4"
+   ],
+   "at": [
+    0.0
+   ],
+   "captions": {
+    "assets/cards/l_reason.mp4": "Stenographer's notes · FBI file"
+   },
+   "mood": "silence",
+   "amb": "none",
+   "breathe": 2.4
+  },
+  {
+   "id": "79",
+   "visual": "assets/cards/twopages.mp4",
+   "shots": [
+    "assets/cards/twopages.mp4",
+    "assets/img/c_range_n.jpg",
+    "assets/img/c_t_innocent.jpg",
+    "assets/cards/cellwin.mp4",
+    "assets/img/c_t_accept.jpg",
+    "assets/cards/ponyalone.mp4",
+    "assets/cards/gift.mp4",
+    "assets/cards/twopages.mp4"
+   ],
+   "at": [
+    0.0,
+    3.65,
+    5.48,
+    9.71,
+    12.11,
+    15.82,
+    20.57,
+    24.05
+   ],
+   "captions": {
+    "assets/img/c_t_accept.jpg": "Evening Star, 7 May 1956"
+   },
+   "mood": "sorrow",
+   "amb": "none"
+  },
+  {
+   "id": "80",
+   "visual": "assets/cards/prison.mp4",
+   "shots": [
+    "assets/cards/prison.mp4",
+    "assets/img/c_t_calmest.jpg",
+    "assets/img/c_t_executed.jpg"
+   ],
+   "at": [
+    0.0,
+    4.57,
+    8.57
+   ],
+   "captions": {
+    "assets/img/c_t_calmest.jpg": "Evening Star, 12 January 1957",
+    "assets/img/c_t_executed.jpg": "Evening Star, 12 January 1957"
+   },
+   "mood": "dread",
+   "amb": "steps",
+   "amb_gain": 0.5,
+   "breathe": 1.4
+  },
+  {
+   "id": "81",
+   "visual": "assets/img/c_beet.jpg",
+   "shots": [
+    "assets/img/c_beet.jpg",
+    "assets/cards/stone.mp4",
+    "assets/img/c_case2.jpg",
+    "assets/img/c_counter_a.jpg"
+   ],
+   "at": [
+    0.0,
+    3.14,
+    12.34,
+    14.28
+   ],
+   "captions": {},
+   "mood": "sorrow",
+   "amb": "wind",
+   "amb_gain": 0.5,
+   "breathe": 2.0
+  },
+  {
+   "id": "82",
+   "visual": "assets/cards/rest43.mp4",
+   "shots": [
+    "assets/cards/rest43.mp4",
+    "assets/img/c_court.jpg"
+   ],
+   "at": [
+    0.0,
+    5.31
+   ],
+   "captions": {},
+   "mood": "reveal",
+   "amb": "none"
+  },
+  {
+   "id": "83",
+   "visual": "assets/img/c_hall2.jpg",
+   "shots": [
+    "assets/img/c_hall2.jpg",
+    "assets/img/c_taxi.jpg"
+   ],
+   "at": [
+    0.0,
+    3.71
+   ],
+   "captions": {},
+   "mood": "calm"
+  }
+ ],
+ "chapters": {
+  "01": "The suitcase on the scale",
+  "10": "United Flight 629 over Longmont",
+  "19": "The search in the beet fields",
+  "25": "Her son, Jack Gilbert Graham",
+  "33": "The FBI log: a Sunday in November",
+  "41": "The search of the house",
+  "49": "A glass of water",
+  "55": "What happened on 1 November 1955",
+  "63": "One murder out of forty-four",
+  "69": "The trial in Denver",
+  "77": "The reason he gave at 1:33 a.m.",
+  "81": "Forty-four names"
+ }
+}

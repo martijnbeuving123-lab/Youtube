@@ -231,7 +231,7 @@ They were out for a little over an hour. Guilty, and death. Gloria broke down. H
 And the very next day he signed a paper in his cell. I accept the verdict of the jury, and desire that it be carried out with all convenient speed. His lawyers appealed all the same. He told the judge that nobody had asked him.
 
 **77** [ON SCREEN: 1:33 AM]
-So why did he do it? He stood to inherit, and he had hidden that policy. On the night itself, the man in charge of the interview rang Washington, and somebody made a note. Graham did this in order to collect the insurance. But now look at the log again. One thirty-three in the morning. They ask him once more. Was it for the money? No, he says. He doesn't know why. And then a secretary takes this down.
+So why did he do it? He stood to inherit, and he had hidden that policy. On the night itself, the man in charge of the interview rang Washington, and somebody made a note. He did this in order to collect the insurance. But now look at the log again. One thirty-three in the morning. They ask him once more. Was it for the money? No, he says. He doesn't know why. And then a secretary takes this down.
 
 **78** [ON SCREEN: stenographer's notes]
 I would like to state that my reason for causing this plane crash was because I just wanted to end my own life, and I was scared to do it myself. I knew I would be found out. And my life would be ended, because of what I did. If it was not found out, I intended to tell somebody.
