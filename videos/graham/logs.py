@@ -16,7 +16,8 @@ L=dict(
 def page(n):
     g=cv2.imread(I+n+'.jpg',0); 
     if n=='0116': g[1306:1356,536:1046]=252                                                          # a street address where people still live
-    g=g; g=cv2.GaussianBlur(g,(0,0),.9).astype(np.float32)/255; g=g[...,None]
+    if n=='0142': k=g.shape[1]/1000; g[int(140*k):int(562*k),int(60*k):int(930*k)]=252                # how the device was put together, and an address: never on screen
+    g=cv2.GaussianBlur(g,(0,0),.9).astype(np.float32)/255; g=g[...,None]
     ink=np.array([30,32,40],np.float32); pap=np.array([238,232,218],np.float32); im=ink+(pap-ink)*g
     h,w=im.shape[:2]; r=np.random.default_rng(len(n)); nz=cv2.resize(r.standard_normal((h//24,w//24)).astype(np.float32),(w,h),interpolation=cv2.INTER_CUBIC); return (im+nz[...,None]*3.0).clip(0,255)
 def go(n):

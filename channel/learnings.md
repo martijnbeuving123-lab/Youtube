@@ -876,6 +876,7 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P177 (2 Jan): Hugging Face answered 429 while the voice model was complete on disk. `voiceover_qwen.py` now loads the local copy first.
 - P178 (2 Jan): `render_cached.py` does not see that a card was redrawn under the same name. `tools/stale_clips.py` drops those clips; `render_cached.py --clips` stops before the join.
 - P179 (2 Jan): the Library of Congress keeps full TIFF masters of its photographs on tile.loc.gov without waiting times; they stay sharp in close crops. The FBI file on Internet Archive is read page by page through its IIIF address.
+- P180 (2 Jan): **a filmed document can show what the film promises not to show.** When the FBI page faded in, the lines on how the bomb was put together were readable for a second. Blank such lines (and home addresses) on the page itself, in the page loader, before any card is made; read the whole page, not only the highlight.
 - Time 30 Dec (Amsterdam): start 05:34; case 05:55; gate A done 06:10; voice ready 06:58; preview 07:36, look changed; first full film 08:45; Gate B 1 08:50; Gate B 2 09:35; final film 10:03; everything scheduled 10:20.
 - Time 1 Jan (Amsterdam): start 05:34; voice ready 07:00; first render hung 07:58-09:38; film found two minutes short 10:12; Gate B 2 10:18; final film 10:37; everything scheduled 10:55.
 - vidIQ credits 1 Jan: user_videos 5 + analytics 5 + comments 5 + read-back 5 = 20. Composio: no cost reported.

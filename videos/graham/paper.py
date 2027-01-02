@@ -603,7 +603,7 @@ def twopages():
     A=crop('memo',(356,260,920,304)); B=crop('0143',(112,318,880,424)); 
     def pg(im): c=Cut(1560,im.height+40).rect(0,0,1560,im.height+40,CREAM); c.paste(im,0,20); return c.done(6)
     A,B=pg(A),pg(B); la=label('TOLD TO WASHINGTON, THAT NIGHT',72,YEL,INK,AN); lb=label('DICTATED AT 1:33 A.M.',72,YEL,INK,AN)
-    def f(fr,t): st.put(fr,A,960,262+(1-drop(t,0))*-500,-1,1,1,1); st.put(fr,la,560,80,-1.5,1,drop(t,.3),2); st.put(fr,B,960,775+(1-drop(t,.5))*700,.8,1,1,3); st.put(fr,lb,1400,515,1.2,1,drop(t,.9),4)
+    def f(fr,t): st.put(fr,A,960,300+(1-drop(t,0))*-500,-1,1,1,1); st.put(fr,la,560,118,-1.5,1,drop(t,.3),2); st.put(fr,B,960,795+(1-drop(t,.5))*700,.8,1,1,3); st.put(fr,lb,1400,535,1.2,1,drop(t,.9),4)
     st.run('twopages',f)
 @card
 def prison():

@@ -792,10 +792,12 @@
    "id": "34",
    "visual": "assets/img/c_corridor.jpg",
    "shots": [
-    "assets/img/c_corridor.jpg"
+    "assets/img/c_corridor.jpg",
+    "assets/img/c_custdoor.jpg"
    ],
    "at": [
-    0.0
+    0.0,
+    3.46
    ],
    "captions": {
     "assets/img/c_corridor.jpg": "The Denver Custom House, where the FBI had its office"
@@ -892,12 +894,14 @@
    "visual": "assets/cards/story3.mp4",
    "shots": [
     "assets/cards/story3.mp4",
+    "assets/img/c_mouth_l.jpg",
     "assets/img/c_corridor.jpg",
     "assets/cards/gift.mp4",
     "assets/cards/fromus.mp4"
    ],
    "at": [
     0.0,
+    3.54,
     8.88,
     13.6,
     18.54
@@ -1256,12 +1260,14 @@
    "shots": [
     "assets/cards/toolsx.mp4",
     "assets/cards/timer.mp4",
+    "assets/img/c_case.jpg",
     "assets/cards/giftcase2.mp4"
    ],
    "at": [
     0.0,
     4.02,
-    9.4
+    9.4,
+    10.98
    ],
    "captions": {},
    "mood": "dread",
@@ -1469,7 +1475,9 @@
     0.0,
     4.64
    ],
-   "captions": {},
+   "captions": {
+    "assets/img/c_secret.jpg": "Illustrative, 1943"
+   },
    "mood": "tension"
   },
   {
@@ -1477,19 +1485,15 @@
    "visual": "assets/cards/takenback.mp4",
    "shots": [
     "assets/cards/takenback.mp4",
-    "assets/img/c_dicta.jpg",
     "assets/img/c_custsign.jpg",
     "assets/cards/buriedbox.mp4"
    ],
    "at": [
     0.0,
-    2.78,
     5.2,
     7.94
    ],
-   "captions": {
-    "assets/img/c_dicta.jpg": "Recording machines, 1941 · illustrative"
-   },
+   "captions": {},
    "mood": "calm",
    "amb": "room"
   },
@@ -1593,10 +1597,10 @@
   },
   {
    "id": "72",
-   "visual": "assets/img/c_jurors.jpg",
+   "visual": "assets/img/c_trial_b.jpg",
    "shots": [
-    "assets/img/c_jurors.jpg",
-    "assets/img/c_jurybox_b.jpg",
+    "assets/img/c_trial_b.jpg",
+    "assets/img/c_face_c.jpg",
     "assets/img/c_trial.jpg"
    ],
    "at": [
