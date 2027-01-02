@@ -878,6 +878,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P179 (2 Jan): the Library of Congress keeps full TIFF masters of its photographs on tile.loc.gov without waiting times; they stay sharp in close crops. The FBI file on Internet Archive is read page by page through its IIIF address.
 - P180 (2 Jan): **a filmed document can show what the film promises not to show.** When the FBI page faded in, the lines on how the bomb was put together were readable for a second. Blank such lines (and home addresses) on the page itself, in the page loader, before any card is made; read the whole page, not only the highlight.
 - Time 30 Dec (Amsterdam): start 05:34; case 05:55; gate A done 06:10; voice ready 06:58; preview 07:36, look changed; first full film 08:45; Gate B 1 08:50; Gate B 2 09:35; final film 10:03; everything scheduled 10:20.
+- P181 (2 Jan): YouTube answered "temporarily limiting requests" on both uploads; vidIQ tried again by itself and both were done within five minutes. Wait and read the status; do not publish again.
+- Time 2 Jan (Amsterdam): start 05:34; voice ready 06:56; all clips on a contact sheet 07:20; Gate B 1 07:34-07:45; repairs; full film 08:21; Gate B 2 08:30; final film 08:54; 1440p 09:07; everything scheduled 09:15.
+- vidIQ credits 2 Jan: user_videos 5 + analytics 5 + comments 5 + read-back 5 = 20. Composio: no cost reported.
 - Time 1 Jan (Amsterdam): start 05:34; voice ready 07:00; first render hung 07:58-09:38; film found two minutes short 10:12; Gate B 2 10:18; final film 10:37; everything scheduled 10:55.
 - vidIQ credits 1 Jan: user_videos 5 + analytics 5 + comments 5 + read-back 5 = 20. Composio: no cost reported.
 - vidIQ credits 30 Dec: user_videos 5 + analytics 5 + comments 5 + read-back 2 x 5 = 25. Composio: no cost reported.
