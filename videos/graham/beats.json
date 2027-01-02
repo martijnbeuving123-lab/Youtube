@@ -2,22 +2,22 @@
  {
   "id": "01",
   "screen": "baggage scale",
-  "text": "The suitcase is too heavy. It is the first of November, and it is standing on the scale at Denver airport. The woman who packed it is thirty-seven pounds over the limit, and that will cost her twenty-seven dollars.",
+  "text": "The suitcase is too heavy. It stands on the scale at Denver airport, thirty-seven pounds over the limit. That will cost twenty-seven dollars.",
   "scene": "action",
   "turn": "the case is too heavy"
  },
  {
   "id": "02",
   "screen": "ticket counter",
-  "text": "So she turns to her son, and Time magazine printed what they said. Thirty-seven pounds. Do you think I'll need all this?",
+  "text": "The woman turns to her son. Thirty-seven pounds, she says. Do you think I'll need all this?",
   "scene": "action"
  },
  {
   "id": "03",
   "screen": "the son",
-  "text": "He has carried it in from the car himself. He has put two straps around it. Yes, Mother, he says. I'm sure you will need it.",
+  "text": "He carried it in from the car himself. He put two straps around it. Yes, Mother, he says. I'm sure you will need it. Nine days later, the FBI will want to know what was in it.",
   "scene": "action",
-  "turn": "he says she will need it"
+  "turn": "he says she will need it; what was in it?"
  },
  {
   "id": "90",
@@ -27,14 +27,14 @@
  {
   "id": "04",
   "screen": "insurance machine, policy",
-  "text": "She pays. And while she is still at the counter, he is busy at a machine in the hall. You put in quarters, and it insures a passenger's life. Six quarters buy thirty-seven thousand, five hundred dollars. The machine stamps the time on the paper. Sixteen minutes past six.",
+  "text": "While she is at the counter, he is at a machine in the hall. It sells insurance on a passenger's life, and she has asked him to buy some, he will say. He puts in one quarter for his sister, and one for his aunt. For himself, he puts in six. That makes thirty-seven thousand, five hundred dollars. The machine stamps the time. Sixteen minutes past six.",
   "scene": "action",
   "turn": "he insures her life"
  },
  {
   "id": "05",
   "screen": "gate, plane waiting",
-  "text": "The plane should leave at half past six, and it doesn't. He is at the gate with his wife and his little boy, and he keeps watching it. Twenty-two minutes late, it rolls down the runway and lifts off. Then the three of them go inside to eat.",
+  "text": "It is the first of November, and the plane should leave at half past six. It doesn't. He waits at the gate with his wife and his little boy. Twenty-two minutes late, it rolls down the runway and lifts off. The three of them go inside to eat.",
   "scene": "action",
   "turn": "the plane is late"
  },
@@ -55,14 +55,13 @@
  {
   "id": "08",
   "screen": "FBI, Gloria",
-  "text": "Nine days after that, the FBI asks him what was in the suitcase. He says that he has no idea. The next day, they ask his wife. A Christmas present, she says.",
-  "scene": "action",
+  "text": "Nine days later, the FBI asks him if he put anything in her suitcase. No, he says. The next day, they ask his wife. A Christmas present, she says.",
   "turn": "a present he denies"
  },
  {
   "id": "09",
   "screen": "log page, clock",
-  "text": "Forty-four people were on that plane. In the FBI's file there is a page, taken down after half past one in the morning, on which he says why he did it. He says that it was not for the money. You will hear it in his own words, before this film is over.",
+  "text": "Forty-four people were on that plane. In the FBI's file there is a page, taken down after half past one in the morning, on which he says why he did it. It was not for the money, he says. Those words come last.",
   "turn": "his own reason, held back"
  },
  {
@@ -125,7 +124,7 @@
  {
   "id": "20",
   "screen": "warehouse",
-  "text": "Something had blown the metal outwards. They could see where, because in a warehouse at the airport they had built the middle of the plane again, out of wood and wire netting, and hung the pieces back on it, one by one. It had started at the back, in hold number four.",
+  "text": "In a warehouse, they built the middle of the plane again, out of wood and wire netting, and they hung the pieces back on it. The metal had been blown outwards. It had started at the back, in hold number four.",
   "turn": "blown outwards"
  },
  {
@@ -143,7 +142,7 @@
  {
   "id": "23",
   "screen": "fingerprint files, card index",
-  "text": "The agents went through the lives of all of them. They checked everyone who had booked a seat and not turned up. They checked who had taken out insurance, and for how much. And they asked every family what the suitcases looked like, because the bag that was nearest to the bomb would be the bag with the least left of it."
+  "text": "The agents went through the lives of all of them. And they asked every family what the suitcases had looked like. The bag that was nearest to the bomb would be the one with the least left of it."
  },
  {
   "id": "24",
@@ -185,7 +184,7 @@
  {
   "id": "68",
   "screen": "school record June",
-  "text": "There is one more line, from June, when he was ten years old. Jack cannot understand why he can't be with his mother."
+  "text": "There is one more line, from June, when he was ten years old. Jack cannot understand why he can't be with his mother, who showers him with attention during vacations."
  },
  {
   "id": "29",
@@ -195,7 +194,7 @@
  {
   "id": "30",
   "screen": "Gloria, parcel",
-  "text": "The day after, they went to see Gloria, his wife. She had nothing to hide. On the day that her mother-in-law left, she said, Jack had come home with a parcel, and had taken it down to the basement, where his mother was packing. It was wrapped up as a gift. She thought it was a set of tools, for cutting shapes out of sea shells. For Christmas.",
+  "text": "The day after, they went to see Gloria, his wife. On the day that her mother-in-law left, she said, Jack had come home with a parcel, and had taken it down to the basement, where his mother was packing. It was wrapped up as a gift. She thought it was a set of tools, for cutting shapes out of sea shells. For Christmas.",
   "turn": "Gloria saw a parcel"
  },
  {
@@ -207,7 +206,7 @@
  {
   "id": "32",
   "screen": "custom house",
-  "text": "It was only gossip, at third hand. But now there was a present, and the one person who said there wasn't was the man who was supposed to have bought it. On Sunday, the thirteenth of November, they asked him to come in and look at some pieces of luggage.",
+  "text": "It was only gossip, at third hand. But his wife said that there was a present, and he had never mentioned one. On the Saturday, they telephoned. Would he come in, and look at some pieces of luggage? He came the next day. It was the thirteenth of November.",
   "turn": "they ask him in"
  },
  {
@@ -230,12 +229,12 @@
  {
   "id": "36",
   "screen": "waivers",
-  "text": "He even signs. They may search his house, his cars, the restaurant, the ranch. By twenty-six minutes past seven, he has given them everything he owns."
+  "text": "He even signs. They may search his house, his cars, the restaurant, the ranch. At twenty-six minutes past seven, he puts down the pen."
  },
  {
   "id": "37",
   "screen": "three stories: one",
-  "text": "And then they ask him about the present. What present? He had meant to buy one, he says, and never got round to it.",
+  "text": "They have already asked him about the present. What present? He had meant to buy one, he had said, and never got round to it.",
   "turn": "first story"
  },
  {
@@ -265,21 +264,21 @@
  {
   "id": "42",
   "screen": "truck, shells",
-  "text": "In the back of his truck there is a steel cabinet, and in the cabinet there are shotgun shells. Those were supposed to have gone to Alaska with his mother.",
+  "text": "One of them climbs into the back of his truck, and opens a steel cabinet. It is full of shotgun shells. Those were supposed to have gone to Alaska with his mother.",
   "scene": "action",
   "turn": "the shells never left"
  },
  {
   "id": "43",
   "screen": "cedar chest, policy",
-  "text": "A quarter past ten. In the bedroom, on top of a dresser, stands a small cedar chest. Somebody has pushed a piece of paper down to the bottom of it. It is the policy from the machine. Thirty-seven thousand, five hundred dollars. Payable to Jack. He had told them that he posted it.",
+  "text": "A quarter past ten. In the bedroom, on top of a dresser, stands a small cedar chest. An agent lifts out what is in it, and underneath there is a piece of paper. It is the policy from the machine. Thirty-seven thousand, five hundred dollars. Payable to Jack. He had told them that he posted it.",
   "scene": "action",
   "turn": "the hidden policy"
  },
  {
   "id": "44",
   "screen": "shirt, wire",
-  "text": "Ten to eleven. On a shelf in the closet, there is a tan work shirt with something in the pocket. A little roll of copper wire, with yellow insulation. It is the kind of wire that comes on a blasting cap.",
+  "text": "Ten to eleven. An agent is going through the clothes in the closet. In the pocket of a tan work shirt, he feels something. It is a little roll of copper wire, with yellow insulation. It is the kind of wire that comes on a blasting cap.",
   "scene": "action",
   "turn": "the wire in the shirt"
  },
@@ -321,7 +320,6 @@
   "id": "50",
   "screen": "12:07",
   "text": "Seven minutes past twelve. The log says, Graham started oral admission of guilt.",
-  "scene": "action",
   "turn": "he starts to talk"
  },
  {
@@ -333,20 +331,20 @@
  {
   "id": "52",
   "screen": "truck on the rails",
-  "text": "After that, it was the truck. His new pickup had stalled on a railway crossing, south of the city. He looks along the line, and there is a train coming. He could do something about that. He decides to let the train have it. He claims on the insurance, and nobody suspects a thing.",
+  "text": "After that, it was the truck. His new pickup had stalled on a railway crossing, south of the city. He looks along the line, and there is a train coming. He could do something about that. He decides to let the train have it. He claims on the insurance, and nobody, he says, suspected a thing.",
   "scene": "action",
   "turn": "the truck and the train"
  },
  {
   "id": "53",
   "screen": "Medicine Bow headline",
-  "text": "In October, he was sitting in a bar with a newspaper. An airliner had flown into a mountain in Wyoming, and sixty-six people were dead. It was an accident. But he asked the man next to him how you could make a plane do that.",
+  "text": "In October, he told them, he was sitting in a bar with a newspaper. An airliner had flown into a mountain in Wyoming, and sixty-six people were dead. It was an accident. But the man next to him said that it was easy to make a plane do that. And Graham asked him how.",
   "turn": "a real crash gives him the idea"
  },
  {
   "id": "54",
   "screen": "line-up, store",
-  "text": "The man told him, he said, and sold him what he needed. No such man was ever put on trial. But the FBI did find a shopkeeper in a small mountain town, who walked along a line of men and picked out Jack Graham. He was the customer who had bought the dynamite.",
+  "text": "The man sold him what he needed, he said, and wanted half of the insurance. No such man was ever put on trial. But the FBI did find a shopkeeper in a small mountain town, who walked along a line of men and picked out Jack Graham. He was the customer who had bought the dynamite.",
   "turn": "the shopkeeper picks him out"
  },
  {
@@ -359,7 +357,7 @@
  {
   "id": "56",
   "screen": "suitcase, timer",
-  "text": "There never was a set of tools. There were twenty-five sticks of dynamite, and a timer that could run for ninety minutes, and no longer. He sets it. He puts it in the big tan suitcase, with her clothes, and he shuts the lid.",
+  "text": "There never was a set of tools. There were twenty-five sticks of dynamite, and a timer. Ninety minutes, he said, was the most that it could do. He sets it. He puts it in the big tan suitcase, with her clothes, and he shuts the lid.",
   "scene": "action",
   "turn": "no tools"
  },
@@ -380,8 +378,7 @@
  {
   "id": "59",
   "screen": "open suitcase question",
-  "text": "Thirty-seven pounds. Do you think I'll need all this? She only had to open it.",
-  "scene": "action"
+  "text": "Thirty-seven pounds. Do you think I'll need all this? She only had to open it."
  },
  {
   "id": "60",
@@ -393,19 +390,19 @@
  {
   "id": "61",
   "screen": "flat farmland",
-  "text": "It left twenty-two minutes late. So it did not come down on a mountain, in the snow. It came down on flat farmland, where men could walk in lines and pick up a piece of metal with two letters on it. Nobody can say for certain what the mountains would have hidden. But he had been counting on them.",
+  "text": "It left twenty-two minutes late. So it did not come down on a mountain, in the snow. It came down on flat farmland, where men could walk in lines and pick up a piece of metal with two letters on it. What the mountains would have hidden, nobody can say. He had only told them that he hoped for them.",
   "turn": "what twenty-two minutes did"
  },
  {
   "id": "62",
   "screen": "3:21, photograph",
-  "text": "He signed at twenty-one minutes past three in the morning. They placed him under arrest, and they took his photograph. They had asked him why by then, and he had answered. We will come to that.",
+  "text": "He signed at twenty-one minutes past three in the morning. They placed him under arrest, and they took his photograph. They had asked him why by then, and he had answered. That answer is on another sheet.",
   "turn": "under arrest"
  },
  {
   "id": "63",
   "screen": "law book",
-  "text": "For forty-four deaths, the most that he could get was ten years. There was no federal law against blowing up an airliner. Nobody had thought that they would need one, and Congress only wrote it the next summer. The best that the FBI had was sabotage.",
+  "text": "For forty-four deaths, the most that he could get in a federal court was ten years, for sabotage. There was no federal law against blowing up an airliner. Congress only wrote one the next summer.",
   "turn": "there is no law for this"
  },
  {
@@ -417,20 +414,25 @@
  {
   "id": "65",
   "screen": "Star cutting",
-  "text": "Keating told the reporters that even this could fail. Without the confession, he said, I can't send Graham to the gas chamber.",
+  "text": "Keating told the reporters that he might still not get the death penalty. Without the confession, he said, I can't send Graham to the gas chamber.",
   "turn": "it all hangs on that night"
  },
  {
   "id": "66",
   "screen": "wall photograph",
-  "text": "And in the new year, Graham took the confession back. He had made it all up, he told a doctor. There was a photograph on the wall of the FBI office, of agents digging up explosives in the war. That was where he had got the dynamite from.",
+  "text": "Within days, Graham took the confession back. He told a doctor that he had made it all up. There was a photograph on the wall of the FBI office, of agents digging up explosives in the war. That was where he had got the dynamite from.",
   "turn": "he takes it back"
+ },
+ {
+  "id": "76",
+  "screen": "cell, doctor",
+  "text": "In February, a guard heard something in his cell, and was just in time to save his life. And after that, he told the doctors that it was true after all. He had known that there would be fifty or sixty people on that plane. It made no difference to him, he said. It could have been a thousand.",
+  "turn": "it was true after all"
  },
  {
   "id": "69",
   "screen": "courtroom, widow's seat",
   "text": "The trial opens in April. Hundreds of people queue in the corridor, and they bring their lunch. But the guard keeps one seat free. Every morning at nine, a young woman comes in and sits down on it, a few feet away from Graham. Her husband was the pilot. Graham chews gum.",
-  "scene": "action",
   "turn": "the pilot's wife"
  },
  {
@@ -449,7 +451,7 @@
  {
   "id": "72",
   "screen": "empty witness chair",
-  "text": "Graham had promised the reporters that he would clear his name. But when the jury was back in its seats, he did not take the stand. They never heard his voice.",
+  "text": "Graham had promised the reporters that he would clear his name. But when the jury was back in its seats, he did not take the stand. He never gave evidence in front of them.",
   "turn": "he stays silent"
  },
  {
@@ -465,27 +467,21 @@
   "turn": "he wants it done"
  },
  {
-  "id": "76",
-  "screen": "doctor's words",
-  "text": "And he had talked to the doctors. He knew that there would be fifty or sixty people on that plane, he told them. It made no difference to him. It could have been a thousand.",
-  "turn": "it could have been a thousand"
- },
- {
   "id": "77",
   "screen": "1:33 AM",
-  "text": "So why did he do it? For the money, most people say, and there is that policy at the bottom of the chest. But at one thirty-three in the morning, they asked him. He said that he did not know. Was it for the insurance? No. And then a secretary took this down.",
-  "turn": "the reason"
+  "text": "So why did he do it? He stood to inherit, and he had hidden that policy. On the night itself, the man in charge of the interview rang Washington, and somebody made a note. Graham did this in order to collect the insurance. But now look at the log again. One thirty-three in the morning. They ask him once more. Was it for the money? No, he says. He doesn't know why. And then a secretary takes this down.",
+  "turn": "two reasons in one night"
  },
  {
   "id": "78",
   "screen": "stenographer's notes",
-  "text": "I would like to state that my reason for causing this plane crash was because I just wanted to end my own life, and I was scared to do it myself. I knew I would be found out. And my life would be ended, because of what I did.",
+  "text": "I would like to state that my reason for causing this plane crash was because I just wanted to end my own life, and I was scared to do it myself. I knew I would be found out. And my life would be ended, because of what I did. If it was not found out, I intended to tell somebody.",
   "turn": "his own words"
  },
  {
   "id": "79",
   "screen": "analysis",
-  "text": "It may have been one more story. He had hidden that policy. He had hoped for the mountains, where nobody could find anything out. Even after the verdict, he was telling reporters that he was innocent. Against all that, there is one sheet of paper that he signed in a cell, on which he asks for it to be carried out with all convenient speed. Nobody has ever settled which of the two was the lie.",
+  "text": "That makes two reasons, in one night. It could be one more story. He had hoped for the mountains, and even after the verdict he was telling reporters that he was innocent. But there is also that night in the cell. And there is the paper he signed, asking them to get on with it. On one page of this file, a boy is sent back before he has finished with his pony. On another, a man says that he has a present for his mother. The file draws no line between them, and nor can we.",
   "turn": "true, or a fourth story?"
  },
  {
@@ -496,7 +492,7 @@
  {
   "id": "81",
   "screen": "names, tower",
-  "text": "It took seventy years before there was a stone for the others. It was unveiled in November of twenty twenty-five, at the foot of the old airport tower in Denver. There are forty-four names on it. One of them is Daisie King. She had asked her son a question. And then she paid the twenty-seven dollars.",
+  "text": "It took seventy years before there was a stone for them. It was unveiled in November of twenty twenty-five, at the foot of the old airport tower in Denver. There are forty-four names on it. One of them is Daisie King. She had asked her son a question. And then she paid the twenty-seven dollars.",
   "turn": "forty-four names"
  },
  {
