@@ -12,14 +12,14 @@ b("02","ticket counter","""The woman turns to her son. Thirty-seven pounds, she 
 b("03","the son","""He carried it in from the car himself. He put two straps around it. Yes, Mother, he says. I'm sure you will need it.
 Nine days later, the FBI will want to know what was in it.""",A,"he says she will need it; what was in it?")
 b("90","PRECINCT ARCHIVE, then the ask","""Welcome to Precinct Archive. If you want one true case a day, straight from the file, like this video and subscribe.""")
-b("04","insurance machine, policy","""While she is at the counter, he is at a machine in the hall. It sells insurance on a passenger's life, and she has asked him to buy some, he will say. He puts in one quarter for his sister, and one for his aunt.
-For himself, he puts in six. That makes thirty-seven thousand, five hundred dollars. The machine stamps the time. Sixteen minutes past six.""",A,"he insures her life")
+b("04","insurance machine, policy","""While she is at the counter, he is at a machine in the hall. It sells insurance on a passenger's life. She asked him to buy it, he will say later. Six quarters buy thirty-seven thousand, five hundred dollars, payable to him.
+The machine stamps the time. Sixteen minutes past six.""",0,"he insures her life")
 b("05","gate, plane waiting","""It is the first of November, and the plane should leave at half past six. It doesn't. He waits at the gate with his wife and his little boy. Twenty-two minutes late, it rolls down the runway and lifts off.
 The three of them go inside to eat.""",A,"the plane is late")
 b("06","coffee shop","""They have only just started when he gets up. He goes to the men's room, and he is sick. Then he comes back, and tries to finish his dinner.""",A,"he is sick")
 b("07","cashier","""He is paying the bill when the cashier says, oh, no. He makes a joke. Has she just found out that she is having twins?
-No, she says. There has been a plane crash.""",A,"a plane has crashed")
-b("08","FBI, Gloria","""Nine days later, the FBI asks him if he put anything in her suitcase. No, he says. The next day, they ask his wife.
+No, she says. There has been a plane crash.""",0,"a plane has crashed")
+b("08","FBI, Gloria","""On the tenth of November, the FBI asks him if he put anything in her suitcase. No, he says. The next day, they ask his wife.
 A Christmas present, she says.""",0,"a present he denies")
 b("09","log page, clock","""Forty-four people were on that plane. In the FBI's file there is a page, taken down after half past one in the morning, on which he says why he did it.
 It was not for the money, he says. Those words come last.""",0,"his own reason, held back")
@@ -56,7 +56,7 @@ b("28","mother pays","""His mother paid back a good part of the money, and the j
 b("67","school record","""The file goes back further than that, to a home for boys. His father had died when he was three, and his mother had put him there. In January of nineteen forty-two, somebody wrote this down about him.
 Jack spent Christmas at the ranch of his mother and stepfather, where he was given a pony. He returned before his desire to play and ride was satisfied. Adjustment very hard to make.""",0,"a boy and a Christmas present")
 b("68","school record June","""There is one more line, from June, when he was ten years old. Jack cannot understand why he can't be with his mother, who showers him with attention during vacations.""",0)
-b("29","first interview","""Nine days after the crash, they had him in to talk, as a son who had lost his mother. Had he helped her to pack? No, she never let anybody do that. Had he put anything in her bags? No.
+b("29","first interview","""They had had him in to talk, on the tenth, as a son who had lost his mother. Had he helped her to pack? No, she never let anybody do that. Had he put anything in her bags? No.
 She had packed a lot of shotgun shells, he said, for the hunting. Perhaps they wanted to know that.""",0)
 b("30","Gloria, parcel","""The day after, they went to see Gloria, his wife. On the day that her mother-in-law left, she said, Jack had come home with a parcel,
 and had taken it down to the basement, where his mother was packing. It was wrapped up as a gift. She thought it was a set of tools, for cutting shapes out of sea shells. For Christmas.""",0,"Gloria saw a parcel")
@@ -69,17 +69,17 @@ Gloria goes home to the children, and Jack stays. He is there to help.""",0,"the
 b("34","corridor","""In the middle of the afternoon they take him out for a steak sandwich, and he comes back with them of his own accord.""",0)
 b("35","6:40 PM","""At twenty to seven, Roy Moore, the number two of the Denver office, tells him that he is now a suspect. He does not have to say a word.
 He can ring a lawyer. The telephone is next to his elbow. He can also get up, and walk out of the door. He stays where he is.""",0,"he is a suspect")
-b("36","waivers","""He even signs. They may search his house, his cars, the restaurant, the ranch. At twenty-six minutes past seven, he puts down the pen.""",0)
+b("36","waivers","""He even signs. They may search his house, his cars, the restaurant, the ranch. By twenty-six minutes past seven, it is all signed.""",0)
 b("37","three stories: one","""They have already asked him about the present. What present? He had meant to buy one, he had said, and never got round to it.""",0,"first story")
 b("38","three stories: two","""Then, all right, he did buy it. But he never put it in her suitcase.""",0,"second story")
 b("39","three stories: three, From us","""Then, yes, it was in the suitcase, but it was stolen goods. A stranger had come into the garage where he worked at night, and sold it to him for ten dollars. He was on probation. That was why he had told Gloria to keep quiet.
 He had wrapped it himself, in the car, with a roll of sticky tape from the glove box. He shows them what he wrote on the paper, in the corner. From us.""",0,"third story")
 b("40","clock","""That makes three stories in one evening, about one parcel. They keep asking him what was in it. They have not got round to why.""",0)
 b("41","9:16 PM, house","""Sixteen minutes past nine. Across town, the agents are in his house. One takes the bedrooms. One takes the living room. One goes down to the basement.""",A,"across town, the search")
-b("42","truck, shells","""One of them climbs into the back of his truck, and opens a steel cabinet. It is full of shotgun shells. Those were supposed to have gone to Alaska with his mother.""",A,"the shells never left")
-b("43","cedar chest, policy","""A quarter past ten. In the bedroom, on top of a dresser, stands a small cedar chest. An agent lifts out what is in it, and underneath there is a piece of paper.
+b("42","truck, shells","""In the back of his truck, they open a steel cabinet. There are shotgun shells in it. Those were supposed to have gone to Alaska with his mother.""",A,"the shells never left")
+b("43","cedar chest, policy","""A quarter past ten. In the bedroom, on top of a dresser, stands a small cedar chest. In it, hidden under other things, there is a piece of paper.
 It is the policy from the machine. Thirty-seven thousand, five hundred dollars. Payable to Jack. He had told them that he posted it.""",A,"the hidden policy")
-b("44","shirt, wire","""Ten to eleven. An agent is going through the clothes in the closet. In the pocket of a tan work shirt, he feels something. It is a little roll of copper wire, with yellow insulation.
+b("44","shirt, wire","""Ten to eleven. An agent is going through the clothes in a closet. In the pocket of a tan work shirt, there is a little roll of copper wire, with yellow insulation.
 It is the kind of wire that comes on a blasting cap.""",A,"the wire in the shirt")
 b("45","log 11:06, 11:27","""Six minutes past eleven. Moore walks into the room with the shotgun shells. Twenty-one minutes later he walks in again, and this time it is about the policy.
 And by the way, he says, there is no sticky tape in your car. Graham says that he must have used it all up.""",A,"the finds come into the room")
@@ -106,10 +106,10 @@ b("59","open suitcase question","""Thirty-seven pounds. Do you think I'll need a
 b("60","gate, clock, mountains","""Half past six, and the plane is still on the ground. That was not the plan. He had hoped, he told the FBI, that it would be over the mountains when it happened.
 Seven minutes go by. Fifteen. Twenty. He is standing at the gate, with the clock running, and there is nothing he can do about it.""",A,"the plane does not leave")
 b("61","flat farmland","""It left twenty-two minutes late. So it did not come down on a mountain, in the snow. It came down on flat farmland, where men could walk in lines and pick up a piece of metal with two letters on it.
-What the mountains would have hidden, nobody can say. He had only told them that he hoped for them.""",0,"what twenty-two minutes did")
+What the mountains would have hidden, nobody can say.""",0,"what twenty-two minutes did")
 b("62","3:21, photograph","""He signed at twenty-one minutes past three in the morning. They placed him under arrest, and they took his photograph. They had asked him why by then, and he had answered. That answer is on another sheet.""",0,"under arrest")
 b("63","law book","""For forty-four deaths, the most that he could get in a federal court was ten years, for sabotage. There was no federal law against blowing up an airliner. Congress only wrote one the next summer.""",0,"there is no law for this")
-b("64","Keating, court","""So the prosecutor in Denver, Bert Keating, took the simplest road there was. He charged Jack Graham with one murder, his mother's. The other forty-three would not be on the charge sheet.""",0,"one murder, not forty-four")
+b("64","Keating, court","""So the prosecutor in Denver, Bert Keating, charged Jack Graham with one murder, his mother's. The other forty-three would not be on the charge sheet.""",0,"one murder, not forty-four")
 b("65","Star cutting","""Keating told the reporters that he might still not get the death penalty. Without the confession, he said, I can't send Graham to the gas chamber.""",0,"it all hangs on that night")
 b("66","wall photograph","""Within days, Graham took the confession back. He told a doctor that he had made it all up. There was a photograph on the wall of the FBI office, of agents digging up explosives in the war. That was where he had got the dynamite from.""",0,"he takes it back")
 b("76","cell, doctor","""In February, a guard heard something in his cell, and was just in time to save his life. And after that, he told the doctors that it was true after all.
@@ -119,7 +119,7 @@ Her husband was the pilot. Graham chews gum.""",0,"the pilot's wife")
 b("70","Keating v Graham","""On the twenty-seventh, the jury is sent out of the room, and he takes the stand. He only signed, he says, because they were going to arrest Gloria. Keating goes for him.
 You mean to tell this court that you assumed responsibility for forty-four deaths, because something was said about your wife going to jail?
 Yes, sir.""",A,"the clash")
-b("71","report page, analysis","""The FBI's own report says that they did tell him she could be prosecuted. It also says that he was free to leave, and he had written it down himself, that he was making this statement voluntarily.
+b("71","report page, analysis","""The FBI's own report says that they did tell him she could be prosecuted. It also says that he was free to leave. And in his own handwriting, he had put down that the statement was voluntary.
 Each side had a piece of paper. The judge believed the agents, and the jury would hear every word.""",0,"who was telling the truth")
 b("72","empty witness chair","""Graham had promised the reporters that he would clear his name. But when the jury was back in its seats, he did not take the stand. He never gave evidence in front of them.""",0,"he stays silent")
 b("73","verdict","""They were out for a little over an hour. Guilty, and death. Gloria broke down. He bit his lip, and told the reporters that he was innocent.""",0,"guilty")

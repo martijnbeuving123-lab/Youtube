@@ -42,6 +42,11 @@ Status: convicted 4 May 1956, sentence upheld by the Supreme Court of Colorado 2
 | 73-74 | 69 minutes (FBI, S 7 May; S 5 May says 72); "I'm innocent"; affidavit | S |
 | 76 | "it could have been a thousand" | B |
 | 77-78 | 1:33 a.m.: doesn't know; denies money; stenographer's notes | F7 leaves 0142-0143 |
+| 77 | "He did this in order to collect the insurance" (voiced as: Graham did this...), note of ASAC Moore's call, 2:15 a.m. Washington time | F8, memorandum for Boardman, 14 Nov 1955 |
+| 77 | stood to inherit (one quarter of about $150,000) | S 14 Nov, F8 |
+| 76, 79 | 10 February 1956: found in his cell; afterwards told the psychiatrists the confession was true; "it could have been a thousand" | B; F1 |
+| 79 | told the judge on 15 May that he wanted no new trial | B |
+| 71 | the statement was voluntary, in his own handwriting | S 28 Apr 1956 |
 | 80 | calmest he had seen; all 26 executions | S 12 Jan 1957 |
 
 **Contested, or left out**

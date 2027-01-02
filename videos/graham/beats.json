@@ -27,8 +27,7 @@
  {
   "id": "04",
   "screen": "insurance machine, policy",
-  "text": "While she is at the counter, he is at a machine in the hall. It sells insurance on a passenger's life, and she has asked him to buy some, he will say. He puts in one quarter for his sister, and one for his aunt. For himself, he puts in six. That makes thirty-seven thousand, five hundred dollars. The machine stamps the time. Sixteen minutes past six.",
-  "scene": "action",
+  "text": "While she is at the counter, he is at a machine in the hall. It sells insurance on a passenger's life. She asked him to buy it, he will say later. Six quarters buy thirty-seven thousand, five hundred dollars, payable to him. The machine stamps the time. Sixteen minutes past six.",
   "turn": "he insures her life"
  },
  {
@@ -49,13 +48,12 @@
   "id": "07",
   "screen": "cashier",
   "text": "He is paying the bill when the cashier says, oh, no. He makes a joke. Has she just found out that she is having twins? No, she says. There has been a plane crash.",
-  "scene": "action",
   "turn": "a plane has crashed"
  },
  {
   "id": "08",
   "screen": "FBI, Gloria",
-  "text": "Nine days later, the FBI asks him if he put anything in her suitcase. No, he says. The next day, they ask his wife. A Christmas present, she says.",
+  "text": "On the tenth of November, the FBI asks him if he put anything in her suitcase. No, he says. The next day, they ask his wife. A Christmas present, she says.",
   "turn": "a present he denies"
  },
  {
@@ -189,7 +187,7 @@
  {
   "id": "29",
   "screen": "first interview",
-  "text": "Nine days after the crash, they had him in to talk, as a son who had lost his mother. Had he helped her to pack? No, she never let anybody do that. Had he put anything in her bags? No. She had packed a lot of shotgun shells, he said, for the hunting. Perhaps they wanted to know that."
+  "text": "They had had him in to talk, on the tenth, as a son who had lost his mother. Had he helped her to pack? No, she never let anybody do that. Had he put anything in her bags? No. She had packed a lot of shotgun shells, he said, for the hunting. Perhaps they wanted to know that."
  },
  {
   "id": "30",
@@ -229,7 +227,7 @@
  {
   "id": "36",
   "screen": "waivers",
-  "text": "He even signs. They may search his house, his cars, the restaurant, the ranch. At twenty-six minutes past seven, he puts down the pen."
+  "text": "He even signs. They may search his house, his cars, the restaurant, the ranch. By twenty-six minutes past seven, it is all signed."
  },
  {
   "id": "37",
@@ -264,21 +262,21 @@
  {
   "id": "42",
   "screen": "truck, shells",
-  "text": "One of them climbs into the back of his truck, and opens a steel cabinet. It is full of shotgun shells. Those were supposed to have gone to Alaska with his mother.",
+  "text": "In the back of his truck, they open a steel cabinet. There are shotgun shells in it. Those were supposed to have gone to Alaska with his mother.",
   "scene": "action",
   "turn": "the shells never left"
  },
  {
   "id": "43",
   "screen": "cedar chest, policy",
-  "text": "A quarter past ten. In the bedroom, on top of a dresser, stands a small cedar chest. An agent lifts out what is in it, and underneath there is a piece of paper. It is the policy from the machine. Thirty-seven thousand, five hundred dollars. Payable to Jack. He had told them that he posted it.",
+  "text": "A quarter past ten. In the bedroom, on top of a dresser, stands a small cedar chest. In it, hidden under other things, there is a piece of paper. It is the policy from the machine. Thirty-seven thousand, five hundred dollars. Payable to Jack. He had told them that he posted it.",
   "scene": "action",
   "turn": "the hidden policy"
  },
  {
   "id": "44",
   "screen": "shirt, wire",
-  "text": "Ten to eleven. An agent is going through the clothes in the closet. In the pocket of a tan work shirt, he feels something. It is a little roll of copper wire, with yellow insulation. It is the kind of wire that comes on a blasting cap.",
+  "text": "Ten to eleven. An agent is going through the clothes in a closet. In the pocket of a tan work shirt, there is a little roll of copper wire, with yellow insulation. It is the kind of wire that comes on a blasting cap.",
   "scene": "action",
   "turn": "the wire in the shirt"
  },
@@ -390,7 +388,7 @@
  {
   "id": "61",
   "screen": "flat farmland",
-  "text": "It left twenty-two minutes late. So it did not come down on a mountain, in the snow. It came down on flat farmland, where men could walk in lines and pick up a piece of metal with two letters on it. What the mountains would have hidden, nobody can say. He had only told them that he hoped for them.",
+  "text": "It left twenty-two minutes late. So it did not come down on a mountain, in the snow. It came down on flat farmland, where men could walk in lines and pick up a piece of metal with two letters on it. What the mountains would have hidden, nobody can say.",
   "turn": "what twenty-two minutes did"
  },
  {
@@ -408,7 +406,7 @@
  {
   "id": "64",
   "screen": "Keating, court",
-  "text": "So the prosecutor in Denver, Bert Keating, took the simplest road there was. He charged Jack Graham with one murder, his mother's. The other forty-three would not be on the charge sheet.",
+  "text": "So the prosecutor in Denver, Bert Keating, charged Jack Graham with one murder, his mother's. The other forty-three would not be on the charge sheet.",
   "turn": "one murder, not forty-four"
  },
  {
@@ -445,7 +443,7 @@
  {
   "id": "71",
   "screen": "report page, analysis",
-  "text": "The FBI's own report says that they did tell him she could be prosecuted. It also says that he was free to leave, and he had written it down himself, that he was making this statement voluntarily. Each side had a piece of paper. The judge believed the agents, and the jury would hear every word.",
+  "text": "The FBI's own report says that they did tell him she could be prosecuted. It also says that he was free to leave. And in his own handwriting, he had put down that the statement was voluntary. Each side had a piece of paper. The judge believed the agents, and the jury would hear every word.",
   "turn": "who was telling the truth"
  },
  {

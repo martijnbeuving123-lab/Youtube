@@ -28,6 +28,6 @@ Her suitcase was 37 pounds too heavy, and her son told her she'd need it all. Th
 
 Denver, 1 November 1955. His wife remembered a Christmas present. He had three different stories about it. Two typed pages record what happened next in a room at the FBI office: who walked in, what they had found in his house, and when he asked for a glass of water.
 
-No federal law covered blowing up an airliner in 1955, so Colorado tried him for a single murder: his mother's. His reason is in the file too, in his own words. You can decide if you believe it.
+No federal law covered blowing up an airliner in 1955, so Colorado tried him for a single murder: his mother's. The file gives two reasons: the insurance, and the one he dictated at 1:33 a.m. You can decide which you believe.
 
 ▶ Watch next: She Was Tied Up. But the Knots Told Another Story. https://www.youtube.com/watch?v=Ud1w3udOLUk

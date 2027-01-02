@@ -17,8 +17,8 @@ He carried it in from the car himself. He put two straps around it. Yes, Mother,
 **90** [ON SCREEN: PRECINCT ARCHIVE, then the ask]
 Welcome to Precinct Archive. If you want one true case a day, straight from the file, like this video and subscribe.
 
-**04** [ON SCREEN: insurance machine, policy] *action*
-While she is at the counter, he is at a machine in the hall. It sells insurance on a passenger's life, and she has asked him to buy some, he will say. He puts in one quarter for his sister, and one for his aunt. For himself, he puts in six. That makes thirty-seven thousand, five hundred dollars. The machine stamps the time. Sixteen minutes past six.
+**04** [ON SCREEN: insurance machine, policy]
+While she is at the counter, he is at a machine in the hall. It sells insurance on a passenger's life. She asked him to buy it, he will say later. Six quarters buy thirty-seven thousand, five hundred dollars, payable to him. The machine stamps the time. Sixteen minutes past six.
 
 **05** [ON SCREEN: gate, plane waiting] *action*
 It is the first of November, and the plane should leave at half past six. It doesn't. He waits at the gate with his wife and his little boy. Twenty-two minutes late, it rolls down the runway and lifts off. The three of them go inside to eat.
@@ -26,11 +26,11 @@ It is the first of November, and the plane should leave at half past six. It doe
 **06** [ON SCREEN: coffee shop] *action*
 They have only just started when he gets up. He goes to the men's room, and he is sick. Then he comes back, and tries to finish his dinner.
 
-**07** [ON SCREEN: cashier] *action*
+**07** [ON SCREEN: cashier]
 He is paying the bill when the cashier says, oh, no. He makes a joke. Has she just found out that she is having twins? No, she says. There has been a plane crash.
 
 **08** [ON SCREEN: FBI, Gloria]
-Nine days later, the FBI asks him if he put anything in her suitcase. No, he says. The next day, they ask his wife. A Christmas present, she says.
+On the tenth of November, the FBI asks him if he put anything in her suitcase. No, he says. The next day, they ask his wife. A Christmas present, she says.
 
 **09** [ON SCREEN: log page, clock]
 Forty-four people were on that plane. In the FBI's file there is a page, taken down after half past one in the morning, on which he says why he did it. It was not for the money, he says. Those words come last.
@@ -96,7 +96,7 @@ The file goes back further than that, to a home for boys. His father had died wh
 There is one more line, from June, when he was ten years old. Jack cannot understand why he can't be with his mother, who showers him with attention during vacations.
 
 **29** [ON SCREEN: first interview]
-Nine days after the crash, they had him in to talk, as a son who had lost his mother. Had he helped her to pack? No, she never let anybody do that. Had he put anything in her bags? No. She had packed a lot of shotgun shells, he said, for the hunting. Perhaps they wanted to know that.
+They had had him in to talk, on the tenth, as a son who had lost his mother. Had he helped her to pack? No, she never let anybody do that. Had he put anything in her bags? No. She had packed a lot of shotgun shells, he said, for the hunting. Perhaps they wanted to know that.
 
 **30** [ON SCREEN: Gloria, parcel]
 The day after, they went to see Gloria, his wife. On the day that her mother-in-law left, she said, Jack had come home with a parcel, and had taken it down to the basement, where his mother was packing. It was wrapped up as a gift. She thought it was a set of tools, for cutting shapes out of sea shells. For Christmas.
@@ -117,7 +117,7 @@ In the middle of the afternoon they take him out for a steak sandwich, and he co
 At twenty to seven, Roy Moore, the number two of the Denver office, tells him that he is now a suspect. He does not have to say a word. He can ring a lawyer. The telephone is next to his elbow. He can also get up, and walk out of the door. He stays where he is.
 
 **36** [ON SCREEN: waivers]
-He even signs. They may search his house, his cars, the restaurant, the ranch. At twenty-six minutes past seven, he puts down the pen.
+He even signs. They may search his house, his cars, the restaurant, the ranch. By twenty-six minutes past seven, it is all signed.
 
 **37** [ON SCREEN: three stories: one]
 They have already asked him about the present. What present? He had meant to buy one, he had said, and never got round to it.
@@ -135,13 +135,13 @@ That makes three stories in one evening, about one parcel. They keep asking him 
 Sixteen minutes past nine. Across town, the agents are in his house. One takes the bedrooms. One takes the living room. One goes down to the basement.
 
 **42** [ON SCREEN: truck, shells] *action*
-One of them climbs into the back of his truck, and opens a steel cabinet. It is full of shotgun shells. Those were supposed to have gone to Alaska with his mother.
+In the back of his truck, they open a steel cabinet. There are shotgun shells in it. Those were supposed to have gone to Alaska with his mother.
 
 **43** [ON SCREEN: cedar chest, policy] *action*
-A quarter past ten. In the bedroom, on top of a dresser, stands a small cedar chest. An agent lifts out what is in it, and underneath there is a piece of paper. It is the policy from the machine. Thirty-seven thousand, five hundred dollars. Payable to Jack. He had told them that he posted it.
+A quarter past ten. In the bedroom, on top of a dresser, stands a small cedar chest. In it, hidden under other things, there is a piece of paper. It is the policy from the machine. Thirty-seven thousand, five hundred dollars. Payable to Jack. He had told them that he posted it.
 
 **44** [ON SCREEN: shirt, wire] *action*
-Ten to eleven. An agent is going through the clothes in the closet. In the pocket of a tan work shirt, he feels something. It is a little roll of copper wire, with yellow insulation. It is the kind of wire that comes on a blasting cap.
+Ten to eleven. An agent is going through the clothes in a closet. In the pocket of a tan work shirt, there is a little roll of copper wire, with yellow insulation. It is the kind of wire that comes on a blasting cap.
 
 **45** [ON SCREEN: log 11:06, 11:27] *action*
 Six minutes past eleven. Moore walks into the room with the shotgun shells. Twenty-one minutes later he walks in again, and this time it is about the policy. And by the way, he says, there is no sticky tape in your car. Graham says that he must have used it all up.
@@ -192,7 +192,7 @@ Thirty-seven pounds. Do you think I'll need all this? She only had to open it.
 Half past six, and the plane is still on the ground. That was not the plan. He had hoped, he told the FBI, that it would be over the mountains when it happened. Seven minutes go by. Fifteen. Twenty. He is standing at the gate, with the clock running, and there is nothing he can do about it.
 
 **61** [ON SCREEN: flat farmland]
-It left twenty-two minutes late. So it did not come down on a mountain, in the snow. It came down on flat farmland, where men could walk in lines and pick up a piece of metal with two letters on it. What the mountains would have hidden, nobody can say. He had only told them that he hoped for them.
+It left twenty-two minutes late. So it did not come down on a mountain, in the snow. It came down on flat farmland, where men could walk in lines and pick up a piece of metal with two letters on it. What the mountains would have hidden, nobody can say.
 
 **62** [ON SCREEN: 3:21, photograph]
 He signed at twenty-one minutes past three in the morning. They placed him under arrest, and they took his photograph. They had asked him why by then, and he had answered. That answer is on another sheet.
@@ -201,7 +201,7 @@ He signed at twenty-one minutes past three in the morning. They placed him under
 For forty-four deaths, the most that he could get in a federal court was ten years, for sabotage. There was no federal law against blowing up an airliner. Congress only wrote one the next summer.
 
 **64** [ON SCREEN: Keating, court]
-So the prosecutor in Denver, Bert Keating, took the simplest road there was. He charged Jack Graham with one murder, his mother's. The other forty-three would not be on the charge sheet.
+So the prosecutor in Denver, Bert Keating, charged Jack Graham with one murder, his mother's. The other forty-three would not be on the charge sheet.
 
 **65** [ON SCREEN: Star cutting]
 Keating told the reporters that he might still not get the death penalty. Without the confession, he said, I can't send Graham to the gas chamber.
@@ -219,7 +219,7 @@ The trial opens in April. Hundreds of people queue in the corridor, and they bri
 On the twenty-seventh, the jury is sent out of the room, and he takes the stand. He only signed, he says, because they were going to arrest Gloria. Keating goes for him. You mean to tell this court that you assumed responsibility for forty-four deaths, because something was said about your wife going to jail? Yes, sir.
 
 **71** [ON SCREEN: report page, analysis]
-The FBI's own report says that they did tell him she could be prosecuted. It also says that he was free to leave, and he had written it down himself, that he was making this statement voluntarily. Each side had a piece of paper. The judge believed the agents, and the jury would hear every word.
+The FBI's own report says that they did tell him she could be prosecuted. It also says that he was free to leave. And in his own handwriting, he had put down that the statement was voluntary. Each side had a piece of paper. The judge believed the agents, and the jury would hear every word.
 
 **72** [ON SCREEN: empty witness chair]
 Graham had promised the reporters that he would clear his name. But when the jury was back in its seats, he did not take the stand. He never gave evidence in front of them.
