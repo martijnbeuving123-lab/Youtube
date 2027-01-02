@@ -868,6 +868,14 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - P169 (1 Jan): drawings by a killer can carry insulting notes in his handwriting. Read every word on a picture before it is shown.
 - P170 (1 Jan): fbi.gov is open for photographs, drawings and film; justice.gov answers with a bot page and most news sites refuse us. Commons allows about one picture a minute.
 - P171 (1 Jan): the judge of the whole film found four blockers after all fifteen earlier ones were repaired, because the first round only saw a preview. Show the judge every beat in round one.
+- P172 (2 Jan): the contact sheet of all 280 shots before the join (P166) paid off: our own look and the judge found eleven wrong pictures while a repair still cost one minute each, and the film was joined once.
+- P173 (2 Jan): check the contents of a card before it is used a second time. A card called "quarter" turned out to read "44 deaths, 10 years" and stood at 0:43, which gave the trial away.
+- P174 (2 Jan): an action inside a drawn card must be timed on the word. A window blast came 8 s early and a clock stood at 6:35 on "twenty minutes". Take the word times from `words.json`, and give each action its own card that starts on the sentence.
+- P175 (2 Jan): an unlabelled photo of strangers under "his wife" or "her husband was the pilot" becomes that person. Draw it, or show an object.
+- P176 (2 Jan): the airline weighed all her bags together (87 lb, 37 over); the retellings put it on the one case. Read the unit of a number in the source, not only the number.
+- P177 (2 Jan): Hugging Face answered 429 while the voice model was complete on disk. `voiceover_qwen.py` now loads the local copy first.
+- P178 (2 Jan): `render_cached.py` does not see that a card was redrawn under the same name. `tools/stale_clips.py` drops those clips; `render_cached.py --clips` stops before the join.
+- P179 (2 Jan): the Library of Congress keeps full TIFF masters of its photographs on tile.loc.gov without waiting times; they stay sharp in close crops. The FBI file on Internet Archive is read page by page through its IIIF address.
 - Time 30 Dec (Amsterdam): start 05:34; case 05:55; gate A done 06:10; voice ready 06:58; preview 07:36, look changed; first full film 08:45; Gate B 1 08:50; Gate B 2 09:35; final film 10:03; everything scheduled 10:20.
 - Time 1 Jan (Amsterdam): start 05:34; voice ready 07:00; first render hung 07:58-09:38; film found two minutes short 10:12; Gate B 2 10:18; final film 10:37; everything scheduled 10:55.
 - vidIQ credits 1 Jan: user_videos 5 + analytics 5 + comments 5 + read-back 5 = 20. Composio: no cost reported.
@@ -878,6 +886,9 @@ everything below as provisional.** Sister channel: `defector-files/learnings.md`
 - 18 Dec: first comment (f8tnjP-Z7bM Burke & Hare, @ThePaperTrail1828): engaged case discussion of the trial record ("Sixteen murders, one conviction"). Viewers who comment care about the record vs the legend — supports the analysis passages.
 
 ## Proposals for the runbook (the weekly review decides)
+- (2 Jan) Step 6, fixed order that worked: voice, `render_cached.py --clips`, contact sheet of every shot (`videos/graham/sheet.py`), judge, repairs, `tools/stale_clips.py`, join once (P172, P178).
+- (2 Jan) Step 6: run `videos/graham/fit.py` (no shot longer than its card) before every render; move it to `tools/` (P156, P174).
+- (2 Jan) Make the cut-paper engine of `videos/graham/paper.py` a shared tool, but not in two films within a week (sameness check).
 - (1 Jan) Step 6: gate B on a contact sheet of all clips, before the join (P166, P171). Compare film length with the timeline before every upload (P164).
 - (1 Jan) `tools/render_cached.py`: a time limit per beat, so that a hung worker is stopped and started again (P165).
 - (1 Jan) Make the night scenes and chalk drawings of `videos/little/` (`night.py`, `chalk.py`) a shared tool, but never in two films within a week (sameness check).
