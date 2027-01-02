@@ -397,6 +397,8 @@ def main():
         if dur_ < tl_["vis"] - 0.1:
             if os.path.exists(f"{work}/clip_{b_['id']}.key"): os.remove(f"{work}/clip_{b_['id']}.key")
             sys.exit(f"SHORT CLIP {b_['id']}: {dur_:.2f}s, needs {tl_['vis']:.2f}s; its key is removed, run again")
+    if "--clips" in sys.argv:          # only the loose clips, for a contact sheet before the join (learnings P166, P171)
+        json.dump(timeline, open(f"{vdir}/out/timeline_clips.json", "w")); print("clips ready, not joined"); return
     # 3. cross-dissolve chain
     inputs, fc, last, off = [], [], "0:v", 0.0
     for c in clips:

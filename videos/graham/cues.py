@@ -4,7 +4,7 @@ CUES={
 "02":"counter_c | counter_b@Thirty-seven | case2@Do you think",
 "03":"c:straps | weigh@He put two | eyes@Yes, Mother | c:tagq@Nine days",
 "90":"c:title | entrance@If you want | plane@like this",
-"04":"c:machine | c:stamp@payable to him",
+"04":"c:machine | counter_d@She asked him | c:quarter@Six quarters | c:stamp@payable to him",
 "05":"c:board | hall@It doesn't | plane@He waits | c:clock_gate2@Twenty-two | taxi@it rolls | cafe@The three",
 "06":"cafe_b | colonnade@He goes | cafe_d@Then he comes",
 "07":"stand | cafe_c@He makes a joke | c:firesky@There has been",

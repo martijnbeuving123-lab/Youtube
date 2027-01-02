@@ -810,5 +810,33 @@
   "license": "No known restrictions on publication",
   "artist": "",
   "credit": "Library of Congress"
+ },
+ "c_trial": {
+  "title": "Graham in court, still from \"A Welcome Guest in the House\", 1957",
+  "page": "https://archive.org/details/WelcomeG1957",
+  "license": "Public domain (Prelinger Archives)",
+  "artist": "National Association of Broadcasters",
+  "credit": "Internet Archive, via Wikimedia Commons"
+ },
+ "c_trial_b": {
+  "title": "Graham in court, still from \"A Welcome Guest in the House\", 1957",
+  "page": "https://archive.org/details/WelcomeG1957",
+  "license": "Public domain (Prelinger Archives)",
+  "artist": "National Association of Broadcasters",
+  "credit": "Internet Archive, via Wikimedia Commons"
+ },
+ "c_ranch_r2": {
+  "title": "Sugar beets and ranch buildings near Fort Collins, Colorado, 1941",
+  "page": "https://www.loc.gov/item/2017808874/",
+  "license": "No known restrictions on publication",
+  "artist": "",
+  "credit": "Library of Congress"
+ },
+ "c_trial_r2": {
+  "title": "Graham in court, still from \"A Welcome Guest in the House\", 1957",
+  "page": "https://archive.org/details/WelcomeG1957",
+  "license": "Public domain (Prelinger Archives)",
+  "artist": "National Association of Broadcasters",
+  "credit": "Internet Archive, via Wikimedia Commons"
  }
 }

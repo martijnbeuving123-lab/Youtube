@@ -44,6 +44,14 @@ def trim(wav, sr):
     return wav[max(0, loud[0] - pad):loud[-1] + pad]
 
 
+def local_model(name):
+    """The copy on disk when it is complete: loading by name asks Hugging Face first, which can refuse (429) even with the model here."""
+    import glob, os
+    for d in glob.glob(os.path.expanduser(f"~/.cache/huggingface/hub/models--{name.replace('/', '--')}/snapshots/*")):
+        if os.path.exists(f"{d}/model.safetensors") and os.path.exists(f"{d}/speech_tokenizer/model.safetensors"): return d
+    return name
+
+
 def main():
     jobs, cache = json.load(open(sys.argv[1])), sys.argv[2]
     todo = [j for j in jobs if not os.path.exists(f"{cache}/{j['file']}")]
@@ -51,7 +59,7 @@ def main():
     if not todo:
         return
     torch.set_num_threads(os.cpu_count())
-    model = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-0.6B-Base", device_map="cpu", dtype=torch.float32)
+    model = Qwen3TTSModel.from_pretrained(local_model("Qwen/Qwen3-TTS-12Hz-0.6B-Base"), device_map="cpu", dtype=torch.float32)
     prompt = model.create_voice_clone_prompt(ref_audio=f"{REF}.wav", ref_text=open(f"{REF}.txt").read().strip())
     t0, audio = time.time(), 0.0
     for attempt in range(1, TRIES + 1):

@@ -67,6 +67,7 @@
 - **c_plane**: Passengers boarding an airliner. Washington, D.C. municipal airport, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795403/
 - **c_prop**: Waiting for the signal to take off. Washington, D.C. municipal airport, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795386/
 - **c_ranch**: Sugar beets and ranch buildings near Fort Collins, Colorado, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017808874/
+- **c_ranch_r2**: Sugar beets and ranch buildings near Fort Collins, Colorado, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017808874/
 - **c_ranchnight**: Sugar beets and ranch buildings near Fort Collins, Colorado, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017808874/
 - **c_ranchnight_r2**: Sugar beets and ranch buildings near Fort Collins, Colorado, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017808874/
 - **c_range**: Snow-capped mountain near Buena Vista, Colorado, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017809291/
@@ -110,6 +111,9 @@
 - **c_tailnum**: Tail of United Air Lines Flight 629, Colorado, November 1955 — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
 - **c_tailnum_r2**: Tail of United Air Lines Flight 629, Colorado, November 1955 — Federal Bureau of Investigation. FBI. Public domain (U.S. government work). https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
 - **c_taxi**: An airliner taxiing down the field. Washington.,D.C. municipal airport, 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795405/
+- **c_trial**: Graham in court, still from "A Welcome Guest in the House", 1957 — National Association of Broadcasters. Internet Archive, via Wikimedia Commons. Public domain (Prelinger Archives). https://archive.org/details/WelcomeG1957
+- **c_trial_b**: Graham in court, still from "A Welcome Guest in the House", 1957 — National Association of Broadcasters. Internet Archive, via Wikimedia Commons. Public domain (Prelinger Archives). https://archive.org/details/WelcomeG1957
+- **c_trial_r2**: Graham in court, still from "A Welcome Guest in the House", 1957 — National Association of Broadcasters. Internet Archive, via Wikimedia Commons. Public domain (Prelinger Archives). https://archive.org/details/WelcomeG1957
 - **c_typer**: Battle-scarred typewriter. Veteran of World War II, this typewriter has been through a Japanese bombing at sea. Everything in the room in which it was located was completely demolished except the typewriter, including the table on which it was standing. Note damaged carriage--the result of a bomb, 1942. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017694250/
 - **c_typist**: Typewriter, 1942. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017698702/
 - **c_weigh**: The baggage, after being weighed at the ticket counter, goes down a chute to the baggage department. Municipal airport, Washington, D.C., 1941. Library of Congress. No known restrictions on publication. https://www.loc.gov/item/2017795329/
