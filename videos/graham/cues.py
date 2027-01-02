@@ -1,10 +1,10 @@
 """Which picture comes in on which word. c: = our own moving card (paper.py, logs.py), t_ = newspaper cutting, the rest = plates (plates.py)."""
 CUES={
-"01":"c:scale | weigh@It stands | case@thirty-seven | counter_a@That will",
+"01":"c:scale | weigh@It stands | c:dial@thirty-seven | counter_a@That will",
 "02":"counter_c | counter_b@Thirty-seven | case2@Do you think",
 "03":"c:straps | weigh@He put two | eyes@Yes, Mother | c:tagq@Nine days",
 "90":"c:title | entrance@If you want | plane@like this",
-"04":"c:machine | counter_d@She asked him | c:quarter@Six quarters | c:stamp@payable to him",
+"04":"c:machine | counter_d@She asked him | c:coins@Six quarters | c:stamp@The machine stamps",
 "05":"c:board | hall@It doesn't | plane@He waits | c:clock_gate2@Twenty-two | taxi@it rolls | cafe@The three",
 "06":"cafe_b | colonnade@He goes | cafe_d@Then he comes",
 "07":"stand | cafe_c@He makes a joke | c:firesky@There has been",

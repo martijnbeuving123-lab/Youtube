@@ -16,7 +16,7 @@
    "shots": [
     "assets/cards/scale.mp4",
     "assets/img/c_weigh.jpg",
-    "assets/img/c_case.jpg",
+    "assets/cards/dial.mp4",
     "assets/img/c_counter_a.jpg"
    ],
    "at": [
@@ -128,14 +128,14 @@
    "shots": [
     "assets/cards/machine.mp4",
     "assets/img/c_counter_d.jpg",
-    "assets/cards/quarter.mp4",
+    "assets/cards/coins.mp4",
     "assets/cards/stamp.mp4"
    ],
    "at": [
     0.0,
     5.6,
     7.98,
-    10.46
+    12.32
    ],
    "captions": {},
    "mood": "tension",

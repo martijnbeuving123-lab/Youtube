@@ -46,7 +46,7 @@ for i,b in enumerate(BE):
             T2.append(round(t+(z-t)*q/m,2))
     caps={}
     for s in S:
-        if s in CAP and s not in seen and True: caps[f(s)]=CAP[s]; seen.add(s)
+        if s in CAP and s not in seen and i!='90': caps[f(s)]=CAP[s]; seen.add(s)
     for (i_,n),v in CAP2.items():
         if i_==b['id'] and n in S: caps[f(n)]=v
     e=dict(id=b['id'],visual=f(S[0]),shots=[f(s) for s in S2],at=T2,captions=caps,**o)

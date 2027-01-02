@@ -116,6 +116,24 @@ def machine():
         st.put(fr,cap,1770,1020,0,1,.8)
     st.run('machine',f)
 @card
+def coins():
+    st=Show(sheet(CREAM,3)); q=Cut(230,230).ell(115,115,115,115,GREY).ell(115,115,98,98,(198,202,206)).text(115,118,'25¢',AN,84).done(6); a=label('$37,500',250,RED,WHITE,AN); b=label('PAYABLE TO HIM',104,INK,YEL,AN)
+    def f(fr,t):
+        for i in range(6):
+            e=drop(t,.05+.16*i,.22); st.put(fr,q,345+i*246,300-(1-e)*420,(1-e)*90+i*13,1,1,i+1)
+        if t>1.15: st.put(fr,a,960,610,-2,1+.3*(1-drop(t,1.15,.22)),1,9)
+        if t>2.1: st.put(fr,b,960,860,1.5,1+.2*(1-drop(t,2.1,.22)),1,10)
+    st.run('coins',f)
+@card
+def dial():
+    R=400; face=Cut(2*R,2*R).ell(R,R,R,R,INK).ell(R,R,R*.93,R*.93,WHITE)
+    for i in range(41): a=math.radians(-130+6.5*i); m=i%5==0; face.line([(R+math.sin(a)*R*.87,R-math.cos(a)*R*.87),(R+math.sin(a)*R*(.72 if m else .8),R-math.cos(a)*R*(.72 if m else .8))],RED if i>19 else INK,10 if m else 4)
+    face=face.text(R,R*1.5,'POUNDS',BE,80).done(8); nd=Cut(36,2*R).poly([(8,R+60),(28,R+60),(21,70),(15,70)],RED).ell(18,R,28,28,INK).done(0,.4); st=Show(sheet(SKY,2)); o=label('+37 LB',230,YEL,INK,AN)
+    def f(fr,t):
+        st.put(fr,face,700,560,0,1,1,1); q=1-math.exp(-3*t)*math.cos(8*t); st.put(fr,nd,700,560,-(-20+95*q),1,1,2)
+        if t>.35: st.put(fr,o,1480,560,-4,1+.3*(1-drop(t,.35,.22)),1,3)
+    st.run('dial',f)
+@card
 def stamp():
     st=Show(plate('stand',.42,6)); p=Cut(980,600).rect(0,0,980,600,CREAM,8).rect(0,0,980,96,NAVY,8).text(490,50,'AIR TRIP POLICY  No. 3171',AN,58,WHITE).text(70,180,'LIFE OF      DAISIE E. KING',MO,38,INK,'lm').text(70,260,'PAYABLE TO   JACK G. GRAHAM',MO,38,INK,'lm').text(70,340,'AMOUNT       $37,500',MO,38,INK,'lm').text(70,420,'PREMIUM      $1.50',MO,38,INK,'lm').done(8); s=Cut(560,190).rect(0,0,560,190,RED+(0,)).line([(6,6),(554,6),(554,184),(6,184),(6,6)],RED,9).text(280,70,'NOV 1 1955',AN,62,RED).text(280,142,'6:16 PM',AN,62,RED).done(0,0); cap=label('REDRAWN FROM THE FBI REPORT',30)
     def f(fr,t): st.put(fr,p,960,540,-1.5,1+.012*t,1,1); (st.put(fr,s,1180,720,-9,1+.9*(1-drop(t,.8,.16)),1,2) if t>.8 else None); st.put(fr,cap,1690,1020,0,1,.85)
