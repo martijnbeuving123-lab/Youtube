@@ -31,3 +31,28 @@ Denver, 1 November 1955. His wife remembered a Christmas present. He had three d
 No federal law covered blowing up an airliner in 1955, so Colorado tried him for a single murder: his mother's. The file gives two reasons: the insurance, and the one he dictated at 1:33 a.m. You can decide which you believe.
 
 ▶ Watch next: She Was Tied Up. But the Knots Told Another Story. https://www.youtube.com/watch?v=Ud1w3udOLUk
+
+CHAPTERS
+{{CHAPTERS}}
+
+Sources
+- FBI file 98-43035 on Jack Gilbert Graham, with the interview log, the signed statement and the stenographer's notes of 13-14 November 1955 (Internet Archive, public domain): https://archive.org/details/JackGilbertGraham
+- FBI history, Jack Gilbert Graham: https://www.fbi.gov/history/famous-cases/jack-gilbert-graham
+- Evening Star, Washington, 1955-1957 (Library of Congress, Chronicling America)
+- Time, 28 November 1955, for the conversation at the scale; Graham v. People, Supreme Court of Colorado, 1956; later interviews with Conrad Hopp (CBS Colorado, KDVR)
+
+What you see
+- Graham, the tail, the crash field and the warehouse: FBI photographs. Graham in court: still from "A Welcome Guest in the House", 1957, Prelinger Archives
+- Airport, 1941, farms, offices and courtrooms: Library of Congress, illustrative, some of them darkened by us. Denver Custom House: Carol M. Highsmith, Library of Congress
+- Paper scenes, maps and clocks: our own drawings. The thumbnail is a collage; its suitcase was photographed in Washington in 1941
+- We found no photograph of Daisie King that we are free to show
+
+How the device was built is in the file. It is not in this film. Sound is recreated. The narration is AI-generated.
+If this story brings up thoughts of suicide: you can call or text 988 in the US, 116 123 in the UK and Ireland; elsewhere see findahelpline.com.
+
+#truecrime #flight629 #truecrimedocumentary
+## Tags
+united flight 629, flight 629, flight 629 documentary, jack gilbert graham, jack gilbert graham documentary, daisie king, denver 1955, plane bombing 1955, longmont colorado, fbi confession, fbi files, true crime documentary, 1950s true crime, american true crime, historical true crime, colorado true crime, solved murder, son killed mother, air crash investigation, precinct archive
+## Gates
+Originality gate: passed; angle: the FBI's own log of the confession night and the reason he gave at 1:33 a.m. (rules 1-6, 8 checked: analysis passages 61, 71, 79; opening unlike the last ten; seven kinds of pictures; no boilerplate; sources listed).
+Gate A: round one 7/8/8/6/6/7/6 (opening, script, title, thumbnail, description, Short hook, Short script); round two 8/8/9/8/8/9/8, with exact wording that would bring opening and script to 9; that wording is in. Fact check by a second judge: 3 errors and 9 overstatements corrected.
